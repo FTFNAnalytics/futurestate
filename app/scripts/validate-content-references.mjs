@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { v1refPhaseDefinitions, v1refProgramId } from "./lib/v1ref-config.mjs";
 import { collectPrimaryRecords, recordId } from "./lib/v1ref-records.mjs";
 import { readerCatalog } from "../src/lib/reader-catalog.mjs";
+import { practiceArticles } from "../src/lib/phase217.mjs";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const appRoot = path.resolve(scriptDir, "..");
@@ -465,7 +466,20 @@ for (const [id, record] of [...currentReaderIds, ...nevadaReaderIds, ...europeRe
   }
 }
 
+const practiceReaderIds = new Map(practiceArticles.map((article) => [article.id, {
+  collectionName: "Frontier Systems in Practice reader",
+  filePath: path.join(dataRoot, "phase217", `${article.edition_slug ?? "synthesis"}.json`),
+  data: article,
+}]));
+for (const [id, record] of practiceReaderIds) {
+  const matches = readerCatalog.filter((entry) => entry.id === id);
+  if (matches.length !== 1 || matches[0].route !== record.data.route) {
+    errors.push(`${toPosixPath(record.filePath)} contains an unresolved Phase 217 reader route for "${id}".`);
+  }
+}
+
 const allPublicRecordIds = new Map([
+  ...practiceReaderIds,
   ...currentReaderIds,
   ...nevadaReaderIds,
   ...europeReaderIds,

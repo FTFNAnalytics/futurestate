@@ -1,5 +1,6 @@
 import{readFile,writeFile,readdir}from'node:fs/promises';import{dirname,resolve,join}from'node:path';import{fileURLToPath}from'node:url';import{readerCatalog}from'../src/lib/reader-catalog.mjs';
 import {readShelfInputs,expectedShelfMembership} from './lib/read-shelf-inputs.mjs';
+import {practiceRoutes,practiceCounts,practiceDate} from '../src/lib/phase217.mjs';
 import {declaredPublicJsonExports, applyExportInventory} from './lib/public-json-inventory.mjs';
 import {translatedReaders,translationIntegrationDate} from '../src/lib/translated-readers.mjs';
 import {localityDossiers} from '../src/lib/locality-dossiers.mjs';
@@ -47,6 +48,8 @@ const shelfPages=Object.values(membership).reduce((sum,ids)=>sum+Math.max(1,Math
 const montanaDossiers=JSON.parse(await readFile(join(root,'src/data/montana-project-dossiers.json'),'utf8'));
 // One compatibility page preserves the shortened control-room URL in retained updates.
 manifest.expected_build.static_pages=10233+Math.ceil(readerCatalog.length/40)+2+shelfPages+input.readerPathways.length+input.updates.length+montanaDossiers.records.length+2+translatedReaders.length+1+namedDossierAdditions.length;
+manifest.expected_build.static_pages += practiceRoutes.length;
+manifest.phase_217_editorial_expansion={authored_date:practiceDate,counts:practiceCounts(),root:'/reference/in-practice/',state:'Local candidate; publication is separate',portfolio_identities_added:0,measured_series_admitted:0};
 applyExportInventory(manifest, await declaredPublicJsonExports(root));
 manifest.expected_build.updates=(await readdir(join(root,'src/content/updates'))).filter(f=>f.endsWith('.json')).length;
 // This is current rendered membership, not the immutable Phase 55Q launch delta.

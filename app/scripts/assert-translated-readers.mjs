@@ -5,6 +5,7 @@ import {fileURLToPath} from 'node:url';
 import {join} from 'node:path';
 import {translatedReaders,validateTranslatedReader,translationsForEnglish,translationHistoricalContractRoute,translationContractNavigation} from '../src/lib/translated-readers.mjs';
 import {readerCatalog,searchReaders} from '../src/lib/reader-catalog.mjs';
+import {practiceCatalog} from '../src/lib/phase217.mjs';
 import {readerSourceReviewContexts} from '../src/lib/reader-presentation.mjs';
 import {currentEvidenceLedger} from '../src/lib/current-evidence.mjs';
 import {prepareReviewedReadings} from './lib/integrate-reviewed-readings.mjs';
@@ -21,7 +22,12 @@ for(const r of translatedReaders)assert(canonicalRoutes.includes(translationHist
 assert.equal(hash(JSON.stringify(translatedReaders.slice(0,18))),'84c81de372e145386d133d78103d4e91b579e0011df0dece32e613bc4cc51543','All eighteen previously integrated records remain exact');
 assert.deepEqual(translatedReaders.slice(18),await prepareReviewedReadings(root),'The November cohort must reproduce its reviewed manuscripts, pinned inputs and explicit project context');
 assert.equal(new Set(readerCatalog.map(r=>r.id)).size,readerCatalog.length);
-for(const query of ['French','fr-CA','Français canadien','Spanish','es-419','Español de América Latina'])assert.equal(searchReaders(readerCatalog,query,'Translation').length,17,`Language search: ${query}`);
+const practiceIds=new Set(practiceCatalog.map(r=>r.id));
+for(const query of ['French','fr-CA','Français canadien','Spanish','es-419','Español de América Latina']){
+  assert.equal(searchReaders(readerCatalog.filter(r=>!practiceIds.has(r.id)),query,'Translation').length,17,`Retained language search: ${query}`);
+  assert.equal(searchReaders(practiceCatalog,query,'Translation').length,4,`New language search: ${query}`);
+  assert.equal(searchReaders(readerCatalog,query,'Translation').length,21,`Combined language search: ${query}`);
+}
 for(const r of translatedReaders){
  const english=readers.records.find(e=>e.record_id===r.source_record_id),contract=contracts.find(c=>c.edition_contract_id===r.record_id);
  const reviewText=await read(r.review_artifact.path),review=JSON.parse(reviewText);

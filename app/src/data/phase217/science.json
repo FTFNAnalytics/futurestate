@@ -1,0 +1,667 @@
+{
+  "id": "217-SCIENCE",
+  "slug": "science",
+  "title": "From Scientific Breakthrough to Useful Capability",
+  "question": "What must happen between a promising result and practical adoption?",
+  "summary": "Four exact cases explain prediction, hybrid computation, experimental thresholds and reusable scientific evidence without promoting them into unsupported commercial outcomes.",
+  "topics": [
+    "AI for Science",
+    "Quantum",
+    "Discovery Technologies",
+    "Energy",
+    "Policy and Standards"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "science-alphafold-launch",
+      "title": "Great expectations: the potential impacts of AlphaFold DB",
+      "url": "https://www.ebi.ac.uk/about/news/perspectives/alphafold-potential-impacts/",
+      "publisher": "EMBL-EBI",
+      "published_date": "2021-07-22",
+      "inspected_date": "2026-11-29",
+      "scope": "First-party introduction of the predicted-structure resource and its anticipated applications.",
+      "limitations": "Launch-era expectations are not current coverage counts, approved medicines or measured research productivity."
+    },
+    {
+      "id": "science-alphafold-accuracy",
+      "title": "How accurate are AlphaFold 2 structure predictions?",
+      "url": "https://www.ebi.ac.uk/training/online/courses/alphafold/validation-and-impact/how-accurate-are-alphafold-structure-predictions/",
+      "publisher": "EMBL-EBI",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Technical training material on experimental comparison, local accuracy and domain-position limits.",
+      "limitations": "Concerns AlphaFold2; no automatic transfer of statistics to AlphaFold3, every protein or clinical use."
+    },
+    {
+      "id": "science-alphafold-confidence",
+      "title": "pLDDT: Understanding local confidence",
+      "url": "https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/plddt-understanding-local-confidence/",
+      "publisher": "EMBL-EBI",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Definition and interpretation of local structural confidence.",
+      "limitations": "A confidence score is not a probability of therapeutic success or independent experimental confirmation."
+    },
+    {
+      "id": "science-riken-hybrid",
+      "title": "Chemistry calculations linking a quantum computer and supercomputer",
+      "url": "https://www.riken.jp/press/2025/20250619_1/",
+      "publisher": "RIKEN",
+      "published_date": "2025-06-19",
+      "inspected_date": "2026-11-29",
+      "scope": "Japanese primary institutional report of IBM Heron/Fugaku chemistry calculations and the cited Science Advances study.",
+      "limitations": "Read and interpreted directly with AI language review; no independent human translation, raw-run reproduction or end-to-end advantage audit."
+    },
+    {
+      "id": "science-riken-reimei",
+      "title": "New quantum computer on the Wako campus",
+      "url": "https://www.riken.jp/en/news_pubs/news/2025/20250212_1/index.html",
+      "publisher": "RIKEN",
+      "published_date": "2025-02-12",
+      "inspected_date": "2026-11-29",
+      "scope": "Installation of a distinct trapped-ion Reimei system and then-planned Fugaku connection.",
+      "limitations": "Not the identity of the IBM Heron processor in the June chemistry study; future integration language remains dated."
+    },
+    {
+      "id": "science-nif-announcement",
+      "title": "Lawrence Livermore National Laboratory achieves fusion ignition",
+      "url": "https://www.llnl.gov/article/49306/national-ignition-facility-achieves-fusion-ignition",
+      "publisher": "Lawrence Livermore National Laboratory",
+      "published_date": "2022-12-14",
+      "inspected_date": "2026-11-29",
+      "scope": "Page dated December 14 describing the December 13 announcement and December 5 experiment.",
+      "limitations": "Publication, announcement and experiment dates differ; scientific target gain is not exported electricity."
+    },
+    {
+      "id": "science-nif-annual",
+      "title": "National Ignition Facility: FY 2022 annual account",
+      "url": "https://annual.llnl.gov/fy-2022/national-ignition-facility-2022",
+      "publisher": "Lawrence Livermore National Laboratory",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Historical experimental sequence, unsuccessful repetitions and target-quality account.",
+      "limitations": "Annual-report scope, including a December 2022 retrospective; not a current shot census or plant operating series."
+    },
+    {
+      "id": "science-nif-energy-boundary",
+      "title": "Exploring Energy Security",
+      "url": "https://lmf.llnl.gov/science/energy-security",
+      "publisher": "Lawrence Livermore National Laboratory",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Laboratory explanation distinguishing experimental ignition from energy needed to power lasers and prospective fusion-energy development.",
+      "limitations": "Undated institutional overview; prospective benefits are not established commercial outcomes."
+    },
+    {
+      "id": "science-atlas-release",
+      "title": "ATLAS releases 65 TB of open data for research",
+      "url": "https://atlas.cern/Updates/News/Open-Data-Research",
+      "publisher": "ATLAS Experiment at CERN",
+      "published_date": "2024-07-01",
+      "inspected_date": "2026-11-29",
+      "scope": "Release of 2015–2016 proton-collision data, simulations and supporting analysis documentation.",
+      "limitations": "Data-release date differs from observation years; FTFN did not download or reproduce a physics analysis."
+    },
+    {
+      "id": "science-cern-levels",
+      "title": "About the CERN Open Data Portal",
+      "url": "https://opendata.cern.ch/docs/about",
+      "publisher": "CERN",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Data levels, persistent identifiers, accompanying software and citation principles.",
+      "limitations": "Repository documentation does not validate an external user's result or give every dataset identical reuse conditions."
+    }
+  ],
+  "articles": [
+    {
+      "id": "217-science-useful-capability-after-the-breakthrough",
+      "slug": "science-useful-capability-after-the-breakthrough",
+      "kind": "analysis",
+      "title": "Useful capability begins after the breakthrough",
+      "summary": "A scientific result can be important without being a finished product. FTFN's purpose is to explain the result precisely, then make the remaining path to useful capability visible. AlphaFold, hybrid quantum chemistry, fusion ignition and open particle-physics data illuminate different parts of that path.",
+      "sections": [
+        {
+          "heading": "Ask what uncertainty the result removed",
+          "paragraphs": [
+            "A breakthrough headline often compresses several distinct accomplishments. An experiment may establish that a physical process can reach a threshold. A model may improve a prediction. A research platform may make an established analysis easier to repeat. A dataset may let additional researchers ask questions that were previously difficult to investigate. None of these accomplishments needs to be dismissed because it stops short of a commercial service. Their value becomes clearer when the exact uncertainty reduced by the work is stated.",
+            "FTFN proposes a simple reading discipline: identify the question, the tested object, the comparator and the boundary of the result before discussing its implications. The relevant object might be a protein model, a molecular calculation, a target shot or an identified dataset release. A general technology label is not precise enough. The cases in this edition are deliberately fixed to named artifacts so that a reader can recognize both what is established and what a later result would have to add."
+          ],
+          "source_ids": [
+            "science-alphafold-launch",
+            "science-nif-announcement"
+          ]
+        },
+        {
+          "heading": "Confidence is useful information, not a replacement for testing",
+          "paragraphs": [
+            "EMBL-EBI's training material explains why confidence in a predicted local structure must be interpreted at the appropriate scale. FTFN's wider lesson is that a model output should carry information about when and how it is useful. A persuasive visualization can help a researcher reason, but its appearance is not a substitute for the validation relevant to the downstream task.",
+            "For example, choosing which experiment to attempt next and deciding whether a process is ready for routine use are different decisions. The first may tolerate an exploratory model with clear uncertainty; the second may require much stronger performance evidence. A responsible account should therefore describe the decision the model supports, not merely call the model accurate. This preserves room for genuine scientific usefulness while avoiding an unsupported leap from prediction to medical, industrial or social benefit."
+          ],
+          "source_ids": [
+            "science-alphafold-confidence"
+          ]
+        },
+        {
+          "heading": "The whole workflow is the capability",
+          "paragraphs": [
+            "The RIKEN chemistry account describes a hybrid calculation rather than a standalone quantum device performing every step. FTFN interprets this as a reminder that capability can belong to a workflow distributed across machines, software and expert decisions. Identifying those components is more informative than attributing the entire result to whichever component is newest.",
+            "The next assessment should ask what the workflow requires from its user. How is the problem represented? Which assumptions are fixed in advance? What work is done before and after the distinctive computation? What constitutes an acceptable answer? Those questions matter to reproducibility and to any eventual comparison of cost or time. They are not findings that the RIKEN study failed a commercial test; this edition has not performed such a test. They identify the evidence needed before extending a research result into an operational claim."
+          ],
+          "source_ids": [
+            "science-riken-hybrid"
+          ]
+        },
+        {
+          "heading": "Maintain the energy and time boundaries",
+          "paragraphs": [
+            "LLNL explicitly distinguishes experimental fusion ignition from the energy used to power the lasers. FTFN's corresponding editorial rule is to keep each energy boundary in the sentence that describes it. Otherwise a correct statement about the target can become a misleading statement about the facility or a future electricity service.",
+            "The same discipline applies to time. A successful event, repeated experiments and routine operation answer different questions. A first demonstration may remove an important scientific uncertainty without demonstrating a dependable cadence, maintainable components or an economical supply chain. An account that recognizes those remaining tasks need not predict failure. It can instead show why the original milestone matters and which new evidence would make the next claim credible. This is especially important when a result is used to justify decisions far beyond the laboratory."
+          ],
+          "source_ids": [
+            "science-nif-energy-boundary",
+            "science-nif-annual"
+          ]
+        },
+        {
+          "heading": "Reusable evidence is infrastructure",
+          "paragraphs": [
+            "ATLAS's research-data release illustrates another form of progress: making prior observations available with simulations and documentation so other researchers can work with them. CERN distinguishes levels of data and provides persistent identifiers. FTFN regards these features as part of the infrastructure of scrutiny, not merely convenient accessories to a discovery announcement.",
+            "An external reader still needs to know which release, selection and software produced an analysis. Reproducing a plot is not necessarily a new discovery, and an independent interpretation of public data is not automatically endorsed by the originating collaboration. Nevertheless, well-specified access can make disagreements more productive: participants can identify the actual point at which their methods or assumptions diverge. The public resource becomes more useful when those boundaries are explicit rather than hidden behind a general claim of openness."
+          ],
+          "source_ids": [
+            "science-atlas-release",
+            "science-cern-levels"
+          ]
+        },
+        {
+          "heading": "From scientific promise to a responsible next decision",
+          "paragraphs": [
+            "The practical question is not whether every promising result should become a product. Some capabilities are valuable as research tools, shared infrastructure or tests of a theory. FTFN therefore proposes evaluating the next decision in its own terms. For a research user that may mean selecting a model or computing method. For a funder it may mean supporting reproducibility or a missing engineering component. For a public authority it may mean separating exploratory research from a service procurement. These are distinct choices with distinct evidence needs.",
+            "A useful case should state a reversible next step where possible and describe what would change the conclusion. If a calculation becomes more accurate but requires substantially different resources, the comparison must be updated rather than stitched into an old trend. If a dataset is revised, the revision should be visible. If an experimental result cannot yet support a commercial forecast, the forecast should remain separate. This approach makes uncertainty actionable without turning it into a promise of inevitable progress.",
+            "The four cases here therefore retain different accomplishments: a model resource with confidence information, a named hybrid computation, a historical physical threshold and a preserved data release. They are not ranked on a common maturity score. Their combined lesson is that useful capability requires an intelligible interface between the result and the next user. Building that interface is itself substantive work, and it should be described with the same care as the breakthrough."
+          ],
+          "source_ids": [
+            "science-alphafold-accuracy",
+            "science-riken-hybrid",
+            "science-cern-levels",
+            "science-nif-announcement",
+            "science-atlas-release"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Name the exact result before discussing its potential.",
+        "Assess the complete workflow and the decision it supports.",
+        "Treat reproducibility, validation and operational delivery as separate achievements."
+      ],
+      "limits": "This is an editorial synthesis of selected primary records, not a current census of scientific progress or a prediction of commercial readiness. It offers no medical or investment recommendation.",
+      "next_evidence": "Follow each case with exact replication, workflow or delivery evidence rather than inheriting maturity from a broad technology category.",
+      "related_slugs": [
+        "science-alphafold-db",
+        "science-riken-fugaku-chemistry",
+        "science-nif-ignition",
+        "science-atlas-open-data"
+      ]
+    },
+    {
+      "id": "217-science-alphafold-db",
+      "slug": "science-alphafold-db",
+      "kind": "case",
+      "title": "AlphaFold DB: a useful prediction is not a completed biological explanation",
+      "summary": "The AlphaFold Database case concerns access to predicted structures and the disciplined interpretation of their confidence. It does not use the number of available models as a proxy for drugs discovered, experiments avoided or biological questions solved.",
+      "sections": [
+        {
+          "heading": "The resource's original contribution",
+          "paragraphs": [
+            "EMBL-EBI's July 22, 2021 account introduced a resource developed with DeepMind for making predicted protein structures available to researchers. Its prospective discussion is useful historical context, but forecasts about coverage and impact should not be read as current measurements. The present case uses that origin to establish what sort of resource is being discussed."
+          ],
+          "source_ids": [
+            "science-alphafold-launch"
+          ]
+        },
+        {
+          "heading": "Match the confidence to the question",
+          "paragraphs": [
+            "The training material explains that pLDDT concerns local structural confidence. Separate guidance warns that confidence in individual domains does not necessarily settle their relative placement and that atomic-detail questions may demand more than a predicted overall fold. Those limits belong in the interpretation, not in a footnote after a universal accuracy claim.",
+            "FTFN's inference is practical: the same model can be useful for one decision and inadequate for another. It may help frame a hypothesis while leaving the decisive experimental question open. A reader should therefore ask what part of the model is being used, what uncertainty matters for that use and what independent observation would be capable of contradicting it. This is a general way to read the evidence, not an assessment of a particular protein's suitability for clinical use."
+          ],
+          "source_ids": [
+            "science-alphafold-confidence",
+            "science-alphafold-accuracy"
+          ]
+        },
+        {
+          "heading": "The delivery layer is a research workflow",
+          "paragraphs": [
+            "A meaningful adoption story would follow the resource into an identified workflow and explain what changed there. Did the model help choose a target, interpret an observation or prioritize an experiment? Those possibilities are different from a claim that the software independently supplied an experimentally confirmed answer. The outcome and its attribution need to be specified before a productivity claim becomes defensible.",
+            "FTFN would also preserve the accession, model version and relevant confidence information in any reproducible example. A later prediction may differ for legitimate reasons, but a reader needs to know which one supported the original account. The next step for this case is a small, exact worked example that can be checked, not an unsupported estimate of aggregate scientific acceleration."
+          ],
+          "source_ids": [
+            "science-alphafold-accuracy"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A prediction's usefulness depends on the downstream question.",
+        "Keep model identity, confidence and experimental validation separate."
+      ],
+      "limits": "No structure was downloaded, independently evaluated or used for a clinical claim in this review. AlphaFold2 training observations are not generalized to every later model.",
+      "next_evidence": "Select a documented research workflow and preserve its exact model, validation evidence and decision boundary.",
+      "related_slugs": [
+        "science-confidence-versus-confirmation",
+        "science-models-and-machines"
+      ],
+      "country": "United Kingdom",
+      "region": "Europe",
+      "canonical_route": null
+    },
+    {
+      "id": "217-science-riken-fugaku-chemistry",
+      "slug": "science-riken-fugaku-chemistry",
+      "kind": "case",
+      "title": "RIKEN–IBM–Fugaku: the hybrid workflow is the research result",
+      "summary": "This case is the chemistry computation reported by RIKEN on June 19, 2025 and linked to the paper Chemistry Beyond the Scale of Exact Diagonalization on a Quantum-Centric Supercomputer. It is not a generic claim that quantum computers have replaced classical ones.",
+      "sections": [
+        {
+          "heading": "Keep the hardware identity exact",
+          "paragraphs": [
+            "RIKEN's account describes quantum samples from an IBM Heron processor combined with classical processing on Fugaku for selected molecular problems. The report discusses nitrogen and iron–sulfur systems and describes correcting sampled configurations before evaluating the relevant molecular states. The quantum and classical parts are both within the stated method.",
+            "RIKEN's separate February 12 announcement concerns Reimei, a trapped-ion system installed at Wako. That installation must not be substituted for the IBM processor in the chemistry account merely because both belong to a broader quantum–supercomputer programme."
+          ],
+          "source_ids": [
+            "science-riken-hybrid",
+            "science-riken-reimei"
+          ]
+        },
+        {
+          "heading": "What the result can inform",
+          "paragraphs": [
+            "FTFN interprets the experiment as evidence about an identified hybrid approach, not an all-purpose speed ranking. A reader considering practical usefulness needs the actual problem definition, output quality and complete computational workflow. A comparison against one exact-solving boundary is not automatically a comparison against every useful approximate classical method.",
+            "This distinction matters because a method can be scientifically informative before an end user can rely on it as a routine service. The public account supports an account of the research contribution. It does not, by itself, answer how much a particular industrial user would pay, how long an end-to-end job would take or which competing workflow would perform best for that user's problem."
+          ],
+          "source_ids": [
+            "science-riken-hybrid"
+          ]
+        },
+        {
+          "heading": "The next defensible claim",
+          "paragraphs": [
+            "A stronger operational account would preserve the input problem, code, sampling settings, classical processing, uncertainty and comparator in a reproducible package. It would report the whole workload rather than only the most distinctive stage. If a later experiment changes the molecule or accuracy target, it should be described as a new comparison rather than another point on a conveniently continuous curve.",
+            "The current reading did not rerun the study or audit its raw results. Its contribution is to make the workflow and identity boundary legible, including the distinction between the June IBM-based chemistry experiment and the separate Reimei installation. The next research step is reproducibility and comparative method review, not an invented commercialization date."
+          ],
+          "source_ids": [
+            "science-riken-hybrid"
+          ]
+        }
+      ],
+      "takeaways": [
+        "The hybrid combination, not the quantum device alone, is the scoped result.",
+        "Keep Reimei and the IBM Heron experiment distinct."
+      ],
+      "limits": "The Japanese institutional article was read with AI language interpretation; the cited research computation was not independently reproduced. No broad quantum advantage or commercial-service claim is admitted.",
+      "next_evidence": "Review the paper's methods and reproducible artifacts against explicit quality and end-to-end resource comparators.",
+      "related_slugs": [
+        "science-models-and-machines",
+        "science-what-is-quantum-advantage"
+      ],
+      "country": "Japan",
+      "region": "East Asia",
+      "canonical_route": null
+    },
+    {
+      "id": "217-science-nif-ignition",
+      "slug": "science-nif-ignition",
+      "kind": "case",
+      "title": "NIF ignition: preserve the achievement and its energy boundary",
+      "summary": "The National Ignition Facility's December 5, 2022 experiment is a historical scientific milestone. Explaining it accurately requires distinguishing the energy delivered to a target from the energy needed to run a facility and from useful electricity delivered to a customer.",
+      "sections": [
+        {
+          "heading": "The dated record",
+          "paragraphs": [
+            "LLNL's page dated December 14, 2022 describes the announcement made December 13 about the December 5 experiment. The annual account reports 2.05 megajoules of laser energy delivered and 3.15 megajoules of fusion energy produced. Those are the stated experimental quantities, not electricity exported to a grid."
+          ],
+          "source_ids": [
+            "science-nif-announcement",
+            "science-nif-annual"
+          ]
+        },
+        {
+          "heading": "Why the boundary does not diminish the result",
+          "paragraphs": [
+            "LLNL's energy-security explanation explicitly notes that the energy used to power the lasers exceeded the experimental fusion output. FTFN's interpretation is that both statements can be important at once: the target result changes the scientific account, while the larger energy boundary remains essential to an electricity-service claim.",
+            "A reader should therefore resist two opposite simplifications. One would treat target gain as proof of a commercially useful plant; the other would treat the absence of such a plant as evidence that the experiment had no value. The useful account identifies the uncertainty addressed by the experiment and then names the engineering and operating evidence needed for a different claim. This reading makes neither a commercialization forecast nor a forecast of failure."
+          ],
+          "source_ids": [
+            "science-nif-energy-boundary"
+          ]
+        },
+        {
+          "heading": "Repeatability is substantive work",
+          "paragraphs": [
+            "The historical annual account describes earlier attempts that did not repeat a prior result and work on target quality. That sequence helps explain why a single best result should not stand in for a dependable operating distribution. It also prevents the breakthrough story from erasing the unsuccessful experiments that helped define the problem.",
+            "FTFN would evaluate any future service claim using its own evidence: consistent output within a stated configuration, the full input boundary, maintenance needs and a defined receiving use. That is a proposed assessment framework, not a claim that the current review examined a commercial plant. The inspected historical records are valuable precisely because they permit the milestone and the unresolved delivery questions to remain separate."
+          ],
+          "source_ids": [
+            "science-nif-annual"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Target gain is not facility-wide net electricity.",
+        "Keep experiment, announcement and page-publication dates distinct."
+      ],
+      "limits": "No current experimental record, recurring-rate series, cost forecast or power-plant acceptance is asserted. This case does not reopen the separate Phase 60 NNSA production decisions.",
+      "next_evidence": "Inspect exact later experimental and engineering records before extending the claim beyond the historical target result.",
+      "related_slugs": [
+        "science-events-versus-operating-capability",
+        "science-does-ignition-mean-power"
+      ],
+      "country": "United States",
+      "region": "North America",
+      "canonical_route": null
+    },
+    {
+      "id": "217-science-atlas-open-data",
+      "slug": "science-atlas-open-data",
+      "kind": "case",
+      "title": "ATLAS open data: making a past observation usable again",
+      "summary": "The July 1, 2024 ATLAS release is a delivery milestone for research access. Its significance is not that the collisions occurred in 2024, but that a defined body of earlier observations and supporting materials became available for external use.",
+      "sections": [
+        {
+          "heading": "Release date is not observation date",
+          "paragraphs": [
+            "ATLAS states that the release covers proton–proton collision data from 2015 and 2016 at 13 TeV, alongside simulated events and supporting analysis documentation. The news account describes approximately 65 terabytes of recorded data. These figures characterize the named release; they are not a current census of all ATLAS observations or all open data."
+          ],
+          "source_ids": [
+            "science-atlas-release"
+          ]
+        },
+        {
+          "heading": "Openness has technical layers",
+          "paragraphs": [
+            "CERN's portal documentation distinguishes simplified educational data from reconstructed event data intended for fuller analysis. It also describes persistent identifiers and accompanying software. Those distinctions matter because two downloads called open data may support very different kinds of work.",
+            "FTFN's interpretation is that access becomes a usable capability when another person can understand what was preserved and how to work with it. The file alone may not communicate selections, calibration assumptions or the role of simulations. A readable case should therefore describe the evidence package rather than celebrating only its size. This does not mean every external question can be answered from every release."
+          ],
+          "source_ids": [
+            "science-cern-levels"
+          ]
+        },
+        {
+          "heading": "Independent reuse is not automatic endorsement",
+          "paragraphs": [
+            "An outside analysis should identify the dataset and software that produced its result and distinguish that result from one issued by the collaboration. That protects both the usefulness of open access and the reader's understanding of who is responsible for the interpretation. Recreating a known result, testing a method and reporting a new discovery are different accomplishments.",
+            "For FTFN, the next valuable output would be a small reproducible walkthrough using an exact record and a clearly defined question. It should state whether it is educational or research-level, preserve the data identifier and explain any selection. This review did not download the release or reproduce a particle-physics result. It establishes the access milestone and a practical standard for describing subsequent reuse without implying that public availability alone validates the user's conclusions."
+          ],
+          "source_ids": [
+            "science-atlas-release",
+            "science-cern-levels"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep the 2024 release separate from the 2015–2016 observations.",
+        "Data, software, documentation and analysis responsibility are all part of reuse."
+      ],
+      "limits": "No event-level extraction, discovery claim, independent replication or endorsement of an external analysis is asserted.",
+      "next_evidence": "Choose one exact DOI-bound dataset, its matching software and a bounded reproducible question before publishing quantitative results.",
+      "related_slugs": [
+        "science-events-versus-operating-capability",
+        "science-is-open-data-reproducible"
+      ],
+      "country": "Switzerland / France",
+      "region": "Europe",
+      "canonical_route": null
+    },
+    {
+      "id": "217-science-models-and-machines",
+      "slug": "science-models-and-machines",
+      "kind": "comparison",
+      "title": "AlphaFold and hybrid quantum chemistry: judge the question, not the label",
+      "summary": "A protein-structure prediction and a molecular quantum-chemistry computation are not interchangeable tests of scientific intelligence. Their comparison is useful when it clarifies what kind of question each workflow addresses and what evidence its user would need.",
+      "sections": [
+        {
+          "heading": "Different objects of calculation",
+          "paragraphs": [
+            "AlphaFold's resource concerns predicted protein structures, while the selected RIKEN study concerns a specified hybrid approach to molecular calculations. FTFN does not rank them on one accuracy scale or combine their outputs into a common capability score. Each result belongs to its own task definition, representation and validation context.",
+            "The more useful comparison is editorial. In both cases, a reader needs to know what the output is supposed to help someone do. An apparently impressive result can be under-described if the downstream decision is left unspecified. Conversely, a narrow result can be highly useful when the receiving task is clear. The question should be what uncertainty was reduced for that task, not which technology name sounds more transformative."
+          ],
+          "source_ids": [
+            "science-alphafold-launch",
+            "science-riken-hybrid"
+          ]
+        },
+        {
+          "heading": "The comparator must travel with the claim",
+          "paragraphs": [
+            "A claim about structural confidence is not a claim about the time needed to solve a chemistry problem. A claim about a hybrid method is not a claim that classical computing has become unnecessary. FTFN would keep the comparator, output-quality requirement and full workflow visible whenever discussing either case.",
+            "This framework prevents a familiar category error: carrying a favourable result from a carefully chosen test into a broader claim that the test did not address. The remedy is not to demand that every study answer every practical question. It is to give the study credit for the question it did address, then separate any further hypothesis. That separation lets readers understand genuine progress without being asked to accept an untested implication."
+          ],
+          "source_ids": [
+            "science-alphafold-accuracy",
+            "science-riken-hybrid"
+          ]
+        },
+        {
+          "heading": "What useful adoption would look like",
+          "paragraphs": [
+            "An adoption account should identify the user, the decision and the changed workflow. It should also show how uncertainty is handled and when a fallback or additional check is needed. Those are FTFN's proposed criteria; this comparison does not claim to have measured adoption in either field.",
+            "The next comparative study could investigate two exact workflows with their own evidence and costs. It should not attempt to equalize unlike scientific tasks merely to produce a ranking. Until such work exists, the defensible conclusion is qualitative: models and specialized machines become useful through well-specified interfaces with the work people need to perform. Their promise is easier to evaluate when those interfaces are visible."
+          ],
+          "source_ids": [
+            "science-alphafold-confidence",
+            "science-riken-hybrid"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A technology category is not a benchmark definition.",
+        "Compare complete workflows only when their tasks and quality requirements justify it."
+      ],
+      "limits": "No cross-domain performance ranking, cost comparison or generalized quantum advantage is calculated.",
+      "next_evidence": "Identify exact downstream tasks and reproducible comparators before making relative productivity claims.",
+      "related_slugs": [
+        "science-alphafold-db",
+        "science-riken-fugaku-chemistry"
+      ]
+    },
+    {
+      "id": "217-science-events-versus-operating-capability",
+      "slug": "science-events-versus-operating-capability",
+      "kind": "comparison",
+      "title": "A successful experiment and a reusable data release are different capabilities",
+      "summary": "NIF's historical ignition event and ATLAS's public data release both matter to science, but their achievements sit at different points in the research process. This comparison explains those roles without forcing them onto a single maturity ladder.",
+      "sections": [
+        {
+          "heading": "What was delivered",
+          "paragraphs": [
+            "The NIF record concerns an experimental result under a defined energy boundary. The ATLAS record concerns access to a defined collection of prior observations, simulations and documentation. One removes uncertainty about a physical result; the other makes existing evidence available for additional work. Neither should be evaluated solely by how close it appears to a consumer product.",
+            "FTFN's interpretation is that research infrastructure produces several kinds of public value. A controlled demonstration, a reliable measurement and a reusable evidence package can each enable later work. A careful account should identify which contribution occurred and avoid borrowing the success criteria of a different contribution. For example, public availability is not experimental confirmation of a new theory, just as a laboratory threshold is not a public utility service."
+          ],
+          "source_ids": [
+            "science-nif-announcement",
+            "science-atlas-release"
+          ]
+        },
+        {
+          "heading": "Repeatability takes different forms",
+          "paragraphs": [
+            "For an experiment, the relevant next evidence might concern repeat results under a stated configuration. For a released dataset, it might concern whether another analyst can reproduce a specified result using the preserved materials. These are different tests and can fail for different reasons. An inaccessible software environment is not the same issue as variation in an experimental target.",
+            "The comparison therefore invites a richer account of what remains to be done. It should specify the missing object rather than use a vague readiness label. FTFN would ask whether the next claim concerns physical repeatability, computational reproduction, independent interpretation or delivery to an end user. Naming that claim makes the work more tractable and the eventual success more meaningful."
+          ],
+          "source_ids": [
+            "science-nif-annual",
+            "science-cern-levels"
+          ]
+        },
+        {
+          "heading": "Avoid the false choice between promise and dismissal",
+          "paragraphs": [
+            "A project does not need to have completed every later stage to have produced something worthwhile. Equally, an earlier achievement should not grant automatic authority to all later claims. The two cases show why a history of progress should preserve intermediate accomplishments while keeping their boundaries intact.",
+            "A future FTFN assessment would examine an exact later experiment or an exact external analysis on its own evidence. It would retain the earlier dates and distinguish an integration or release event from a new observation. No quantitative relative-value judgment is possible from the records reviewed here. The contribution is a clearer map of the next questions and the kind of evidence capable of answering each."
+          ],
+          "source_ids": [
+            "science-nif-energy-boundary",
+            "science-cern-levels"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Experimental success and reusable evidence are distinct achievements.",
+        "State the next test precisely instead of assigning a generic readiness score."
+      ],
+      "limits": "No ranking of scientific value, present operating performance or investment priority is offered.",
+      "next_evidence": "Follow one exact replication or reuse task with complete inputs, methods and attribution.",
+      "related_slugs": [
+        "science-nif-ignition",
+        "science-atlas-open-data"
+      ]
+    },
+    {
+      "id": "217-science-confidence-versus-confirmation",
+      "slug": "science-confidence-versus-confirmation",
+      "kind": "answer",
+      "title": "Is a high-confidence prediction experimentally confirmed?",
+      "summary": "No. Confidence information and experimental confirmation are different kinds of evidence.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "EMBL-EBI describes pLDDT as a local confidence measure. FTFN would keep that scope attached to the score and ask what the intended use requires. A model may support a useful hypothesis without supplying the observation needed to test it. The responsible next step is to identify which part of the prediction matters, what uncertainty remains and which independent measurement could contradict it. Calling a model confirmed simply because it looks convincing or carries a high score erases that distinction. This reading does not assess an individual protein or give clinical advice."
+          ],
+          "source_ids": [
+            "science-alphafold-confidence"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Local structural confidence does not supply independent experimental confirmation."
+      ],
+      "limits": "No individual prediction is validated here.",
+      "next_evidence": "Inspect the exact model and the relevant experimental evidence.",
+      "related_slugs": ["science-alphafold-db", "science-models-and-machines"]
+    },
+    {
+      "id": "217-science-what-is-quantum-advantage",
+      "slug": "science-what-is-quantum-advantage",
+      "kind": "answer",
+      "title": "Does a useful quantum experiment establish general quantum advantage?",
+      "summary": "A bounded research result does not establish superiority across unrelated tasks.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "The RIKEN case describes a particular hybrid computation. FTFN would require an explicit task, acceptable answer quality, comparator and complete resource boundary before interpreting a claim of advantage. The classical parts of a hybrid workflow belong in that account, rather than disappearing from the comparison. A study can still be scientifically valuable if those broader commercial questions remain open. The honest reading is to state what the selected calculation establishes and distinguish it from a forecast about future applications. No universal speedup or cost reduction is admitted in this edition."
+          ],
+          "source_ids": [
+            "science-riken-hybrid"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Any advantage claim needs a task, comparator, quality target and complete resource boundary."
+      ],
+      "limits": "The computation was not independently reproduced by FTFN.",
+      "next_evidence": "Review exact methods, quality requirements and whole-workflow comparisons.",
+      "related_slugs": ["science-riken-fugaku-chemistry", "science-models-and-machines"]
+    },
+    {
+      "id": "217-science-does-ignition-mean-power",
+      "slug": "science-does-ignition-mean-power",
+      "kind": "answer",
+      "title": "Does fusion ignition mean electricity is being supplied?",
+      "summary": "Not from the target-level result alone.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "LLNL's discussion distinguishes experimental ignition from the energy required to power the lasers. FTFN therefore keeps the target, facility and delivered-electricity boundaries separate. A meaningful power-service claim would need evidence about the complete system and its recurring output to a receiving user, not only a successful target event. That does not negate the scientific importance of the experiment. It identifies why a different claim needs different evidence. This answer concerns the interpretation of the cited records, not a forecast of when fusion power will or will not become commercially available."
+          ],
+          "source_ids": [
+            "science-nif-energy-boundary"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Retain separate target, facility and delivered-electricity energy boundaries."
+      ],
+      "limits": "No current plant acceptance or electricity-delivery claim is made.",
+      "next_evidence": "Seek complete engineering and operating evidence for any proposed service.",
+      "related_slugs": ["science-nif-ignition", "science-events-versus-operating-capability"]
+    },
+    {
+      "id": "217-science-is-open-data-reproducible",
+      "slug": "science-is-open-data-reproducible",
+      "kind": "answer",
+      "title": "Does publishing data make a result reproducible?",
+      "summary": "It can enable reproduction, but the dataset alone is not proof that reproduction occurred.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "CERN's portal describes data levels, software, documentation and persistent identifiers. FTFN would use those objects to define a specific reproduction task, record the actual inputs and report the observed result. A successful download is an access event; a successful analysis requires more. The same distinction protects readers when an outside researcher draws a new conclusion: that interpretation should be attributed to its author rather than automatically to the original collaboration. This edition inspected documentation and release descriptions only. It did not download event files or rerun a published physics analysis."
+          ],
+          "source_ids": [
+            "science-cern-levels"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Access enables a reproduction task; only an executed task can demonstrate its result."
+      ],
+      "limits": "No reproduction claim follows from metadata access.",
+      "next_evidence": "Bind one exact dataset and software version to a documented analysis.",
+      "related_slugs": ["science-atlas-open-data", "science-events-versus-operating-capability"]
+    },
+    {
+      "id": "217-science-why-negative-results-matter",
+      "slug": "science-why-negative-results-matter",
+      "kind": "answer",
+      "title": "Why retain unsuccessful experiments in a breakthrough account?",
+      "summary": "They help define the conditions under which the successful result should be understood.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "LLNL's annual account preserves attempts that did not replicate an earlier result and describes work on target quality. FTFN's broader editorial practice is to keep such history visible rather than selecting only the largest or most successful event. A sequence can reveal the difference between a best result and dependable operation, although it does not automatically establish a statistical rate. To calculate one, the eligible set of attempts and its exclusions must be defined. Retaining unsuccessful work is therefore a condition for an honest chronology, not permission to invent a failure probability."
+          ],
+          "source_ids": [
+            "science-nif-annual"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A best result and a success rate require different evidence."
+      ],
+      "limits": "No experimental success rate is calculated from the selected account.",
+      "next_evidence": "Obtain the complete eligible experiment set before estimating a rate.",
+      "related_slugs": ["science-nif-ignition", "science-events-versus-operating-capability"]
+    },
+    {
+      "id": "217-science-how-to-read-a-breakthrough",
+      "slug": "science-how-to-read-a-breakthrough",
+      "kind": "answer",
+      "title": "What should a reader ask first about a scientific breakthrough?",
+      "summary": "Ask what exact question was answered and what evidence would support the next claim.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "FTFN recommends identifying the tested object, method, comparator and date before considering the broader implications. A database release, a new experimental result and a new interpretation of old observations are different events. Their dates should not be substituted for one another. The next question is who can use the result and what additional work that use requires. The selected ATLAS release illustrates how a delivery event can concern observations from earlier years. That is real progress in access, but it should not be described as newly collected evidence. Precise chronology makes the contribution easier to appreciate."
+          ],
+          "source_ids": [
+            "science-atlas-release"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Distinguish when evidence was observed from when it was released or interpreted."
+      ],
+      "limits": "This is a reading framework, not a comprehensive technology assessment.",
+      "next_evidence": "Locate the exact artifact and preserve observation, publication and release dates separately.",
+      "related_slugs": ["science-atlas-open-data", "science-useful-capability-after-the-breakthrough"]
+    }
+  ],
+  "translations": []
+}

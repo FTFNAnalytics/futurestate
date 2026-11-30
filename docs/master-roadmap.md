@@ -1,5 +1,11 @@
 # FTFN Master Roadmap
 
+## Current content expansion — November 29, 2026
+
+[Phase 217 delivery report](phase-217-content-expansion-2026-11-29.md): Frontier Systems in Practice adds six question-led editions, 87 readings and eight new translations, with 45 primary-source entries and three bounded dataset assessments. Full local validation, the receipt-embedding rebuild, final release verification, Phase 62–66 supplement and bounded desktop/mobile reader checks passed. Terminal validation finished November 29 at 19:30 MST. No publication is authorized by this checkpoint. The current live release remains the November 26 Reference Beta/GA4 release, and Phase 216's real stewardship period remains separate.
+
+The next release step is exact-candidate publication approval followed by pre-publication and hosted checks. Further measurement work requires actual data acquisition and reproducible methods; these three assessments do not admit numerical series. Earlier dated roadmap sections below are historical checkpoints, not the current receipt or launch state.
+
 September 22 implementation: [source recovery, reader revisions and remaining acceptance gates](<C:/Users/justi/OneDrive/Documents/NextGen Transportation/docs/build-progress-2026-09-22.md>). The baseline is committed and byte-recovered; use this report for terminal reproduction and revised-candidate results rather than restarting source reconciliation from scratch.
 
 Current execution plan: [September 22 next build stages](</C:/Users/justi/OneDrive/Documents/NextGen Transportation/docs/roadmap-next-stages-2026-09-22.md>). It incorporates the successful September 22 local validation and sequences source checkpointing, editorial review, reader acceptance, measurement decisions, owner-only release preparation and actual stewardship. Phases 205–216 remain individually open at their unmet gates.
