@@ -1,0 +1,6 @@
+---
+interface Props {visual?:{id:string;title:string;caption:string;steps:{label:string;detail:string}[]}|null}
+const {visual}=Astro.props;
+---
+{visual&&<figure class="value-diagram" data-public-value-visual={visual.id}><figcaption><strong>{visual.title}</strong><p>{visual.caption}</p></figcaption><ol>{visual.steps.map(step=><li><strong>{step.label}</strong><p>{step.detail}</p></li>)}</ol></figure>}
+<style>.value-diagram{margin:2rem 0;padding:1.25rem;border:1px solid var(--border-color,#526b73);border-radius:.75rem}.value-diagram ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;padding-left:1.5rem}.value-diagram li{padding:.5rem}.value-diagram p{margin-bottom:0}.value-diagram strong{line-height:1.4}@media(max-width:600px){.value-diagram ol{grid-template-columns:1fr}}</style>

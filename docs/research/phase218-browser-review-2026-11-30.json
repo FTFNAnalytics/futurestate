@@ -1,0 +1,35 @@
+{
+  "review_id": "PHASE218-BOUNDED-BROWSER-2026-11-30",
+  "recorded_at": "2026-11-30T06:14:13Z",
+  "reviewer": "Codex — AI technical and visual review",
+  "scope": "Local built-output preview through the app browser; not independent human, assistive-technology, live-hosting or publication acceptance",
+  "preview": "http://127.0.0.1:4323/reference/public-value/",
+  "preview_transform": "The temporary local server suppressed only the approved GA4 pair in HTML responses to avoid QA traffic. Production files were unchanged; full-site exact analytics coverage was checked separately.",
+  "responsive_checks": {
+    "widths": [1280, 390],
+    "distinct_routes": 17,
+    "route_width_observations": 34,
+    "routes": "Collection hub, ten English flagships, two housing translations, three data pages and the data reading path",
+    "page_level_horizontal_overflow": false,
+    "observed_scroll_widths": [1265, 375],
+    "chart_table_values_compared_per_width": 125,
+    "chart_table_mismatches": 0,
+    "visual_views_inspected": "Desktop/mobile hub; desktop/mobile housing dependency diagram; desktop/mobile housing data panel. Narrow data panels intentionally scroll horizontally, with exact tables retained."
+  },
+  "interaction_checks": {
+    "keyboard_skip_link": "Passed: Tab focused Skip to main content; Return reached #main-content",
+    "language_switch": "Passed: English to fr-CA and fr-CA to es-419; Spanish keyboard activation and both language documents verified",
+    "power_download": "Button activation reached Download prepared with source attribution and reuse terms",
+    "weather_download": "Keyboard activation reached Download prepared with source attribution and reuse terms",
+    "housing_initial_download": "Disabled until recipient acknowledgement; no actual licence acceptance was made on a reader's behalf",
+    "housing_terms_and_csv": "The exact pinned production handler was executed against inert test doubles. Unchecked, checked, unchecked-again and disabled-feature states passed. All 125 generated CSV values, periods, geographies, series and units matched the rendered payloads. This is a code test, not a real recipient agreement or a filesystem-download capture.",
+    "browser_console_errors_final_session": 0
+  },
+  "retained_failures_and_limits": [
+    "The standalone Chrome harness failed before creating a page: GPU process failure followed by the 30-second page-creation deadline. Its zero-check failed receipt is preserved at outputs/validation/phase218-browser-2026-11-30T05-41-41.250Z/results.json. The sandbox was retained and no security setting was changed.",
+    "An app-browser download-event capture stalled and its tool continuation expired. No captured file path or downloaded-file content verification is claimed from that attempt. The subsequent direct button/keyboard actions succeeded; CSV bytes were separately checked using the production handler in an inert code fixture.",
+    "A wrapped Spanish link did not navigate under the initial automation click. Inspection confirmed the correct destination; focused keyboard activation navigated successfully. No broken target was found.",
+    "No independent reader study, native-language review or general accessibility certification is claimed. Hosted candidate and live-release checks remain separate."
+  ],
+  "publication_authorized": false
+}

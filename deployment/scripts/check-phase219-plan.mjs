@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..');
+const read=async p=>JSON.parse(await readFile(resolve(root,p),'utf8'));
+const plan=await read('docs/phase-219-commissioning-manifest.json');
+const editions=await Promise.all(['power','compute','housing','automation','materials','water-food','discovery','space','trust','governance'].map(id=>read('app/src/data/phase218/editions/'+id+'.json')));
+const cases=new Map(editions.flatMap(e=>e.articles.filter(a=>a.kind==='case').map(a=>[a.id,a])));
+assert.equal(plan.phase,219);assert.equal(plan.completed_editorial_deliverables,0);assert.equal(plan.publication_authorized,false);
+assert.equal(plan.themes.length,6);assert.equal(new Set(plan.themes.map(t=>t.id)).size,6);
+const ids=plan.themes.flatMap(t=>t.case_ids);assert.equal(ids.length,24);assert.equal(new Set(ids).size,24);
+for(const id of ids)assert(cases.has(id),'Missing existing case '+id);
+const per=plan.per_theme_editorial_counts;
+assert.equal(Object.values(per).reduce((n,v)=>n+v,0),18);
+assert.equal(plan.inventory.total_editorial_deliverables,18*6);
+assert.equal(plan.inventory.new_english_readings,6*(per.field_guides+per.comparisons+per.direct_answers+per.cross_system_investigations));
+assert.equal(plan.inventory.new_translated_readings,6*per.translations);
+assert.equal(plan.inventory.substantive_existing_case_revisions,ids.length);
+for(const wave of plan.waves){assert.equal(plan.themes.filter(t=>t.wave===wave.wave).length,2);assert.equal(wave.editorial_target,36);assert.deepEqual(new Set(wave.themes),new Set(plan.themes.filter(t=>t.wave===wave.wave).map(t=>t.id)));}
+assert.equal(plan.data_work.filter(r=>r.kind==='phase218_carryover').length,3);
+assert.equal(plan.data_work.filter(r=>r.kind==='existing_feature_upgrade').length,3);
+assert.equal(plan.interactive_explainers.length,4);
+assert.equal(plan.social.three_post_threads*3+plan.social.standalone_posts,24);
+assert.equal(plan.social.published,0);assert.equal(plan.social.scheduled,0);assert.equal(plan.social_posting_authorized,false);
+assert.equal(plan.portfolio_identities_added,0);
+console.log(JSON.stringify({phase:219,status:'planning_inventory_checked',editorial_target:108,new_english:72,revisions:24,translations:12,existing_case_ids_verified:24,completed_articles:0,publication:false}));

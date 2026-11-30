@@ -1,0 +1,975 @@
+{
+  "id": "218-governance",
+  "slug": "governance",
+  "title": "Financing and Governing the Future",
+  "question": "Who pays, who carries the risk and who remains responsible after the opening ceremony?",
+  "summary": "Trace infrastructure money and responsibility from an attractive proposal to a maintained service, using Gautrain, Quito Metro and Montréal's REM without confusing finance with public value.",
+  "topics": [
+    "Finance and Risk",
+    "Policy and Standards",
+    "Human Futures",
+    "Mobility"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "218-governance-funding",
+      "title": "Insufficient funds: funding and financing infrastructure",
+      "url": "https://ppp.worldbank.org/insufficient-funds",
+      "publisher": "World Bank",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Distinction between upfront finance and the revenues that repay it.",
+      "limitations": "General explanatory resource; historical global estimates are not used as current measurements."
+    },
+    {
+      "id": "218-governance-support",
+      "title": "Government support in public-private partnerships",
+      "url": "https://ppp.worldbank.org/government-support",
+      "publisher": "World Bank",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Public support instruments, payment structures and contingent liabilities.",
+      "limitations": "General categories, not the contractual terms of every case in this edition."
+    },
+    {
+      "id": "218-governance-gautrain-opening",
+      "title": "Gautrain: a new era in public transport",
+      "url": "https://www.gov.za/news/media-statements/gautrain-new-era-public-transport-09-jun-2010",
+      "publisher": "Government of South Africa",
+      "published_date": "2010-06-09",
+      "inspected_date": "2026-11-29",
+      "scope": "Historical start of the Sandton-airport service on June 8, 2010.",
+      "limitations": "Opening evidence does not establish later financial or operating performance."
+    },
+    {
+      "id": "218-governance-gautrain-audit",
+      "title": "Gautrain Management Agency integrated annual report 2024/25",
+      "url": "https://gma.gautrain.co.za/performance/Shared%20Documents/GMA%20Annual%20Report%202024-25.pdf",
+      "publisher": "Gautrain Management Agency",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Auditor-General report and financial-year patronage-guarantee payment; report page 100, PDF page 102.",
+      "limitations": "Audited 2024/25 financial evidence, not a current fare or a lifetime benefit-cost finding."
+    },
+    {
+      "id": "218-governance-gautrain-transition",
+      "title": "Gautrain enters a new chapter",
+      "url": "https://www.sanews.gov.za/node/79959",
+      "publisher": "South African Government News Agency",
+      "published_date": "2026-03-04",
+      "inspected_date": "2026-11-29",
+      "scope": "Historical concession expiry and proposed six-month holdover from March 28.",
+      "limitations": "Superseded for current concession status by the September financial-close announcement."
+    },
+    {
+      "id": "218-governance-gautrain-new",
+      "title": "RATP Dev continues Gautrain journey under new 15-year concession",
+      "url": "https://www.ratpdev.com/api/media/260930%20PR%20RATP%20Dev%20Gautrain_INTL_FINAL_.pdf",
+      "publisher": "RATP Dev",
+      "published_date": "2026-09-30",
+      "inspected_date": "2026-11-29",
+      "scope": "Operator announcement of financial close and operation, maintenance and refurbishment responsibilities through 2041.",
+      "limitations": "Participant announcement; promotional reliability claims are not adopted as independently verified results."
+    },
+    {
+      "id": "218-governance-quito-opening",
+      "title": "Metro de Quito inició operaciones de acuerdo con el cronograma ofrecido",
+      "url": "https://quitoinforma.quito.gob.ec/2023/12/05/metro-de-quito-inicio-operaciones-de-acuerdo-con-el-cronograma-ofrecido/",
+      "publisher": "Municipality of Quito",
+      "published_date": "2023-12-05",
+      "inspected_date": "2026-11-29",
+      "scope": "Commercial operation began December 1, 2023.",
+      "limitations": "Historical opening record; not current operating acceptance for a future extension."
+    },
+    {
+      "id": "218-governance-quito-operation",
+      "title": "Metro de Quito supera los 144 millones de viajes y alcanza alta calificación ciudadana",
+      "url": "https://www.quitoinforma.gob.ec/2026/05/14/metro-de-quito-supera-los-144-millones-de-viajes-y-alcanza-alta-calificacion-ciudadana/",
+      "publisher": "Municipality of Quito",
+      "published_date": "2026-05-14",
+      "inspected_date": "2026-11-29",
+      "scope": "January-April trips, April user survey, communications suspension and wheel-maintenance frequency adjustments.",
+      "limitations": "Operator/municipal account; survey satisfaction is not an independent safety or availability audit."
+    },
+    {
+      "id": "218-governance-quito-finance",
+      "title": "CAF ratifica respaldo financiero para la ampliación del Metro de Quito hasta La Ofelia",
+      "url": "https://www.quitoinforma.gob.ec/2026/05/11/caf-ratifica-respaldo-financiero-para-la-ampliacion-del-metro-de-quito-hasta-la-ofelia/",
+      "publisher": "Municipality of Quito",
+      "published_date": "2026-05-11",
+      "inspected_date": "2026-11-29",
+      "scope": "Reported USD 80 million credit approval for a proposed extension.",
+      "limitations": "Credit is not completion. The page's inconsistent operating-duration statement is not used."
+    },
+    {
+      "id": "218-governance-rem-finance",
+      "title": "Réseau express métropolitain investment profile",
+      "url": "https://cib-bic.ca/en/projects/enabling-housing-supply/reseau-express-metropolitain-rem/",
+      "publisher": "Canada Infrastructure Bank",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Current CAD 1.83 billion investment scope, loan components, main-network status and forecast extensions.",
+      "limitations": "Investment is not total project cost; forecast incremental trips are not observed ridership."
+    },
+    {
+      "id": "218-governance-rem-agreements",
+      "title": "Publication des ententes de gestion, réalisation et intégration du REM",
+      "url": "https://rem.info/fr/communiques/publication-ententes-gestion-realisation-integration-rem",
+      "publisher": "REM / CDPQ Infra",
+      "published_date": "2018-04-23",
+      "inspected_date": "2026-11-29",
+      "scope": "Historical allocation of roles and description of ridership-linked payment and regional integration.",
+      "limitations": "Original terms and prices are historical; no assumption that all numerical terms remain unchanged."
+    },
+    {
+      "id": "218-governance-rem-delay",
+      "title": "Updated schedule for the next stages",
+      "url": "https://rem.info/en/news/updated-schedule-next-stages",
+      "publisher": "REM / CDPQ Infra",
+      "published_date": "2024-04-24",
+      "inspected_date": "2026-11-29",
+      "scope": "Historical schedule revision connected with Mount Royal Tunnel work and network testing.",
+      "limitations": "A past delay, not a claim that the main network remains unopened in November 2026."
+    }
+  ],
+  "articles": [
+    {
+      "id": "218-governance-money-responsibility",
+      "slug": "the-future-needs-a-payment-plan-and-an-owner",
+      "kind": "analysis",
+      "title": "The future needs a payment plan and a responsible owner",
+      "summary": "Infrastructure becomes useful when money, contracts and public responsibility support a service over time. A financing announcement is only one part of that system, and a successful opening does not end the obligation to maintain it.",
+      "sections": [
+        {
+          "heading": "Start with the service people need",
+          "paragraphs": [
+            "An infrastructure proposal should begin with a service problem: an unreliable trip, unsafe water, insufficient power or an inaccessible place. Starting with the financing instrument can reverse that order. A project may be attractive to investors while solving only part of the public problem, or socially valuable while needing sustained public support. Our analytical task is to make the service objective explicit before judging whether the chosen financial structure is a good fit.",
+            "Describe the people and the period involved. A commuter making a daily transfer experiences a different service than an occasional visitor using one station. A neighborhood affected during construction may carry costs before receiving any benefit. Those differences do not supply an automatic verdict for or against a project. They establish the questions that the business case, public consultation and later operating record should answer. Without them, a large investment figure can become a substitute for an explanation of value. A credible objective also states what would count as insufficient performance. If every possible result can be described as progress, the objective cannot guide a difficult decision about whether to redesign, expand or stop an intervention."
+          ],
+          "source_ids": [
+            "218-governance-funding"
+          ]
+        },
+        {
+          "heading": "Financing brings money forward; funding pays it back",
+          "paragraphs": [
+            "The World Bank distinguishes upfront financing from the funding used to repay or remunerate it. Borrowing can make construction possible before all the money is collected, but it does not eliminate the need for revenues. User payments, public budgets or other sources must eventually support the arrangement. The distinction is basic, yet it is often obscured when a loan announcement is described as if somebody else has paid for the project permanently.",
+            "Our proposed reading of any announcement therefore asks two questions. Who supplies money now, and who is expected to provide it over time? Then ask what happens if the expected revenue is lower, later or more expensive to collect. A long repayment period may spread a burden across beneficiaries, but it also creates obligations for future budgets. That is a trade-off to explain, not proof that borrowing is either inherently wise or inherently irresponsible. Keep currency and price year visible as well. A future payment expressed in nominal money cannot be compared casually with a present-day estimate. The method for comparing timing and uncertainty should be explained rather than hidden behind a single attractive total."
+          ],
+          "source_ids": [
+            "218-governance-funding"
+          ]
+        },
+        {
+          "heading": "A number needs a scope",
+          "paragraphs": [
+            "A reported cost is meaningful only when its boundary is clear. Does it include land, vehicles, financing charges, taxes, utility relocation, contingency and future renewals? Is it a construction estimate, an approved budget, a committed loan or money actually spent? These are different objects. Comparing unlike figures can make an ordinary scope difference look like a saving or an overrun.",
+            "The Canada Infrastructure Bank's REM profile labels the institution's investment. The analytical lesson is to label the institution, instrument and coverage before drawing a conclusion. A useful public account would preserve the original estimate alongside later revisions, explaining changes in scope and prices. It should not overwrite history with the newest figure or sum overlapping contributions as though each financed a separate piece of work. The same rule applies to benefit estimates. A forecast is an expectation conditional on assumptions, not an observation collected after opening. Retaining both allows readers to learn from the difference instead of making the forecast disappear."
+          ],
+          "source_ids": [
+            "218-governance-rem-finance"
+          ]
+        },
+        {
+          "heading": "Risk can move, but it does not disappear",
+          "paragraphs": [
+            "Contracts can assign responsibility for construction, operations, demand or particular external events. That allocation may improve incentives when the responsible party can manage the risk. It cannot make the underlying uncertainty vanish. A promise to transfer risk is therefore incomplete without a description of the conditions, exclusions, remedies and financial capacity that make the promise credible.",
+            "The World Bank's discussion of government support includes guarantees and other commitments that may create public obligations. Our practical question is what the public would owe under an unfavorable scenario, not merely what it pays in the central forecast. A guarantee can serve a legitimate purpose, but its consequences should be visible beside direct spending. Otherwise, an arrangement can look inexpensive at approval while placing substantial claims on later budgets. Some risks are difficult for either party to control. The question then becomes how they are shared and how decisions will be made when they occur. A contract should not be credited with certainty that the physical or economic world cannot supply."
+          ],
+          "source_ids": [
+            "218-governance-support"
+          ]
+        },
+        {
+          "heading": "Procurement buys a relationship, not just an object",
+          "paragraphs": [
+            "A railway or treatment plant needs choices about construction quality, spare parts, maintenance access, training and information systems. These choices can shape costs long after the original contractor leaves. Our analytical view is that procurement should be read as the beginning of an operating relationship. A low initial price says little if the owner cannot inspect the asset, obtain compatible replacements or understand the records needed to maintain it.",
+            "That does not imply that one contract form is always best. Combining design, construction and maintenance might align some incentives while limiting flexibility in other ways. Separating them might preserve competition while creating difficult interfaces. The useful comparison is specific: which tasks belong together, who can manage each interface and how performance will be checked? Labels such as public-private partnership cannot answer those questions on their own. Procurement transparency also requires intelligible changes after award. A variation may be justified, but readers need to know what changed, why, and what it does to cost, schedule and service. The original competition alone cannot explain every later decision."
+          ],
+          "source_ids": [
+            "218-governance-rem-agreements"
+          ]
+        },
+        {
+          "heading": "Operating accounts can reveal the real trade-off",
+          "paragraphs": [
+            "Gautrain's 2024/25 audit records payment under a revenue-related patronage guarantee. That is financial evidence about a defined period, not a complete verdict on the railway's social value. It shows why an operating asset should be assessed through more than its opening date or its availability. A service can function and still require a different public financial contribution than originally expected.",
+            "The public-value question then becomes broader and more demanding. What service did the payment support? Who used it, who could not, and what alternatives would have cost? Answering requires evidence rather than an assumption that any subsidy proves failure or that any functioning railway justifies every expense. A transparent account can acknowledge operating benefits and financial strain together. Keeping them separate makes a serious comparison possible instead of turning the project into a symbol. Avoid using the same indicator to answer incompatible questions. A financial audit addresses specified accounts and controls; it does not automatically measure every social benefit. A passenger survey describes reported experience; it does not replace an engineering condition assessment."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-audit"
+          ]
+        },
+        {
+          "heading": "Maintenance is part of the benefit",
+          "paragraphs": [
+            "Maintenance is often presented as a cost competing with service. In practice, our analytical framework treats it as one of the activities that makes future service possible. The hard question is how to schedule, finance and explain it while limiting disruption. Deferring work can make a current budget look easier without reducing the underlying need. Conversely, a temporary interruption may be part of a responsible response to a technical issue.",
+            "Quito's May 2026 account reports use alongside service interruptions. The coexistence matters more than a simple success label. Riders experience whether a train arrives when needed, while owners must manage the condition of the system. A useful public account would connect interruptions to their duration, response and subsequent performance. It should not assume that a maintenance explanation automatically proves every disruption was unavoidable or well managed. The passenger's alternative also matters during a closure. Replacement transport, information, accessible routes and the ability to complete a trip can change the practical burden. Those arrangements deserve observation rather than being assumed from the existence of a contingency plan."
+          ],
+          "source_ids": [
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "Averages can hide who gains and who pays",
+          "paragraphs": [
+            "A project may create a large total benefit while distributing it unevenly. Our proposed assessment asks about access by location, income, disability, time of day and trip purpose. These are categories for investigation, not claims that every project produces the same inequities. The point is to identify which people are included in an average and which are missing from it.",
+            "The same care applies to payment. A fare, a tax contribution and a construction disruption are different burdens and may fall on different people. A useful account should explain the policy choices behind that distribution instead of treating the funding source as a technical detail. Consultation can reveal practical problems that a financial model misses, but attendance alone is not proof that those concerns changed the design. Trace the issue, the response and the remaining disagreement. Distribution can change over time. New connections may expand access, while a changed timetable may make a particular journey harder. A static map cannot reveal all of those effects. Repeated, clearly scoped user evidence can help identify them."
+          ],
+          "source_ids": [
+            "218-governance-support",
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "Plan for change and the end of a contract",
+          "paragraphs": [
+            "Long-lived infrastructure outlasts individual contracts, technologies and political terms. An agreement therefore needs a way to handle changed conditions, settle disputes and preserve service during a transition. Our analytical questions include who owns the records, how asset condition is assessed and what happens when a supplier is replaced. These issues are easier to address before a transition becomes urgent.",
+            "Gautrain's September 2026 financial-close announcement describes a new concession covering operations, maintenance and refurbishment. It should not be confused with a new railway opening or with proof that every promised improvement is already delivered. The event instead marks a new contractual stage for an existing service. Future reporting should connect that stage to actual work and outcomes while preserving the evidence from the preceding agreement. Transition planning should also explain how information remains available to the public. A change in contractor should not erase earlier performance records or make a recurring problem appear new simply because the reporting system has been renamed."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-new"
+          ]
+        },
+        {
+          "heading": "Make accountability usable",
+          "paragraphs": [
+            "A public dashboard becomes meaningful when readers can tell which organization owns a decision and what evidence would change it. Publish enough context to distinguish estimates, contracts, payments, construction milestones and operating results. Use comparable periods where possible, but do not force unlike systems into a league table simply because numbers are available. The objective is a better decision, not a more decorative collection of indicators.",
+            "For a resident, accountability also means a comprehensible route to report a problem and receive an answer. For an elected body, it means understanding commitments before approving them and seeing whether the promised service follows. For an operator, it means clear obligations and a workable correction process. Financing and governance are therefore not a final administrative layer placed on top of engineering. They are part of the system that determines whether an ambitious idea remains useful after the opening ceremony. A useful closing question is therefore simple: if the service disappoints tomorrow, who can explain the cause, authorize a correction and show whether it worked? A financial structure that cannot answer that question has left an essential part of delivery unresolved."
+          ],
+          "source_ids": [
+            "218-governance-support"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Separate upfront finance from the revenues that sustain it.",
+        "Label cost scope, risk allocation and the period of every operating claim.",
+        "Treat maintenance, transitions and public response as parts of the service."
+      ],
+      "limits": "This is explanatory analysis, not investment advice or a legal interpretation of a complete contract. The named cases have different financing and governance arrangements and are not ranked by a single metric.",
+      "next_evidence": "Seek comparable operating and financial periods, transparent contingent commitments, asset-condition records and documented responses to users.",
+      "related_slugs": [
+        "gautrain-service-and-patronage-guarantee",
+        "quito-metro-use-disruption-and-expansion",
+        "rem-money-risk-and-staged-delivery"
+      ]
+    },
+    {
+      "id": "218-governance-gautrain",
+      "slug": "gautrain-service-and-patronage-guarantee",
+      "kind": "case",
+      "title": "Gautrain: an operating railway with a visible demand-risk bill",
+      "summary": "Gautrain's service history, audited patronage guarantee and new concession belong in the same account. They show why operational usefulness, financial exposure and contractual renewal must be assessed separately.",
+      "country": "South Africa",
+      "region": "Africa",
+      "canonical_route": "/atlas/projects/gautrain/",
+      "outcome_class": "mixed_operating_and_financial",
+      "outcome_rationale": "The railway operates, while an audited patronage-guarantee payment documents revenue and ridership below contractual projections. The new concession is a contractual milestone, not proof of all future improvements.",
+      "sections": [
+        {
+          "heading": "A real service, not just a proposal",
+          "paragraphs": [
+            "The South African government's June 2010 record identifies the start of the Sandton-airport service. That historical opening establishes an operating origin, not the outcome of every later financial promise. This case connects to the existing Gautrain Atlas identity and follows the same railway across operating and contractual stages rather than treating a new agreement as a new physical project.",
+            "For readers, that continuity matters. A railway can accumulate useful service, require maintenance and change its contractual arrangements at the same time. An opening date is therefore a starting point for analysis, not a permanent success certificate. The meaningful questions concern what service is supplied, who can use it, what the public pays and how the asset is prepared for its next period of operation."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-opening"
+          ]
+        },
+        {
+          "heading": "What the audited payment says",
+          "paragraphs": [
+            "The Auditor-General's report in GMA's 2024/25 annual report records R3,051,626,000 paid as a patronage guarantee because revenue and ridership were significantly below the contractual projection. The audit opinion was not modified for this matter. This is evidence of a specific public financial obligation in a specific year, not an allegation that the payment itself was unauthorized.",
+            "A demand guarantee allocates some consequences of lower revenue to the party making the guarantee. Our analytical interpretation is that the payment should be visible when discussing affordability and risk transfer. It does not, by itself, calculate the railway's total social value. That would require a separate comparison of benefits, costs and alternatives with clearly stated assumptions. Treating the payment as either irrelevant or a complete verdict would skip the difficult evaluation."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-audit"
+          ]
+        },
+        {
+          "heading": "The transition has moved beyond the holdover",
+          "paragraphs": [
+            "A March 2026 government account described the original concession's expiry and a proposed six-month holdover. That remains useful history. RATP Dev's September 30 announcement then reported financial close for a new fifteen-year concession covering operation, maintenance and refurbishment through 2041. The later announcement is the current contractual context inspected here; the March holdover should not be presented as if nothing happened afterward.",
+            "Financial close is not the completion of every refurbishment obligation. The announcement comes from a participating operator and is used for the event and stated scope, not as independent verification of its promotional performance claims. Future work should be followed through dated asset and service records. This keeps the account current without turning a contract signature into a claim that all intended improvements have already reached passengers."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-transition",
+            "218-governance-gautrain-new"
+          ]
+        },
+        {
+          "heading": "What passengers and budgets need to know",
+          "paragraphs": [
+            "A passenger's practical experience includes reaching a station, making a connection and completing a trip at the needed time. A public budget must also account for payments and future obligations. Those perspectives overlap but are not interchangeable. An analytical assessment would ask whether the service's reach and reliability justify the chosen support relative to credible alternatives, while recognizing that those alternatives also require resources.",
+            "No complete answer to that comparison is supplied by the sources inspected for this case. In particular, we do not infer that every potential user can afford or conveniently access the railway, nor that another investment would necessarily produce better results. The useful next evidence would describe users and nonusers, network connections, comparable service outcomes and the full public contribution. Those are more informative than a generic debate over whether subsidies are good or bad."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-audit",
+            "218-governance-support"
+          ]
+        },
+        {
+          "heading": "The next concession needs a comparable record",
+          "paragraphs": [
+            "The new contractual period creates an opportunity to preserve consistent reporting rather than reset the story. An informative record would separate operating availability, passenger experience, maintenance completion and financial commitments. Changes in definitions should be documented so that a favorable trend is not merely the result of a new denominator or a narrower reporting scope.",
+            "Asset stewardship is the longer-term issue. Refurbishment promises should connect to completed work, condition evidence and the service consequences of any interruptions. Public records should remain available across the contractor transition. This case therefore receives a mixed outcome classification: there is a real operating railway and a documented financial exposure, followed by a new contract whose future delivery still needs observation. None of those facts cancels the others."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-new",
+            "218-governance-gautrain-audit"
+          ]
+        }
+      ],
+      "takeaways": [
+        "An audited guarantee payment is part of the public cost account.",
+        "The September 2026 concession supersedes the historical holdover as current context."
+      ],
+      "limits": "No lifetime benefit-cost conclusion or independent verification of the operator's promotional reliability percentage is claimed.",
+      "next_evidence": "Follow comparable post-transition operating accounts, public payments and completed refurbishment obligations.",
+      "related_slugs": [
+        "the-future-needs-a-payment-plan-and-an-owner",
+        "availability-payments-and-usage-payments"
+      ]
+    },
+    {
+      "id": "218-governance-quito",
+      "slug": "quito-metro-use-disruption-and-expansion",
+      "kind": "case",
+      "title": "Quito Metro: growing use, real interruptions and a separate expansion decision",
+      "summary": "Quito's municipal record describes substantial use alongside communications and maintenance interruptions. Financing for an extension is another milestone, not proof that the next stations already deliver those benefits.",
+      "country": "Ecuador",
+      "region": "South America",
+      "canonical_route": "/atlas/projects/quito-metro-line-1/",
+      "outcome_class": "mixed_operating_with_disruptions",
+      "outcome_rationale": "The municipal account reports passenger trips and favorable survey results alongside specific April 2026 disruptions. An extension credit is not an operating outcome.",
+      "sections": [
+        {
+          "heading": "Keep the opening and the observation period separate",
+          "paragraphs": [
+            "Quito's official opening account dates commercial operation to December 1, 2023. Its May 14, 2026 report then describes 21.6 million trips during January-April 2026, eight percent above the corresponding 2025 period. These are trips, not distinct people. The period matters: the figure is not a fresh November count simply because this edition inspected the source in November.",
+            "The existing Atlas case is the first metro line. Connecting new reporting to that identity avoids counting each operating update as a new project. It also lets readers follow changes over time. A useful series would keep the definition of a trip and the reporting period consistent, while explaining any changes in counting methods. The numbers here establish reported use, not a complete account of who benefits or how much time each traveler saves."
+          ],
+          "source_ids": [
+            "218-governance-quito-opening",
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "A favorable survey is not an availability measure",
+          "paragraphs": [
+            "The same municipal report describes an April survey of 434 users and a high overall satisfaction score. It also records a temporary communications-related suspension and frequency adjustments for wheel maintenance. Those observations can coexist: people can value a service that experiences interruptions. The survey is an account of respondents' reported experience, not an independent engineering or safety audit.",
+            "Our analytical reading is to avoid making either side disappear. A favorable rating does not erase a missed trip, while an interruption does not prove that the service has no value. The missing detail for a fuller reliability assessment includes duration, affected journeys, recovery and performance over a comparable period. A set of clearly defined observations would explain more than choosing one headline as the definitive story."
+          ],
+          "source_ids": [
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "Maintenance creates a governance question",
+          "paragraphs": [
+            "Maintenance requires work, resources and sometimes changes to service. The governance question is whether those needs are anticipated, communicated and managed in ways that limit harm to travelers. A technical explanation of why work is necessary does not automatically establish that its timing or communication was optimal. That judgment requires evidence about alternatives and actual implementation.",
+            "For a hypothetical passenger, the burden depends on the whole journey: whether replacement options are available, whether information arrives in time and whether an accessible route remains usable. These are analytical questions, not measured experiences attributed to the survey respondents. An operating account could make them visible through disruption records and user feedback tied to particular events. It should also describe what changed after the event rather than simply announcing that service resumed."
+          ],
+          "source_ids": [
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "The extension is a different decision",
+          "paragraphs": [
+            "On May 11, 2026, Quito's municipal account reported approval of a USD 80 million CAF credit for the proposed extension toward La Ofelia. The credit belongs to the extension's financing account. It is not evidence that the planned stations are complete or that their forecast travel benefits are already being experienced.",
+            "The financing page also contains an operating-duration statement inconsistent with the dated opening record; that statement is not used here. This is a small but important source-reading discipline. An official source can support one claim while containing another that should not be repeated without reconciliation. We retain the exact credit announcement and the separately established opening date instead of forcing the documents into an artificially seamless narrative."
+          ],
+          "source_ids": [
+            "218-governance-quito-finance",
+            "218-governance-quito-opening"
+          ]
+        },
+        {
+          "heading": "What a stronger public account would connect",
+          "paragraphs": [
+            "The next useful reporting would connect use, interruptions, maintenance and money through comparable periods. It would distinguish expansion spending from the resources needed to keep the first line dependable. A new connection may bring substantial benefits, but those benefits should not be used to hide the condition of the existing service, and current operating successes should not be treated as guaranteed results for an unbuilt extension.",
+            "This case is therefore classified as mixed operating performance, not failed infrastructure and not unqualified success. There is documented use, a favorable reported survey and specific disruptions, with a separate financing milestone for future expansion. A reader can acknowledge all four without contradiction. The practical question is how the owner uses operating experience to improve today's journeys and shape tomorrow's investment."
+          ],
+          "source_ids": [
+            "218-governance-quito-operation",
+            "218-governance-quito-finance"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Trips are not unique riders, and survey scores are not availability audits.",
+        "An extension credit is separate from the operating first line."
+      ],
+      "limits": "The account relies on municipal reporting and does not claim an independent audit of satisfaction, safety or service reliability.",
+      "next_evidence": "Seek comparable disruption durations, maintenance completion, user-pathway evidence and dated extension delivery records.",
+      "related_slugs": [
+        "the-future-needs-a-payment-plan-and-an-owner",
+        "new-capacity-and-renewal-compete-for-attention"
+      ]
+    },
+    {
+      "id": "218-governance-rem",
+      "slug": "rem-money-risk-and-staged-delivery",
+      "kind": "case",
+      "title": "Montréal REM: trace the money, the risk and the stage of delivery",
+      "summary": "REM's financing profile, original agreements and historical tunnel delay tell different parts of the story. The main network's current status must remain separate from future airport and station additions.",
+      "country": "Canada",
+      "region": "North America",
+      "canonical_route": null,
+      "outcome_class": "operating_with_historical_delay_and_future_components",
+      "outcome_rationale": "A documented 2024 delay remains history while the current CIB profile describes the main network as open and later additions as forecasts. No invented Atlas identity or forecast-ridership admission is made.",
+      "sections": [
+        {
+          "heading": "An investment figure is not the total price",
+          "paragraphs": [
+            "The Canada Infrastructure Bank's current REM profile lists CAD 1.83 billion of investment, comprising a CAD 1.53 billion network loan and CAD 300 million for the airport extension through Aéroports de Montréal. The profile also identifies a CAD 250 million loan for a new station within the updated investment story. These figures describe CIB's scope; they should not be added indiscriminately or presented as the complete cost of REM.",
+            "This matters because infrastructure funding often arrives through overlapping announcements. A reader needs to know whether a new amount increases an existing commitment, refinances it or covers another component. Our analytical rule is to preserve the institution and instrument beside the number. A financing total without those labels can create the illusion of more money or a cheaper project simply through arithmetic on unlike categories."
+          ],
+          "source_ids": [
+            "218-governance-rem-finance"
+          ]
+        },
+        {
+          "heading": "The original agreement describes responsibilities",
+          "paragraphs": [
+            "The April 2018 publication of REM's agreements assigned construction and operating responsibilities to Projetco, specified provincial responsibilities for land delivery and environmental permissions, and described ARTM's integration role. It also described a payment mechanism linked to actual passenger-distance. These are historical terms and roles, not a claim that every original numerical parameter remains unchanged in 2026.",
+            "The important analytical point is that ownership, payment and integration are related but distinct. A rider experiences a trip across a regional network, while different organizations may control the rail service, feeder connections and fare arrangements. A public account should explain who can change each part. Simply calling the project public or private would conceal the interfaces that determine whether the full journey works."
+          ],
+          "source_ids": [
+            "218-governance-rem-agreements"
+          ]
+        },
+        {
+          "heading": "A past delay remains part of the record",
+          "paragraphs": [
+            "REM's April 2024 schedule update described Mount Royal Tunnel work and testing needs that affected the planned next stages. That is a documented historical delay. The current CIB profile describes the main network as open, with the airport extension expected in 2027 and new stations in 2029. Those later dates remain forecasts, not completed service observations.",
+            "Neither document should erase the other. Keeping the old delay visible allows readers to understand delivery history; using a current status avoids falsely implying that the main network remains unopened. The same principle applies to any staged project: identify the component and date before choosing a status word. A system can contain operating sections, testing sections and planned additions simultaneously."
+          ],
+          "source_ids": [
+            "218-governance-rem-delay",
+            "218-governance-rem-finance"
+          ]
+        },
+        {
+          "heading": "Forecast ridership is not a count of today's users",
+          "paragraphs": [
+            "The CIB profile labels its incremental-trip figure as based on a revised ridership forecast. This edition does not admit that figure as observed patronage. A forecast can inform investment decisions, but the later test is whether comparable operating evidence supports its assumptions. A projected increase is also different from total network trips, so the baseline must remain visible.",
+            "For a hypothetical traveler, the relevant question is whether the assembled network makes a practical trip possible at the needed time and cost. Station proximity alone cannot answer that question. Connections, accessibility, service hours and disruption information also matter. These are proposed dimensions for future reporting, not measured claims about every REM rider. They show how a financing discussion can connect to lived experience without inventing a testimonial."
+          ],
+          "source_ids": [
+            "218-governance-rem-finance"
+          ]
+        },
+        {
+          "heading": "What accountability should follow",
+          "paragraphs": [
+            "A useful next account would distinguish main-network operations from each future addition and link actual spending to defined scope. It would explain changes to service and integration arrangements in terms that riders can understand. Where historical agreements are cited, the account should say whether they remain the operative terms or are being used only to explain the original structure.",
+            "This case remains a narrative without an invented canonical Atlas route. Its contribution is a clear boundary between money, contractual allocation, historical delay and current stage. The mixed classification does not declare the entire project a failure. It recognizes that delivered service and unfinished promises can coexist, and that public understanding improves when both are described with their own dates and evidence."
+          ],
+          "source_ids": [
+            "218-governance-rem-finance",
+            "218-governance-rem-agreements"
+          ]
+        }
+      ],
+      "takeaways": [
+        "CIB investment is not total REM cost, and overlapping amounts should not be double-counted.",
+        "Historical delays and current operating status can both be true."
+      ],
+      "limits": "No independent reliability audit, current fare calculation or admission of forecast trips as observed outcomes is made.",
+      "next_evidence": "Seek component-specific operating records, updated contractual terms and actual delivery of the forecast additions.",
+      "related_slugs": [
+        "the-future-needs-a-payment-plan-and-an-owner",
+        "availability-payments-and-usage-payments"
+      ]
+    },
+    {
+      "id": "218-governance-payments",
+      "slug": "availability-payments-and-usage-payments",
+      "kind": "comparison",
+      "title": "Pay for availability, usage or both? Read the incentive before the label",
+      "summary": "Payment design influences who carries demand risk and what an operator is rewarded for providing. Neither availability-based nor usage-linked payment automatically guarantees an affordable, useful service.",
+      "sections": [
+        {
+          "heading": "What is being purchased?",
+          "paragraphs": [
+            "An availability-based arrangement generally pays for a service or asset being available to a defined standard, rather than solely for the number of users. A usage-linked arrangement ties some payment to actual use. The World Bank describes these as different support and payment categories. Real contracts may combine mechanisms, add deductions or include guarantees, so a label is only the beginning of the inquiry.",
+            "The first analytical question is what behavior the payment encourages. If availability is the main trigger, the standard needs to describe what usable service means. If usage is central, the contract needs a reliable counting method and a clear understanding of which party can influence demand. Neither mechanism works well if its measure is easy to satisfy while the public objective remains unmet."
+          ],
+          "source_ids": [
+            "218-governance-support"
+          ]
+        },
+        {
+          "heading": "Who controls the source of uncertainty?",
+          "paragraphs": [
+            "Demand can depend on service quality, but also on land use, connecting networks, employment patterns and policy decisions outside an operator's control. Assigning every demand risk to the operator may be costly or unrealistic. Assigning all of it to the public can weaken incentives unless other performance obligations remain strong. These are analytical trade-offs, not a conclusion that one allocation is always preferable.",
+            "Gautrain's audited patronage-guarantee payment demonstrates that a contractual revenue floor can create a public obligation when projections are not met. REM's original agreement publication describes a different, ridership-linked payment structure. They should not be treated as interchangeable contracts. The cases illustrate why readers need the actual mechanism and period rather than a broad public-private partnership label."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-audit",
+            "218-governance-rem-agreements"
+          ]
+        },
+        {
+          "heading": "A good metric can still miss the journey",
+          "paragraphs": [
+            "A railway might satisfy an availability definition while a passenger struggles with a feeder connection. A usage count might rise because of changed travel patterns without showing better accessibility. Those are hypothetical examples of measurement boundaries. They suggest that payment metrics should be complemented by public reporting of the experience the service is intended to improve.",
+            "Counting also requires rules. Are transfers separate trips? How are unavailable observations handled? What happens when the measurement system changes? A contract can be precise internally while public summaries remain confusing. An intelligible account should explain enough of the method to prevent a payment quantity from being mistaken for unique users, social benefit or the total cost of travel."
+          ],
+          "source_ids": [
+            "218-governance-rem-agreements",
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "Compare the full obligation",
+          "paragraphs": [
+            "A fair comparison includes expected payments, deductions, guarantees, indexation and what happens when conditions change. A lower headline rate may cover a narrower service. A fixed payment may offer predictability but leave the public exposed to low usage. A usage-linked payment may create uncertainty for budgets as demand grows. These are features to analyze with the actual contract, not reasons to assume any arrangement is inherently defective.",
+            "The next useful question is how the payment system behaves under plausible stress: lower demand, higher input costs, prolonged disruption or a required service change. Public explanations should identify the decision-maker and the correction process in each scenario. The objective is not a clever contract in isolation. It is a durable relationship between payment, responsibility and a service people can actually use. The comparison should also remain open to revision. If demand, asset condition or available resources change, the reasons for the original choice may no longer hold. Documenting those changes is a form of accountability, not an admission that planning should have predicted everything."
+          ],
+          "source_ids": [
+            "218-governance-support"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Read the actual payment trigger and exclusions.",
+        "Assign risk with attention to who can influence it.",
+        "Do not treat a payment metric as a complete measure of public value."
+      ],
+      "limits": "This comparison explains categories rather than giving contract or investment advice. The complete current contracts have not been legally audited by this edition.",
+      "next_evidence": "Inspect the operative payment definitions, guarantees, deductions and comparable operating results before judging the allocation.",
+      "related_slugs": [
+        "gautrain-service-and-patronage-guarantee",
+        "rem-money-risk-and-staged-delivery"
+      ]
+    },
+    {
+      "id": "218-governance-build-renew",
+      "slug": "new-capacity-and-renewal-compete-for-attention",
+      "kind": "comparison",
+      "title": "New capacity and renewal: two ways to improve a network",
+      "summary": "An extension can reach people who lack service; renewal can protect the service people already depend on. The useful comparison is the problem solved over time, not the visibility of the construction project.",
+      "sections": [
+        {
+          "heading": "Different problems need different investments",
+          "paragraphs": [
+            "New capacity may create a connection that does not exist or relieve a genuine constraint. Renewal may replace worn equipment, improve resilience or preserve dependable operation. Both can produce public value. The analytical mistake is to assume that a visible addition is automatically more ambitious, or that maintaining existing assets is always the cheaper and better choice.",
+            "Begin with the service problem and the credible alternatives. If a community has no useful connection, renewing equipment elsewhere may not address its need. If an existing corridor is unreliable, adding a branch may not resolve the causes of missed trips. A serious comparison explains which problem each option solves and which it leaves untouched."
+          ],
+          "source_ids": [
+            "218-governance-support"
+          ]
+        },
+        {
+          "heading": "The cases show why accounts should stay separate",
+          "paragraphs": [
+            "Quito's credit announcement concerns a proposed extension, while its operating account describes the existing line and maintenance-related adjustments. REM's current financing profile likewise distinguishes an open main network from future additions. These are not reasons to reject expansion. They are reasons to prevent promised future benefits from standing in for the condition of today's service.",
+            "Gautrain's new concession includes refurbishment of an operating system. That milestone illustrates another form of investment: extending the useful life and capability of an existing asset rather than announcing a wholly new railway. The announcement still needs follow-through. A refurbishment obligation should be connected to completed work and service results, not counted as an operating improvement merely because a contract was signed."
+          ],
+          "source_ids": [
+            "218-governance-quito-finance",
+            "218-governance-quito-operation",
+            "218-governance-rem-finance",
+            "218-governance-gautrain-new"
+          ]
+        },
+        {
+          "heading": "Compare life cycles and disruption",
+          "paragraphs": [
+            "Construction price alone is an incomplete comparison. A useful analytical account would include expected operation, maintenance, future replacements and the effects of disruption. It would also state which costs are estimates and how uncertain they are. A new asset can create additional maintenance obligations; a renewal can involve temporary closures that require careful planning. Neither option escapes the need for stewardship.",
+            "The user's alternative during work deserves explicit attention. A short closure with a workable accessible substitute may impose a different burden from repeated unpredictable interruptions. These are dimensions to measure, not universal claims about the named cases. A project appraisal should describe the plan, while later reporting should establish what actually happened. Plans and observations answer different questions."
+          ],
+          "source_ids": [
+            "218-governance-rem-delay",
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "Avoid a false choice",
+          "paragraphs": [
+            "Many networks need both renewal and expansion, but the timing and scale remain decisions. A phased program might protect essential service while preparing a future connection. It might also defer benefits or increase interface costs. The useful debate is therefore about sequencing, constraints and the consequences of each choice rather than a permanent contest between building and maintaining.",
+            "A transparent decision would identify the minimum condition required for safe, dependable operation, the evidence for additional demand and the resources available over time. It would explain what is deferred and how that deferral will be monitored. This makes the trade-off visible to people who rely on the network. An ambitious infrastructure program is not only one that adds assets; it is one that can keep its promises across successive generations of use. The comparison should also remain open to revision. If demand, asset condition or available resources change, the reasons for the original choice may no longer hold. Documenting those changes is a form of accountability, not an admission that planning should have predicted everything."
+          ],
+          "source_ids": [
+            "218-governance-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Compare the service problem solved, not only the construction budget.",
+        "Keep expansion finance separate from current operating condition.",
+        "Include renewal, disruption and future maintenance in the account."
+      ],
+      "limits": "No universal ranking of expansion and renewal is offered. The sources do not provide a common whole-life cost basis for the three networks.",
+      "next_evidence": "Seek option appraisals with comparable scope, asset-condition evidence and documented service consequences during work.",
+      "related_slugs": [
+        "quito-metro-use-disruption-and-expansion",
+        "rem-money-risk-and-staged-delivery"
+      ]
+    },
+    {
+      "id": "218-governance-answer-loan-grant",
+      "slug": "governance-answer-loan-grant",
+      "kind": "answer",
+      "title": "Is a loan the same as a grant?",
+      "summary": "No. A loan generally provides money that must be repaid under agreed terms; a grant provides support without that same repayment obligation. The World Bank's funding-financing distinction helps explain why a loan announcement does not make a project free. Somebody still needs to supply the revenues that sustain the arrangement.",
+      "sections": [
+        {
+          "heading": "Read the boundary",
+          "paragraphs": [
+            "For a named project, inspect the instrument, recipient, currency, term and scope before comparing amounts. Also ask whether the announcement describes an approval, a signed commitment or money already disbursed. Those stages can be important without being equivalent. If several announcements overlap, do not add them until their relationship is clear.",
+            "The public-value question remains separate: what service will the money support, who benefits and who ultimately carries the cost? A financing instrument can enable useful work, but its name alone cannot answer those questions."
+          ],
+          "source_ids": [
+            "218-governance-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep the instrument, period and outcome separate."
+      ],
+      "limits": "General explanation, not personal financial or legal advice.",
+      "next_evidence": "Read the exact contract, account or measurement relevant to the claim.",
+      "related_slugs": [
+        "the-future-needs-a-payment-plan-and-an-owner"
+      ]
+    },
+    {
+      "id": "218-governance-answer-financial-close",
+      "slug": "governance-answer-financial-close",
+      "kind": "answer",
+      "title": "Does financial close mean a project is finished?",
+      "summary": "No. Financial close is a financing and contractual milestone, not a universal synonym for construction completion or reliable service. Gautrain's September 2026 announcement concerns a new concession for an existing railway, including future maintenance and refurbishment obligations. It does not mean every promised improvement was delivered on that date.",
+      "sections": [
+        {
+          "heading": "Read the boundary",
+          "paragraphs": [
+            "Ask what conditions were satisfied, which agreement became effective and what work remains. A project can reach financial close before construction, while a renewal agreement can reach it after years of operation. The same phrase therefore needs the project's stage and scope beside it.",
+            "For readers, the next evidence should follow the obligations into actual work and service outcomes. Preserve the financial milestone, but do not let it replace commissioning records, completion evidence or later operating measurements. Each answers a different question about delivery."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-new"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep the instrument, period and outcome separate."
+      ],
+      "limits": "General explanation, not personal financial or legal advice.",
+      "next_evidence": "Read the exact contract, account or measurement relevant to the claim.",
+      "related_slugs": [
+        "the-future-needs-a-payment-plan-and-an-owner"
+      ]
+    },
+    {
+      "id": "218-governance-answer-guarantee",
+      "slug": "governance-answer-guarantee",
+      "kind": "answer",
+      "title": "Why do public guarantees matter if no money is paid immediately?",
+      "summary": "A guarantee can create a future public obligation if specified conditions occur. Its cost is not captured simply by looking at cash paid on the day it is approved. The World Bank describes guarantees among forms of public support, and Gautrain's audited record shows a patronage guarantee becoming an actual payment in a defined year.",
+      "sections": [
+        {
+          "heading": "Read the boundary",
+          "paragraphs": [
+            "The useful questions are what triggers the guarantee, how large the exposure can become, who monitors it and how it is shown alongside direct spending. Those questions do not imply that every guarantee is undesirable. A guarantee may support a legitimate service objective, but the trade-off should be visible before the obligation is tested.",
+            "A careful account distinguishes a possible liability from a payment already made. It should not invent a future bill, nor treat a contingent promise as costless merely because the unfavorable scenario has not occurred."
+          ],
+          "source_ids": [
+            "218-governance-support",
+            "218-governance-gautrain-audit"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep the instrument, period and outcome separate."
+      ],
+      "limits": "General explanation, not personal financial or legal advice.",
+      "next_evidence": "Read the exact contract, account or measurement relevant to the claim.",
+      "related_slugs": [
+        "the-future-needs-a-payment-plan-and-an-owner"
+      ]
+    },
+    {
+      "id": "218-governance-answer-survey",
+      "slug": "governance-answer-survey",
+      "kind": "answer",
+      "title": "Does a high satisfaction score prove a railway is reliable?",
+      "summary": "Not by itself. A survey reports the experience or views of its respondents under a particular method. Reliability requires observations of service performance over a defined period. Quito's municipal account includes both favorable survey results and specific interruptions, showing why the two kinds of evidence should remain visible together.",
+      "sections": [
+        {
+          "heading": "Read the boundary",
+          "paragraphs": [
+            "Ask who was surveyed, when, how respondents were selected and what question they answered. Then inspect operating measures such as disruption duration and the treatment of cancelled or incomplete journeys. A survey can reveal aspects of service that technical records miss, but it cannot automatically substitute for them.",
+            "The reverse is also true: a strong operating metric may not capture the difficulty of reaching a station or making a connection. A useful public account combines appropriately scoped evidence instead of asking one score to represent every part of a passenger's journey."
+          ],
+          "source_ids": [
+            "218-governance-quito-operation"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep the instrument, period and outcome separate."
+      ],
+      "limits": "General explanation, not personal financial or legal advice.",
+      "next_evidence": "Read the exact contract, account or measurement relevant to the claim.",
+      "related_slugs": [
+        "the-future-needs-a-payment-plan-and-an-owner"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "218-governance-money-responsibility-fr-ca",
+      "slug": "le-futur-a-besoin-dun-plan-de-paiement-et-dun-responsable",
+      "kind": "translation",
+      "title": "Le futur a besoin d’un plan de paiement et d’un responsable",
+      "summary": "L’infrastructure devient utile lorsque l’argent, les contrats et la responsabilité publique soutiennent un service dans le temps. Une annonce financière n’est qu’une partie du système, et une ouverture réussie ne termine pas l’obligation d’entretien.",
+      "sections": [
+        {
+          "heading": "Commencer par le service dont les gens ont besoin",
+          "paragraphs": [
+            "Une proposition d’infrastructure devrait partir d’un problème de service : déplacement peu fiable, eau insalubre, électricité insuffisante ou lieu inaccessible. Commencer par l’instrument financier peut inverser cet ordre. Un projet peut attirer les investisseurs tout en ne réglant qu’une partie du problème public, ou avoir une valeur sociale tout en exigeant un soutien public durable. Notre tâche analytique consiste à préciser l’objectif de service avant de juger si la structure financière choisie convient.",
+            "Décrivez les personnes et la période concernées. Une personne qui effectue une correspondance quotidienne ne vit pas le même service qu’un visiteur occasionnel utilisant une station. Un quartier touché par les travaux peut supporter des coûts avant de recevoir un bénéfice. Ces différences ne donnent pas automatiquement un verdict favorable ou défavorable. Elles définissent les questions auxquelles l’analyse de rentabilité, la consultation et les résultats d’exploitation devraient répondre. Sinon, un gros investissement peut remplacer une explication de la valeur. Un objectif crédible précise aussi ce qui constituerait un rendement insuffisant. Si tout résultat peut être qualifié de progrès, l’objectif ne peut guider une décision difficile de refonte, d’expansion ou d’arrêt."
+          ],
+          "source_ids": [
+            "218-governance-funding"
+          ]
+        },
+        {
+          "heading": "Le financement avance l’argent; les revenus permettent de le rembourser",
+          "paragraphs": [
+            "La Banque mondiale distingue le financement initial des ressources servant à le rembourser ou à le rémunérer. L’emprunt peut permettre de construire avant d’avoir recueilli toute la somme, mais il ne supprime pas le besoin de revenus. Les paiements des usagers, les budgets publics ou d’autres sources doivent soutenir l’entente à terme. Cette distinction élémentaire est souvent masquée lorsqu’un prêt est présenté comme si quelqu’un d’autre avait payé définitivement le projet.",
+            "Notre lecture proposée pose donc deux questions : qui fournit l’argent maintenant, et qui devra le fournir au fil du temps? Demandez ensuite ce qui arrive si les revenus sont inférieurs, plus tardifs ou plus coûteux à percevoir. Un long remboursement peut répartir la charge entre bénéficiaires, mais crée aussi des obligations pour les budgets futurs. C’est un arbitrage à expliquer, pas la preuve que l’emprunt est intrinsèquement sage ou irresponsable. Gardez aussi visibles la monnaie et l’année des prix. Un paiement futur en monnaie nominale ne se compare pas négligemment à une estimation actuelle. La méthode de comparaison du temps et de l’incertitude doit être expliquée, pas cachée derrière un total séduisant."
+          ],
+          "source_ids": [
+            "218-governance-funding"
+          ]
+        },
+        {
+          "heading": "Un chiffre a besoin d’un périmètre",
+          "paragraphs": [
+            "Un coût publié n’a de sens que si son périmètre est clair. Comprend-il terrains, véhicules, frais financiers, taxes, déplacement de réseaux, provisions et renouvellements futurs? Est-ce une estimation de construction, un budget approuvé, un prêt engagé ou une dépense réelle? Ce sont des objets différents. Comparer des chiffres non comparables peut faire passer une différence ordinaire de portée pour une économie ou un dépassement.",
+            "La fiche du REM de la Banque de l’infrastructure du Canada identifie l’investissement de cette institution. La leçon analytique est de préciser institution, instrument et couverture avant de conclure. Un récit utile conserverait l’estimation originale avec ses révisions et expliquerait les changements de portée et de prix. Il ne devrait ni réécrire l’histoire avec le chiffre le plus récent ni additionner des contributions qui se chevauchent comme si chacune finançait un travail distinct. La même règle vaut pour les bénéfices estimés. Une prévision est une attente conditionnelle à des hypothèses, pas une observation après ouverture. Conserver les deux permet d’apprendre de l’écart plutôt que de faire disparaître la prévision."
+          ],
+          "source_ids": [
+            "218-governance-rem-finance"
+          ]
+        },
+        {
+          "heading": "Le risque peut être déplacé, pas supprimé",
+          "paragraphs": [
+            "Les contrats peuvent attribuer la responsabilité de la construction, de l’exploitation, de la demande ou d’événements externes. Cette répartition peut améliorer les incitatifs lorsque la partie responsable peut gérer le risque. Elle ne fait pas disparaître l’incertitude. Promettre un transfert de risque reste donc incomplet sans les conditions, exclusions, recours et capacités financières qui rendent cette promesse crédible.",
+            "La présentation du soutien gouvernemental de la Banque mondiale comprend garanties et autres engagements pouvant créer des obligations publiques. Notre question pratique porte sur ce que le public devrait payer dans un scénario défavorable, pas seulement dans la prévision centrale. Une garantie peut être légitime, mais ses conséquences devraient apparaître à côté des dépenses directes. Sinon, une entente peut sembler peu coûteuse à l’approbation et peser lourd sur les budgets ultérieurs. Certains risques sont difficiles à contrôler pour les deux parties. Il faut alors expliquer leur partage et les décisions prévues lorsqu’ils surviennent. Un contrat ne doit pas recevoir le crédit d’une certitude que le monde physique ou économique ne peut fournir."
+          ],
+          "source_ids": [
+            "218-governance-support"
+          ]
+        },
+        {
+          "heading": "L’approvisionnement achète une relation, pas seulement un objet",
+          "paragraphs": [
+            "Un chemin de fer ou une usine de traitement exige des choix concernant qualité, pièces de rechange, accès pour l’entretien, formation et systèmes d’information. Ces choix influencent les coûts bien après le départ de l’entrepreneur initial. Nous lisons donc l’approvisionnement comme le début d’une relation d’exploitation. Un faible prix initial renseigne peu si le propriétaire ne peut inspecter l’actif, obtenir des pièces compatibles ou comprendre les dossiers nécessaires à son entretien.",
+            "Cela n’implique pas qu’une forme contractuelle soit toujours meilleure. Regrouper conception, construction et entretien peut aligner certains incitatifs tout en limitant la souplesse. Les séparer peut préserver la concurrence tout en créant des interfaces difficiles. La comparaison utile est précise : quelles tâches vont ensemble, qui gère chaque interface et comment vérifier le rendement? L’étiquette partenariat public-privé ne répond pas seule à ces questions. La transparence exige aussi des changements intelligibles après l’attribution. Une modification peut être justifiée, mais il faut savoir ce qui change, pourquoi et avec quels effets sur coût, calendrier et service. La concurrence initiale n’explique pas toutes les décisions ultérieures."
+          ],
+          "source_ids": [
+            "218-governance-rem-agreements"
+          ]
+        },
+        {
+          "heading": "Les comptes d’exploitation révèlent parfois le véritable arbitrage",
+          "paragraphs": [
+            "L’audit 2024/25 du Gautrain consigne un paiement au titre d’une garantie de fréquentation liée aux revenus. C’est une preuve financière pour une période précise, pas un verdict complet sur la valeur sociale du chemin de fer. Elle montre pourquoi un actif exploité doit être évalué au-delà de sa date d’ouverture ou de sa disponibilité. Un service peut fonctionner tout en nécessitant une contribution publique différente de celle prévue.",
+            "La question de valeur publique devient alors plus large et exigeante. Quel service le paiement a-t-il soutenu? Qui l’utilise, qui ne peut pas, et combien coûteraient les solutions de rechange? Il faut des preuves, pas présumer que toute subvention prouve un échec ou que tout chemin de fer fonctionnel justifie chaque dépense. Un récit transparent peut reconnaître bénéfices et tension financière ensemble. Les séparer permet une vraie comparaison plutôt que de transformer le projet en symbole. Évitez d’utiliser le même indicateur pour des questions incompatibles. Un audit financier vise des comptes et contrôles précis; il ne mesure pas automatiquement tous les bénéfices sociaux. Un sondage décrit une expérience déclarée, pas l’état technique des actifs."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-audit"
+          ]
+        },
+        {
+          "heading": "L’entretien fait partie du bénéfice",
+          "paragraphs": [
+            "L’entretien est souvent présenté comme un coût concurrent du service. Notre cadre le considère plutôt comme une activité qui rend le service futur possible. La difficulté consiste à le planifier, financer et expliquer en limitant les perturbations. Reporter des travaux peut faciliter le budget actuel sans réduire le besoin réel. Inversement, une interruption temporaire peut faire partie d’une réponse responsable à un problème technique.",
+            "Le compte rendu de Quito de mai 2026 présente utilisation et interruptions de service. Cette coexistence importe plus qu’une simple étiquette de succès. Les voyageurs vivent l’arrivée du train au moment nécessaire; les propriétaires doivent gérer l’état du système. Un récit utile relierait interruptions, durée, réponse et rendement ultérieur. Il ne supposerait pas qu’une explication d’entretien prouve que chaque perturbation était inévitable ou bien gérée. La solution de rechange du voyageur pendant une fermeture compte aussi. Transport de remplacement, information, parcours accessibles et possibilité de terminer le déplacement modifient la charge pratique. Il faut observer ces arrangements, pas les présumer à partir d’un plan d’urgence."
+          ],
+          "source_ids": [
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "Les moyennes peuvent cacher qui gagne et qui paie",
+          "paragraphs": [
+            "Un projet peut produire un bénéfice total important tout en le répartissant inégalement. Notre évaluation proposée examine l’accès selon lieu, revenu, handicap, heure et motif du déplacement. Ce sont des catégories à étudier, pas l’affirmation que tous les projets produisent les mêmes inégalités. Il s’agit d’identifier les personnes incluses dans une moyenne et celles qui en sont absentes.",
+            "La même prudence s’applique au paiement. Tarif, contribution fiscale et perturbation de chantier sont des charges différentes, parfois supportées par des personnes différentes. Il faut expliquer les choix politiques derrière cette répartition plutôt que traiter la source de revenus comme un détail technique. La consultation peut révéler des problèmes pratiques absents du modèle financier, mais la participation ne prouve pas que ces préoccupations ont changé la conception. Suivez le problème, la réponse et le désaccord restant. La répartition peut changer avec le temps. Une connexion peut élargir l’accès et un nouvel horaire compliquer un trajet. Une carte statique ne montre pas tout; des observations répétées et bien délimitées peuvent aider."
+          ],
+          "source_ids": [
+            "218-governance-support",
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "Prévoir le changement et la fin du contrat",
+          "paragraphs": [
+            "Les infrastructures durables survivent aux contrats individuels, technologies et mandats politiques. Une entente doit donc permettre de gérer les changements, régler les différends et préserver le service pendant une transition. Nos questions comprennent la propriété des dossiers, l’évaluation de l’état des actifs et le remplacement d’un fournisseur. Il est plus facile d’y répondre avant l’urgence.",
+            "L’annonce de clôture financière du Gautrain de septembre 2026 décrit une nouvelle concession pour exploitation, entretien et remise à niveau. Ce n’est ni l’ouverture d’un nouveau chemin de fer ni la preuve que toutes les améliorations promises sont livrées. C’est une nouvelle étape contractuelle d’un service existant. Le suivi devrait relier cette étape aux travaux et résultats réels tout en conservant les preuves de l’entente précédente. La transition doit aussi expliquer comment l’information reste publique. Un changement d’entrepreneur ne doit ni effacer les résultats antérieurs ni faire paraître nouveau un problème récurrent parce que le système de rapport a changé de nom."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-new"
+          ]
+        },
+        {
+          "heading": "Rendre la reddition de comptes utilisable",
+          "paragraphs": [
+            "Un tableau public devient utile quand on sait quel organisme détient une décision et quelles preuves pourraient la modifier. Donnez assez de contexte pour distinguer estimations, contrats, paiements, jalons de construction et résultats d’exploitation. Utilisez des périodes comparables si possible, sans imposer un classement à des systèmes différents simplement parce que des chiffres existent. L’objectif est une meilleure décision, pas une collection décorative d’indicateurs.",
+            "Pour un résident, la responsabilité signifie aussi un chemin compréhensible pour signaler un problème et obtenir réponse. Pour une assemblée élue, elle signifie comprendre les engagements avant de les approuver et vérifier le service promis. Pour un exploitant, elle exige des obligations claires et une correction praticable. Financement et gouvernance ne sont donc pas une couche administrative finale sur l’ingénierie : ils déterminent si une idée ambitieuse reste utile après l’inauguration. La question finale est simple : si le service déçoit demain, qui peut expliquer la cause, autoriser une correction et montrer son efficacité? Une structure financière incapable d’y répondre laisse une partie essentielle de la prestation irrésolue."
+          ],
+          "source_ids": [
+            "218-governance-support"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Séparez le financement initial des revenus qui le soutiennent.",
+        "Précisez périmètre des coûts, répartition des risques et période des résultats.",
+        "Considérez entretien, transitions et réponse au public comme des parties du service."
+      ],
+      "limits": "Analyse explicative, pas conseil d’investissement ni interprétation juridique d’un contrat complet. Les cas ont des arrangements différents et ne sont pas classés selon une seule mesure.",
+      "next_evidence": "Recherchez des périodes financières et d’exploitation comparables, des engagements conditionnels transparents, des dossiers d’état des actifs et des réponses documentées aux usagers.",
+      "related_slugs": [
+        "gautrain-service-and-patronage-guarantee",
+        "quito-metro-use-disruption-and-expansion",
+        "rem-money-risk-and-staged-delivery"
+      ],
+      "language": "fr-CA",
+      "translation_of": "218-governance-money-responsibility"
+    },
+    {
+      "id": "218-governance-money-responsibility-es-419",
+      "slug": "el-futuro-necesita-un-plan-de-pago-y-un-responsable",
+      "kind": "translation",
+      "title": "El futuro necesita un plan de pago y un responsable",
+      "summary": "La infraestructura se vuelve útil cuando dinero, contratos y responsabilidad pública sostienen un servicio en el tiempo. Un anuncio financiero es solo una parte del sistema, y una apertura exitosa no termina la obligación de mantenerlo.",
+      "sections": [
+        {
+          "heading": "Empezar por el servicio que la gente necesita",
+          "paragraphs": [
+            "Una propuesta de infraestructura debería partir de un problema de servicio: un viaje poco confiable, agua insegura, energía insuficiente o un lugar inaccesible. Empezar por el instrumento financiero puede invertir ese orden. Un proyecto puede atraer inversionistas y resolver solo parte del problema público, o tener valor social y necesitar apoyo público sostenido. Nuestra tarea analítica es precisar el objetivo de servicio antes de juzgar si la estructura financiera elegida encaja.",
+            "Describa personas y período. Quien hace un transbordo diario experimenta un servicio distinto de un visitante ocasional que utiliza una estación. Un barrio afectado por obras puede soportar costos antes de recibir beneficios. Esas diferencias no dictan automáticamente un veredicto favorable o contrario. Establecen las preguntas que deben responder la evaluación económica, la consulta y los registros operativos posteriores. Sin ellas, una gran inversión puede sustituir la explicación del valor. Un objetivo creíble también indica qué sería desempeño insuficiente. Si cualquier resultado puede llamarse progreso, el objetivo no orienta una decisión difícil de rediseñar, ampliar o detener una intervención."
+          ],
+          "source_ids": [
+            "218-governance-funding"
+          ]
+        },
+        {
+          "heading": "El financiamiento adelanta dinero; los ingresos lo sostienen",
+          "paragraphs": [
+            "El Banco Mundial distingue el financiamiento inicial de los recursos utilizados para devolverlo o remunerarlo. Endeudarse puede permitir construir antes de reunir todo el dinero, pero no elimina la necesidad de ingresos. Pagos de usuarios, presupuestos públicos u otras fuentes deben sostener el acuerdo con el tiempo. La distinción es básica, pero suele ocultarse cuando un préstamo se presenta como si alguien más hubiera pagado permanentemente el proyecto.",
+            "Nuestra lectura propuesta plantea dos preguntas: ¿quién aporta dinero ahora y quién deberá aportarlo después? Luego pregunte qué sucede si los ingresos son menores, tardíos o más caros de recaudar. Un plazo largo puede repartir la carga entre beneficiarios, pero también crea obligaciones futuras. Es una compensación que debe explicarse, no prueba de que endeudarse sea siempre sensato o irresponsable. Mantenga visibles moneda y año de precios. Un pago futuro nominal no se compara sin cuidado con una estimación actual. El método para comparar tiempo e incertidumbre debe explicarse, no esconderse detrás de un total atractivo."
+          ],
+          "source_ids": [
+            "218-governance-funding"
+          ]
+        },
+        {
+          "heading": "Una cifra necesita un alcance",
+          "paragraphs": [
+            "Un costo publicado solo tiene sentido si su alcance está claro. ¿Incluye terrenos, vehículos, cargos financieros, impuestos, traslado de servicios, contingencias y renovaciones futuras? ¿Es una estimación de construcción, presupuesto aprobado, préstamo comprometido o gasto realizado? Son objetos diferentes. Comparar cifras distintas puede hacer que una diferencia normal de alcance parezca ahorro o sobrecosto.",
+            "La ficha del REM del Banco de Infraestructura de Canadá identifica la inversión de esa institución. La lección analítica es precisar institución, instrumento y cobertura antes de concluir. Un relato útil conservaría la estimación inicial y sus revisiones, explicando cambios de alcance y precios. No debería sobrescribir la historia con la cifra más reciente ni sumar aportes superpuestos como si financiaran trabajos separados. Lo mismo vale para beneficios estimados. Una previsión es una expectativa condicionada a supuestos, no una observación posterior a la apertura. Conservar ambas permite aprender de la diferencia en vez de hacer desaparecer la previsión."
+          ],
+          "source_ids": [
+            "218-governance-rem-finance"
+          ]
+        },
+        {
+          "heading": "El riesgo puede trasladarse, no desaparecer",
+          "paragraphs": [
+            "Los contratos pueden asignar responsabilidades de construcción, operación, demanda o eventos externos. Esa distribución puede mejorar incentivos cuando la parte responsable puede gestionar el riesgo. No elimina la incertidumbre subyacente. Por eso, prometer transferir riesgo es incompleto sin condiciones, exclusiones, remedios y capacidad financiera que vuelvan creíble la promesa.",
+            "La explicación del apoyo gubernamental del Banco Mundial incluye garantías y compromisos capaces de crear obligaciones públicas. Nuestra pregunta práctica es qué debería pagar el público en un escenario desfavorable, no solo en la previsión central. Una garantía puede ser legítima, pero sus consecuencias deben verse junto al gasto directo. De otro modo, un acuerdo puede parecer barato al aprobarse y exigir mucho a presupuestos posteriores. Algunos riesgos son difíciles de controlar para ambas partes. Entonces importa cómo se comparten y cómo se decidirá cuando ocurran. No debe atribuirse al contrato una certeza que el mundo físico o económico no puede ofrecer."
+          ],
+          "source_ids": [
+            "218-governance-support"
+          ]
+        },
+        {
+          "heading": "Contratar compra una relación, no solo un objeto",
+          "paragraphs": [
+            "Un ferrocarril o una planta de tratamiento requiere decisiones sobre calidad, repuestos, acceso para mantenimiento, capacitación y sistemas de información. Esas elecciones afectan costos mucho después de que se retire el contratista inicial. Nuestra lectura considera la contratación como el inicio de una relación operativa. Un precio inicial bajo dice poco si el propietario no puede inspeccionar el activo, conseguir repuestos compatibles o entender los registros para mantenerlo.",
+            "Eso no implica que una forma contractual sea siempre mejor. Combinar diseño, construcción y mantenimiento puede alinear incentivos y limitar flexibilidad. Separarlos puede preservar competencia y crear interfaces difíciles. La comparación útil es específica: qué tareas van juntas, quién gestiona cada interfaz y cómo se comprobará el desempeño. La etiqueta asociación público-privada no responde por sí sola. La transparencia también exige cambios comprensibles después de adjudicar. Una modificación puede justificarse, pero deben conocerse cambio, motivo y efectos en costo, calendario y servicio. La competencia original no explica todas las decisiones posteriores."
+          ],
+          "source_ids": [
+            "218-governance-rem-agreements"
+          ]
+        },
+        {
+          "heading": "Las cuentas operativas pueden revelar la verdadera compensación",
+          "paragraphs": [
+            "La auditoría 2024/25 de Gautrain registra un pago bajo una garantía de demanda vinculada a ingresos. Es evidencia financiera de un período definido, no un veredicto completo sobre el valor social del ferrocarril. Muestra por qué un activo en operación debe evaluarse más allá de su apertura o disponibilidad. Un servicio puede funcionar y requerir una contribución pública distinta de la prevista.",
+            "La pregunta de valor público se vuelve más amplia y exigente. ¿Qué servicio sostuvo el pago? ¿Quién lo utilizó, quién no pudo y cuánto habrían costado las alternativas? Se necesitan pruebas, no suponer que todo subsidio demuestra fracaso o que cualquier ferrocarril operativo justifica todos los gastos. Un relato transparente puede reconocer beneficios y presión financiera juntos. Separarlos permite comparar seriamente en vez de convertir el proyecto en símbolo. Evite usar el mismo indicador para preguntas incompatibles. Una auditoría financiera aborda cuentas y controles específicos; no mide automáticamente todo beneficio social. Una encuesta describe experiencia declarada, no reemplaza una evaluación técnica del activo."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-audit"
+          ]
+        },
+        {
+          "heading": "El mantenimiento forma parte del beneficio",
+          "paragraphs": [
+            "El mantenimiento suele presentarse como un costo que compite con el servicio. Nuestro marco lo considera una actividad que hace posible el servicio futuro. La dificultad es programarlo, financiarlo y explicarlo limitando interrupciones. Postergar trabajo puede facilitar el presupuesto actual sin reducir la necesidad real. A la inversa, una interrupción temporal puede ser parte de una respuesta responsable a un problema técnico.",
+            "El informe de Quito de mayo de 2026 presenta uso e interrupciones del servicio. Su coexistencia importa más que una etiqueta de éxito. Los pasajeros experimentan si el tren llega cuando lo necesitan; los propietarios deben gestionar la condición del sistema. Un relato útil conectaría interrupciones, duración, respuesta y desempeño posterior. No debería suponer que una explicación de mantenimiento prueba que toda interrupción fue inevitable o bien gestionada. También importa la alternativa durante un cierre. Transporte de reemplazo, información, rutas accesibles y posibilidad de completar el viaje modifican la carga práctica. Esos arreglos deben observarse, no presumirse por la existencia de un plan."
+          ],
+          "source_ids": [
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "Los promedios pueden ocultar quién gana y quién paga",
+          "paragraphs": [
+            "Un proyecto puede generar un gran beneficio total y distribuirlo de manera desigual. Nuestra evaluación propuesta examina acceso por ubicación, ingreso, discapacidad, horario y motivo del viaje. Son categorías para investigar, no afirmaciones de que todos los proyectos producen las mismas desigualdades. La intención es identificar quién aparece en un promedio y quién queda fuera.",
+            "Lo mismo vale para el pago. Tarifa, contribución fiscal y molestias de construcción son cargas distintas y pueden recaer en personas distintas. Deben explicarse las decisiones de política detrás de esa distribución, no tratar los ingresos como detalle técnico. Consultar puede revelar problemas prácticos que un modelo financiero omite, pero asistir no prueba que las preocupaciones cambiaron el diseño. Siga problema, respuesta y desacuerdo restante. La distribución puede cambiar. Nuevas conexiones amplían acceso y nuevos horarios dificultan ciertos viajes. Un mapa estático no muestra todo; pruebas de usuarios repetidas y claramente delimitadas pueden ayudar."
+          ],
+          "source_ids": [
+            "218-governance-support",
+            "218-governance-quito-operation"
+          ]
+        },
+        {
+          "heading": "Planificar el cambio y el fin del contrato",
+          "paragraphs": [
+            "La infraestructura duradera sobrevive a contratos, tecnologías y mandatos políticos. Un acuerdo necesita mecanismos para condiciones cambiantes, disputas y continuidad durante transiciones. Nuestras preguntas incluyen quién posee los registros, cómo se evalúa la condición del activo y qué sucede al reemplazar un proveedor. Es más fácil responder antes de que una transición sea urgente.",
+            "El anuncio de cierre financiero de Gautrain de septiembre de 2026 describe una nueva concesión de operación, mantenimiento y rehabilitación. No debe confundirse con abrir un ferrocarril nuevo ni con haber entregado todas las mejoras. Marca una etapa contractual nueva de un servicio existente. El seguimiento debe relacionarla con trabajo y resultados reales, conservando pruebas del acuerdo anterior. La transición también debe explicar cómo seguirá disponible la información pública. Cambiar contratista no debe borrar registros anteriores ni hacer parecer nuevo un problema recurrente porque el sistema de reportes cambió de nombre."
+          ],
+          "source_ids": [
+            "218-governance-gautrain-new"
+          ]
+        },
+        {
+          "heading": "Hacer utilizable la rendición de cuentas",
+          "paragraphs": [
+            "Un tablero público resulta significativo cuando se identifica qué organización controla una decisión y qué pruebas podrían cambiarla. Publique contexto suficiente para distinguir estimaciones, contratos, pagos, hitos constructivos y resultados operativos. Use períodos comparables cuando sea posible, pero no fuerce sistemas diferentes en una clasificación solo porque haya números. El objetivo es decidir mejor, no decorar una colección de indicadores.",
+            "Para un residente, rendir cuentas también significa una ruta comprensible para reportar un problema y obtener respuesta. Para una autoridad electa, comprender compromisos antes de aprobarlos y comprobar el servicio prometido. Para un operador, obligaciones claras y un proceso de corrección viable. Financiamiento y gobernanza no son una capa administrativa final sobre la ingeniería: determinan si una idea ambiciosa sigue siendo útil después de inaugurarse. La pregunta final es sencilla: si mañana el servicio decepciona, ¿quién explica la causa, autoriza la corrección y muestra si funcionó? Una estructura financiera incapaz de responder deja sin resolver una parte esencial de la prestación."
+          ],
+          "source_ids": [
+            "218-governance-support"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Separe financiamiento inicial de ingresos que lo sostienen.",
+        "Identifique alcance de costos, asignación de riesgos y período de cada resultado.",
+        "Trate mantenimiento, transiciones y respuesta pública como partes del servicio."
+      ],
+      "limits": "Análisis explicativo, no asesoría de inversión ni interpretación jurídica de un contrato completo. Los casos tienen estructuras diferentes y no se clasifican con una sola métrica.",
+      "next_evidence": "Busque períodos operativos y financieros comparables, compromisos contingentes transparentes, registros de condición y respuestas documentadas a usuarios.",
+      "related_slugs": [
+        "gautrain-service-and-patronage-guarantee",
+        "quito-metro-use-disruption-and-expansion",
+        "rem-money-risk-and-staged-delivery"
+      ],
+      "language": "es-419",
+      "translation_of": "218-governance-money-responsibility"
+    }
+  ]
+}

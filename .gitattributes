@@ -58,3 +58,8 @@
 /app/src/pages/atlas/places/venice.astro whitespace=-blank-at-eof
 /app/src/pages/atlas/projects/milan-m4.astro whitespace=-blank-at-eof
 /app/src/pages/atlas/projects/mose.astro whitespace=-blank-at-eof
+
+# Pinned official EIA source snapshots retain publisher whitespace and hashes.
+# This exception applies only to these two raw research inputs, not authored code.
+/docs/research/phase218-inputs/eia-epm-table-1-1-2026-11-29.html whitespace=-blank-at-eol
+/docs/research/phase218-inputs/eia-epm-table-5-1-2026-11-29.html whitespace=-blank-at-eol

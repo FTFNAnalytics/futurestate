@@ -1,0 +1,1113 @@
+{
+  "id": "218-SPACE",
+  "slug": "space",
+  "title": "Space as Everyday Infrastructure",
+  "question": "Which space capabilities produce useful services on Earth?",
+  "summary": "Examine the ground systems, service definitions, continuity and public choices behind useful space applications.",
+  "topics": [
+    "Space",
+    "Climate",
+    "Mobility",
+    "Policy and Standards"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "218-space-rcm",
+      "title": "RADARSAT Constellation Mission frequently asked questions",
+      "url": "https://www.asc-csa.gc.ca/eng/satellites/radarsat/faq.asp",
+      "publisher": "Canadian Space Agency",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Mission identity, operational declaration, ground roles and acquisition-versus-delivery distinctions.",
+      "limitations": "Mission descriptions and expected capabilities, not an independently reproduced performance series."
+    },
+    {
+      "id": "218-space-renewal",
+      "title": "RADARSAT replenishment satellite contract",
+      "url": "https://www.canada.ca/en/space-agency/news/2026/06/minister-joly-announces-688m-to-strengthen-canadas-sovereign-satellite-capacity-with-radarsat-constellation-mission-replenishment-satellite.html",
+      "publisher": "Canadian Space Agency",
+      "published_date": "2026-06-30",
+      "inspected_date": "2026-11-29",
+      "scope": "CAD 688 million announced contract to build, test and launch replenishment satellite; early-2030s target.",
+      "limitations": "Contract announcement and target, not launched capacity; constant-price basis not specified."
+    },
+    {
+      "id": "218-space-plan",
+      "title": "Canadian Space Agency 2026–27 departmental plan",
+      "url": "https://www.asc-csa.gc.ca/eng/publications/dp-2026-2027.asp",
+      "publisher": "Canadian Space Agency",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Planned continuity work and expected imagery demand.",
+      "limitations": "Departmental plan, not actual completed-year performance."
+    },
+    {
+      "id": "218-space-galileo-definition",
+      "title": "Understanding Galileo service definition documents",
+      "url": "https://www.gsc-europa.eu/news/understanding-galileo-services-service-definition-documents",
+      "publisher": "European GNSS Service Centre",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Service scope, assumptions, limitations and performance definitions.",
+      "limitations": "Explanatory page, not a current receiver-specific guarantee."
+    },
+    {
+      "id": "218-space-galileo-reports",
+      "title": "Galileo performance reports library",
+      "url": "https://www.gsc-europa.eu/electronic-library/performance-reports",
+      "publisher": "European GNSS Service Centre",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Quarterly public reports comparing measured performance with declared levels.",
+      "limitations": "Index reviewed; no numerical series extracted or admitted."
+    },
+    {
+      "id": "218-space-sentinel",
+      "title": "Sentinel-1 mission reference",
+      "url": "https://sentiwiki.copernicus.eu/web/s1-mission",
+      "publisher": "European Space Agency / Copernicus",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Mission architecture, 1B failure history, successor chronology and observation configurations.",
+      "limitations": "Living reference contains prospective schedule wording; forecasts are not treated as completion receipts."
+    },
+    {
+      "id": "218-space-calibration",
+      "title": "Sentinel-1C products are now calibrated",
+      "url": "https://sentinels.copernicus.eu/-/sentinel-1c-products-are-now-calibrated",
+      "publisher": "European Space Agency",
+      "published_date": "2025-05-21",
+      "inspected_date": "2026-11-29",
+      "scope": "Calibrated operational products from May 19, with earlier quality disclaimer retained.",
+      "limitations": "Product-quality milestone, not proof of every downstream application."
+    },
+    {
+      "id": "218-space-reconfiguration",
+      "title": "Sentinel-1 orbital reconfiguration dates",
+      "url": "https://sentinels.copernicus.eu/web/sentinel/-/sentinel-1-orbital-reconfiguration-dates",
+      "publisher": "European Space Agency",
+      "published_date": "2026-05-28",
+      "inspected_date": "2026-11-29",
+      "scope": "Declared June transition schedule and change in observation pattern.",
+      "limitations": "Schedule announcement; actual completion not inferred from elapsed time."
+    },
+    {
+      "id": "218-space-access",
+      "title": "Copernicus Data Space terms and conditions",
+      "url": "https://dataspace.copernicus.eu/terms-and-conditions",
+      "publisher": "Copernicus Data Space Ecosystem",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Different treatment of Sentinel data, portal content, registration and service availability.",
+      "limitations": "Terms inspected for interpretation; no account registration or agreement accepted on the reader's behalf."
+    },
+    {
+      "id": "218-space-environment",
+      "title": "ESA Space Environment Report 2026 overview",
+      "url": "https://www.esa.int/articles/esa-space-environment-report-2026",
+      "publisher": "European Space Agency",
+      "published_date": "2026-09-14",
+      "inspected_date": "2026-11-29",
+      "scope": "Orbital sustainability and end-of-life obligations; report observations through end-2025.",
+      "limitations": "Global context, not a failure forecast for a named spacecraft."
+    }
+  ],
+  "articles": [
+    {
+      "id": "218-space-service-on-earth",
+      "slug": "218-space-service-on-earth",
+      "kind": "analysis",
+      "title": "Space infrastructure becomes useful on Earth",
+      "summary": "A satellite creates value through a chain that ends with a usable service or decision on Earth. Launch, calibration, ground systems, access, interpretation and long-term continuity all matter. Counting spacecraft can describe an industry, but it cannot establish what a household, navigator or emergency team receives.",
+      "sections": [
+        {
+          "heading": "Begin with the terrestrial decision",
+          "paragraphs": [
+            "A flood manager needs timely information that helps choose an action. A navigator needs a position with an understood level of reliability. A remote community needs a communications service that works with its equipment and budget. These are different needs even though each can involve satellites. Starting with the decision prevents a common mistake: treating a successful launch as if it had already delivered every downstream benefit imagined for the mission.",
+            "The useful reporting question is what changed for the receiving system. Did information arrive before the decision deadline? Could the user interpret it? Was an alternative available during an interruption? A compelling image or coverage map can introduce a capability, but the public-value claim begins only when the capability is connected to an actual task. This does not diminish the engineering achievement in orbit. It identifies the additional work required for that achievement to matter in daily life."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-galileo-definition"
+          ]
+        },
+        {
+          "heading": "There is more than one ground segment",
+          "paragraphs": [
+            "Spacecraft depend on facilities that command them, receive signals, process observations and distribute products. The RADARSAT description assigns these functions across operating, ground-station, archive and communications organizations. That institutional structure is as important to service continuity as the number of satellites. A failure in one link can make a healthy spacecraft temporarily unhelpful to a particular user.",
+            "For an Earth-observation service, distinguish acquisition from delivery. A satellite may be able to observe a location without continuously recording it, and a newly acquired observation still needs processing and transmission. For a communications service, the relevant chain also includes the user's terminal, local power and the connection beyond the satellite network. These distinctions suggest a practical evaluation: identify each handover, who owns it and which deadline applies. Otherwise a promise about coverage can conceal a bottleneck on the ground."
+          ],
+          "source_ids": [
+            "218-space-rcm"
+          ]
+        },
+        {
+          "heading": "Service definitions are more useful than one impressive number",
+          "paragraphs": [
+            "Navigation involves several properties: accuracy, availability, continuity and the information needed to recognize a degraded service. Galileo's service-definition framework explains assumptions and limitations alongside performance levels. Its quarterly reporting provides a way to examine the declared service over time. This is a more disciplined starting point than quoting a single accuracy figure without explaining the conditions under which it applies.",
+            "A receiver in a difficult environment does not experience an abstract constellation average. Buildings, equipment, software and local interference can affect the result. The analytical task is to separate the contribution of the space service from the complete user system. A good report states which layer was measured and which errors or conditions remain outside it. That allows a reader to understand why a strong signal-in-space result is valuable without converting it into a guarantee for every device and location."
+          ],
+          "source_ids": [
+            "218-space-galileo-definition",
+            "218-space-galileo-reports"
+          ]
+        },
+        {
+          "heading": "Time has several meanings",
+          "paragraphs": [
+            "A mission can revisit an area frequently while a particular product arrives too late for a particular decision. Revisit describes an opportunity or observation pattern; latency describes the delay between acquisition and delivery; the age of the information at use depends on both. The RADARSAT explanation distinguishes acquisition and delivery needs. For a reader, the key is to name the clock being measured instead of using the word real-time for every fast-looking service.",
+            "Consider two hypothetical uses. A long-term land-use study may tolerate a delayed but consistently processed record. An emergency team may need a less detailed product quickly enough to decide where to send people. These are illustrative requirements, not measured results from a featured mission. They show why the best product cannot be chosen by resolution alone. A procurement or research plan should state the decision deadline, the acceptable delay and the response when fresh information is unavailable. That makes a service promise testable without assuming that the fastest or most detailed observation is always the most useful."
+          ],
+          "source_ids": [
+            "218-space-rcm"
+          ]
+        },
+        {
+          "heading": "Launch and usable data are separate milestones",
+          "paragraphs": [
+            "Earth-observation missions illustrate the importance of commissioning. ESA's May 2025 Sentinel-1C notice identifies a date from which products were fully calibrated and preserves a quality warning for earlier processed data. The launch and the calibrated product therefore have different dates and meanings. A researcher combining the records needs to know which product version and processing conditions apply, not just which satellite took the observation.",
+            "The same logic applies to a new receiver, an upgraded processing chain or a replacement satellite. Compatibility should be demonstrated at the level of the intended analysis. A visually similar image may have a different calibration, acquisition geometry or processing history. FTFN's approach is to preserve those differences and explain their practical consequence. A longer time series is not automatically a better one if an undocumented change makes part of it incomparable."
+          ],
+          "source_ids": [
+            "218-space-calibration",
+            "218-space-sentinel"
+          ]
+        },
+        {
+          "heading": "Continuity is a programme rather than a spare box",
+          "paragraphs": [
+            "Sentinel-1B's loss of radar data and the later introduction of successor spacecraft show why continuity must be planned across failures, launches and commissioning. A constellation can offer redundancy, but the loss of one unit can still alter the observation pattern. Users who depend on repeated measurements need to know how that pattern changed and whether their own analysis remains valid.",
+            "Canada's June 2026 RADARSAT replenishment contract offers another perspective. The announced CAD 688 million is a commitment to build, test and launch a future satellite, with an early-2030s target. It is not a receipt for capacity already in service. The public question is how the programme bridges the interval between existing assets and their successors, including ground compatibility and user needs. Replacement is not simply repeating a launch; it is preserving a useful relationship between observations and decisions over time."
+          ],
+          "source_ids": [
+            "218-space-sentinel",
+            "218-space-renewal"
+          ]
+        },
+        {
+          "heading": "Open data lowers one barrier but not every cost",
+          "paragraphs": [
+            "Copernicus distinguishes the open availability of Sentinel data from the conditions attached to other portal material and services. That distinction matters for reuse, but an open data price does not make an application costless. A user still needs suitable computing, storage, methods and expertise. A public agency may also need to connect the output to its operational procedures and maintain the application after the initial project team leaves.",
+            "A small organization can face a different practical barrier from a well-resourced research centre even when both can obtain the same observations. FTFN would therefore examine access in layers: legal permission, technical delivery, usable tools and the capacity to interpret the result. An open archive is valuable infrastructure. The next question is who can turn it into dependable local information and whether the benefits reach the people whose conditions the data describe."
+          ],
+          "source_ids": [
+            "218-space-access"
+          ]
+        },
+        {
+          "heading": "The observation is not the decision",
+          "paragraphs": [
+            "A radar observation can contribute to mapping a flood, but deciding which road to close requires additional information and an accountable authority. A satellite-derived crop indicator can inform an agricultural assessment without measuring every field condition directly. A navigation service can support a journey without determining whether the route is accessible or safe. The distance between measurement and decision is where uncertainty, local knowledge and institutional responsibility meet.",
+            "This is why validation should be tied to use. An error tolerable in a broad seasonal overview may be unacceptable for a time-sensitive operational choice. A map should explain its observation time, processing method and relevant uncertainty. A decision-maker should know what other evidence is needed and who can challenge or correct the interpretation. FTFN's inference is that successful space applications are often distinguished by this practical integration work rather than by the novelty of the sensor alone.",
+            "A practical application record can follow one decision from beginning to end. It should identify the question asked, the information available at the time, the interpretation made and the action taken. If the information arrived too late or conflicted with a local observation, that should remain in the record. This is a proposed evaluation method, not an account of a completed study in this edition. It helps separate the contribution of the satellite from the work of the receiving team. It also gives future users a way to judge transferability: a method that helped one institution under one set of conditions may need different support, validation or authority elsewhere."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-calibration"
+          ]
+        },
+        {
+          "heading": "Benefits and costs belong to different people",
+          "paragraphs": [
+            "A publicly funded mission can support many agencies, companies and communities at once. That makes a single revenue measure an incomplete account of its value. It also makes exaggerated benefit totals easy to produce if the same contribution is counted repeatedly across applications. A useful economic account names the beneficiary, the activity affected and the alternative that would otherwise have been used.",
+            "The cost side should preserve scope. A satellite contract is not the entire lifetime cost of a service, and a broad programme allocation is not the price of one observation. The RADARSAT announcement provides a specific procurement amount, but not a constant-price cost-per-image calculation. FTFN would keep those quantities separate and ask how construction, launch, operation, replacement and downstream use are funded. That is a clearer basis for public choice than dividing unlike totals into an attractive but misleading unit cost."
+          ],
+          "source_ids": [
+            "218-space-renewal",
+            "218-space-plan"
+          ]
+        },
+        {
+          "heading": "Reliability includes the orbital environment",
+          "paragraphs": [
+            "ESA's 2026 environment overview describes increasing pressure on orbital sustainability using observations through the end of 2025. Its warning concerns the shared environment in which services operate, not a prediction that a particular satellite will fail. Avoidance, tracking, coordination and disposal obligations belong in the infrastructure account because one operator's decisions can impose risks on others.",
+            "A service assessment should therefore look beyond launch cadence to the full life cycle. What happens if a spacecraft becomes unresponsive? How will end-of-life obligations be carried out? Which organizations maintain the information needed for coordination? These questions do not require a reader to become an orbital engineer. They require recognizing that useful access to space depends on maintaining a common operating environment, just as terrestrial transport depends on more than producing vehicles."
+          ],
+          "source_ids": [
+            "218-space-environment"
+          ]
+        },
+        {
+          "heading": "Procure the service and preserve an exit",
+          "paragraphs": [
+            "A buyer should define the information or connectivity outcome it needs before selecting a mission or provider. The contract can then specify delivery timing, support, data rights, formats, outage handling and transition arrangements. A service that cannot be moved to another provider or reproduced from retained inputs may create a dependency that is invisible in the first year's price.",
+            "Change also needs documentation. A new processing version, orbital configuration or access platform can alter an application even when the mission name stays the same. The May 2026 Sentinel-1 reconfiguration notice is an example of why users need operational notices rather than only promotional milestones. Its announced schedule is not treated here as an automatically completed event. The underlying principle is to keep the actual service configuration legible so users can adapt their methods and responsibilities."
+          ],
+          "source_ids": [
+            "218-space-reconfiguration",
+            "218-space-access"
+          ]
+        },
+        {
+          "heading": "The strongest next evidence is close to the user",
+          "paragraphs": [
+            "To test public value, follow a limited number of real uses from observation or signal to action. Record whether the output arrived in time, how it was checked, what decision it informed and which alternative was displaced. Keep failures and workarounds in the account. This produces a more credible explanation than attributing an entire economic sector's value to the satellite that contributed one input.",
+            "Three forms of evidence should remain connected but distinct: the technical capability of the mission, the performance of the delivered service and the outcome for the receiving user. A strong result in one layer does not automatically settle the others. The most useful space story is therefore not simply about going farther or launching more. It is about making an everyday decision or service better, while funding the ground work and long-term continuity that allow that improvement to last."
+          ],
+          "source_ids": [
+            "218-space-galileo-reports",
+            "218-space-plan",
+            "218-space-rcm"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Follow the chain from spacecraft to a usable decision.",
+        "Keep launch, calibration, service performance and outcomes distinct.",
+        "Include ground systems, replacement, access and end-of-life obligations."
+      ],
+      "limits": "This analysis does not admit satellite-derived numerical series or compare mission performance quantitatively. Contracts and schedules remain distinct from completed service.",
+      "next_evidence": "User-level evaluations linked to exact products, service periods, costs and alternatives would strengthen the public-value case.",
+      "related_slugs": []
+    },
+    {
+      "id": "218-radarsat-continuity-public-service",
+      "slug": "218-radarsat-continuity-public-service",
+      "kind": "case",
+      "title": "RADARSAT: continuity is the public-service investment",
+      "summary": "Canada's RADARSAT Constellation Mission is a service chain, not only three spacecraft. Its replenishment programme makes the long-term question visible: how to preserve useful radar observations while existing assets age and users continue to depend on them.",
+      "sections": [
+        {
+          "heading": "The exact mission and its purpose",
+          "paragraphs": [
+            "The Canadian Space Agency describes RCM as three radar Earth-observation satellites launched in June 2019 and declared operational in November of that year. The mission supports uses including maritime surveillance, ecosystem monitoring and disaster response. These are application areas, not a single quantified outcome. Each has its own users, deadlines and consequences when information is missing.",
+            "The constellation's public value therefore cannot be read directly from its satellite count. A shipping-related user and an ecosystem analyst may draw on the same infrastructure while needing different products. The first may care strongly about timeliness; the second may need a consistent record over time. A useful evaluation keeps those needs separate and asks whether the delivered information fits each task."
+          ],
+          "source_ids": [
+            "218-space-rcm"
+          ]
+        },
+        {
+          "heading": "The ground system carries much of the service",
+          "paragraphs": [
+            "The agency's mission account identifies separate responsibilities for spacecraft operation, ground stations, archives and communications. This is a practical reminder that orbital capability depends on institutions and facilities on Earth. An observation must be requested or scheduled, received, processed and made available before another organization can use it.",
+            "FTFN would examine these handovers when assessing continuity. A successor spacecraft can be compatible with a mission's broad purpose while still requiring changes to processing, access or training. Conversely, improvements on the ground can make existing observations more useful without adding a satellite. The service should therefore be described as a maintained system, with responsibilities that remain clear across procurement and operating stages."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-plan"
+          ]
+        },
+        {
+          "heading": "What the 2026 contract establishes",
+          "paragraphs": [
+            "On June 30, 2026, the Canadian government announced a CAD 688 million contract with MDA Space to build, test and launch an RCM replenishment satellite. The release gives an early-2030s launch target. The amount is the announced contract value, not an inflation-adjusted lifetime programme cost or a measured price per image.",
+            "This is a meaningful procurement milestone because it commits resources to future continuity. It is not a completed replenishment mission. Design, production, testing, launch, commissioning and integration remain different activities. A public account should retain that sequence so that progress can be checked without turning the contract signature into a claim that new capacity is already operating."
+          ],
+          "source_ids": [
+            "218-space-renewal"
+          ]
+        },
+        {
+          "heading": "Continuity should be tested from the user's side",
+          "paragraphs": [
+            "A continuity strategy is successful when users can keep doing their work with an understood level of service. That requires more than avoiding a complete gap. Changes in acquisition patterns, product characteristics or access procedures can affect an established application even if some data remain available. Users need notice, documentation and a way to evaluate compatibility.",
+            "Consider a hypothetical monitoring team that compares repeated observations of the same area. It needs to know whether an apparent change comes from the landscape or from the measurement chain. A successor's data should therefore come with enough calibration and processing information to support the intended comparison. This is an evaluation requirement, not a claim that RCM has produced an incompatible record."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-calibration"
+          ]
+        },
+        {
+          "heading": "The economic argument needs a defined alternative",
+          "paragraphs": [
+            "Public investment can be justified by several uses of the same mission, but benefits should not be counted repeatedly without a clear method. An assessment might compare the cost and usefulness of the information with other ways of observing the relevant area. It should state which activities depend on continuity and which can use substitutes.",
+            "The reviewed contract announcement does not provide the inputs for a complete cost-benefit calculation. This dossier therefore does not divide the procurement amount by an expected image count or claim a monetary return. Those shortcuts would mix a capital commitment, uncertain future service and different application values. A more credible account would identify the funded scope and examine a small set of actual operational uses in depth."
+          ],
+          "source_ids": [
+            "218-space-renewal",
+            "218-space-plan"
+          ]
+        },
+        {
+          "heading": "What to watch without prewriting the result",
+          "paragraphs": [
+            "The next substantive milestones are delivery records that demonstrate progress through the announced scope and evidence that the receiving ground and user systems are prepared. A later launch would still need commissioning and service acceptance. A new planning document can clarify intentions without establishing completed work.",
+            "RCM is consequently a useful case of infrastructure stewardship. Its value lies in dependable access to information over time, while the replacement programme addresses the risk that existing capability does not last forever. The lesson for readers is to follow the continuity obligation across institutions and years, rather than treating each satellite announcement as an isolated technological achievement.",
+            "A continuity report should also identify the people who maintain the downstream application, because a stable stream of observations is insufficient if the receiving institution loses the expertise needed to use it."
+          ],
+          "source_ids": [
+            "218-space-renewal",
+            "218-space-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "The contract funds a future replenishment mission, not current new capacity.",
+        "Ground operations and user compatibility belong in continuity planning.",
+        "Contract value and public benefit require different accounting."
+      ],
+      "limits": "No measured outcome or cost-benefit ratio is inferred. The case is narrative-only and does not create a new Atlas identity.",
+      "next_evidence": "Follow actual build, test, launch and commissioning records, plus user-level continuity evidence.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ],
+      "country": "Canada",
+      "region": "North America",
+      "canonical_route": null,
+      "outcome_class": "continuity_investment",
+      "outcome_rationale": "Existing mission operation and a dated future replenishment contract are distinct."
+    },
+    {
+      "id": "218-galileo-service-not-satellite-count",
+      "slug": "218-galileo-service-not-satellite-count",
+      "kind": "case",
+      "title": "Galileo: a navigation service needs a definition",
+      "summary": "Galileo demonstrates why the meaningful product is a declared navigation service, not merely a constellation. A user needs to understand what performance means, which assumptions apply and how changes are communicated.",
+      "sections": [
+        {
+          "heading": "Several services share infrastructure",
+          "paragraphs": [
+            "The European GNSS Service Centre distinguishes Galileo's Open Service, Search and Rescue service and High Accuracy Service. Their outputs and user needs are different. The service-definition documents describe scope, assumptions, limitations and expected performance. A reader should therefore identify the relevant service before using a statement about Galileo as evidence for a particular application.",
+            "This distinction prevents a familiar category error. A capability useful for one navigation or timing purpose is not automatically the right guarantee for another. A consumer device, a survey workflow and a distress-alert process involve different equipment and responsibilities. Sharing satellites does not make their complete performance or consequences interchangeable."
+          ],
+          "source_ids": [
+            "218-space-galileo-definition"
+          ]
+        },
+        {
+          "heading": "The user receives a system result",
+          "paragraphs": [
+            "A navigation result combines the space service with a receiver, software and a local environment. The service-definition framework explicitly directs users to assumptions and excluded errors. That is not an obscure legal footnote; it is part of understanding what a published performance claim can support.",
+            "FTFN's interpretation is that readers should ask where the measurement boundary ends. A signal-related metric can be strong while a particular device performs poorly in an obstructed location. Conversely, good local equipment cannot create a service that is unavailable. A useful application account explains both layers and identifies which organization is responsible for each rather than assigning every success or failure to the satellites."
+          ],
+          "source_ids": [
+            "218-space-galileo-definition"
+          ]
+        },
+        {
+          "heading": "Repeated reporting supports a better question",
+          "paragraphs": [
+            "The GSC publishes quarterly performance reports for its services. The library is a route to repeated measurement against declared levels, not a performance conclusion by itself. This dossier reviews the reporting structure but does not extract a new series or assert that every metric passed in a particular quarter.",
+            "The structure nevertheless matters. It allows the question to move from whether a system was launched to whether a specified service behaves as declared over time. A careful analysis would retain each report's definitions, observation interval, status conditions and any changes in the service document. Without that lineage, a long chart can appear comparable even when the underlying service specification changed."
+          ],
+          "source_ids": [
+            "218-space-galileo-reports"
+          ]
+        },
+        {
+          "heading": "Accuracy is not the only requirement",
+          "paragraphs": [
+            "A user may need a result frequently, an alert when the service is degraded, or a dependable way to recognize that the current output should not be used. Different applications place different weight on these properties. An impressive accuracy number does not resolve all of them, and a numerical improvement may have little practical value if another requirement dominates.",
+            "For a hypothetical public transport application, the decision could depend on continuity along a route and integration with other information. For a scientific timing task, the relevant questions differ. These examples illustrate why the evaluation should begin with the receiving task. They are not claims that Galileo has been certified for those particular uses by this dossier."
+          ],
+          "source_ids": [
+            "218-space-galileo-definition"
+          ]
+        },
+        {
+          "heading": "Access to a signal does not remove integration costs",
+          "paragraphs": [
+            "Even when a service is openly available, users may need compatible equipment, software integration, testing, training and maintenance. Public infrastructure can lower a shared barrier without making every downstream application free. A sound economic account separates the public service from the private or institutional system built around it.",
+            "The reviewed service documents do not provide a common cost basis for all users. FTFN therefore does not assign a universal cost per accurate position or a monetary benefit to every receiver. The more useful question is whether a named application achieves its required result compared with its realistic alternative, including the support and resilience arrangements needed to keep it working."
+          ],
+          "source_ids": [
+            "218-space-galileo-definition",
+            "218-space-galileo-reports"
+          ]
+        },
+        {
+          "heading": "The next evidence belongs to an application",
+          "paragraphs": [
+            "A strong next dossier would select one defined use, bind the applicable service-document version and reproduce a relevant interval of performance. It would then test how that information relates to the complete user system. The result might show that the space service is adequate while integration remains the bottleneck, or that another resilience measure is required.",
+            "Galileo's broader lesson is that infrastructure becomes legible through a service definition and an operating record. Counting spacecraft or quoting a launch milestone cannot replace either. Readers gain more from knowing what a service promises, under which conditions and with what continuing evidence than from a single number presented as a guarantee for every situation.",
+            "The application study should retain unsuccessful or degraded periods as well as favorable examples. Otherwise a selection of good outputs can conceal the conditions under which the user needed an alternative. The reporting boundary should make those conditions understandable before a purchaser relies on the result."
+          ],
+          "source_ids": [
+            "218-space-galileo-reports"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Choose the exact Galileo service before interpreting performance.",
+        "Separate the space-service boundary from the complete receiver result.",
+        "Follow definitions and repeated reports together."
+      ],
+      "limits": "No new Galileo numerical series, application certification or universal receiver-accuracy claim is made.",
+      "next_evidence": "Bind one application to the relevant service definition and reproduce its applicable performance period.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ],
+      "country": "European Union",
+      "region": "Europe",
+      "canonical_route": null,
+      "outcome_class": "operating_service_with_conditions",
+      "outcome_rationale": "Declared services and repeated reporting exist, with explicit assumptions and limitations."
+    },
+    {
+      "id": "218-sentinel-one-continuity-and-calibration",
+      "slug": "218-sentinel-one-continuity-and-calibration",
+      "kind": "case",
+      "title": "Sentinel-1: replacing a satellite does not erase a data gap",
+      "summary": "Sentinel-1's transition from a failed unit to replacement spacecraft illustrates two separate challenges: maintaining observations and maintaining a comparable record. A launch helps the first, while calibration and processing history are essential to the second.",
+      "sections": [
+        {
+          "heading": "A documented interruption",
+          "paragraphs": [
+            "The Sentinel-1 mission reference records that Sentinel-1B stopped delivering radar data after a December 2021 power-supply anomaly and that its mission ended in 2022. This is a documented loss of capability, not an inference from a missing search result. It matters because the observation programme had been designed around a constellation rather than an isolated spacecraft.",
+            "The remaining mission could continue providing useful observations while the pattern of availability changed. A user studying repeated phenomena needs that context. A gap is not necessarily a zero value, and fewer observations do not automatically mean the phenomenon itself changed. The mission history should travel with any downstream time series that crosses the interruption."
+          ],
+          "source_ids": [
+            "218-space-sentinel"
+          ]
+        },
+        {
+          "heading": "A successor passes more than a launch gate",
+          "paragraphs": [
+            "Sentinel-1C launched in December 2024. ESA's May 21, 2025 notice states that products from May 19 were fully calibrated and retains a quality disclaimer for earlier processed data. This sequence provides a clear example of launch, commissioning and usable-product status as separate milestones.",
+            "For an analyst, the relevant question is not whether early images look plausible. It is whether their calibration and processing support the intended comparison. A preview product can be valuable for familiarization while requiring different treatment from a routine operational product. Combining them without the quality distinction can create false confidence in a trend."
+          ],
+          "source_ids": [
+            "218-space-sentinel",
+            "218-space-calibration"
+          ]
+        },
+        {
+          "heading": "The next configuration changes the observation clock",
+          "paragraphs": [
+            "The mission reference also records Sentinel-1D's November 2025 launch. ESA's May 2026 reconfiguration notice describes the planned transition to the newer pair and a shift in the observation timeline. This dossier treats the notice as a dated schedule, not proof that every planned June action occurred exactly as described.",
+            "The practical lesson is that continuity is not identical repetition. A successor constellation may preserve the broad mission while changing when a location is observed. Researchers and operational users need to check the actual acquisition record for their area and method. The name Sentinel-1 alone cannot establish that every pair of observations has the same geometry or timing."
+          ],
+          "source_ids": [
+            "218-space-reconfiguration",
+            "218-space-sentinel"
+          ]
+        },
+        {
+          "heading": "Open access and appropriate use are different questions",
+          "paragraphs": [
+            "Copernicus provides a route to Sentinel data under its data terms, while portal content and services have their own conditions. A user should identify the exact product and rights rather than assume every image or document on an associated website has the same licence. This dossier does not redistribute a satellite dataset or portal artwork.",
+            "Technical access is only the beginning. The user still needs a method suited to the product, a record of processing steps and a way to inspect quality. An open archive can make this work more widely possible, but it does not make an unsupported interpretation correct. Reproducibility requires retaining the observation and processing identities, not simply linking to the archive's home page."
+          ],
+          "source_ids": [
+            "218-space-access",
+            "218-space-calibration"
+          ]
+        },
+        {
+          "heading": "How a gap can affect a real decision",
+          "paragraphs": [
+            "Consider a hypothetical land-monitoring application comparing repeated radar observations. If its acquisition interval changes, the analysis may need different assumptions about what happened between observations. A missing interval should remain missing unless a separately justified model estimates it. The distinction between observation and estimate should remain visible in the final map or table.",
+            "The same principle applies to an operational user waiting for new information. A changed observation pattern may alter the decision window even if the replacement instrument offers strong technical performance. This is why mission continuity needs user communication and product documentation as well as hardware. The receiving institution must know how to adapt its workflow."
+          ],
+          "source_ids": [
+            "218-space-sentinel",
+            "218-space-reconfiguration"
+          ]
+        },
+        {
+          "heading": "The outcome is mixed, not a simple failure story",
+          "paragraphs": [
+            "Sentinel-1B's loss and Sentinel-1C's later calibrated products are both material facts. The case is mixed because a significant interruption coexists with a documented restoration pathway. It should not be reduced to a claim that the programme failed, nor rewritten as uninterrupted progress once a successor launched.",
+            "The next useful evidence for any chosen application is the actual observation record across the transition, together with the applicable quality notices and processing versions. That would show what continuity means for the user rather than merely for the constellation. The wider lesson is that a dependable data infrastructure preserves the memory of its gaps and changes instead of smoothing them away.",
+            "For a research team, this can mean keeping an explicit exclusion rule for products outside its quality requirements. For an operational team, it can mean a fallback source or a decision to wait. These are distinct responses to the same information gap, and neither should be hidden by presenting a visually continuous series."
+          ],
+          "source_ids": [
+            "218-space-calibration",
+            "218-space-sentinel"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Retain the documented interruption in downstream interpretation.",
+        "Separate launch from calibrated operational products.",
+        "Verify actual observations across a configuration change."
+      ],
+      "limits": "No gap is interpolated, and the May 2026 transition schedule is not treated as a completion receipt. This is a narrative case, not an admitted observation series.",
+      "next_evidence": "Select an exact application and reproduce its acquisition and processing lineage across the transition.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ],
+      "country": "European Union",
+      "region": "Europe",
+      "canonical_route": null,
+      "outcome_class": "mixed",
+      "outcome_rationale": "Documented Sentinel-1B loss is followed by replacement and calibrated-product milestones; continuity must be evaluated at user level."
+    },
+    {
+      "id": "218-radar-images-and-navigation-signals",
+      "slug": "218-radar-images-and-navigation-signals",
+      "kind": "comparison",
+      "title": "Radar images and navigation signals serve different clocks",
+      "summary": "Earth observation and satellite navigation share orbital infrastructure, but the useful service is different. Comparing them clarifies why coverage, accuracy and timeliness must be defined for the task rather than treated as interchangeable measures.",
+      "sections": [
+        {
+          "heading": "An observation and a position are different products",
+          "paragraphs": [
+            "A radar mission acquires observations that are processed into products for interpretation. A navigation service provides signals and information that a receiver uses to determine a result. In both cases there is a chain between the spacecraft and the user, but the handovers and error sources differ. A map of satellite coverage cannot describe both services adequately.",
+            "RADARSAT's mission account distinguishes observation acquisition from delivery to users. Galileo's service definitions distinguish service properties and user assumptions. These are useful starting points because they define what is actually being offered. A person comparing applications should first identify the product and the decision it supports, then ask which performance measure is relevant."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-galileo-definition"
+          ]
+        },
+        {
+          "heading": "The relevant clock depends on the decision",
+          "paragraphs": [
+            "For a periodic environmental study, a consistently processed observation can be useful after a delay. For an urgent response, the same delay may make the product less useful. A navigation receiver may need a continuing stream of usable information rather than a single archived observation. These are illustrative requirements, not a ranking of the featured missions.",
+            "Revisit, delivery latency and service availability therefore should not be combined into one speed score. A frequent opportunity to observe does not guarantee a specific product arrives before a deadline. Likewise, a strong average navigation metric does not show that every local receiver had uninterrupted service. The evaluation needs the clock that belongs to the receiving task."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-galileo-reports"
+          ]
+        },
+        {
+          "heading": "Quality has different dimensions",
+          "paragraphs": [
+            "An Earth-observation comparison may depend on calibration, acquisition geometry and processing version. ESA's Sentinel-1C calibration notice shows why early and routine products can require different treatment. Navigation evaluation instead needs the applicable service assumptions and a clear boundary between signal-related performance and the complete receiver result.",
+            "Both disciplines benefit from traceability, but the records are not interchangeable. A researcher should not treat an attractive image as proof of measurement comparability, and a user should not treat a constellation-level accuracy statement as a guarantee for a device in every environment. The common principle is to preserve the chain of transformations and assumptions between the source and the claim."
+          ],
+          "source_ids": [
+            "218-space-calibration",
+            "218-space-galileo-definition"
+          ]
+        },
+        {
+          "heading": "The public-value test is local",
+          "paragraphs": [
+            "A flood authority, a shipping operator and a navigation-device user may all benefit from space infrastructure in different ways. The benefit should be evaluated against the actual alternative available to each. A satellite contribution can be essential without being solely responsible for the outcome, because local staff, other observations and operational choices also matter.",
+            "FTFN would therefore compare the structure of the service rather than force a numerical contest between radar and navigation. Ask whether the information arrived in a usable form, whether uncertainty was understood and whether the receiving organization could act. That yields a practical comparison of dependencies and accountability. It avoids assigning a universal value to a satellite simply because many applications can be imagined."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-galileo-reports"
+          ]
+        },
+        {
+          "heading": "Choose a question before choosing a mission",
+          "paragraphs": [
+          "The practical next step is a bounded application study with a defined location, period and decision. It should identify the exact product or service version, retain its limitations and record the downstream workflow. Only then can a comparison address costs or outcomes coherently. Space technologies are complementary tools; the best choice follows the task rather than the most impressive headline specification. The question determines the evidence needed, including the boundary of any claimed improvement for the user.",
+            "A useful study also records what happens when the preferred input is unavailable. The radar user might accept an older observation for one task but not another. The navigation user might need an alternative source or a clear warning. These responses are part of the service requirement, not evidence that either technology is inherently inadequate. Including them makes the comparison useful for an institution that must continue operating under imperfect conditions, rather than only for a demonstration selected when every input is available."
+          ],
+          "source_ids": [
+            "218-space-access",
+            "218-space-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Define the product before comparing its performance.",
+        "Use the clock and error boundary relevant to the task.",
+        "Evaluate the contribution to a local decision, not an imagined universal benefit."
+      ],
+      "limits": "No radar-to-navigation performance ranking is attempted. The hypothetical applications illustrate requirements, not observed mission outcomes.",
+      "next_evidence": "A matched application study could compare alternatives for one defined task.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ]
+    },
+    {
+      "id": "218-new-satellite-and-service-continuity",
+      "slug": "218-new-satellite-and-service-continuity",
+      "kind": "comparison",
+      "title": "A new satellite and a continuity programme are not the same investment",
+      "summary": "RADARSAT replenishment and Sentinel-1 replacement show why a procurement milestone must be connected to a longer service obligation. The comparison concerns delivery logic, not a cost ranking between unlike missions.",
+      "sections": [
+        {
+          "heading": "The asset is a means to preserve a service",
+          "paragraphs": [
+            "A new spacecraft can add capability, replace aging equipment or restore part of a constellation. These purposes have different success criteria. If the goal is continuity, the user needs a dependable stream of suitable information across the transition, not simply evidence that a replacement reached orbit.",
+            "The RADARSAT replenishment announcement identifies a future build-test-launch scope. Sentinel-1's history includes a lost unit and later calibrated successor products. The two records occupy different points in a delivery sequence. Comparing them as if both were completed replacement outcomes would erase the distinction between a commitment and an observed milestone."
+          ],
+          "source_ids": [
+            "218-space-renewal",
+            "218-space-sentinel",
+            "218-space-calibration"
+          ]
+        },
+        {
+          "heading": "There are several transition risks",
+          "paragraphs": [
+            "Hardware can be delivered while ground integration remains unfinished. A launch can succeed before calibration is complete. A new product can become available while a user's method still needs adaptation. These are general delivery risks, not claims that a particular programme has failed at every step.",
+            "The Sentinel-1C calibration notice is a concrete illustration of one boundary: products processed before the specified date retain a quality warning. The lesson for another programme is to plan how such boundaries will be communicated and tested. It is not to assume that the same technical issue or schedule will occur elsewhere."
+          ],
+          "source_ids": [
+            "218-space-calibration",
+            "218-space-plan"
+          ]
+        },
+        {
+          "heading": "Money must remain attached to scope",
+          "paragraphs": [
+            "Canada's announced CAD 688 million replenishment contract has a stated procurement purpose and date. It should not be compared directly with a whole constellation budget, a ground-system programme or an annual operating cost. Currency, price basis, included activities and the time horizon need to be aligned before a unit-cost comparison is meaningful.",
+            "A public-value assessment can still ask a strong economic question without manufacturing a ratio. What service would be at risk without the investment, what alternatives exist, and which parts of the continuity obligation does the contract cover? Those questions expose trade-offs that a simplistic cost-per-satellite figure can hide."
+          ],
+          "source_ids": [
+            "218-space-renewal"
+          ]
+        },
+        {
+          "heading": "Users need a transition record",
+          "paragraphs": [
+            "A continuity programme should give users enough information to understand changes in observation timing, processing and access. Sentinel-1's reconfiguration notice demonstrates the importance of operational communication. The notice's schedule remains a plan unless matched to completion evidence; its value here is showing what users need to prepare for.",
+            "FTFN would ask each programme to preserve the old and new product identities, explain compatibility tests and document any gap. A gap should not be silently filled with an estimate that appears to be an observation. If an alternative source is used, the substitution should be visible so that users can judge whether their analysis still answers the same question."
+          ],
+          "source_ids": [
+            "218-space-reconfiguration",
+            "218-space-access"
+          ]
+        },
+        {
+          "heading": "The comparison changes the acceptance test",
+          "paragraphs": [
+            "An asset-focused acceptance test asks whether the satellite was delivered and works. A service-focused test also asks whether data reach users with the required quality and whether the receiving institutions can maintain the application. Both tests matter, but they belong to different responsibilities and dates.",
+            "The practical conclusion is to fund and verify the transition as a whole. A programme can make real progress at procurement or launch while leaving continuity unproven for a particular user. Conversely, a well-managed transition may be valuable precisely because it is uneventful. The absence of a dramatic new feature does not make the sustained service less important."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-galileo-reports"
+          ]
+        },
+        {
+          "heading": "What would support a stronger comparison",
+          "paragraphs": [
+            "A fuller evaluation would use actual delivered scope, comparable lifetime costs and user-level service records across each transition. It would preserve different mission purposes instead of treating them as defects in the data. Until then, the useful comparison is the sequence of obligations and evidence, not a declaration that one country's satellite investment is more efficient.",
+            "The user may experience the best transition as a period with no unexpected changes at all. That absence of disruption still requires work: maintaining interfaces, communicating planned differences and supporting the teams that depend on the information. A procurement account should not mistake invisible continuity work for no work."
+          ],
+          "source_ids": [
+            "218-space-renewal",
+            "218-space-plan"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep procurement, launch, calibration and user acceptance separate.",
+        "Do not compare prices with different included scope.",
+        "Treat preserved service as an outcome worth measuring."
+      ],
+      "limits": "This is not a comparative procurement audit. No constant-price or cost-per-image estimate is inferred.",
+      "next_evidence": "Actual transition performance and aligned lifetime cost scopes would permit a narrower economic comparison.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ]
+    },
+    {
+      "id": "218-does-more-satellites-mean-better-service",
+      "slug": "218-does-more-satellites-mean-better-service",
+      "kind": "answer",
+      "title": "Do more satellites always mean better service?",
+      "summary": "No. The number of spacecraft describes only one part of a service chain.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "Additional satellites may improve coverage or provide redundancy, but usefulness also depends on their configuration, capabilities, ground systems and the receiving user's equipment. A satellite that has launched still needs the relevant commissioning and service milestones. A replacement may preserve an existing service rather than create a new one.",
+            "RADARSAT's ground responsibilities and Galileo's service definitions show why the unit of evaluation should be the delivered service. Ask what changed for the user: availability, timing, quality or resilience under a defined set of conditions. Keep those properties separate rather than treating fleet growth as a universal improvement.",
+            "The same caution applies to announced constellations. Planned spacecraft are not operating capacity, and operating capacity is not an observed household or public-service outcome. A good account follows the chain from the exact asset to the task it supports.",
+            "A replacement that prevents deterioration can be valuable even when the user sees no spectacular new feature."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-galileo-definition"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match the space capability to the complete user requirement."
+      ],
+      "limits": "General mission capability is not a guarantee for every location or application.",
+      "next_evidence": "Check the exact product, service definition and dated operating record.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ]
+    },
+    {
+      "id": "218-why-launch-is-not-calibrated-data",
+      "slug": "218-why-launch-is-not-calibrated-data",
+      "kind": "answer",
+      "title": "Why does a launch not immediately mean usable scientific data?",
+      "summary": "A launch places hardware in orbit; commissioning and calibration establish how its observations should be interpreted.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "ESA's Sentinel-1C notice identifies a specific date from which products were fully calibrated and retains a quality warning for earlier processed data. That does not make all early observations useless. It means their permitted interpretation depends on the quality information attached to them.",
+            "An analyst should retain the product identity, acquisition time, processing version and relevant notices. A visually convincing image is not enough to establish that two measurements are comparable. Combining early and routine products without those distinctions can create an apparent trend that partly reflects a changed measurement chain.",
+            "For readers, the practical question is which milestone the claim refers to. Launch, first image, calibrated product, routine delivery and a validated application are different achievements. Each can be valuable, but none should silently substitute for the next.",
+            "The intended use determines which quality conditions matter, so a product acceptable for familiarization may still be unsuitable for a quantitative comparison."
+          ],
+          "source_ids": [
+            "218-space-calibration",
+            "218-space-sentinel"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match the space capability to the complete user requirement."
+      ],
+      "limits": "General mission capability is not a guarantee for every location or application.",
+      "next_evidence": "Check the exact product, service definition and dated operating record.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ]
+    },
+    {
+      "id": "218-is-open-satellite-data-free-to-use",
+      "slug": "218-is-open-satellite-data-free-to-use",
+      "kind": "answer",
+      "title": "Does open satellite data make an application free?",
+      "summary": "It can remove a data-price barrier, but it does not remove every technical, legal or operating cost.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "Copernicus distinguishes Sentinel data access from other portal content and services. The exact data terms should be checked rather than assuming every associated photograph, document or tool has identical reuse conditions. This is especially important when redistributing a derived product.",
+            "An application may still need computing, storage, processing, quality checks, staff expertise and continuing maintenance. A local authority also needs a way to connect the output to an accountable decision. These costs can remain substantial even when the observations themselves are openly available.",
+            "Open data is therefore valuable infrastructure, not a complete finished service for every user. To assess accessibility, ask whether the intended organization can obtain, interpret and sustain the product it needs. Keep an open archive, a working analytical tool and an observed public benefit as distinct stages.",
+            "A sustainable application therefore needs a responsible maintainer and an operating budget, not only permission to download the first input."
+          ],
+          "source_ids": [
+            "218-space-access"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match the space capability to the complete user requirement."
+      ],
+      "limits": "General mission capability is not a guarantee for every location or application.",
+      "next_evidence": "Check the exact product, service definition and dated operating record.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ]
+    },
+    {
+      "id": "218-revisit-and-latency-difference",
+      "slug": "218-revisit-and-latency-difference",
+      "kind": "answer",
+      "title": "What is the difference between revisit and latency?",
+      "summary": "Revisit concerns when a location can be observed again; latency concerns how long acquired information takes to reach the user.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "They are different clocks. A mission can offer frequent observation opportunities while processing or delivery delays limit a time-sensitive application. An archived product may be excellent for long-term research but arrive too late for an immediate operational decision. The age of information when it is used depends on the complete chain.",
+            "RADARSAT's mission description separates acquisition and delivery needs. For an exact application, check the actual observation schedule and product delivery record rather than transferring a general mission capability into a guaranteed local service.",
+            "A useful requirement states the decision deadline, acceptable delay and fallback when fresh information is unavailable. It should also specify the needed quality: faster is not automatically better if the product cannot support the decision. This makes the service testable and prevents the phrase real-time from hiding several different timing assumptions.",
+            "Record each clock explicitly so a delivery promise cannot be mistaken for an observation schedule or a guaranteed decision time."
+          ],
+          "source_ids": [
+            "218-space-rcm"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match the space capability to the complete user requirement."
+      ],
+      "limits": "General mission capability is not a guarantee for every location or application.",
+      "next_evidence": "Check the exact product, service definition and dated operating record.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "218-space-service-on-earth-fr-ca",
+      "slug": "218-space-service-on-earth-fr-ca",
+      "kind": "translation",
+      "language": "fr-CA",
+      "translation_of": "218-space-service-on-earth",
+      "title": "L’infrastructure spatiale devient utile sur Terre",
+      "summary": "Un satellite crée de la valeur dans une chaîne qui aboutit à un service ou à une décision utilisable sur Terre. Lancement, étalonnage, systèmes au sol, accès, interprétation et continuité comptent tous. Le nombre de satellites décrit une industrie, mais ne détermine pas ce qu’un ménage, un navigateur ou une équipe d’urgence reçoit.",
+      "sections": [
+        {
+          "heading": "Commencer par la décision sur Terre",
+          "paragraphs": [
+            "Un responsable des inondations a besoin d’information opportune pour choisir une action. Un navigateur a besoin d’une position dont la fiabilité est comprise. Une communauté éloignée a besoin d’un service de communication compatible avec son équipement et son budget. Ces besoins diffèrent même s’ils peuvent tous faire appel à des satellites. Partir de la décision évite une erreur courante : traiter un lancement réussi comme s’il avait déjà produit tous les bénéfices attendus en aval.",
+            "La question utile est ce qui a changé pour le système utilisateur. L’information est-elle arrivée avant l’échéance de décision? Pouvait-on l’interpréter? Une solution de rechange existait-elle pendant une interruption? Une image convaincante ou une carte de couverture peut présenter une capacité, mais l’affirmation de valeur publique commence lorsque celle-ci est reliée à une tâche réelle. Cela ne diminue pas l’exploit technique en orbite. Cela précise le travail supplémentaire nécessaire pour qu’il compte dans la vie quotidienne."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-galileo-definition"
+          ]
+        },
+        {
+          "heading": "Il existe plusieurs composantes au sol",
+          "paragraphs": [
+            "Les engins spatiaux dépendent d’installations qui les commandent, reçoivent les signaux, traitent les observations et distribuent les produits. La description de RADARSAT répartit ces fonctions entre les organismes d’exploitation, de stations terrestres, d’archives et de communications. Cette structure institutionnelle compte autant pour la continuité que le nombre de satellites. Une défaillance dans un maillon peut rendre un satellite en bon état temporairement inutile à un utilisateur particulier.",
+            "Pour l’observation de la Terre, il faut distinguer acquisition et livraison. Un satellite peut observer un lieu sans l’enregistrer continuellement, et une nouvelle observation doit encore être traitée et transmise. Pour les communications, la chaîne comprend aussi le terminal de l’utilisateur, l’alimentation locale et la connexion au-delà du réseau satellitaire. Ces distinctions suggèrent une évaluation pratique : identifier chaque transfert, son responsable et son échéance. Sinon, une promesse de couverture peut cacher un goulot d’étranglement au sol."
+          ],
+          "source_ids": [
+            "218-space-rcm"
+          ]
+        },
+        {
+          "heading": "Les définitions de service valent mieux qu’un chiffre spectaculaire",
+          "paragraphs": [
+            "La navigation comporte plusieurs propriétés : précision, disponibilité, continuité et information permettant de reconnaître un service dégradé. Le cadre de définition des services de Galileo explique les hypothèses et limites avec les niveaux de performance. Ses rapports trimestriels permettent d’examiner le service déclaré au fil du temps. C’est un point de départ plus rigoureux qu’un seul chiffre de précision présenté sans ses conditions d’application.",
+            "Un récepteur dans un environnement difficile ne fait pas l’expérience d’une moyenne abstraite de constellation. Les bâtiments, l’équipement, les logiciels et les interférences locales peuvent influencer le résultat. L’analyse doit séparer la contribution du service spatial du système utilisateur complet. Un bon compte rendu précise la couche mesurée et les erreurs ou conditions qui restent hors de son périmètre. Le lecteur peut ainsi comprendre la valeur d’un bon résultat du signal spatial sans le transformer en garantie pour chaque appareil et chaque lieu."
+          ],
+          "source_ids": [
+            "218-space-galileo-definition",
+            "218-space-galileo-reports"
+          ]
+        },
+        {
+          "heading": "Le temps a plusieurs significations",
+          "paragraphs": [
+            "Une mission peut revisiter fréquemment une région alors qu’un produit précis arrive trop tard pour une décision particulière. La revisite décrit une possibilité ou un rythme d’observation; la latence décrit le délai entre l’acquisition et la livraison; l’âge de l’information au moment de son utilisation dépend des deux. RADARSAT distingue les besoins d’acquisition et de livraison. L’essentiel est de nommer l’horloge mesurée plutôt que d’appeler temps réel tout service qui semble rapide.",
+            "Prenons deux usages hypothétiques. Une étude à long terme de l’occupation du sol peut accepter un délai si le traitement reste cohérent. Une équipe d’urgence peut avoir besoin rapidement d’un produit moins détaillé pour décider où envoyer du personnel. Ce sont des exigences illustratives, pas des résultats mesurés d’une mission présentée ici. Elles montrent pourquoi la résolution seule ne suffit pas. Un plan d’achat ou de recherche devrait préciser l’échéance de décision, le délai acceptable et la réponse prévue sans information récente. La promesse devient ainsi vérifiable, sans supposer que l’observation la plus rapide ou détaillée est toujours la plus utile."
+          ],
+          "source_ids": [
+            "218-space-rcm"
+          ]
+        },
+        {
+          "heading": "Le lancement et les données utilisables sont des étapes distinctes",
+          "paragraphs": [
+            "Les missions d’observation montrent l’importance de la mise en service. L’avis de l’ESA de mai 2025 concernant Sentinel-1C précise à partir de quand les produits sont entièrement étalonnés et conserve un avertissement de qualité pour les données traitées auparavant. Le lancement et le produit étalonné ont donc des dates et des significations différentes. Un chercheur qui combine ces données doit connaître la version du produit et les conditions de traitement, pas seulement le satellite utilisé.",
+            "La même logique s’applique à un nouveau récepteur, à une chaîne de traitement améliorée ou à un satellite de remplacement. Il faut démontrer la compatibilité pour l’analyse prévue. Une image visuellement semblable peut avoir un étalonnage, une géométrie d’acquisition ou un historique de traitement différent. FTFN conserve ces distinctions et en explique les conséquences pratiques. Une série plus longue n’est pas automatiquement meilleure si un changement non documenté rend une partie incomparable."
+          ],
+          "source_ids": [
+            "218-space-calibration",
+            "218-space-sentinel"
+          ]
+        },
+        {
+          "heading": "La continuité est un programme, pas une boîte de rechange",
+          "paragraphs": [
+            "La perte de données radar de Sentinel-1B et l’arrivée ultérieure de satellites successeurs montrent pourquoi la continuité doit être planifiée à travers les défaillances, lancements et mises en service. Une constellation peut offrir de la redondance, mais la perte d’un appareil peut tout de même modifier le rythme d’observation. Les utilisateurs de mesures répétées doivent savoir comment ce rythme a changé et si leur analyse demeure valide.",
+            "Le contrat canadien de réapprovisionnement de RADARSAT annoncé en juin 2026 offre un autre éclairage. Les 688 millions CAD annoncés engagent la construction, les essais et le lancement d’un futur satellite, visé au début des années 2030. Ce n’est pas une preuve de capacité déjà en service. La question publique est la façon dont le programme relie les actifs actuels à leurs successeurs, notamment la compatibilité au sol et les besoins des utilisateurs. Remplacer ne consiste pas simplement à répéter un lancement : il faut préserver une relation utile entre observations et décisions au fil du temps."
+          ],
+          "source_ids": [
+            "218-space-sentinel",
+            "218-space-renewal"
+          ]
+        },
+        {
+          "heading": "Les données ouvertes réduisent un obstacle, pas tous les coûts",
+          "paragraphs": [
+            "Copernicus distingue l’accès ouvert aux données Sentinel des conditions applicables aux autres contenus et services du portail. Cette différence compte pour la réutilisation, mais l’absence de prix des données ne rend pas l’application gratuite. L’utilisateur a encore besoin de calcul, de stockage, de méthodes et d’expertise. Un organisme public peut aussi devoir relier le résultat à ses procédures et maintenir l’application après le départ de l’équipe initiale.",
+            "Une petite organisation peut rencontrer un obstacle pratique différent de celui d’un centre de recherche bien doté, même si les deux obtiennent les mêmes observations. FTFN examinerait donc l’accès par couches : permission juridique, livraison technique, outils utilisables et capacité d’interprétation. Une archive ouverte est une infrastructure précieuse. Il faut ensuite savoir qui peut la transformer en information locale fiable et si les bénéfices atteignent les personnes dont les données décrivent les conditions."
+          ],
+          "source_ids": [
+            "218-space-access"
+          ]
+        },
+        {
+          "heading": "L’observation n’est pas la décision",
+          "paragraphs": [
+            "Une observation radar peut aider à cartographier une inondation, mais fermer une route exige d’autres renseignements et une autorité responsable. Un indicateur agricole satellitaire peut éclairer une évaluation sans mesurer directement toutes les conditions de chaque champ. Un service de navigation peut soutenir un trajet sans déterminer si l’itinéraire est accessible ou sûr. Entre mesure et décision se rencontrent l’incertitude, les connaissances locales et la responsabilité institutionnelle.",
+            "La validation doit donc être liée à l’usage. Une erreur acceptable dans un aperçu saisonnier peut être inadmissible pour un choix opérationnel urgent. Une carte devrait expliquer l’heure d’observation, la méthode de traitement et l’incertitude pertinente. Le décideur devrait savoir quelles autres preuves sont nécessaires et qui peut contester ou corriger l’interprétation. Selon FTFN, les applications spatiales réussies se distinguent souvent par ce travail d’intégration pratique plutôt que par la seule nouveauté du capteur.",
+            "Un dossier d’application pratique peut suivre une décision du début à la fin. Il devrait préciser la question, l’information disponible au moment pertinent, l’interprétation et l’action. Si l’information arrive trop tard ou contredit une observation locale, cela doit rester au dossier. C’est une méthode d’évaluation proposée, pas le compte rendu d’une étude achevée dans cette édition. Elle distingue la contribution du satellite du travail de l’équipe destinataire. Elle permet aussi de juger la transférabilité : une méthode utile à une institution dans certaines conditions peut exiger ailleurs un soutien, une validation ou une autorité différents."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-calibration"
+          ]
+        },
+        {
+          "heading": "Les bénéfices et les coûts concernent des personnes différentes",
+          "paragraphs": [
+            "Une mission financée publiquement peut servir plusieurs organismes, entreprises et communautés à la fois. Une seule mesure de revenus représente donc imparfaitement sa valeur. Il est aussi facile d’exagérer les bénéfices si la même contribution est comptée plusieurs fois dans différentes applications. Une analyse économique utile nomme le bénéficiaire, l’activité touchée et l’alternative qui aurait autrement été utilisée.",
+            "Les coûts doivent conserver leur périmètre. Un contrat de satellite ne représente pas le coût total d’un service sur sa durée de vie, et une enveloppe de programme n’est pas le prix d’une observation. L’annonce de RADARSAT donne un montant d’approvisionnement précis, pas un coût par image en prix constants. FTFN séparerait ces quantités et demanderait comment sont financés construction, lancement, exploitation, remplacement et utilisation en aval. C’est une base plus claire pour le choix public qu’un coût unitaire séduisant obtenu en divisant des totaux incompatibles."
+          ],
+          "source_ids": [
+            "218-space-renewal",
+            "218-space-plan"
+          ]
+        },
+        {
+          "heading": "La fiabilité comprend l’environnement orbital",
+          "paragraphs": [
+            "L’aperçu environnemental de l’ESA de 2026 décrit des pressions croissantes sur la durabilité orbitale à partir d’observations allant jusqu’à la fin de 2025. Son avertissement concerne l’environnement partagé des services, pas une prévision de défaillance d’un satellite précis. L’évitement, le suivi, la coordination et les obligations de fin de vie font partie de l’infrastructure, car les décisions d’un exploitant peuvent imposer des risques aux autres.",
+            "Une évaluation devrait donc dépasser la cadence des lancements pour examiner tout le cycle de vie. Que se passe-t-il si un satellite ne répond plus? Comment seront remplies les obligations de fin de vie? Quels organismes entretiennent l’information nécessaire à la coordination? Le lecteur n’a pas besoin de devenir ingénieur orbital. Il doit reconnaître qu’un accès utile à l’espace dépend de l’entretien d’un environnement commun, comme le transport terrestre dépend de plus que la production de véhicules."
+          ],
+          "source_ids": [
+            "218-space-environment"
+          ]
+        },
+        {
+          "heading": "Acheter le service et préserver une sortie",
+          "paragraphs": [
+            "Un acheteur devrait définir le résultat d’information ou de connectivité recherché avant de choisir une mission ou un fournisseur. Le contrat peut ensuite préciser délais, soutien, droits sur les données, formats, gestion des interruptions et transition. Un service impossible à transférer ou à reproduire à partir des éléments conservés peut créer une dépendance invisible dans le prix de la première année.",
+            "Les changements doivent aussi être documentés. Une version de traitement, une configuration orbitale ou une plateforme d’accès peut modifier une application même si le nom de mission reste inchangé. L’avis de reconfiguration de Sentinel-1 de mai 2026 montre pourquoi les utilisateurs ont besoin d’avis opérationnels et pas seulement de jalons promotionnels. Son calendrier annoncé n’est pas traité ici comme automatiquement réalisé. Le principe est de rendre lisible la configuration réelle afin que les utilisateurs adaptent méthodes et responsabilités."
+          ],
+          "source_ids": [
+            "218-space-reconfiguration",
+            "218-space-access"
+          ]
+        },
+        {
+          "heading": "Les preuves les plus fortes sont proches de l’utilisateur",
+          "paragraphs": [
+            "Pour vérifier la valeur publique, suivons quelques usages réels depuis l’observation ou le signal jusqu’à l’action. Il faut noter si le résultat est arrivé à temps, comment il a été vérifié, quelle décision il a éclairée et quelle alternative il a remplacée. Les défaillances et solutions de contournement doivent rester dans le compte rendu. Cette méthode est plus crédible que d’attribuer toute la valeur d’un secteur au satellite ayant fourni un élément.",
+            "Trois types de preuves doivent rester reliés mais distincts : la capacité technique de la mission, la performance du service livré et le résultat pour l’utilisateur. Une réussite dans une couche ne règle pas automatiquement les autres. L’histoire spatiale la plus utile ne consiste donc pas seulement à aller plus loin ou lancer davantage. Elle explique comment améliorer une décision ou un service quotidien, tout en finançant le travail au sol et la continuité qui rendent l’amélioration durable."
+          ],
+          "source_ids": [
+            "218-space-galileo-reports",
+            "218-space-plan",
+            "218-space-rcm"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Suivre la chaîne du satellite à la décision utilisable.",
+        "Séparer lancement, étalonnage, performance du service et résultats.",
+        "Inclure systèmes au sol, remplacement, accès et obligations de fin de vie."
+      ],
+      "limits": "Cette analyse n’admet aucune série numérique satellitaire et ne compare pas quantitativement les missions. Contrats et calendriers restent distincts du service accompli.",
+      "next_evidence": "Des évaluations liées à des produits précis, périodes de service, coûts et alternatives renforceraient l’analyse de valeur publique.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ],
+      "review_status": "AI translated and checked; independent native-language review pending"
+    },
+    {
+      "id": "218-space-service-on-earth-es-419",
+      "slug": "218-space-service-on-earth-es-419",
+      "kind": "translation",
+      "language": "es-419",
+      "translation_of": "218-space-service-on-earth",
+      "title": "La infraestructura espacial se vuelve útil en la Tierra",
+      "summary": "Un satélite crea valor mediante una cadena que termina en un servicio o decisión utilizable en la Tierra. Lanzamiento, calibración, sistemas terrestres, acceso, interpretación y continuidad importan. Contar naves puede describir una industria, pero no establece qué recibe un hogar, un navegante o un equipo de emergencia.",
+      "sections": [
+        {
+          "heading": "Empezar por la decisión en la Tierra",
+          "paragraphs": [
+            "Quien gestiona una inundación necesita información oportuna para elegir una acción. Un navegante necesita una posición con un nivel de confiabilidad entendido. Una comunidad remota necesita comunicaciones compatibles con su equipo y presupuesto. Son necesidades diferentes aunque todas puedan involucrar satélites. Empezar por la decisión evita un error frecuente: tratar un lanzamiento exitoso como si ya hubiera entregado todos los beneficios posteriores imaginados para la misión.",
+            "La pregunta útil es qué cambió para el sistema receptor. ¿La información llegó antes del plazo de decisión? ¿El usuario pudo interpretarla? ¿Había una alternativa durante una interrupción? Una imagen convincente o un mapa de cobertura pueden presentar una capacidad, pero la afirmación de valor público comienza cuando se conecta con una tarea real. Esto no resta mérito a la ingeniería en órbita. Identifica el trabajo adicional necesario para que ese logro importe en la vida diaria."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-galileo-definition"
+          ]
+        },
+        {
+          "heading": "Hay más de un segmento terrestre",
+          "paragraphs": [
+            "Las naves dependen de instalaciones que las controlan, reciben señales, procesan observaciones y distribuyen productos. La descripción de RADARSAT reparte esas funciones entre organizaciones de operación, estaciones terrestres, archivos y comunicaciones. Esta estructura institucional importa para la continuidad tanto como el número de satélites. Una falla en un eslabón puede volver temporalmente inútil para un usuario a una nave que funciona bien.",
+            "En observación terrestre, hay que distinguir adquisición de entrega. Un satélite puede observar un lugar sin registrarlo continuamente, y una observación nueva aún necesita procesamiento y transmisión. En comunicaciones, la cadena también incluye el terminal del usuario, la energía local y la conexión más allá de la red satelital. Estas distinciones sugieren una evaluación práctica: identificar cada traspaso, su responsable y su plazo. De lo contrario, una promesa de cobertura puede ocultar un cuello de botella en tierra."
+          ],
+          "source_ids": [
+            "218-space-rcm"
+          ]
+        },
+        {
+          "heading": "Las definiciones de servicio valen más que un número llamativo",
+          "paragraphs": [
+            "La navegación combina precisión, disponibilidad, continuidad e información para reconocer un servicio degradado. El marco de Galileo explica supuestos y límites junto con niveles de desempeño. Sus informes trimestrales permiten examinar el servicio declarado a lo largo del tiempo. Es un punto de partida más riguroso que citar una cifra de precisión sin las condiciones en que se aplica.",
+            "Un receptor en un entorno difícil no experimenta un promedio abstracto de constelación. Edificios, equipos, software e interferencias locales pueden afectar el resultado. La tarea analítica es separar la contribución espacial del sistema completo del usuario. Un buen informe identifica la capa medida y qué errores o condiciones quedan fuera. Así se entiende por qué un buen resultado de señal espacial es valioso sin convertirlo en garantía para cada dispositivo y lugar."
+          ],
+          "source_ids": [
+            "218-space-galileo-definition",
+            "218-space-galileo-reports"
+          ]
+        },
+        {
+          "heading": "El tiempo tiene varios significados",
+          "paragraphs": [
+            "Una misión puede volver frecuentemente a una zona mientras un producto concreto llega demasiado tarde para una decisión. La revisita describe una oportunidad o patrón de observación; la latencia, el retraso entre adquisición y entrega; la antigüedad de la información al usarla depende de ambas. RADARSAT distingue necesidades de adquisición y entrega. Lo importante es nombrar el reloj medido en vez de llamar tiempo real a cualquier servicio que parezca rápido.",
+            "Consideremos dos usos hipotéticos. Un estudio de uso del suelo a largo plazo puede tolerar demora si el procesamiento es consistente. Un equipo de emergencia puede necesitar un producto menos detallado con rapidez para decidir dónde enviar personas. Son requisitos ilustrativos, no resultados medidos de una misión aquí presentada. Muestran por qué la resolución no basta. Un plan de compra o investigación debe señalar el plazo de decisión, la demora aceptable y qué hacer sin información reciente. Así la promesa puede probarse sin suponer que la observación más rápida o detallada siempre es la más útil."
+          ],
+          "source_ids": [
+            "218-space-rcm"
+          ]
+        },
+        {
+          "heading": "Lanzamiento y datos utilizables son hitos distintos",
+          "paragraphs": [
+            "Las misiones de observación muestran la importancia de la puesta en servicio. El aviso de la ESA de mayo de 2025 sobre Sentinel-1C identifica desde cuándo los productos estaban completamente calibrados y conserva una advertencia de calidad para datos procesados antes. El lanzamiento y el producto calibrado tienen fechas y significados distintos. Quien combina registros necesita conocer versión y condiciones de procesamiento, no solo el satélite que observó.",
+            "La misma lógica se aplica a un nuevo receptor, una cadena de procesamiento mejorada o un satélite de reemplazo. La compatibilidad debe demostrarse para el análisis previsto. Una imagen visualmente similar puede tener calibración, geometría de adquisición o historial diferente. FTFN conserva esas diferencias y explica su consecuencia práctica. Una serie más larga no es automáticamente mejor si un cambio no documentado vuelve incomparable una parte."
+          ],
+          "source_ids": [
+            "218-space-calibration",
+            "218-space-sentinel"
+          ]
+        },
+        {
+          "heading": "La continuidad es un programa y no una pieza de repuesto",
+          "paragraphs": [
+            "La pérdida de datos de Sentinel-1B y la posterior incorporación de sucesores muestran por qué la continuidad debe planificarse a través de fallas, lanzamientos y puesta en servicio. Una constelación puede ofrecer redundancia, pero perder una unidad todavía puede alterar el patrón de observación. Los usuarios de medidas repetidas necesitan saber cómo cambió ese patrón y si su análisis sigue siendo válido.",
+            "El contrato canadiense de reposición de RADARSAT de junio de 2026 ofrece otra perspectiva. Los 688 millones CAD anunciados comprometen la construcción, prueba y lanzamiento de un satélite futuro, con objetivo para principios de la década de 2030. No son constancia de capacidad ya operativa. La pregunta pública es cómo se cubre el intervalo entre activos existentes y sucesores, incluidas compatibilidad terrestre y necesidades del usuario. Reemplazar no es repetir un lanzamiento: es conservar una relación útil entre observaciones y decisiones a través del tiempo."
+          ],
+          "source_ids": [
+            "218-space-sentinel",
+            "218-space-renewal"
+          ]
+        },
+        {
+          "heading": "Los datos abiertos reducen una barrera, no todos los costos",
+          "paragraphs": [
+            "Copernicus distingue la disponibilidad abierta de datos Sentinel de las condiciones de otros contenidos y servicios del portal. Esto importa para reutilizar, pero un precio de datos igual a cero no hace gratuita una aplicación. El usuario aún necesita cómputo, almacenamiento, métodos y conocimientos. Una entidad pública puede necesitar conectar el resultado con sus procedimientos y mantener la aplicación después de que se retire el equipo inicial.",
+            "Una organización pequeña puede enfrentar una barrera práctica distinta de un centro bien financiado aunque ambos obtengan las mismas observaciones. FTFN examinaría el acceso por capas: permiso legal, entrega técnica, herramientas utilizables y capacidad de interpretación. Un archivo abierto es infraestructura valiosa. La siguiente pregunta es quién puede convertirlo en información local confiable y si los beneficios llegan a las personas cuyas condiciones describen los datos."
+          ],
+          "source_ids": [
+            "218-space-access"
+          ]
+        },
+        {
+          "heading": "La observación no es la decisión",
+          "paragraphs": [
+            "Una observación radar puede contribuir a mapear una inundación, pero decidir qué carretera cerrar exige más información y una autoridad responsable. Un indicador agrícola satelital puede informar una evaluación sin medir directamente todas las condiciones de cada campo. La navegación puede apoyar un viaje sin determinar si la ruta es accesible o segura. Entre medición y decisión se encuentran incertidumbre, conocimiento local y responsabilidad institucional.",
+            "Por eso la validación debe vincularse al uso. Un error tolerable en un panorama estacional puede ser inaceptable para una decisión urgente. Un mapa debe explicar hora de observación, método de procesamiento e incertidumbre pertinente. Quien decide debe conocer qué otra evidencia necesita y quién puede cuestionar o corregir la interpretación. La inferencia de FTFN es que las aplicaciones exitosas suelen distinguirse por esta integración práctica y no solo por la novedad del sensor.",
+            "Un registro práctico de aplicación puede seguir una decisión de principio a fin. Debe identificar la pregunta, la información disponible entonces, la interpretación y la acción tomada. Si la información llegó tarde o contradijo una observación local, eso debe conservarse. Es un método de evaluación propuesto, no el relato de un estudio terminado en esta edición. Ayuda a separar la contribución satelital del trabajo del equipo receptor. También permite juzgar la transferencia: un método útil para una institución bajo ciertas condiciones puede necesitar apoyo, validación o autoridad diferentes en otro lugar."
+          ],
+          "source_ids": [
+            "218-space-rcm",
+            "218-space-calibration"
+          ]
+        },
+        {
+          "heading": "Beneficios y costos corresponden a personas diferentes",
+          "paragraphs": [
+            "Una misión pública puede apoyar simultáneamente a entidades, empresas y comunidades. Una sola medida de ingresos no representa toda su utilidad. También es fácil exagerar beneficios si se cuenta repetidamente la misma contribución en distintas aplicaciones. Una evaluación útil identifica al beneficiario, la actividad afectada y la alternativa que se habría utilizado.",
+            "Los costos deben conservar su alcance. Un contrato de satélite no es el costo de todo un servicio durante su vida, y una asignación de programa no es el precio de una observación. El anuncio de RADARSAT ofrece un monto de compra específico, no un costo por imagen a precios constantes. FTFN mantendría separadas estas cantidades y preguntaría cómo se financian construcción, lanzamiento, operación, reposición y uso posterior. Es una base más clara para elegir que dividir totales distintos en un costo unitario atractivo pero engañoso."
+          ],
+          "source_ids": [
+            "218-space-renewal",
+            "218-space-plan"
+          ]
+        },
+        {
+          "heading": "La confiabilidad incluye el entorno orbital",
+          "paragraphs": [
+            "El panorama ambiental de la ESA de 2026 describe presiones crecientes sobre la sostenibilidad orbital con observaciones hasta finales de 2025. Su advertencia se refiere al entorno compartido donde operan los servicios, no a predecir la falla de un satélite concreto. Evitación, seguimiento, coordinación y obligaciones de fin de vida forman parte de la infraestructura porque las decisiones de un operador pueden imponer riesgos a otros.",
+            "Una evaluación debe mirar más allá de la frecuencia de lanzamientos y abarcar el ciclo completo. ¿Qué ocurre si una nave deja de responder? ¿Cómo se cumplen las obligaciones finales? ¿Qué organizaciones mantienen la información necesaria para coordinar? No hace falta que el lector sea ingeniero orbital. Hace falta reconocer que el acceso útil al espacio depende de cuidar un entorno común, así como el transporte terrestre depende de más que fabricar vehículos."
+          ],
+          "source_ids": [
+            "218-space-environment"
+          ]
+        },
+        {
+          "heading": "Contratar el servicio y preservar una salida",
+          "paragraphs": [
+            "El comprador debe definir el resultado de información o conectividad antes de elegir misión o proveedor. Luego el contrato puede especificar plazos, apoyo, derechos de datos, formatos, interrupciones y transición. Un servicio imposible de trasladar o reproducir con insumos conservados puede crear una dependencia invisible en el precio del primer año.",
+            "También hay que documentar cambios. Una versión de procesamiento, configuración orbital o plataforma puede alterar una aplicación aunque conserve el nombre de misión. El aviso de reconfiguración de Sentinel-1 de mayo de 2026 muestra por qué se necesitan avisos operativos, no solo hitos promocionales. Su calendario anunciado no se trata aquí como automáticamente cumplido. El principio es mantener comprensible la configuración real para que los usuarios adapten métodos y responsabilidades."
+          ],
+          "source_ids": [
+            "218-space-reconfiguration",
+            "218-space-access"
+          ]
+        },
+        {
+          "heading": "La evidencia más fuerte está cerca del usuario",
+          "paragraphs": [
+            "Para probar valor público, sigamos unos pocos usos reales desde observación o señal hasta acción. Registremos si el resultado llegó a tiempo, cómo se verificó, qué decisión informó y qué alternativa desplazó. Las fallas y soluciones provisionales deben permanecer en el relato. Esto produce una explicación más creíble que atribuir todo el valor de un sector al satélite que aportó un insumo.",
+            "Tres formas de evidencia deben conectarse sin confundirse: capacidad técnica de la misión, desempeño del servicio entregado y resultado para el usuario. Un buen resultado en una capa no resuelve las demás automáticamente. La historia espacial más útil no trata solo de ir más lejos o lanzar más. Trata de mejorar una decisión o servicio cotidiano y financiar el trabajo terrestre y la continuidad que permiten sostener esa mejora."
+          ],
+          "source_ids": [
+            "218-space-galileo-reports",
+            "218-space-plan",
+            "218-space-rcm"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Seguir la cadena desde la nave hasta una decisión utilizable.",
+        "Separar lanzamiento, calibración, desempeño y resultados.",
+        "Incluir sistemas terrestres, reposición, acceso y obligaciones finales."
+      ],
+      "limits": "Este análisis no admite series numéricas satelitales ni compara cuantitativamente misiones. Contratos y calendarios siguen siendo distintos del servicio completado.",
+      "next_evidence": "Evaluaciones de usuarios vinculadas a productos, períodos, costos y alternativas concretas fortalecerían el argumento de valor público.",
+      "related_slugs": [
+        "218-space-service-on-earth"
+      ],
+      "review_status": "AI translated and checked; independent native-language review pending"
+    }
+  ]
+}

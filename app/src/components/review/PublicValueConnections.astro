@@ -1,0 +1,9 @@
+---
+import {publicValueLinksFor,publicValueEditions,publicValueBase} from '../../lib/phase218-public.mjs';
+const links=publicValueLinksFor(Astro.url.pathname);
+const topic=/^\/(?:atlas\/topics|review\/topics|review\/encyclopedia\/topics|review\/fieldbook\/topics)\/[^/]+\/$/.test(Astro.url.pathname);
+const topicSlug=Astro.url.pathname.split('/').filter(Boolean).at(-1);
+const relatedEditions=topic?publicValueEditions.filter(e=>e.topics.some(name=>name.toLowerCase().replaceAll(' ','-')===topicSlug)):[];
+---
+{links.length>0&&<aside class="page-section prose-page" aria-label="Public value case analysis" data-public-value-connections><h2>Costs, outcomes and public choices</h2><p>Source-linked analysis from the November 29, 2026 collection. Project records and their dated evidence decisions remain separate.</p><ul>{links.map(a=><li><a href={a.route}>{a.title}</a><p>{a.summary}</p></li>)}</ul></aside>}
+{relatedEditions.length>0&&<aside class="page-section" data-public-value-topic-links><h2>Read across the systems</h2><p>The public-value collection connects this subject to infrastructure, capabilities and the people who depend on them.</p><ul>{relatedEditions.map(e=><li><a href={`${publicValueBase}${e.slug}/`}>{e.title}</a></li>)}</ul></aside>}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "phase": 218,
+  "started_date": "2026-11-29",
+  "timezone": "America/Cambridge_Bay",
+  "status": "first_local_increment_implemented_release_held",
+  "publication_authorized": false,
+  "social_posting_authorized": false,
+  "target_editorial_deliverables": 122,
+  "target_accepted_data_features": 6,
+  "minimum_accepted_data_features": 3,
+  "accepted_data_features": 0,
+  "completed_editorial_deliverables": 0,
+  "scope_note": "Prototype reporting and social derivatives do not count as accepted flagships, independent review, project admissions or Phase 216 stewardship completion.",
+  "editions": [
+    {"id":"power","title":"Dependable Power","wave":1,"status":"working_prototype_full_edition_pending","question":"What makes electricity available when it is needed?"},
+    {"id":"housing","title":"Homes and Cities That Work","wave":1,"status":"historical_prototype_recent_series_pending","question":"What turns construction into affordable and accessible daily life?"},
+    {"id":"compute","title":"The Geography of Computing","wave":1,"status":"commissioning","question":"Why can useful computing expand in one place but not another?"},
+    {"id":"materials","title":"Materials and Circular Industry","wave":1,"status":"commissioning","question":"What separates resources and announced factories from usable supply?"},
+    {"id":"water-food","title":"Water Food and Adaptation","wave":2,"status":"commissioning","question":"Which interventions reduce a specific local constraint?"},
+    {"id":"automation","title":"Automation and Human Work","wave":2,"status":"commissioning","question":"When does automation improve a real service and whose work changes?"},
+    {"id":"science","title":"Discovery to Useful Capability","wave":2,"status":"commissioning","question":"How does a result become a reliable tool or process?"},
+    {"id":"space","title":"Space as Everyday Infrastructure","wave":3,"status":"commissioning","question":"Which space capabilities produce useful services on Earth?"},
+    {"id":"digital-trust","title":"Quantum and Digital Trust","wave":3,"status":"commissioning","question":"What is useful today and what must be secured?"},
+    {"id":"public-choices","title":"Financing and Governing the Future","wave":3,"status":"commissioning","question":"Who pays, who decides and who remains responsible?"}
+  ],
+  "data_candidates": [
+    {"id":"housing","source":"CMHC via Statistics Canada","status":"historical_prototype_recent_gap_and_distribution_terms_open","admitted":false},
+    {"id":"power","source":"EIA Electric Power Monthly","status":"reproduced_prototype_review_pending","admitted":false},
+    {"id":"water","source":"FAO AQUASTAT","status":"planned_not_retrieved","admitted":false},
+    {"id":"weather","source":"NASA POWER","status":"planned_not_retrieved","admitted":false},
+    {"id":"minerals","source":"USGS Mineral Commodity Summaries","status":"planned_not_retrieved","admitted":false},
+    {"id":"transport","source":"TfL Travel in London","status":"planned_not_retrieved","admitted":false}
+  ],
+  "next_gates": [
+    "Freeze original source snapshots and reproduce selected numerical rows.",
+    "Review prototype methods and limitations before choosing the remaining dataset scopes.",
+    "Complete 30-case commissioning and exact identity audit without creating duplicate Atlas entries.",
+    "Expand drafts to full flagships, add case dossiers, comparisons, answers and complete translations.",
+    "Obtain the applicable data/editorial/reviewer decisions before any series admission.",
+    "Integrate accepted readers into catalog, search, sitemap, topic desks and data directory.",
+    "Pass a new full candidate/build/release check and obtain exact-candidate publication approval.",
+    "Confirm social accounts, owners and exact first-week content before scheduling or posting."
+  ]
+}

@@ -1,0 +1,1195 @@
+{
+  "id": "218-TRUST",
+  "slug": "trust",
+  "title": "Quantum and Digital Trust",
+  "question": "What is useful today, what is experimental, and what must be secured?",
+  "summary": "Connect exact quantum workloads with the separate institutional work of maintaining trustworthy digital services.",
+  "topics": [
+    "Quantum",
+    "Cybersecurity",
+    "Chips and Compute",
+    "Policy and Standards"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "218-trust-standards",
+      "title": "NIST releases first three finalized post-quantum standards",
+      "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+      "publisher": "NIST",
+      "published_date": "2024-08-13",
+      "inspected_date": "2026-11-29",
+      "scope": "Final standards milestone and encouragement to begin transition.",
+      "limitations": "Historical standardization milestone, not proof of any organization's migration."
+    },
+    {
+      "id": "218-trust-nist-project",
+      "title": "NIST post-quantum cryptography project",
+      "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography",
+      "publisher": "NIST",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Current project context for standardized key establishment and signatures.",
+      "limitations": "Standards programme, not a product certification or quantum-threat arrival date."
+    },
+    {
+      "id": "218-trust-gsa-guide",
+      "title": "Post Quantum Cryptography Buyer's Guide version 1",
+      "url": "https://buy.gsa.gov/api/system/files/documents/final-508c-pqc_buyer-s_guide_2025.pdf",
+      "publisher": "US General Services Administration",
+      "published_date": "2025-06",
+      "inspected_date": "2026-11-29",
+      "scope": "Inventory, planning, implementation and maintenance procurement framework.",
+      "limitations": "Guide is not an agency completion receipt, contract award or operating certification."
+    },
+    {
+      "id": "218-trust-gsa-current",
+      "title": "GSA post-quantum cryptography acquisition overview",
+      "url": "https://www.gsa.gov/technology/it-contract-vehicles-and-purchasing-programs/it-security/postquantum-cryptography",
+      "publisher": "US General Services Administration",
+      "published_date": "2026-09-22",
+      "inspected_date": "2026-11-29",
+      "scope": "Agency ownership of inventory and plans; acquisition support and vendor visibility.",
+      "limitations": "Overview and linked guidance; no particular agency migration is established."
+    },
+    {
+      "id": "218-trust-canada",
+      "title": "Government of Canada PQC migration roadmap ITSM.40.001",
+      "url": "https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001",
+      "publisher": "Canadian Centre for Cyber Security",
+      "published_date": "2025-06-23",
+      "inspected_date": "2026-11-29",
+      "scope": "Non-classified government IT roadmap, planning and reporting milestones, high-priority and remaining-system targets.",
+      "limitations": "Recommended roadmap, not evidence that every department met a milestone."
+    },
+    {
+      "id": "218-trust-vendors",
+      "title": "Post-quantum questions to ask vendors",
+      "url": "https://www.cyber.gov.au/publication/post-quantum-questions-to-ask-your-vendors",
+      "publisher": "Australian Signals Directorate with CISA and NSA",
+      "published_date": "2026-07-16",
+      "inspected_date": "2026-11-29",
+      "scope": "Vendor readiness, dependencies and change management; page reviewed November 5, 2026.",
+      "limitations": "General guidance to adapt to applicable jurisdiction and risk, not a universal compliance determination."
+    },
+    {
+      "id": "218-trust-riken-platform",
+      "title": "Quantum computer and supercomputer powers combine",
+      "url": "https://www.riken.jp/en/news_pubs/research_news/rr/20260106_1/index.html",
+      "publisher": "RIKEN",
+      "published_date": "2026-01-06",
+      "inspected_date": "2026-11-29",
+      "scope": "JHPCquantum software integration and deployed research platforms.",
+      "limitations": "Institutional research account; no universal advantage or current service-availability guarantee."
+    },
+    {
+      "id": "218-trust-ibm-workflow",
+      "title": "RIKEN and IBM demonstrate quantum-centric supercomputing",
+      "url": "https://www.ibm.com/quantum/blog/riken-fugaku-qcsc",
+      "publisher": "IBM",
+      "published_date": "2026-02-18",
+      "inspected_date": "2026-11-29",
+      "scope": "Reported closed-loop Fugaku–Heron chemistry workflow and orchestration work.",
+      "limitations": "Vendor research account; not an independently reproduced end-to-end cost or advantage assessment."
+    },
+    {
+      "id": "218-trust-riken-incident",
+      "title": "Fugaku and RIKYU unauthorized-access notice",
+      "url": "https://www.riken.jp/en/news_pubs/news/2026/20261116_2/index.html/",
+      "publisher": "RIKEN",
+      "published_date": "2026-11-17",
+      "inspected_date": "2026-11-29",
+      "scope": "Operator's incident account and November 14 suspension.",
+      "limitations": "Investigation account; no quantum-computing cause or completed recovery inferred."
+    },
+    {
+      "id": "218-trust-riken-update",
+      "title": "Fugaku and RIKYU investigation second notice",
+      "url": "https://www.riken.jp/en/news_pubs/news/2026/20261120_1/index.html",
+      "publisher": "RIKEN",
+      "published_date": "2026-11-20",
+      "inspected_date": "2026-11-29",
+      "scope": "Updated investigation and recovery conditions.",
+      "limitations": "Does not provide a completed resumption date; no inference of later nonexistence."
+    }
+  ],
+  "articles": [
+    {
+      "id": "218-quantum-capability-and-digital-trust",
+      "slug": "218-quantum-capability-and-digital-trust",
+      "kind": "analysis",
+      "title": "Quantum capability and digital trust move on different clocks",
+      "summary": "Quantum computing research asks whether a defined workload can be solved usefully. Post-quantum migration asks how to keep existing digital systems trustworthy as cryptographic risks change. Both require careful evidence, but a scientific milestone and a secure operating transition are not the same achievement.",
+      "sections": [
+        {
+          "heading": "Separate the opportunity from the protection task",
+          "paragraphs": [
+            "A research team may seek a better way to calculate a molecular property. A public agency may need to protect records, authenticate users and maintain services for many years. Quantum computing connects these stories, but their decisions differ. The research team needs a credible workload comparison. The agency needs a maintained inventory, a migration plan and evidence that its systems operate securely after changes.",
+            "NIST's first three finalized post-quantum standards in August 2024 created an important basis for transition. That milestone does not say when a sufficiently capable quantum attacker will exist, and it does not establish that a particular organization has completed migration. FTFN's central distinction is therefore between capability research and protection of an installed system. Progress in either deserves attention without borrowing the other's evidence."
+          ],
+          "source_ids": [
+            "218-trust-standards",
+            "218-trust-nist-project"
+          ]
+        },
+        {
+          "heading": "A useful quantum result names the whole workload",
+          "paragraphs": [
+            "A claim of computational usefulness should identify the problem, required accuracy, inputs, comparison method and resources used. The relevant unit is not only the quantum processor's activity. Preparation, classical processing, repeated sampling and verification can all affect the result. A faster component does not automatically make the complete task faster or less expensive.",
+            "RIKEN and IBM's reported Fugaku–Heron work illustrates why integration matters. The February 2026 account describes a closed-loop chemistry workflow involving quantum and classical resources. The result is meaningful as a reported research and orchestration milestone. A broader advantage claim would still need an appropriate classical comparison and a transparent end-to-end account. The important question is what the complete workflow achieves, not whether a quantum device appears somewhere inside it."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow",
+            "218-trust-riken-platform"
+          ]
+        },
+        {
+          "heading": "Hardware availability is not universal advantage",
+          "paragraphs": [
+            "A research platform can be installed, accessible to a defined community and valuable for experimentation without being the best tool for every problem. Different workloads reward different approaches. A comparison should therefore use a competent alternative rather than an artificially weak baseline. It should also state whether the objective is accuracy, runtime, energy, cost or access to a result that another method cannot practically obtain.",
+            "Those objectives can conflict. A method may improve one dimension while consuming more resources in another. For a researcher, that can still be a useful trade-off if it answers an important question. For a purchaser, it may not justify routine deployment. FTFN would keep the experimental result and the procurement conclusion separate, so that enthusiasm for the research does not silently become a claim about everyday commercial value."
+          ],
+          "source_ids": [
+            "218-trust-riken-platform",
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "Migration begins with an inventory that people can act on",
+          "paragraphs": [
+            "Cryptography is embedded in products, services, certificates, software and operational relationships. GSA's current acquisition overview makes a useful institutional distinction: agencies own their inventory and migration plans, while procurement provides a route to the products and support needed. Buying a tool cannot transfer that accountability away.",
+            "An inventory is useful when it identifies the responsible owner, the protected information, the relevant dependency and the next decision. A list of algorithms without those connections can become a static catalogue. A system owner needs to know which service would be interrupted by a change, which supplier controls an update and how the result will be tested. The practical goal is an actionable map of dependencies, not the largest possible spreadsheet."
+          ],
+          "source_ids": [
+            "218-trust-gsa-current",
+            "218-trust-gsa-guide"
+          ]
+        },
+        {
+          "heading": "The deadline is not the evidence of completion",
+          "paragraphs": [
+            "Canada's roadmap sets planning, reporting and completion milestones for non-classified government IT. It distinguishes high-priority systems from the remaining systems and describes mitigation beyond merely supporting a new algorithm. The document provides a coordination framework; it is not a report that every department has already met the relevant dates.",
+            "This distinction becomes more important as a deadline approaches. A dashboard can count plans submitted, products purchased or systems changed, but these represent different stages. A meaningful completion account should identify the scope, the residual exceptions and the evidence that the vulnerable path has been addressed. Otherwise an institution can appear finished because it has acquired a capability that remains unused or because a transition was tested only in a limited environment."
+          ],
+          "source_ids": [
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Suppliers are part of the security boundary",
+          "paragraphs": [
+            "A system may depend on a vendor for firmware, a managed service for key handling or a cloud platform for part of its communication path. The joint vendor-question guidance published through Australia's cyber authority emphasizes understanding these dependencies and engaging suppliers during transition planning. The practical implication is that readiness cannot be inferred solely from an organization's own software.",
+            "A useful supplier response names the product version, supported configuration, testing approach and maintenance commitments. A general statement that a company is quantum-ready leaves too much unspecified. Buyers also need to know whether a change requires new hardware, affects interoperability or alters support arrangements. These are questions to resolve through the applicable procurement and security process, not reasons to assume every existing system must immediately be replaced."
+          ],
+          "source_ids": [
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Test the service, including failure and rollback",
+          "paragraphs": [
+            "A cryptographic change can affect authentication, connection establishment, signatures, stored records and interoperability. The correct test is therefore the complete service in its relevant configurations, not just whether a library exposes a new algorithm. A migration plan should include how users continue working during the change and what happens if a dependency cannot yet move.",
+            "FTFN would expect a controlled transition to retain a documented baseline, test representative paths and explain rollback or isolation arrangements. Those are evaluation principles, not a configuration prescription for a particular network. The residual risks should be visible to the responsible owner. A temporary exception can be a managed state if it has a scope, mitigation and next action; an unrecorded fallback can undermine a claim that migration is complete."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Ordinary security remains essential",
+          "paragraphs": [
+            "Quantum-related planning does not replace protection against current operational failures. RIKEN's November 2026 notices describe unauthorized access and a suspension of Fugaku operations while investigation and recovery work proceeded. These records are separate from the earlier quantum-classical research milestone. They do not show that quantum computing caused the incident or that the scientific result was invalid.",
+            "The broader lesson is that advanced capability depends on ordinary institutional security: accountable administration, controlled access, maintained systems and a credible recovery process. A new cryptographic method cannot compensate for every weakness elsewhere in a service. Public reporting should preserve this distinction so that a dramatic future threat does not distract from the continuing work needed to protect present users and keep research infrastructure available."
+          ],
+          "source_ids": [
+            "218-trust-riken-incident",
+            "218-trust-riken-update"
+          ]
+        },
+        {
+          "heading": "Cost belongs to the transition and the operating life",
+          "paragraphs": [
+            "The price of a software feature or a quantum-computing session is not the whole economic account. Research use can require specialist staff, classical resources and repeated experiments. A security migration can require discovery, testing, procurement, staff time, hardware changes and continuing maintenance. Comparing unlike price tags can make a decision look simpler than it is.",
+            "A useful budget separates one-time transition costs from recurring obligations and identifies which organization pays each. It should also recognize the cost of delaying a necessary change and the disruption risk of rushing an untested one. These trade-offs are specific to the system's purpose and the information it protects. This edition therefore offers a decision framework rather than a universal payback period or a forecast of when every organization should buy a particular product."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Make the benchmark contract explicit",
+          "paragraphs": [
+            "Before running an expensive experiment, a team can define what would count as a useful result. The problem instance, output tolerance, comparison baseline and accounting boundary should be fixed well enough that a favorable result cannot depend on quietly changing the question. An exploratory study can legitimately discover a better question, but that is a different outcome from meeting a previously defined performance target. Keeping both visible makes the work more informative, not less ambitious.",
+            "The same discipline applies when a vendor offers access to a new machine. A trial should specify which results the customer can retain, how failures are recorded and what support is included. A researcher might value access because it enables learning even when it produces no immediate speedup. A commercial buyer might require repeatable completion within a cost ceiling. Those users are not contradicting each other; they have different acceptance conditions. The comparison becomes misleading only when one condition is presented as proof of the other."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow",
+            "218-trust-riken-platform"
+          ]
+        },
+        {
+          "heading": "Evidence should be legible to the accountable owner",
+          "paragraphs": [
+            "A scientific paper, a standard, a supplier statement and an acceptance record have different authority. A research paper can support a bounded technical claim; a standard defines a common method; a supplier statement describes an offering; an acceptance record documents a particular implementation decision. None should be substituted automatically for the others.",
+            "That distinction helps a board, public official or service owner ask better questions. Which exact system or workload is covered? What was actually tested? Which claims come from the supplier? What remains open, and who owns the next action? The point is not to bury the decision in paperwork. It is to keep the evidence close enough to the decision that a reader can see why a claim is justified and where its boundary lies."
+          ],
+          "source_ids": [
+            "218-trust-standards",
+            "218-trust-gsa-current",
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "Protect the people who depend on the transition",
+          "paragraphs": [
+            "A security programme also has a human interface. Users may encounter changed sign-in flows, new devices or interruptions to a familiar service. Support teams need an explanation they can actually use, while administrators need time to learn new procedures. A technically successful change can still be poorly managed if it leaves people unable to access an essential record or pushes them toward unsupported workarounds. Service continuity is therefore part of the acceptance question, not an unrelated communications exercise.",
+            "Public reporting can make that responsibility clearer by separating the security objective from the delivery plan. It can identify the affected service, the planned support arrangements and the route for reporting a problem without exposing sensitive operational details. Accountability does not require publishing secrets. It requires enough evidence for the responsible institution to know whether the change works and enough clarity for users to understand what is changing. A precise, bounded report is more useful than either a blanket assurance or an alarm that offers no practical next step."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Preserve the ability to change again",
+          "paragraphs": [
+            "Digital systems outlive individual algorithms and vendors. A transition should therefore leave documentation, ownership and processes that make future changes possible. This is not a promise that every future update will be easy. It is a reason to avoid treating migration as a single purchase whose responsibilities vanish after installation.",
+            "The vendor guidance's emphasis on change management supports a practical question: can the organization identify and update its cryptographic dependencies again when standards, threats or products change? The answer depends on architecture and governance as well as technology. A well-maintained inventory and tested release process can remain valuable even if a specific forecast about quantum hardware turns out differently from expectations."
+          ],
+          "source_ids": [
+            "218-trust-vendors",
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Two credible paths to public value",
+          "paragraphs": [
+            "For quantum computing, the next persuasive evidence is a reproducible, relevant workload result with a strong comparison and a full resource account. For digital trust, it is a verified transition of a named service, with operating continuity and remaining exceptions made clear. These are different paths, and neither needs the other to be exaggerated.",
+            "Readers can be optimistic about scientific progress while demanding careful claims about usefulness. They can support cryptographic preparation without pretending to know a precise arrival date for a future attack capability. The common discipline is to connect a technical development to the institution that must operate it. Useful capability and dependable protection emerge when the complete system, rather than a headline component, is made accountable."
+          ],
+          "source_ids": [
+            "218-trust-nist-project",
+            "218-trust-gsa-guide",
+            "218-trust-riken-platform"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Evaluate quantum claims at the level of a complete workload.",
+        "Treat standards, procurement and accepted migration as different stages.",
+        "Keep current operational security and future cryptographic preparation connected but distinct."
+      ],
+      "limits": "This is educational analysis, not a security certification or implementation prescription. It does not establish universal quantum advantage, a threat arrival date or completed government migration.",
+      "next_evidence": "Independent workload reproduction and named-system migration acceptance records would support stronger claims.",
+      "related_slugs": []
+    },
+    {
+      "id": "218-gsa-procurement-is-not-migration",
+      "slug": "218-gsa-procurement-is-not-migration",
+      "kind": "case",
+      "title": "GSA: buying a transition without mistaking procurement for completion",
+      "summary": "The US acquisition framework makes products and expertise obtainable. The agency still has to identify, change and accept its own systems.",
+      "country": "United States",
+      "region": "North America",
+      "canonical_route": "/atlas/projects/gsa-pqc-adoption/",
+      "outcome_class": "implementation_framework",
+      "outcome_rationale": "The official acquisition guidance supports a transition mechanism, not a finding that a named agency has completed migration.",
+      "sections": [
+        {
+          "heading": "The object is an acquisition pathway",
+          "paragraphs": [
+            "GSA's post-quantum cryptography material addresses how federal agencies can acquire support for a transition. Its June 2025 buyer's guide and September 2026 overview are relevant because public institutions do not change complex systems through technical choice alone. They also need contracts, accountable programme owners and a route to sustained support. These documents describe an enabling framework. They are not an acceptance record for every system that might eventually use it.",
+            "That boundary determines this case's outcome. The useful achievement is an organized procurement and planning mechanism. FTFN does not convert the existence of that mechanism into a count of migrated agencies, protected records or completed applications. Those stronger claims would require evidence at the implementing agency and system level."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-gsa-current"
+          ]
+        },
+        {
+          "heading": "Inventory ownership stays with the agency",
+          "paragraphs": [
+            "The current GSA overview places responsibility for inventory and migration planning with agencies. This is important because an external supplier cannot decide every public-service dependency on an agency's behalf. A department knows which service must remain available, which records have a long protection horizon and which changes require approval. Procurement can supply capability, but it cannot remove those decisions.",
+            "A useful inventory therefore needs more than product names. It should connect the technical dependency to a service owner and a decision. If an agency discovers an outdated component but cannot identify who operates it, the procurement problem is not yet ready to solve. Paying for a replacement before resolving that ownership can create another unsupported component rather than a completed transition."
+          ],
+          "source_ids": [
+            "218-trust-gsa-current"
+          ]
+        },
+        {
+          "heading": "The contract should buy an inspectable result",
+          "paragraphs": [
+            "FTFN's evaluation question is what the contract makes observable. A discovery engagement might deliver a bounded inventory with uncertainty marked. A testing engagement might deliver results for specified service paths. An implementation engagement might deliver a changed configuration and evidence of acceptance. These are illustrative contract outcomes, not assertions about a particular GSA award.",
+            "The distinctions matter because each outcome has a different denominator. An inventory of known systems is not proof that all systems are known. A test of one configuration is not proof that every deployed version works. A product purchase is not proof that the new capability is enabled. Clear acceptance conditions make procurement more useful by reducing ambiguity about what the buyer is actually receiving."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide"
+          ]
+        },
+        {
+          "heading": "Support is part of the purchase",
+          "paragraphs": [
+            "A cryptographic transition can outlast an initial project team. Documentation, maintenance commitments and access to qualified support therefore belong in the economic account. A low initial price can be misleading if the buyer later discovers that essential updates or integration work require a separate arrangement. This is a general procurement risk, not a price claim about the GSA framework.",
+            "Buyers should also understand what happens when a dependency changes after acceptance. The supplier's responsibility, the agency's testing process and the route for handling an exception need to remain clear. A transition is more durable when the institution can operate the result without relying on undocumented knowledge held by a few people who may leave."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Standards and operating evidence remain separate",
+          "paragraphs": [
+            "NIST's finalized standards provide a common technical foundation. They do not establish that a particular combination of applications, devices and managed services is operating correctly. GSA's acquisition support connects that foundation to institutional purchasing, but another step is still required: the responsible owner must verify the implementation in the relevant environment.",
+            "This is why the case should not be scored by counting standards, contracts and migrated services as interchangeable achievements. Each can be progress. The evidence chain becomes useful when their relationships are explicit, including the gaps between them. An agency may be ready to procure while still investigating a dependency that prevents a final migration decision."
+          ],
+          "source_ids": [
+            "218-trust-standards",
+            "218-trust-gsa-current"
+          ]
+        },
+        {
+          "heading": "What would justify a stronger conclusion",
+          "paragraphs": [
+            "A stronger future record would identify a named service, its accepted scope, the tested configurations and remaining exceptions. It would distinguish the implementation date from the procurement date and explain who owns continuing maintenance. Sensitive details need not be public for the institution to retain an auditable acceptance record.",
+            "For readers, the practical lesson is neither that procurement guidance is trivial nor that it completes the work. It is the bridge between a technical standard and a maintained service. The bridge is valuable precisely because it makes the remaining responsibilities visible. This case stays at that evidenced level until an implementing institution supplies the next kind of record.",
+            "The final distinction is temporal: a current purchasing page can describe an available mechanism while an older guide remains useful context. Neither date should be silently reused as the implementation date of an agency's service."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-gsa-current"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Acquisition support is an enabling mechanism, not a universal migration receipt.",
+        "Agency ownership and specific acceptance conditions remain necessary."
+      ],
+      "limits": "No award value, agency completion rate or system acceptance is inferred from the guidance.",
+      "next_evidence": "A named agency's bounded implementation and acceptance record.",
+      "related_slugs": [
+        "218-quantum-capability-and-digital-trust"
+      ]
+    },
+    {
+      "id": "218-canada-pqc-roadmap-and-acceptance",
+      "slug": "218-canada-pqc-roadmap-and-acceptance",
+      "kind": "case",
+      "title": "Canada: a cryptographic roadmap is a coordination instrument",
+      "summary": "The government roadmap separates plans, priority systems and the remaining estate. Its milestones are obligations to verify, not automatic completion claims.",
+      "country": "Canada",
+      "region": "North America",
+      "canonical_route": null,
+      "outcome_class": "planned_transition",
+      "outcome_rationale": "The official roadmap establishes a phased transition for non-classified government IT; this review does not retrieve department-level acceptance evidence.",
+      "sections": [
+        {
+          "heading": "Start with the document's actual scope",
+          "paragraphs": [
+            "The Canadian Centre for Cyber Security's roadmap concerns migration of non-classified Government of Canada information technology to post-quantum cryptography. Its first release took effect in June 2025. That scope matters: it is not a certification of every Canadian business, a statement about all classified systems or an account of completed work across the public sector.",
+            "The roadmap organizes a difficult coordination problem. Departments operate different systems and depend on different suppliers, but their services also interact. A shared framework helps them plan without pretending that every dependency can change on the same day. The policy's value should be judged as a framework until implementation evidence supports a more specific outcome."
+          ],
+          "source_ids": [
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Keep three kinds of milestone apart",
+          "paragraphs": [
+            "The document calls for initial departmental plans by April 2026 and annual progress reporting, with high-priority systems targeted by the end of 2031 and remaining systems by the end of 2035. These are different stages. A plan can be submitted before a system changes, and a changed system can still have unresolved exceptions.",
+            "The fact that a planning date has passed does not establish compliance or failure for a named department. FTFN would need that department's actual record to make either claim. In the absence of such evidence, the honest state is a defined obligation with implementation evidence not established in this review. That is more precise than calling the whole programme finished or overdue."
+          ],
+          "source_ids": [
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Completion is more than supporting an algorithm",
+          "paragraphs": [
+            "The roadmap describes mitigation in terms that go beyond a product's ability to support post-quantum cryptography. Vulnerable algorithms must be addressed through the applicable transition or protective arrangement. Merely installing software with an additional option does not show that the relevant service paths have changed.",
+            "This distinction is practical. An organization might enable a new method for a test environment while ordinary users continue through an older path. It might update one application while a connected service remains dependent on a supplier's schedule. A completion account therefore needs a bounded system definition. Without that boundary, a percentage can be impressive while leaving readers uncertain about what was counted."
+          ],
+          "source_ids": [
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Priority is an operating decision",
+          "paragraphs": [
+            "A priority category should guide sequencing, resources and oversight. It is not simply a label that makes a dashboard look organized. The institution needs to connect its priority assessment to the information protected, the service's importance, its dependencies and the time required to change it safely. Those details will vary by system.",
+            "This edition does not assign a priority ranking to any Canadian department. It uses the roadmap to show why a phased transition is sensible: a large estate contains different risks and practical constraints. The analytical question is whether the sequence is justified and whether exceptions remain visible, not whether every system appears to move at an identical speed."
+          ],
+          "source_ids": [
+            "218-trust-canada",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "The supplier relationship creates a second clock",
+          "paragraphs": [
+            "A department's plan may depend on a product update that it does not control. The international vendor-question guidance emphasizes identifying those dependencies and asking for specific transition information. A supplier's general assurance is less useful than a supported version, a delivery commitment and a way to verify interoperability in the customer's environment.",
+            "This creates two clocks: the institution's target and the supplier's readiness. A credible plan connects them, including a bounded response when they do not align. It should not assume that a future release has already arrived. Nor should it erase the institution's responsibility simply because a vendor owns part of the technology."
+          ],
+          "source_ids": [
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Measure progress without confusing effort and outcome",
+          "paragraphs": [
+            "Training staff, completing discovery and purchasing support are real work. They can be leading indicators of progress, but they are not the same as accepted migration. A useful report can show both kinds of evidence: the work completed and the operating result achieved. It can also identify systems still under investigation rather than forcing uncertain cases into a binary status.",
+            "The human consequence is continuity of public service. People need dependable access to records and transactions while the institution changes the underlying protection. A transition that creates unsupported workarounds can undermine its own purpose. Testing, communication and support are therefore part of responsible delivery, even though they do not fit neatly into an algorithm count."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "The next evidence belongs to an implementation",
+          "paragraphs": [
+            "The next stronger claim would come from a named departmental service with an accepted scope and a dated record of what changed. That record should distinguish residual exceptions from completed work and identify who owns the next review. It need not expose sensitive configurations to provide a useful public account of progress.",
+            "Canada's case is thus a policy-to-operations story, not a forecast of quantum hardware. Its ambition lies in preparing an installed digital estate before an uncertain future threat becomes practical. The roadmap supplies a shared direction. Evidence of implementation must still be produced by the institutions responsible for the services."
+          ],
+          "source_ids": [
+            "218-trust-canada"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Planning, priority migration and remaining-estate migration are distinct milestones.",
+        "A product's capability does not establish the service's actual configuration."
+      ],
+      "limits": "No department is declared compliant or non-compliant without its implementation evidence; no general Canadian private-sector deadline is inferred.",
+      "next_evidence": "Department-level progress and named-service acceptance records with scope and exceptions.",
+      "related_slugs": [
+        "218-quantum-capability-and-digital-trust"
+      ]
+    },
+    {
+      "id": "218-riken-hybrid-research-and-service-risk",
+      "slug": "218-riken-hybrid-research-and-service-risk",
+      "kind": "case",
+      "title": "RIKEN: a hybrid research milestone and a separate operational interruption",
+      "summary": "Fugaku–quantum integration demonstrates a reported workflow. Later security notices show why advanced capability and dependable service must be evaluated separately.",
+      "country": "Japan",
+      "region": "East Asia",
+      "canonical_route": null,
+      "outcome_class": "mixed",
+      "outcome_rationale": "A reported quantum-classical research milestone coexists with a documented November 2026 Fugaku operational suspension; the records do not establish a causal connection.",
+      "sections": [
+        {
+          "heading": "The research achievement is an integrated workflow",
+          "paragraphs": [
+            "RIKEN's January 2026 account describes its quantum–high-performance-computing platform, including the connection of quantum resources with classical computing. IBM's February account then describes a closed-loop chemistry workflow using Fugaku and Heron. The useful object is a coordinated computation, not simply a new machine standing beside another machine.",
+            "That integration matters because a scientific task includes preparation, execution, analysis and decisions about what to run next. Moving between resources can be part of the work rather than incidental overhead. A platform that supports that process can enable research even before it establishes a general economic advantage over alternative methods."
+          ],
+          "source_ids": [
+            "218-trust-riken-platform",
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "Read the comparison at its stated level",
+          "paragraphs": [
+            "IBM's account is a vendor-authored report of the work. It is evidence for the described experiment and orchestration, not independent reproduction of a broad advantage claim. A reader should ask which chemistry problem was addressed, how the output was assessed and what classical resources participated in the workflow.",
+            "The complete comparison would include the quality of the result and the resources needed to produce it. A quantum component can be scientifically interesting without making every related calculation faster. Conversely, a result can be valuable because it opens a research route rather than because it immediately reduces a purchaser's operating bill. The evaluation should state which kind of value is being claimed."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "Installation and useful operation are different stages",
+          "paragraphs": [
+            "RIKEN's platform account identifies installations and institutional cooperation that support this research. Those are important infrastructure milestones. They do not establish continuous availability for every prospective user, nor do they show that every workload should move to the platform. Access, scheduling, support and specialist expertise remain part of the service.",
+            "For a research institution, the relevant decision may be whether a platform expands the experiments its teams can perform. For an industrial user, the decision may require a repeatable result under a cost and time constraint. These are different acceptance conditions. Treating the first as proof of the second would overstate the evidence while obscuring the genuine research progress."
+          ],
+          "source_ids": [
+            "218-trust-riken-platform"
+          ]
+        },
+        {
+          "heading": "A later incident is a separate record",
+          "paragraphs": [
+            "RIKEN's English notice published November 17 reports unauthorized access and a suspension of Fugaku operations beginning November 14 while investigation proceeded. The November 20 update describes continuing investigation and recovery work, with resumption to follow the necessary measures. This review does not establish a subsequent completed resumption date.",
+            "The dates belong to the operational incident, not to the earlier research experiment. The notices do not show that quantum computing caused the unauthorized access. They also do not by themselves invalidate the scientific result. Combining those claims would be a category error. A responsible account can acknowledge both the research milestone and the interruption without inventing a causal story."
+          ],
+          "source_ids": [
+            "218-trust-riken-incident",
+            "218-trust-riken-update"
+          ]
+        },
+        {
+          "heading": "Availability changes the practical value of infrastructure",
+          "paragraphs": [
+            "A computing resource is useful through an operating service: users submit work, receive results and rely on continuity. An interruption can affect schedules even when the underlying scientific capability remains important. The exact consequence for a particular project would require that project's record; this case does not estimate lost research time or financial damage.",
+            "The general lesson is that capability and dependability have different evidence. Benchmark results describe what a system can do under specified conditions. Incident and recovery records describe how the institution responds when ordinary operations are disrupted. A complete infrastructure assessment needs both, rather than treating a strong result as proof that operational risk has disappeared."
+          ],
+          "source_ids": [
+            "218-trust-riken-update",
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "Security preparation cannot be reduced to one future threat",
+          "paragraphs": [
+            "Post-quantum migration addresses a particular class of cryptographic risk. It does not replace the continuing work of access control, system maintenance, incident response and recovery. The Fugaku notices illustrate the importance of that broader operating context without establishing that a post-quantum product would have prevented this incident.",
+            "For a public research institution, the human responsibility includes keeping users informed with accurate boundaries. A notice should distinguish what has been confirmed, what remains under investigation and what conditions govern resumption. Readers should apply the same discipline when summarizing it. Uncertainty is not an invitation to turn a limited notice into a comprehensive account of the event."
+          ],
+          "source_ids": [
+            "218-trust-riken-incident",
+            "218-trust-riken-update",
+            "218-trust-nist-project"
+          ]
+        },
+        {
+          "heading": "What would advance this case",
+          "paragraphs": [
+            "On the research side, the next stronger evidence would be independent reproduction and a transparent end-to-end comparison for a useful workload. On the operational side, it would be a dated recovery account establishing what service resumed and under which conditions. These are separate next steps, owned by different evidence records.",
+            "This is a mixed case because genuine capability development and an operational interruption coexist. It is not a verdict that quantum computing succeeded or failed as a whole. The more useful conclusion is narrower: sophisticated research platforms need both credible technical results and trustworthy institutional operation, and neither can substitute for the other."
+          ],
+          "source_ids": [
+            "218-trust-riken-platform",
+            "218-trust-riken-update"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A hybrid workflow is evaluated end to end, with a competent classical comparison.",
+        "The November security incident is separate from the earlier scientific result."
+      ],
+      "limits": "No general quantum advantage, incident cause beyond the official notices, recovery completion or financial loss is inferred.",
+      "next_evidence": "Independent workload replication and a separate dated service-recovery record.",
+      "related_slugs": [
+        "218-quantum-capability-and-digital-trust"
+      ]
+    },
+    {
+      "id": "218-quantum-benchmark-and-operating-service",
+      "slug": "218-quantum-benchmark-and-operating-service",
+      "kind": "comparison",
+      "title": "A research benchmark and a dependable service answer different questions",
+      "summary": "Both matter, but they use different boundaries, denominators and acceptance tests.",
+      "sections": [
+        {
+          "heading": "Choose the decision before choosing the metric",
+          "paragraphs": [
+            "A research benchmark asks whether a method produces a useful result for a defined problem. A service assessment asks whether users can depend on the system under its operating conditions. The first may focus on accuracy and resource use for a particular workload; the second must also address availability, support and recovery. Neither is a complete substitute for the other.",
+            "The Fugaku–Heron account illustrates a reported integrated research workflow. RIKEN's later incident notices illustrate an operational interruption. It would be misleading to use the experiment as proof of uninterrupted service or the interruption as proof that the experiment was scientifically worthless. The records describe different dimensions of the same infrastructure."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow",
+            "218-trust-riken-update"
+          ]
+        },
+        {
+          "heading": "The benchmark boundary includes classical work",
+          "paragraphs": [
+            "For a quantum-classical method, the accounting boundary should include the participating classical resources, preparation and repeated execution needed to obtain the result. Otherwise a comparison can attribute all value to one component while leaving essential costs outside the frame. The baseline should be a competent alternative suited to the same problem and required accuracy.",
+            "A service boundary includes additional obligations. Users need access arrangements, documentation, a support route and a way to understand interruptions. These activities may not improve a benchmark score, but they affect whether the infrastructure can be used reliably. A platform can therefore make scientific progress while still needing substantial operational work."
+          ],
+          "source_ids": [
+            "218-trust-riken-platform",
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "Repeatability and continuity are not identical",
+          "paragraphs": [
+            "Repeatability means a result can be obtained again under sufficiently specified conditions. Continuity means the service remains usable through its operating life, including changes and failures. A reproducible experiment might run on a resource that is available only in scheduled sessions. A continuously available service might deliver modest but dependable performance. The user must decide which properties the task requires.",
+            "For an exploratory research programme, occasional access can still be valuable because the goal is learning. For a time-sensitive operational process, that same access pattern may be unacceptable. Calling one arrangement advanced and the other ordinary does not settle the decision. The evidence must connect the capability to the actual use case."
+          ],
+          "source_ids": [
+            "218-trust-riken-platform"
+          ]
+        },
+        {
+          "heading": "Costs need a common denominator",
+          "paragraphs": [
+            "A device price, a session charge and a full service cost describe different things. A fair comparison identifies the work completed and includes the resources necessary to complete it. Specialist staff time, integration and failed attempts can matter. This edition does not calculate a price advantage because the inspected sources do not provide a comparable complete cost series.",
+            "Operational costs also include maintaining the service and responding to incidents. Those costs should not be invented from a single public notice. The analytical point is that an institution should account for them internally and distinguish a research investment from a claim of routine economic superiority. A valuable experiment need not carry an unsupported payback estimate."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow",
+            "218-trust-riken-update"
+          ]
+        },
+        {
+          "heading": "Read failure at the correct level",
+          "paragraphs": [
+            "An experiment can miss its target and still produce useful knowledge. A service can suffer an interruption and still retain valuable capability. What matters is whether the institution records the event accurately, learns from it and makes the next decision on appropriate evidence. A binary label for the whole technology often obscures the actionable information.",
+            "FTFN would therefore present two separate evidence tracks: workload performance and operating dependability. A stronger future account would add independent reproduction to the first and a dated recovery or continuity record to the second. Keeping those tracks separate makes the combined assessment more rigorous, because neither positive nor negative evidence is stretched beyond what it actually establishes.",
+            "This separation also improves the next funding decision. An institution may reasonably invest in better scheduling or recovery even when its scientific hardware performs well. It may also fund a new experiment while openly acknowledging that routine commercial use remains unproven. The investment case becomes clearer when the intended improvement is named rather than absorbed into a general claim of technological leadership."
+          ],
+          "source_ids": [
+            "218-trust-riken-update",
+            "218-trust-ibm-workflow"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Evaluate the complete workload and the complete service separately.",
+        "Compare like-for-like outputs and do not invent a cost advantage."
+      ],
+      "limits": "No universal advantage, availability percentage or loss estimate is calculated.",
+      "next_evidence": "Independent performance reproduction and a separate operating-service record.",
+      "related_slugs": [
+        "218-riken-hybrid-research-and-service-risk"
+      ]
+    },
+    {
+      "id": "218-standard-procurement-accepted-migration",
+      "slug": "218-standard-procurement-accepted-migration",
+      "kind": "comparison",
+      "title": "Standard, purchase, acceptance: three stages of cryptographic change",
+      "summary": "US acquisition guidance and Canada's roadmap illustrate different institutional tools, not a country ranking.",
+      "sections": [
+        {
+          "heading": "A standard defines a shared method",
+          "paragraphs": [
+            "NIST's finalized post-quantum standards establish common technical methods that organizations can use in planning and implementation. This is a foundational achievement because interoperability and evaluation need a shared reference. It is not a receipt showing that a particular service has changed its operating configuration.",
+            "The distinction is similar to publishing a building specification without claiming that every building already meets it. A standard can be available while products, integration work and institutional decisions remain at different stages. Readers should therefore ask which part of the transition a document actually governs before treating its publication as an operational outcome."
+          ],
+          "source_ids": [
+            "218-trust-standards",
+            "218-trust-nist-project"
+          ]
+        },
+        {
+          "heading": "Procurement connects a need to a supplier",
+          "paragraphs": [
+            "GSA's guidance addresses an acquisition route. An agency must define what it needs, obtain appropriate products or expertise and retain accountability for its inventory and migration plan. The contract can make deliverables and support obligations explicit, but it cannot make an unspecified system migrated merely by being signed.",
+            "A useful purchasing decision has a bounded object: discovery, testing, implementation or maintenance. Each can be a legitimate purchase, and each has a different acceptance condition. A discovery tool should not be counted as completed implementation, just as an implementation contract should not be treated as proof that every dependency has been identified."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-gsa-current"
+          ]
+        },
+        {
+          "heading": "A roadmap coordinates time and responsibility",
+          "paragraphs": [
+            "Canada's roadmap supplies a phased government framework with planning and completion milestones. Its purpose differs from an acquisition guide, even though the two kinds of document can support the same transition. A roadmap helps institutions sequence work; procurement helps obtain the resources needed to perform it.",
+            "These documents should not be used to rank countries by counting pages, deadlines or available contracts. Their scopes and institutional roles differ. A fair comparison would require comparable implementation evidence, including the systems covered and the exceptions remaining. This edition has not retrieved such a cross-country acceptance dataset."
+          ],
+          "source_ids": [
+            "218-trust-canada",
+            "218-trust-gsa-current"
+          ]
+        },
+        {
+          "heading": "Acceptance belongs to the implemented service",
+          "paragraphs": [
+            "The strongest operational claim is tied to a named service and a defined scope. The responsible owner needs evidence that the relevant paths work after the change, that vulnerable dependencies have been addressed under the approved plan and that residual exceptions are visible. Support and maintenance responsibilities must survive the implementation project.",
+            "Acceptance is not necessarily a single public document. Some evidence may be sensitive or internal. The important principle is that the institution retains an inspectable basis for its decision. A public summary can state the bounded outcome without exposing configurations or credentials. Accountability and security do not require choosing between total secrecy and indiscriminate disclosure."
+          ],
+          "source_ids": [
+            "218-trust-canada",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Keep the stages connected without collapsing them",
+          "paragraphs": [
+            "A practical progress report can show standards available, procurement underway, testing completed and services accepted as separate categories. This allows real work to be recognized without exaggerating its result. It also reveals where a dependency is holding the transition, so the next action can be assigned to the right owner.",
+            "The same logic applies to setbacks. A delayed supplier update does not mean the standard is defective; an incomplete inventory does not prove the entire programme has failed. The report should identify the actual bottleneck and the bounded response. Clear stages make it easier to manage uncertainty because they prevent a single attractive label from hiding unfinished work."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "The reader's test",
+          "paragraphs": [
+            "Ask three questions: what method is available, what has been acquired, and what service has been accepted? Then check the date and scope of each answer. If the evidence stops at the first or second stage, preserve that limit. A precise partial result is more useful than a completion claim that cannot identify the system it covers.",
+            "This is an institutional comparison, not implementation advice for a particular network. Its purpose is to make public claims legible and to show why a technically important standard still requires procurement, testing and long-term ownership before it becomes dependable protection for users."
+          ],
+          "source_ids": [
+            "218-trust-standards",
+            "218-trust-gsa-current"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A standard, a procurement mechanism and service acceptance establish different facts.",
+        "Compare implementation scopes, not national document counts."
+      ],
+      "limits": "No national readiness ranking or system-specific security recommendation is made.",
+      "next_evidence": "Comparable named-system acceptance records with residual exceptions.",
+      "related_slugs": [
+        "218-gsa-procurement-is-not-migration",
+        "218-canada-pqc-roadmap-and-acceptance"
+      ]
+    },
+    {
+      "id": "218-does-pqc-need-quantum-computer",
+      "slug": "218-does-pqc-need-quantum-computer",
+      "kind": "answer",
+      "title": "Does post-quantum cryptography require a quantum computer?",
+      "summary": "No. The protection task and the computing platform are different.",
+      "sections": [
+        {
+          "heading": "The bounded answer",
+          "paragraphs": [
+            "Post-quantum cryptography concerns methods designed to protect information against relevant future quantum attacks while being implemented in ordinary digital systems. It does not require an organization to buy a quantum computer to use the protection. NIST's standards are part of that cryptographic transition, not an instruction to replace every classical computing platform with quantum hardware.",
+            "The practical work is identifying where cryptography is used, understanding dependencies and testing an appropriate transition. A product that supports a new method is only one part of that work. The organization still needs to know whether the relevant service paths actually use it and whether connected systems remain compatible.",
+            "Quantum computing research asks a separate question: whether a particular workload can be solved usefully with quantum resources, often alongside classical resources. A successful research result does not prove an organization has migrated its security, and a completed security transition would not prove quantum advantage. Keeping the two questions separate helps prevent both unnecessary purchases and exaggerated claims about readiness."
+          ],
+          "source_ids": [
+            "218-trust-nist-project",
+            "218-trust-standards"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No. The protection task and the computing platform are different."
+      ],
+      "limits": "Educational interpretation; no named system is certified or declared migrated.",
+      "next_evidence": "A bounded implementation or workload record appropriate to the question.",
+      "related_slugs": [
+        "218-quantum-capability-and-digital-trust"
+      ]
+    },
+    {
+      "id": "218-do-more-qubits-prove-advantage",
+      "slug": "218-do-more-qubits-prove-advantage",
+      "kind": "answer",
+      "title": "Do more qubits prove a useful advantage?",
+      "summary": "A hardware count does not replace a workload comparison.",
+      "sections": [
+        {
+          "heading": "The bounded answer",
+          "paragraphs": [
+            "No. A useful comparison names the problem, required output quality, resources and competent alternative. A hardware count may describe one characteristic of a machine, but it does not by itself establish that the complete task is faster, cheaper or more accurate. Different workloads can have different limiting factors.",
+            "The Fugaku–Heron account is interesting because it describes a coordinated quantum-classical workflow. Evaluating that workflow requires considering the classical work and orchestration as well as the quantum processor. Removing those supporting resources from the comparison would change the accounting boundary.",
+            "An experiment can still be valuable without proving broad commercial superiority. It may enable learning, test a scientific approach or improve a particular result. The claim should match that purpose. For procurement, ask whether the reported result is repeatable under the conditions and cost limits that matter to the buyer. For research, ask whether the method and comparison are clear enough for independent evaluation. Neither question can be answered by a qubit count alone."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow",
+            "218-trust-riken-platform"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A hardware count does not replace a workload comparison."
+      ],
+      "limits": "Educational interpretation; no named system is certified or declared migrated.",
+      "next_evidence": "A bounded implementation or workload record appropriate to the question.",
+      "related_slugs": [
+        "218-quantum-capability-and-digital-trust"
+      ]
+    },
+    {
+      "id": "218-does-pqc-product-complete-migration",
+      "slug": "218-does-pqc-product-complete-migration",
+      "kind": "answer",
+      "title": "Does buying a post-quantum product complete migration?",
+      "summary": "Capability, configuration and accepted operation are different stages.",
+      "sections": [
+        {
+          "heading": "The bounded answer",
+          "paragraphs": [
+            "No. A product can support a method without that method being enabled on the relevant service paths. It can also depend on other products or managed services that are at a different stage. Procurement is therefore a step in a transition, not automatic evidence that the whole system has changed.",
+            "GSA's current guidance retains agency responsibility for inventory and migration planning. Canada's roadmap likewise distinguishes mitigation of vulnerable paths from merely supporting a new capability. These are institutional reminders that the implemented service, not the purchase label, is the object of acceptance.",
+            "A stronger completion claim identifies the service, the tested scope and the remaining exceptions. It also states who owns support and future updates. The evidence need not expose sensitive configurations publicly, but the responsible institution should retain a clear basis for its decision. Readers should be cautious when a readiness announcement reports a product acquisition but provides no corresponding implementation boundary. That announcement may represent genuine progress while still leaving the operational outcome unestablished."
+          ],
+          "source_ids": [
+            "218-trust-gsa-current",
+            "218-trust-canada"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Capability, configuration and accepted operation are different stages."
+      ],
+      "limits": "Educational interpretation; no named system is certified or declared migrated.",
+      "next_evidence": "A bounded implementation or workload record appropriate to the question.",
+      "related_slugs": [
+        "218-quantum-capability-and-digital-trust"
+      ]
+    },
+    {
+      "id": "218-why-inventory-before-purchase",
+      "slug": "218-why-inventory-before-purchase",
+      "kind": "answer",
+      "title": "Why start with an inventory before buying a solution?",
+      "summary": "The inventory connects technical dependencies to people who can make decisions.",
+      "sections": [
+        {
+          "heading": "The bounded answer",
+          "paragraphs": [
+            "An organization cannot plan a reliable transition if it does not know which services depend on the technology being changed. An inventory helps connect a component to the information it protects, the service owner and the supplier or team able to update it. That makes it a decision tool rather than a catalogue for its own sake.",
+            "The inventory will not necessarily be perfect on its first pass. Uncertainty should be recorded rather than hidden. A useful next action might be to investigate an unknown dependency or confirm which version is deployed. Buying a broad solution before resolving those questions can leave the organization paying for capability that does not address its actual bottleneck.",
+            "The vendor-question guidance reinforces the need to understand dependencies and change arrangements. Procurement can then be targeted toward discovery, testing, implementation or support with a clear acceptance condition. The goal is not to delay every purchase until all uncertainty disappears. It is to ensure that the purchase advances a defined transition and leaves ownership of the remaining work visible."
+          ],
+          "source_ids": [
+            "218-trust-vendors",
+            "218-trust-gsa-guide"
+          ]
+        }
+      ],
+      "takeaways": [
+        "The inventory connects technical dependencies to people who can make decisions."
+      ],
+      "limits": "Educational interpretation; no named system is certified or declared migrated.",
+      "next_evidence": "A bounded implementation or workload record appropriate to the question.",
+      "related_slugs": [
+        "218-quantum-capability-and-digital-trust"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "218-quantum-capability-and-digital-trust-fr-ca",
+      "slug": "218-quantum-capability-and-digital-trust-fr-ca",
+      "kind": "translation",
+      "title": "La capacité quantique et la confiance numérique suivent des calendriers différents",
+      "summary": "La recherche quantique évalue l’utilité d’une charge de travail définie. La migration postquantique protège les systèmes existants. Un jalon scientifique et une transition opérationnelle sûre ne sont pas le même résultat.",
+      "sections": [
+        {
+          "heading": "Séparer la possibilité scientifique de la tâche de protection",
+          "paragraphs": [
+            "Une équipe de recherche peut chercher une meilleure façon de calculer une propriété moléculaire. Un organisme public peut devoir protéger des dossiers, authentifier des utilisateurs et maintenir ses services pendant de nombreuses années. L’informatique quantique relie ces histoires, mais leurs décisions diffèrent. L’équipe a besoin d’une comparaison crédible de la charge de travail. L’organisme a besoin d’un inventaire maintenu, d’un plan de migration et de preuves que ses systèmes fonctionnent de façon sûre après les changements.",
+            "Les trois premières normes postquantiques finalisées par le NIST en août 2024 ont établi une base importante pour la transition. Ce jalon ne dit pas quand un attaquant quantique suffisamment puissant existera, et il ne démontre pas qu’une organisation donnée a terminé sa migration. FTFN distingue donc la recherche sur les capacités de la protection d’un système installé. Les progrès de chacune méritent l’attention sans emprunter les preuves de l’autre."
+          ],
+          "source_ids": [
+            "218-trust-standards",
+            "218-trust-nist-project"
+          ]
+        },
+        {
+          "heading": "Un résultat quantique utile définit toute la charge de travail",
+          "paragraphs": [
+            "Une affirmation d’utilité informatique devrait préciser le problème, la précision requise, les données d’entrée, la méthode de comparaison et les ressources utilisées. L’unité pertinente ne se limite pas à l’activité du processeur quantique. La préparation, le traitement classique, les échantillonnages répétés et la vérification peuvent tous influer sur le résultat. Un composant plus rapide ne rend pas automatiquement toute la tâche plus rapide ou moins coûteuse.",
+            "Les travaux Fugaku–Heron rapportés par RIKEN et IBM montrent pourquoi l’intégration compte. Le compte rendu de février 2026 décrit un processus de chimie en boucle fermée combinant des ressources quantiques et classiques. Il constitue un jalon rapporté de recherche et d’orchestration. Une affirmation d’avantage plus large exigerait encore une comparaison classique appropriée et un bilan transparent de bout en bout. La question importante est ce que réalise le processus complet, pas simplement la présence d’un dispositif quantique."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow",
+            "218-trust-riken-platform"
+          ]
+        },
+        {
+          "heading": "La disponibilité du matériel ne constitue pas un avantage universel",
+          "paragraphs": [
+            "Une plateforme de recherche peut être installée, accessible à une communauté définie et utile pour l’expérimentation sans être le meilleur outil pour tous les problèmes. Les charges de travail favorisent des approches différentes. La comparaison devrait donc employer une solution de rechange compétente plutôt qu’une référence artificiellement faible. Elle devrait aussi préciser si l’objectif concerne la précision, le temps d’exécution, l’énergie, le coût ou l’accès à un résultat autrement impraticable.",
+            "Ces objectifs peuvent entrer en conflit. Une méthode peut améliorer un aspect tout en consommant davantage de ressources sur un autre. Pour un chercheur, ce compromis peut être utile s’il répond à une question importante. Pour un acheteur, il peut ne pas justifier un déploiement courant. FTFN séparerait le résultat expérimental de la conclusion d’approvisionnement, afin que l’enthousiasme pour la recherche ne devienne pas implicitement une affirmation de valeur commerciale quotidienne."
+          ],
+          "source_ids": [
+            "218-trust-riken-platform",
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "La migration commence par un inventaire exploitable",
+          "paragraphs": [
+            "La cryptographie est intégrée aux produits, aux services, aux certificats, aux logiciels et aux relations opérationnelles. Le survol actuel de la GSA distingue utilement les responsabilités : les organismes possèdent leurs inventaires et leurs plans de migration, tandis que l’approvisionnement permet d’obtenir les produits et le soutien nécessaires. Acheter un outil ne transfère pas cette responsabilité.",
+            "Un inventaire est utile lorsqu’il identifie le responsable, l’information protégée, la dépendance pertinente et la prochaine décision. Une liste d’algorithmes sans ces liens peut devenir un catalogue figé. Le responsable d’un système doit savoir quel service serait interrompu par un changement, quel fournisseur contrôle une mise à jour et comment le résultat sera testé. L’objectif pratique est une carte exploitable des dépendances, et non le plus grand tableur possible."
+          ],
+          "source_ids": [
+            "218-trust-gsa-current",
+            "218-trust-gsa-guide"
+          ]
+        },
+        {
+          "heading": "L’échéance n’est pas une preuve d’achèvement",
+          "paragraphs": [
+            "La feuille de route canadienne fixe des jalons de planification, de reddition de comptes et d’achèvement pour les technologies gouvernementales non classifiées. Elle distingue les systèmes prioritaires des autres et décrit des mesures dépassant le simple soutien d’un nouvel algorithme. Le document fournit un cadre de coordination; il ne rapporte pas que tous les ministères ont déjà respecté les dates pertinentes.",
+            "Cette distinction devient plus importante à l’approche d’une échéance. Un tableau de bord peut compter les plans soumis, les produits achetés ou les systèmes modifiés, mais il s’agit d’étapes différentes. Un bilan d’achèvement pertinent devrait préciser la portée, les exceptions restantes et les preuves que le chemin vulnérable a été traité. Sinon, une institution peut sembler avoir terminé parce qu’elle a acquis une capacité inutilisée ou testé la transition dans un environnement limité."
+          ],
+          "source_ids": [
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Les fournisseurs font partie du périmètre de sécurité",
+          "paragraphs": [
+            "Un système peut dépendre d’un fournisseur pour le micrologiciel, d’un service géré pour les clés ou d’une plateforme infonuagique pour une partie de ses communications. Les orientations conjointes publiées par l’autorité australienne de cybersécurité soulignent la nécessité de comprendre ces dépendances et de mobiliser les fournisseurs durant la planification. L’état de préparation ne peut donc pas se déduire uniquement des logiciels propres à l’organisation.",
+            "Une réponse utile du fournisseur précise la version du produit, la configuration prise en charge, l’approche de test et les engagements de maintenance. Une déclaration générale de préparation quantique laisse trop d’éléments indéterminés. Les acheteurs doivent aussi savoir si le changement exige du matériel, affecte l’interopérabilité ou modifie le soutien. Ces questions relèvent du processus d’approvisionnement et de sécurité applicable; elles ne justifient pas de supposer que tous les systèmes doivent être remplacés immédiatement."
+          ],
+          "source_ids": [
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Tester le service, y compris les défaillances et le retour arrière",
+          "paragraphs": [
+            "Un changement cryptographique peut affecter l’authentification, l’établissement des connexions, les signatures, les dossiers conservés et l’interopérabilité. Le bon test porte donc sur le service complet dans ses configurations pertinentes, et pas seulement sur la présence d’un nouvel algorithme dans une bibliothèque. Le plan devrait prévoir comment les utilisateurs poursuivront leur travail et ce qui arrivera si une dépendance ne peut pas encore évoluer.",
+            "FTFN s’attendrait à ce qu’une transition contrôlée conserve une référence documentée, teste des parcours représentatifs et explique le retour arrière ou l’isolement. Ce sont des principes d’évaluation, pas une prescription de configuration réseau. Les risques résiduels devraient être visibles pour le responsable. Une exception temporaire peut être maîtrisée si elle possède une portée, une atténuation et une prochaine action; un repli non documenté peut compromettre une affirmation d’achèvement."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "La sécurité courante demeure essentielle",
+          "paragraphs": [
+            "La planification quantique ne remplace pas la protection contre les défaillances opérationnelles actuelles. Les avis de RIKEN de novembre 2026 décrivent un accès non autorisé et une suspension des opérations de Fugaku pendant l’enquête et les travaux de rétablissement. Ces documents sont distincts du jalon antérieur de recherche quantique-classique. Ils ne montrent ni que l’informatique quantique a causé l’incident ni que le résultat scientifique était invalide.",
+            "La leçon générale est que les capacités avancées dépendent de la sécurité institutionnelle courante : administration responsable, accès contrôlés, systèmes entretenus et processus de rétablissement crédible. Une nouvelle méthode cryptographique ne compense pas toutes les autres faiblesses d’un service. Les communications publiques devraient préserver cette distinction, afin qu’une menace future spectaculaire ne détourne pas l’attention du travail continu nécessaire pour protéger les utilisateurs et maintenir l’infrastructure de recherche."
+          ],
+          "source_ids": [
+            "218-trust-riken-incident",
+            "218-trust-riken-update"
+          ]
+        },
+        {
+          "heading": "Le coût concerne la transition et toute la vie opérationnelle",
+          "paragraphs": [
+            "Le prix d’une fonction logicielle ou d’une session de calcul quantique ne représente pas toute l’économie. La recherche peut nécessiter du personnel spécialisé, des ressources classiques et des expériences répétées. Une migration de sécurité peut demander de la découverte, des tests, des achats, du temps de travail, du matériel et de la maintenance continue. Comparer des prix de nature différente simplifie artificiellement la décision.",
+            "Un budget utile distingue les coûts ponctuels des obligations récurrentes et précise qui paie chacun. Il devrait aussi reconnaître le coût du retard d’un changement nécessaire et le risque de perturbation d’un changement précipité non testé. Ces compromis dépendent de l’usage du système et de l’information protégée. Cette édition propose donc un cadre de décision, pas un délai universel de rentabilité ni une prévision d’achat pour toutes les organisations."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Expliciter le contrat de comparaison",
+          "paragraphs": [
+            "Avant une expérience coûteuse, l’équipe peut définir ce qui constituerait un résultat utile. Le problème, la tolérance de sortie, la référence et le périmètre comptable devraient être assez précis pour qu’un résultat favorable ne dépende pas d’un changement discret de question. Une étude exploratoire peut légitimement découvrir une meilleure question, mais ce résultat diffère de l’atteinte d’une cible préalablement définie. Montrer les deux rend le travail plus instructif, pas moins ambitieux.",
+            "La même discipline s’applique lorsqu’un fournisseur propose l’accès à une nouvelle machine. L’essai devrait préciser les résultats que le client peut conserver, la consignation des échecs et le soutien inclus. Un chercheur peut valoriser l’apprentissage même sans accélération immédiate. Un acheteur commercial peut exiger une exécution reproductible sous un plafond de coût. Ces utilisateurs ne se contredisent pas : leurs conditions d’acceptation diffèrent. La comparaison devient trompeuse lorsque l’une est présentée comme preuve de l’autre."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow",
+            "218-trust-riken-platform"
+          ]
+        },
+        {
+          "heading": "Les preuves doivent être lisibles pour le responsable",
+          "paragraphs": [
+            "Un article scientifique, une norme, une déclaration de fournisseur et un dossier d’acceptation ont des autorités différentes. L’article peut étayer une affirmation technique délimitée; la norme définit une méthode commune; la déclaration décrit une offre; le dossier d’acceptation documente une décision particulière de mise en œuvre. Aucun ne devrait automatiquement remplacer les autres.",
+            "Cette distinction aide un conseil d’administration, un responsable public ou un exploitant à poser de meilleures questions. Quel système ou quelle charge de travail est couvert? Qu’a-t-on réellement testé? Quelles affirmations viennent du fournisseur? Que reste-t-il ouvert, et qui porte la prochaine action? Il ne s’agit pas d’ensevelir la décision sous les documents, mais de garder les preuves assez proches pour que le lecteur voie pourquoi l’affirmation est justifiée et où elle s’arrête."
+          ],
+          "source_ids": [
+            "218-trust-standards",
+            "218-trust-gsa-current",
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "Protéger les personnes qui dépendent de la transition",
+          "paragraphs": [
+            "Un programme de sécurité possède aussi une interface humaine. Les utilisateurs peuvent rencontrer de nouvelles procédures de connexion, de nouveaux dispositifs ou des interruptions. Les équipes de soutien ont besoin d’explications utilisables, et les administrateurs de temps pour apprendre. Un changement techniquement réussi peut être mal géré s’il empêche l’accès à un dossier essentiel ou encourage des contournements non pris en charge. La continuité du service fait donc partie de l’acceptation, et non d’un exercice de communication distinct.",
+            "La communication publique peut clarifier cette responsabilité en séparant l’objectif de sécurité du plan de livraison. Elle peut nommer le service concerné, le soutien prévu et la façon de signaler un problème sans divulguer de détails opérationnels sensibles. La responsabilité n’exige pas de publier des secrets. Elle exige assez de preuves pour que l’institution sache si le changement fonctionne et assez de clarté pour que les utilisateurs le comprennent. Un rapport précis et délimité vaut mieux qu’une assurance générale ou une alarme sans prochaine action."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Préserver la capacité de changer de nouveau",
+          "paragraphs": [
+            "Les systèmes numériques survivent aux algorithmes et aux fournisseurs individuels. Une transition devrait donc laisser de la documentation, des responsabilités et des processus permettant des changements futurs. Cela ne promet pas que toutes les mises à jour seront faciles. Cela explique pourquoi la migration ne doit pas être traitée comme un achat unique dont les responsabilités disparaissent après l’installation.",
+            "L’accent mis sur la gestion du changement dans les orientations aux fournisseurs soutient une question pratique : l’organisation pourra-t-elle repérer et mettre à jour ses dépendances cryptographiques lorsque les normes, les menaces ou les produits changeront? La réponse dépend de l’architecture et de la gouvernance autant que de la technologie. Un inventaire entretenu et un processus de mise en production testé restent utiles même si les prévisions sur le matériel quantique évoluent."
+          ],
+          "source_ids": [
+            "218-trust-vendors",
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Deux voies crédibles vers la valeur publique",
+          "paragraphs": [
+            "Pour l’informatique quantique, la prochaine preuve convaincante est un résultat pertinent et reproductible, avec une comparaison solide et un bilan complet des ressources. Pour la confiance numérique, c’est une transition vérifiée d’un service nommé, avec continuité et exceptions restantes explicites. Ces voies diffèrent, et aucune n’exige d’exagérer l’autre.",
+            "On peut être optimiste quant aux progrès scientifiques tout en exigeant de la rigueur sur leur utilité. On peut soutenir la préparation cryptographique sans prétendre connaître la date précise d’une future capacité d’attaque. La discipline commune consiste à relier le développement technique à l’institution qui doit l’exploiter. La capacité utile et la protection fiable émergent quand le système complet, plutôt qu’un composant à la une, devient responsable."
+          ],
+          "source_ids": [
+            "218-trust-nist-project",
+            "218-trust-gsa-guide",
+            "218-trust-riken-platform"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Évaluer les affirmations quantiques à l’échelle de la charge complète.",
+        "Distinguer normes, approvisionnement et migration acceptée.",
+        "Relier, sans les confondre, sécurité actuelle et préparation cryptographique future."
+      ],
+      "limits": "Analyse éducative, pas une certification de sécurité ni une prescription de mise en œuvre. Aucun avantage quantique universel, calendrier de menace ou achèvement gouvernemental n’est établi.",
+      "next_evidence": "Une reproduction indépendante et des dossiers d’acceptation de systèmes nommés permettraient des affirmations plus fortes.",
+      "related_slugs": [],
+      "language": "fr-CA",
+      "translation_of": "218-quantum-capability-and-digital-trust",
+      "review_status": "AI translated and checked; independent native-language review pending"
+    },
+    {
+      "id": "218-quantum-capability-and-digital-trust-es-419",
+      "slug": "218-quantum-capability-and-digital-trust-es-419",
+      "kind": "translation",
+      "title": "La capacidad cuántica y la confianza digital avanzan con relojes distintos",
+      "summary": "La investigación cuántica evalúa la utilidad de una carga definida. La migración poscuántica protege sistemas existentes. Un hito científico y una transición operativa segura no son el mismo logro.",
+      "sections": [
+        {
+          "heading": "Separar la oportunidad de la tarea de protección",
+          "paragraphs": [
+            "Un equipo de investigación puede buscar una mejor forma de calcular una propiedad molecular. Una entidad pública puede necesitar proteger registros, autenticar usuarios y mantener servicios durante muchos años. La computación cuántica conecta estas historias, pero sus decisiones son distintas. El equipo necesita una comparación creíble de la carga de trabajo. La entidad necesita un inventario mantenido, un plan de migración y evidencia de que sus sistemas funcionan de forma segura después de los cambios.",
+            "Los tres primeros estándares poscuánticos finalizados por NIST en agosto de 2024 establecieron una base importante para la transición. Ese hito no indica cuándo existirá un atacante cuántico suficientemente capaz ni demuestra que una organización haya terminado su migración. FTFN distingue, por tanto, la investigación de capacidades de la protección de un sistema instalado. El progreso de cada una merece atención sin tomar prestada la evidencia de la otra."
+          ],
+          "source_ids": [
+            "218-trust-standards",
+            "218-trust-nist-project"
+          ]
+        },
+        {
+          "heading": "Un resultado cuántico útil define toda la carga de trabajo",
+          "paragraphs": [
+            "Una afirmación de utilidad computacional debe identificar el problema, la precisión requerida, las entradas, el método de comparación y los recursos empleados. La unidad pertinente no es solamente la actividad del procesador cuántico. La preparación, el procesamiento clásico, el muestreo repetido y la verificación pueden afectar el resultado. Un componente más rápido no hace automáticamente que toda la tarea sea más rápida o económica.",
+            "El trabajo Fugaku–Heron reportado por RIKEN e IBM ilustra la importancia de la integración. El relato de febrero de 2026 describe un flujo de química de circuito cerrado con recursos cuánticos y clásicos. Es significativo como hito reportado de investigación y coordinación. Una afirmación de ventaja más amplia todavía requeriría una comparación clásica adecuada y un balance transparente de principio a fin. Importa lo que consigue el flujo completo, no simplemente que incluya un dispositivo cuántico."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow",
+            "218-trust-riken-platform"
+          ]
+        },
+        {
+          "heading": "La disponibilidad del hardware no es una ventaja universal",
+          "paragraphs": [
+            "Una plataforma puede estar instalada, ser accesible a una comunidad definida y servir para experimentar sin ser la mejor herramienta para todos los problemas. Distintas cargas favorecen distintos enfoques. La comparación debe emplear una alternativa competente, no una referencia artificialmente débil. También debe indicar si el objetivo es precisión, tiempo de ejecución, energía, costo o acceso a un resultado que otro método no puede obtener de manera práctica.",
+            "Esos objetivos pueden entrar en conflicto. Un método puede mejorar una dimensión y consumir más recursos en otra. Para un investigador, el intercambio puede ser útil si responde una pregunta importante. Para un comprador, puede no justificar un despliegue habitual. FTFN mantendría separado el resultado experimental de la conclusión de compra, evitando que el entusiasmo científico se convierta silenciosamente en una afirmación de valor comercial cotidiano."
+          ],
+          "source_ids": [
+            "218-trust-riken-platform",
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "La migración empieza con un inventario que permite actuar",
+          "paragraphs": [
+            "La criptografía está integrada en productos, servicios, certificados, software y relaciones operativas. El panorama actual de adquisiciones de GSA distingue responsabilidades: las entidades son dueñas de sus inventarios y planes, mientras que la contratación ofrece una vía para obtener productos y apoyo. Comprar una herramienta no transfiere esa responsabilidad.",
+            "Un inventario es útil cuando identifica al responsable, la información protegida, la dependencia pertinente y la siguiente decisión. Una lista de algoritmos sin esas conexiones puede convertirse en un catálogo estático. El dueño de un sistema necesita saber qué servicio se interrumpiría, qué proveedor controla una actualización y cómo se probará el resultado. El objetivo es un mapa de dependencias que permita actuar, no la hoja de cálculo más grande posible."
+          ],
+          "source_ids": [
+            "218-trust-gsa-current",
+            "218-trust-gsa-guide"
+          ]
+        },
+        {
+          "heading": "La fecha límite no es evidencia de finalización",
+          "paragraphs": [
+            "La hoja de ruta canadiense establece hitos de planificación, reporte y finalización para tecnología gubernamental no clasificada. Distingue los sistemas prioritarios de los restantes y describe mitigaciones que van más allá de admitir un nuevo algoritmo. El documento ofrece un marco de coordinación; no informa que todos los departamentos ya hayan cumplido las fechas.",
+            "La distinción cobra importancia al acercarse una fecha límite. Un tablero puede contar planes entregados, productos comprados o sistemas modificados, pero son etapas distintas. Un balance significativo debe identificar el alcance, las excepciones restantes y la evidencia de que se atendió la ruta vulnerable. De lo contrario, una institución puede parecer terminada porque adquirió una capacidad sin usar o porque probó la transición solamente en un entorno limitado."
+          ],
+          "source_ids": [
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Los proveedores forman parte del perímetro de seguridad",
+          "paragraphs": [
+            "Un sistema puede depender de un proveedor para el firmware, de un servicio administrado para las claves o de una plataforma en la nube para parte de sus comunicaciones. La orientación conjunta publicada por la autoridad australiana enfatiza comprender esas dependencias e involucrar a los proveedores durante la planificación. La preparación no puede deducirse únicamente del software propio de la organización.",
+            "Una respuesta útil identifica la versión, la configuración compatible, el enfoque de pruebas y los compromisos de mantenimiento. Una declaración general de preparación cuántica deja demasiado sin precisar. El comprador también necesita saber si el cambio exige hardware, afecta la interoperabilidad o modifica el soporte. Son preguntas para el proceso de contratación y seguridad correspondiente, no motivos para suponer que todos los sistemas deben reemplazarse inmediatamente."
+          ],
+          "source_ids": [
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Probar el servicio, incluidas las fallas y la reversión",
+          "paragraphs": [
+            "Un cambio criptográfico puede afectar autenticación, establecimiento de conexiones, firmas, registros almacenados e interoperabilidad. La prueba correcta abarca el servicio completo en sus configuraciones pertinentes, no solo la presencia de un algoritmo en una biblioteca. El plan debe contemplar cómo continúa el trabajo y qué ocurre si una dependencia todavía no puede cambiar.",
+            "FTFN esperaría que una transición controlada conserve una referencia documentada, pruebe rutas representativas y explique la reversión o el aislamiento. Son principios de evaluación, no instrucciones de configuración para una red específica. Los riesgos residuales deben ser visibles para el responsable. Una excepción temporal puede estar gestionada si tiene alcance, mitigación y siguiente acción; una alternativa no registrada puede debilitar una afirmación de migración completa."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "La seguridad cotidiana sigue siendo esencial",
+          "paragraphs": [
+            "La planificación cuántica no reemplaza la protección frente a fallas operativas actuales. Los avisos de RIKEN de noviembre de 2026 describen acceso no autorizado y suspensión de operaciones de Fugaku mientras avanzaban la investigación y la recuperación. Esos registros son distintos del hito científico anterior. No demuestran que la computación cuántica causara el incidente ni que el resultado científico fuera inválido.",
+            "La lección general es que la capacidad avanzada depende de seguridad institucional cotidiana: administración responsable, acceso controlado, sistemas mantenidos y recuperación creíble. Un método criptográfico nuevo no compensa todas las debilidades de un servicio. Los reportes públicos deben conservar esta distinción para que una amenaza futura llamativa no distraiga del trabajo continuo de proteger a los usuarios y mantener disponible la infraestructura científica."
+          ],
+          "source_ids": [
+            "218-trust-riken-incident",
+            "218-trust-riken-update"
+          ]
+        },
+        {
+          "heading": "El costo abarca la transición y la vida operativa",
+          "paragraphs": [
+            "El precio de una función de software o una sesión cuántica no es toda la cuenta económica. La investigación puede necesitar personal especializado, recursos clásicos y experimentos repetidos. Una migración puede requerir descubrimiento, pruebas, contratación, tiempo del personal, cambios de hardware y mantenimiento continuo. Comparar precios de distinto alcance puede simplificar engañosamente la decisión.",
+            "Un presupuesto útil separa costos iniciales y obligaciones recurrentes e identifica quién paga cada uno. También debe reconocer el costo de postergar un cambio necesario y el riesgo de apresurar uno sin pruebas. Esos intercambios dependen del propósito del sistema y de la información protegida. Esta edición ofrece un marco de decisión, no un período universal de recuperación de inversión ni una fecha de compra para todas las organizaciones."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Hacer explícito el acuerdo de comparación",
+          "paragraphs": [
+            "Antes de un experimento costoso, el equipo puede definir qué sería un resultado útil. La instancia del problema, la tolerancia, la referencia y el perímetro contable deben estar suficientemente fijados para que un resultado favorable no dependa de cambiar discretamente la pregunta. Un estudio exploratorio puede descubrir una pregunta mejor, pero eso difiere de cumplir una meta previamente definida. Mostrar ambos resultados hace el trabajo más informativo, no menos ambicioso.",
+            "La misma disciplina sirve cuando un proveedor ofrece acceso a una máquina nueva. La prueba debe precisar qué resultados conserva el cliente, cómo se registran las fallas y qué apoyo se incluye. Un investigador puede valorar el aprendizaje aunque no haya aceleración inmediata. Un comprador puede exigir ejecución repetible bajo un límite de costo. No se contradicen: sus condiciones de aceptación son distintas. La comparación engaña cuando una condición se presenta como prueba de la otra."
+          ],
+          "source_ids": [
+            "218-trust-ibm-workflow",
+            "218-trust-riken-platform"
+          ]
+        },
+        {
+          "heading": "La evidencia debe ser comprensible para quien responde por ella",
+          "paragraphs": [
+            "Un artículo científico, un estándar, una declaración comercial y un registro de aceptación tienen autoridades distintas. El artículo puede respaldar una afirmación técnica acotada; el estándar define un método común; la declaración describe una oferta; el registro documenta una decisión particular de implementación. Ninguno debe sustituir automáticamente a los demás.",
+            "La distinción ayuda a un directorio, funcionario o responsable de servicio a preguntar mejor. ¿Qué sistema o carga está cubierto? ¿Qué se probó realmente? ¿Qué afirmaciones provienen del proveedor? ¿Qué sigue pendiente y quién tiene la siguiente acción? No se busca enterrar la decisión en documentos, sino mantener la evidencia suficientemente cerca para que el lector vea por qué está justificada la afirmación y dónde termina."
+          ],
+          "source_ids": [
+            "218-trust-standards",
+            "218-trust-gsa-current",
+            "218-trust-ibm-workflow"
+          ]
+        },
+        {
+          "heading": "Proteger a quienes dependen de la transición",
+          "paragraphs": [
+            "Un programa de seguridad también tiene una interfaz humana. Los usuarios pueden encontrar nuevos accesos, dispositivos o interrupciones. Los equipos de soporte necesitan explicaciones utilizables y los administradores tiempo para aprender procedimientos. Un cambio técnicamente exitoso puede estar mal gestionado si impide consultar un registro esencial o impulsa soluciones no admitidas. La continuidad forma parte de la aceptación, no de un ejercicio separado de comunicación.",
+            "Los reportes públicos pueden aclarar esa responsabilidad separando el objetivo de seguridad del plan de entrega. Pueden identificar el servicio afectado, el apoyo previsto y la vía para reportar problemas sin exponer detalles sensibles. Rendir cuentas no exige publicar secretos. Exige suficiente evidencia para que la institución sepa si funciona el cambio y suficiente claridad para que los usuarios lo entiendan. Un reporte preciso y acotado vale más que una garantía general o una alarma sin siguiente paso."
+          ],
+          "source_ids": [
+            "218-trust-gsa-guide",
+            "218-trust-vendors"
+          ]
+        },
+        {
+          "heading": "Conservar la capacidad de volver a cambiar",
+          "paragraphs": [
+            "Los sistemas digitales sobreviven a algoritmos y proveedores individuales. Una transición debe dejar documentación, responsables y procesos para cambios posteriores. No promete que toda actualización será fácil. Es un motivo para no tratar la migración como una compra única cuyas responsabilidades desaparecen después de instalar.",
+            "El énfasis de la guía para proveedores en gestionar cambios plantea una pregunta práctica: ¿podrá la organización identificar y actualizar otra vez sus dependencias cuando cambien estándares, amenazas o productos? La respuesta depende de arquitectura y gobernanza además de tecnología. Un inventario mantenido y un proceso de lanzamiento probado siguen siendo valiosos aunque las previsiones sobre hardware cuántico resulten distintas."
+          ],
+          "source_ids": [
+            "218-trust-vendors",
+            "218-trust-canada"
+          ]
+        },
+        {
+          "heading": "Dos caminos creíbles hacia el valor público",
+          "paragraphs": [
+            "Para la computación cuántica, la siguiente evidencia persuasiva es un resultado pertinente y reproducible con una comparación sólida y una cuenta completa de recursos. Para la confianza digital, es una transición verificada de un servicio identificado, con continuidad y excepciones claras. Son caminos distintos y ninguno necesita exagerar al otro.",
+            "Se puede ser optimista sobre la ciencia y exigir rigor sobre su utilidad. Se puede apoyar la preparación criptográfica sin pretender conocer la fecha precisa de una futura capacidad de ataque. La disciplina común conecta el desarrollo técnico con la institución que debe operarlo. La capacidad útil y la protección confiable aparecen cuando responde el sistema completo, no solo el componente destacado en un titular."
+          ],
+          "source_ids": [
+            "218-trust-nist-project",
+            "218-trust-gsa-guide",
+            "218-trust-riken-platform"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Evaluar afirmaciones cuánticas con la carga completa.",
+        "Distinguir estándares, compras y migración aceptada.",
+        "Conectar sin confundir seguridad actual y preparación criptográfica futura."
+      ],
+      "limits": "Análisis educativo, no certificación ni instrucciones de implementación. No establece ventaja universal, fecha de amenaza ni migración gubernamental completa.",
+      "next_evidence": "Reproducción independiente y registros de aceptación de sistemas identificados permitirían afirmaciones más fuertes.",
+      "related_slugs": [],
+      "language": "es-419",
+      "translation_of": "218-quantum-capability-and-digital-trust",
+      "review_status": "AI translated and checked; independent native-language review pending"
+    }
+  ]
+}

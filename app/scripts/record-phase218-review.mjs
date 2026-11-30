@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFile,writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {publicValueEditions,publicValueSources,publicValueCounts,syntheses} from '../src/lib/phase218-public.mjs';
+const digest=v=>createHash('sha256').update(typeof v==='string'?v:JSON.stringify(v)).digest('hex');
+const reportFiles=['phase218-energy-review.json','phase218-human-systems-review.json','phase218-frontier-housing-review.json'];
+const reports=await Promise.all(reportFiles.map(async name=>{const raw=await readFile(new URL(`../../docs/research/${name}`,import.meta.url),'utf8');return {name,sha256:digest(raw),report:JSON.parse(raw)};}));
+const records=reports.flatMap(r=>r.report.records);
+assert.equal(records.length,120);assert.equal(new Set(records.map(r=>r.id)).size,120);
+for(const a of publicValueEditions.flatMap(e=>[...e.articles,...e.translations])){const r=records.find(r=>r.id===a.id);assert(r);assert.equal(r.sha256,digest(a),`Changed after author review ${a.id}`);assert.equal(r.disposition,'accepted_with_stated_limits');assert(r.rationale.length>30);}
+// These two judgments are coordinator-authored after substantive review of the
+// synthesis text, scenario assumptions, source relationships and claims boundaries.
+for(const a of syntheses)records.push({id:a.id,sha256:digest(a),disposition:'accepted_with_stated_limits',rationale:a.id==='218-SYNTHESIS-SCALE'?'The synthesis makes an explicit service-chain argument without a causal success model or technology ranking. It preserves operating, financing, recovery and distributional questions, cites the edition sources, and makes no new numerical performance claim.':'The three routes are explicitly conditional qualitative scenarios with visible assumptions, signposts and revision triggers. No probability, calibrated growth rate or guaranteed 2035 outcome is implied; historical examples remain separate from the proposed futures.'});
+const result={schema_version:'1.0',receipt_id:'PHASE218-EDITORIAL-2026-11-29',review_date:'2026-11-29',recorded_at:new Date().toISOString(),reviewer:'Codex — AI editorial and language review',authority:'OWNER-AUTHORIZED-AI-REVIEW-2026-09-25',independent_human_review:false,review_method:'Edition authors performed substantive self-review against retrieved primary sources and complete translation counterparts. Coordinator reviewed scope, identity/outcome balance, source metadata, the housing and data methods, syntheses and integration. Structural tests and source fingerprints complement these judgments; they are not independent human review.',source_digest:digest([...publicValueSources.values()]),counts:publicValueCounts(),review_reports:reports.map(({name,sha256})=>({file:`docs/research/${name}`,sha256})),limitations:['No independent human subject, language or assistive-technology review is claimed.','Data-feature reproduction does not supply an owner decision, new project qualification or measured-series admission.','Public deployment, social posting and Phase216 thirty-day stewardship remain separate.'],records};
+await writeFile(new URL('../src/data/phase218/editorial-review.json',import.meta.url),JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify({receipt:result.receipt_id,records:records.length,source_digest:result.source_digest,publication:false}));
