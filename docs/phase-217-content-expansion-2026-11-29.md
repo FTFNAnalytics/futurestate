@@ -1,6 +1,6 @@
 # Phase 217 content expansion
 
-November 29, 2026. Frontier Systems in Practice is implemented and fully validated locally. The final release verification and Phase 62–66 supplement passed. This report does not authorize publication or record a public release.
+November 29, 2026. Frontier Systems in Practice is implemented, fully validated and now published after the owner's subsequent approval. The final release verification and Phase 62–66 supplement passed. See the [publication report](phase-217-publication-2026-11-29.md) for the actual hosted checks, live candidate and retained rollback release; the build observations below preserve their original local scope.
 
 ## Delivered content
 
@@ -33,7 +33,7 @@ The package is AI-authored and AI-reviewed, not independently human reviewed. Ed
 
 Some underlying material is historical, undated owner description, abstract-level evidence, landing-page text or indexed official text. Those limits are visible beside the citations. A November 29 inspection is not a newly issued instrument or proof of an operating outcome. A permission, construction milestone, accepted asset and recurring service remain different findings.
 
-Phase 60/61 decisions, the original translations, historical phase fixtures, portfolio eligibility and the Phase 216 launch/stewardship clock are unchanged. The November 26 live release, rollback files, DNS, certificate renewal and GA4 configuration have not been altered by this local content build.
+Phase 60/61 decisions, the original translations, historical phase fixtures, portfolio eligibility and the Phase 216 launch/stewardship clock are unchanged. The local content build did not alter the hosted release. The subsequent authorized publication replaces the served content while retaining the November 26 release, DNS, certificate renewal and GA4 configuration as recorded in the publication report.
 
 ## Validation record
 
@@ -60,6 +60,6 @@ Preview-only response headers blocked Google Analytics. The initial broad script
 
 ## Publication boundary
 
-Subsequent November 29 owner decision: publication of this exact candidate is approved, conditional on passing deployment checks and retaining the November 26 GA4 release for rollback. See `deployment/phase-217-owner-approval-2026-11-29.json`. This approval is not a deployment result; the completed publication receipt will record the actual public state.
+Subsequent November 29 owner decision: publication of this exact candidate was approved, conditional on passing deployment checks and retaining the November 26 GA4 release for rollback. See `deployment/phase-217-owner-approval-2026-11-29.json`. The checks passed and publication is recorded separately in `deployment/phase-217-publication-2026-11-29.json`.
 
-This task authorizes the local content build. No commit, GitHub push, VPS upload or public deployment has been performed. Local acceptance is now recorded. The next step is owner approval to commit and publish this exact content candidate, subject to the pre-publication and hosted checks, while retaining the current live release for rollback. Public deployment and Phase 216's real thirty-day stewardship remain separate; the original November 26 launch clock is not restarted by these readings.
+The initial task authorized only the local content build; no external write occurred during that initial stage. The later owner approval authorized the commit and hosted release, which are now complete. Phase 216's real thirty-day stewardship remains separate; the original November 26 launch clock is not restarted by these readings.
