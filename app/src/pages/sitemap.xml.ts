@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import type { APIRoute } from "astro";
 import {getShelfCatalog} from '../lib/shelf-catalog';
 import {readerCatalog} from '../lib/reader-catalog.mjs';
+import {practiceRoutes,practiceDate} from '../lib/phase217.mjs';
 import {translatedReaders} from '../lib/translated-readers.mjs';
 import montanaDossiers from '../data/montana-project-dossiers.json';
 import localityDossiers from '../data/locality-dossiers.json';
@@ -222,6 +223,7 @@ export const GET: APIRoute = async () => {
   ];
 
   const routes = [...new Set([
+    ...practiceRoutes.map(route=>urlEntry(route,new Date(practiceDate))),
     urlEntry('/method/portfolio-decisions/', new Date(montanaDossiers.authored_date)),
     ...montanaDossiers.records.map(record=>urlEntry(record.route,new Date(record.authored_date))),
     ...nevadaDossiers.records.map(record=>urlEntry(record.route,new Date(nevadaDossiers.inspected_date))),

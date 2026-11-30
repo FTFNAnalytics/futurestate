@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../../components/layout/BaseLayout.astro';
+import {practiceEditions,practiceArticles,practiceAssessments,practiceCounts,editionRoute} from '../../../lib/phase217.mjs';
+const counts = practiceCounts();
+const synthesis = practiceArticles.find(a=>a.kind==='synthesis')!;
+---
+<BaseLayout title="Frontier Systems in Practice | FTFN" description="Six evidence-linked editions on the systems that turn technical possibility into useful capabilities.">
+  <section class="page-section prose-page"><div class="eyebrow">Frontier Systems in Practice · November 29, 2026</div>
+    <h1>What does it take to build the future?</h1>
+    <p class="lede">Follow the connections between technology, infrastructure, institutions and people's lives. Start with a question, explore a named case, then examine what the evidence does—and does not—establish.</p>
+    <p>Six flagship analyses, {counts.cases} case studies, {counts.comparisons} comparisons and {counts.answers} direct answers, with eight French-Canadian and Latin-American Spanish readings. Each source has its own date and scope. Analysis is attributed to FTFN; issuer accounts are not independent verification.</p>
+    <p><a class="button" href={synthesis.route}>Read What It Takes to Build the Future</a></p>
+  </section>
+  <section class="page-section"><h2>Choose an edition</h2><div class="signal-grid">{practiceEditions.map(e=><article class="record-card"><h3><a href={editionRoute(e)}>{e.title}</a></h3><p><strong>{e.question}</strong></p><p>{e.summary}</p><p class="muted">{e.topics.join(' · ')}</p></article>)}</div></section>
+  <section class="page-section prose-page"><h2>How to read the evidence</h2><p>A policy, contract, demonstration, accepted asset and recurring service are different objects. The cases preserve that distinction. Unknown outcomes remain unknown; no project identity or measured result is created simply by adding an article. Existing project records retain their own dated decisions.</p><p>These are AI-authored and AI-reviewed readings under the owner's editorial policy, not independent human studies. The source cutoffs identify a bounded review, not a guarantee that no later evidence exists.</p><p><a href="/data/frontier-systems-in-practice.json">Download the complete reading and source data</a> · <a href="/reference/explore/1/">Search the full reference</a></p></section>
+  <section class="page-section"><h2>Measurement research: findings and limits</h2><p>Three dataset assessments are research findings, not admitted operating series. No chart or numerical result is fabricated to fill a gap.</p><div class="signal-grid">{practiceAssessments.map(a=><article class="record-card" data-measurement-assessment={a.id}><h3>{a.title}</h3><p>{a.finding}</p><dl><dt>Measure and identity</dt><dd>{a.identity} {a.measure}</dd><dt>Periods and units</dt><dd>{a.periods} {a.unit}</dd><dt>Denominator and method</dt><dd>{a.denominator} {a.method}</dd><dt>Revision lineage</dt><dd>{a.revision_lineage}</dd><dt>Next evidence</dt><dd>{a.next_action}</dd></dl><p>Not admitted · inspected {a.inspected_date} · <a href={a.url}>Official resource</a></p></article>)}</div></section>
+</BaseLayout>

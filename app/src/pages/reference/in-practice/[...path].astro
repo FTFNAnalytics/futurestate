@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../../components/layout/BaseLayout.astro';
+import {practiceEditions,practiceArticles,practiceSources,practiceBase,practiceDate,editionRoute,practiceArticleBySlug} from '../../../lib/phase217.mjs';
+export function getStaticPaths() {
+  return [...practiceEditions.map(e=>({params:{path:e.slug},props:{edition:e,article:null}})),...practiceArticles.map(a=>({params:{path:a.route.slice(practiceBase.length).replace(/\/$/,'')},props:{edition:practiceEditions.find(e=>e.slug===a.edition_slug)??null,article:a}}))];
+}
+const {edition,article} = Astro.props;
+const language = article?.language??'en';
+const ui = language==='fr-CA'?{contents:'Dans cette lecture',takeaways:'À retenir',limits:'Limites des données probantes',next:'Prochaines données à rechercher',sources:'Sources et portée',related:'Lectures connexes',editions:'Versions linguistiques',original:'Lire la version anglaise',canonical:'Consulter le dossier canonique'}:language==='es-419'?{contents:'En esta lectura',takeaways:'Puntos clave',limits:'Límites de la evidencia',next:'Próxima evidencia necesaria',sources:'Fuentes y alcance',related:'Lecturas relacionadas',editions:'Versiones de idioma',original:'Leer la versión en inglés',canonical:'Consultar el expediente canónico'}:{contents:'In this reading',takeaways:'What to take away',limits:'Evidence limits',next:'What evidence would change this account?',sources:'Sources and scope',related:'Related readings',editions:'Language editions',original:'Read the English original',canonical:'Open the canonical project or place account'};
+const citations = article ? [...new Set(article.sections.flatMap(s=>s.source_ids))].map(id=>practiceSources.get(id)!).filter(Boolean) : [];
+const translations = article ? practiceArticles.filter(a=>a.translation_of===(article.translation_of??article.id)) : [];
+const original = article?.translation_of ? practiceArticles.find(a=>a.id===article.translation_of) : null;
+const title = article?.title??edition!.title;
+const summary = article?.summary??edition!.summary;
+---
+<BaseLayout title={`${title} | FTFN`} description={summary} lang={language}>
+  <nav class="page-section" aria-label="Breadcrumb" lang="en"><a href={practiceBase}>Frontier Systems in Practice</a>{article&&edition&&<> · <a href={editionRoute(edition)}>{edition.title}</a></>}</nav>
+  {article ? <article class="page-section prose-page practice-reading" lang={language} data-practice-article={article.id}>
+    <div class="eyebrow" lang="en">{article.kind} · {practiceDate} · {Math.ceil(article.word_count/220)} minute reading</div>
+    <h1>{title}</h1><p class="lede">{summary}</p>
+    <p class="muted" lang="en">FTFN analysis · AI-authored and AI-reviewed · source dates and limits below. This reading does not promote a project stage or admit a measured series.</p>
+    {article.canonical_route&&<p><a href={article.canonical_route}>{ui.canonical}</a></p>}
+    {(translations.length>0||original)&&<nav aria-label={ui.editions}><p>{original&&<><a href={original.route} hreflang="en">{ui.original}</a> · </>}{translations.map((t,i)=><>{i>0&&' · '}<a href={t.route} lang={t.language} hreflang={t.language} aria-current={t.id===article.id?'page':undefined}>{t.language==='fr-CA'?'Français canadien':'Español latinoamericano'}</a></>)}</p></nav>}
+    <nav aria-label={ui.contents}><h2>{ui.contents}</h2><ol>{article.sections.map((s,i)=><li><a href={`#section-${i+1}`}>{s.heading}</a></li>)}</ol></nav>
+    {article.sections.map((s,i)=><section aria-labelledby={`section-${i+1}`}><h2 id={`section-${i+1}`}>{s.heading}</h2>{s.paragraphs.map(p=><p>{p}</p>)}<p class="practice-citations">{s.source_ids.map((id,j)=><>{j>0&&' · '}<a href={`#source-${id}`}>{practiceSources.get(id)?.title}</a></>)}</p></section>)}
+    <section><h2>{ui.takeaways}</h2><ul>{article.takeaways.map(t=><li>{t}</li>)}</ul></section>
+    <section><h2>{ui.limits}</h2><p>{article.limits}</p><h2>{ui.next}</h2><p>{article.next_evidence}</p></section>
+    <section lang="en"><h2 lang={language}>{ui.sources}</h2><p>Source titles and inspection notes are retained in their original editorial language. Publication, observation and inspection dates are not interchangeable.</p><ol>{citations.map(s=><li id={`source-${s.id}`}><p><a href={s.url}>{s.title}</a> — {s.publisher}</p><p>Published: {s.published_date??'not established'} · inspected: {s.inspected_date}</p><p>{s.scope}</p><p class="muted">{s.limitations}</p></li>)}</ol></section>
+    {article.related_slugs.length>0&&<section lang="en"><h2 lang={language}>{ui.related}</h2><ul>{article.related_slugs.map(slug=>{const related=practiceArticleBySlug(slug);const relatedEdition=practiceEditions.find(e=>e.slug===slug);return related?<li><a href={related.route} lang={related.language}>{related.title}</a></li>:relatedEdition?<li><a href={editionRoute(relatedEdition)}>{relatedEdition.title}</a></li>:null;})}</ul></section>}
+  </article> : <section class="page-section"><div class="prose-page"><div class="eyebrow">Question-led edition · {practiceDate}</div><h1>{title}</h1><p class="lede">{edition!.question}</p><p>{summary}</p></div>{['analysis','case','comparison','answer','translation'].map(kind=>{const readings=practiceArticles.filter(a=>a.edition_slug===edition!.slug&&a.kind===kind);return readings.length>0&&<section class="page-section"><h2>{({analysis:'Start here',case:'Named cases',comparison:'Compare the constraints',answer:'Direct answers',translation:'Read in French or Spanish'})[kind]}</h2><div class="signal-grid">{readings.map(a=><article class="record-card"><h3><a href={a.route} lang={a.language}>{a.title}</a></h3><p lang={a.language}>{a.summary}</p></article>)}</div></section>;})}</section>}
+</BaseLayout>
+<style>.practice-reading{max-width:78ch}.practice-reading p{line-height:1.75}.practice-citations{font-size:.9rem;border-left:3px solid currentColor;padding-left:1rem}.practice-reading section{scroll-margin-top:2rem}.practice-reading li{margin-block:.7rem}.practice-reading a{overflow-wrap:anywhere}</style>

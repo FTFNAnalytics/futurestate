@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "as_of_date": "2026-11-29",
+  "boundary": "Three documentation-level candidate assessments, not three admitted measurements. Official methodology or release documentation was inspected on the stated date; no underlying observation file was downloaded, transformed or reproduced. No numerical series, performance ranking or operational acceptance is inferred.",
+  "assessments": [
+    {
+      "id": "217-MEASUREMENT-AQUASTAT",
+      "title": "AQUASTAT national water-use and irrigation records",
+      "url": "https://www.fao.org/aquastat/en/overview/methodology/",
+      "inspected_date": "2026-11-29",
+      "identity": "Candidate: a specified country's agricultural water-withdrawal and irrigation records in FAO AQUASTAT. This assessment covers the official national-reporting methodology, not a selected country-variable export. National statistics cannot stand in for Singapore NEWater, El Haouz, an individual farm or a project admission.",
+      "measure": "Potentially comparable national water withdrawals and irrigation coverage, treated as different variables. Withdrawal is not automatically consumptive use, depletion, water saved or crop productivity. An actual analysis must retain the downloaded variable definitions and their scope.",
+      "periods": "No observation periods were extracted or admitted. The methodology describes annual questionnaire collection through national correspondents introduced in 2018 and separately explains historical compilation. Questionnaire frequency must not be substituted for a country's actual observation dates or an assumed complete annual series.",
+      "unit": "Not admitted. The exact unit must be read from each chosen variable's export metadata; area, volume and any derived intensity cannot be combined by matching labels alone.",
+      "denominator": "A proposed percentage or intensity requires an explicit, compatible denominator: country area, irrigated area, total withdrawals or output each answers a different question. No denominator series was selected, joined or verified in this review.",
+      "method": "Read the FAO methodology for national submissions, metadata and consistency checks. A reproducible next stage would preserve an original export, select exact country and variable identifiers, distinguish reported, estimated and modelled observations, expose missing periods and prohibit interpolation unless separately justified.",
+      "revision_lineage": "No downloadable snapshot, retrieval checksum or observation-level revision record was captured. Before admission, retain the dated export and all available flags, provenance notes and revisions; record whether a later download changes values, definitions or time coverage.",
+      "status": "not_admitted",
+      "finding": "The official reporting framework is a credible discovery route for contextual national comparisons. Documentation inspection alone does not establish any numerical trend, causal project effect or like-for-like cross-country ranking. Sparse observations and historical/current reporting differences need an explicit comparability audit.",
+      "next_action": "Choose one bounded national question and exact variables, retrieve the actual export and metadata, then reproduce the series with observed periods, units, flags and missingness visible. Admit only if the selected records support the intended comparison; otherwise publish the limitation without a chart."
+    },
+    {
+      "id": "217-MEASUREMENT-NASA-POWER",
+      "title": "NASA POWER weather and radiation inputs for an agricultural context series",
+      "url": "https://power.larc.nasa.gov/docs/methodology/",
+      "inspected_date": "2026-11-29",
+      "identity": "Candidate: a fixed-location, fixed-parameter NASA POWER meteorology or radiation series. The product methodology was inspected, but coordinates, extraction endpoint, parameter and release were not fixed. A gridded estimate is not an in-field sensor observation or a direct measurement of irrigation withdrawals.",
+      "measure": "Potential contextual air-temperature, precipitation or solar-input observations, each selected separately. They could help explain exposure or seasonality; they do not directly measure farm yield, crop water consumption, plant reliability or savings from an irrigation intervention.",
+      "periods": "No period was extracted. A later analysis must declare the exact start and end dates, daily or monthly frequency, time standard, completeness and any product transition. Historical weather, near-real-time inputs and climate projections must not be merged into a single observed series.",
+      "unit": "Not admitted. Preserve parameter-specific units returned by the actual service along with aggregation semantics. A daily total, daily mean and instantaneous value require different operations even when the displayed unit appears similar.",
+      "denominator": "The support is the selected product's spatial grid and time interval, not an inferred farm boundary or person. Any regional, crop-area or per-hectare aggregation would require separately sourced boundaries and an explicit weighting method; none was performed.",
+      "method": "Read NASA's descriptions of satellite and model inputs, temporal coverage, spatial resolutions and product releases. Before analysis, request the chosen parameter and location using a saved query, retain response metadata and missing-value codes, and test all derived calculations against the native observations.",
+      "revision_lineage": "The methodology describes multiple releases and input products; a source name alone is insufficient version control. No response file or checksum was saved. Admission requires a retrieval timestamp, query, available release metadata and a documented procedure for comparing subsequent revisions.",
+      "status": "not_admitted",
+      "finding": "POWER is a potentially useful environmental-context source, but the present work establishes only its methodological boundaries. It does not establish a local trend or validate a project's claimed outcome. Spatial resolution, modelling assumptions and parameter-specific provenance must accompany any future chart.",
+      "next_action": "Specify one location, one parameter and a finite historical interval; retrieve the response and metadata; check missingness and aggregation; and reproduce a small context series. Keep any association with agricultural outcomes descriptive unless separate outcome data and a defensible causal design are available."
+    },
+    {
+      "id": "217-MEASUREMENT-ATLAS-2015-2016",
+      "title": "ATLAS 2015–2016 research-level proton-collision open data",
+      "url": "https://atlas.cern/Updates/News/Open-Data-Research",
+      "inspected_date": "2026-11-29",
+      "identity": "Candidate: the ATLAS research-data release announced July 1, 2024, covering 2015 and 2016 proton collisions at 13 TeV. The announcement and CERN's open-data level definitions were inspected. No individual dataset DOI, file manifest or reconstruction configuration was selected or downloaded.",
+      "measure": "A future worked reproduction could estimate a defined particle-physics distribution after explicit event and object selections. Raw file size and event counts are release descriptors, not scientific productivity, detector reliability or evidence of a new discovery.",
+      "periods": "The source describes collisions collected in 2015 and 2016 and a release in 2024. Collection and publication dates are distinct. No run-level ranges, luminosity periods or selected-event intervals were extracted; these would need to be resolved from the actual dataset record and documentation.",
+      "unit": "Not admitted. Depending on the specified observable, units might apply to kinematic quantities, weighted event counts or cross-sections, but none has been chosen. A plotted distribution would require its exact binning and normalization to be declared and reproduced.",
+      "denominator": "No denominator was admitted. An event-level selection, integrated luminosity, simulation normalization and efficiency correction answer different questions and cannot be replaced with the release's aggregate event count. The intended physics result determines which denominators are necessary.",
+      "method": "Documentation review only. A legitimate reproduction would start with one exact dataset record, its recommended software and reference workflow, then retain selection code, calibration context, simulated samples and uncertainty treatment. Educational simplified data must remain distinct from research-level reconstructed data.",
+      "revision_lineage": "No data files or execution environment were captured. Admission requires dataset identifiers, processing and calibration versions, software environment, input checksums where available, and a durable record of all derived outputs. A release-announcement date cannot replace those records.",
+      "status": "not_admitted",
+      "finding": "The release is valuable as a concrete reproducibility case, not a ready-made infrastructure-performance series. Accessible data and documentation do not establish that FTFN has rerun an analysis or verified a physics result. The resource and methodological burden is materially different from a small national-statistics export.",
+      "next_action": "Scope a modest documented reproduction only after identifying an exact dataset and compatible analysis environment. Estimate storage and compute requirements before retrieval. If that work is not justified, retain the editorial case and the non-admission finding without manufacturing a measured-series deliverable."
+    }
+  ]
+}

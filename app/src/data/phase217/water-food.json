@@ -1,0 +1,665 @@
+{
+  "id": "217-WATER-FOOD",
+  "slug": "water-food",
+  "title": "Water, Food and Climate Adaptation",
+  "question": "Which interventions address real local constraints?",
+  "summary": "Four bounded cases connect treatment, river space, irrigation governance and agricultural experiments without collapsing unlike outcomes into a single resilience score.",
+  "topics": [
+    "Water",
+    "Climate",
+    "Agriculture and Bioeconomy",
+    "Infrastructure",
+    "Human Futures"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "water-food-newater-process",
+      "title": "NEWater: process, development and uses",
+      "url": "https://www.pub.gov.sg/Public/WaterLoop/OurWaterStory/NEWater",
+      "publisher": "PUB, Singapore's National Water Agency",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Public utility's account of reclamation, treatment and supply pathways, read as a dated web snapshot.",
+      "limitations": "Undated overview; no plant-level flow, energy, outage or customer outcome series extracted."
+    },
+    {
+      "id": "water-food-newater-quality",
+      "title": "NEWater quality",
+      "url": "https://www.pub.gov.sg/Public/WaterLoop/Water-Quality/NEWater",
+      "publisher": "PUB, Singapore's National Water Agency",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Quality-assurance account and monitoring scope; page footer says last updated April 2, 2024.",
+      "limitations": "Operator/authority account, not a newly performed water test or facility-specific compliance audit."
+    },
+    {
+      "id": "water-food-river-programme",
+      "title": "Room for the River",
+      "url": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/room-for-the-river",
+      "publisher": "Rijkswaterstaat",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Official distinction between completed 2006–2019 programme and the later Room for the River 2.0 programme.",
+      "limitations": "Future-tense 2026 decisions on the page are not treated as completed decisions."
+    },
+    {
+      "id": "water-food-river-measures",
+      "title": "Maatregelen rivierengebied",
+      "url": "https://www.rijkswaterstaat.nl/water/waterbeheer/bescherming-tegen-het-water/maatregelen-om-overstromingen-te-voorkomen/ruimte-voor-de-rivieren/maatregelen-rivierengebied",
+      "publisher": "Rijkswaterstaat",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Dutch-language descriptions of river widening, dike measures and the Lent channel; interpreted directly with AI language review.",
+      "limitations": "No fresh engineering model or observed event-loss evaluation; no independent human translation review."
+    },
+    {
+      "id": "water-food-reswag-approval",
+      "title": "World Bank Supports Resilient and Sustainable Agriculture in Morocco",
+      "url": "https://www.worldbank.org/en/news/press-release/2022/03/25/world-bank-supports-resilient-and-sustainable-agriculture-in-morocco",
+      "publisher": "World Bank",
+      "published_date": "2022-03-25",
+      "inspected_date": "2026-11-29",
+      "scope": "Lender's approval and objectives for RESWAG, including irrigation services, governance and advice.",
+      "limitations": "Financing and objectives are not evidence that all planned works or water savings were delivered."
+    },
+    {
+      "id": "water-food-haouz-study",
+      "title": "Promoting Climate Resilient Irrigation in Morocco",
+      "url": "https://www.worldbank.org/en/news/feature/2024/06/17/promoting-climate-resilient-irrigation-in-morocco",
+      "publisher": "World Bank",
+      "published_date": "2024-06-17",
+      "inspected_date": "2026-11-29",
+      "scope": "First-party programme account describing a remote-sensing assessment of consumption and productivity in El Haouz.",
+      "limitations": "Related earlier modernization programme and study are not interchangeable with RESWAG results; underlying observations were not downloaded."
+    },
+    {
+      "id": "water-food-india-field-study",
+      "title": "Land gradient and configuration effects on yield, irrigation amount and irrigation water productivity in Eastern India",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34483463/",
+      "publisher": "Devkota and colleagues, Agricultural Water Management; author abstract indexed by NLM",
+      "published_date": "2021-09-01",
+      "inspected_date": "2026-11-29",
+      "scope": "Abstract of two-year field experiments comparing land gradients/configurations in rice–wheat and maize–wheat systems.",
+      "limitations": "Abstract-level inspection only; no full-table replication, current adoption census or basin-scale savings estimate."
+    },
+    {
+      "id": "water-food-water-accounting",
+      "title": "Chapter 5: Water conservation",
+      "url": "https://www.fao.org/4/Y4263E/y4263e08.htm",
+      "publisher": "FAO",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Technical treatment of water-balance boundaries, irrigation return flows and drainage-quality trade-offs.",
+      "limitations": "Historical technical guidance, not current country conditions; historical projections are not reused as observations."
+    },
+    {
+      "id": "water-food-aquastat-method",
+      "title": "The AQUASTAT methodology",
+      "url": "https://www.fao.org/aquastat/en/overview/methodology/",
+      "publisher": "FAO",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "National reporting, metadata, validation and distinction between current and earlier collection methods.",
+      "limitations": "Methodology review only; no country time series admitted or missing values imputed."
+    },
+    {
+      "id": "water-food-power-method",
+      "title": "POWER data methodology",
+      "url": "https://power.larc.nasa.gov/docs/methodology/",
+      "publisher": "NASA",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Documented satellite/model inputs, temporal and spatial support and product-release history.",
+      "limitations": "Documentation review only; no grid-cell extraction or farm-level validation performed."
+    }
+  ],
+  "articles": [
+    {
+      "id": "217-water-food-adaptation-that-changes-the-balance",
+      "slug": "water-food-adaptation-that-changes-the-balance",
+      "kind": "analysis",
+      "title": "Adaptation that changes the balance",
+      "summary": "Water resilience is a relationship between a physical resource, a usable service and the people entitled to receive it. FTFN's reading of the cases below is that successful adaptation must change that relationship in a demonstrable way, not merely introduce a more sophisticated piece of equipment.",
+      "sections": [
+        {
+          "heading": "Start with the service that can fail",
+          "paragraphs": [
+            "A water project can be technically impressive while answering the wrong question. For a household, the relevant failure might be an interruption in safe supply. For a farm it might be a missed irrigation at a critical growth stage. For a city beside a river it might be flood exposure rather than scarcity. FTFN therefore proposes beginning every assessment with the service, the exposed population and a specific failure condition. This makes a treatment plant, a field experiment and a floodplain intervention intelligible without pretending that their outputs are interchangeable.",
+            "That framing changes the first questions asked of an announcement. Instead of asking only how large the facility is, ask where its output can go, when it is available and what the receiving system must do to use it. A storage volume is not a guarantee of delivery through a damaged network. A water-quality result does not describe an entire supply contract. A promising crop treatment does not establish whether a farmer can access the equipment at the right time. These are proposed assessment questions, not findings that any named case has failed."
+          ],
+          "source_ids": [
+            "water-food-newater-process",
+            "water-food-river-measures"
+          ]
+        },
+        {
+          "heading": "A better device is only one part of conservation",
+          "paragraphs": [
+            "The FAO water-accounting guidance distinguishes the boundary around a field from the boundary around interconnected irrigation and groundwater systems. A flow leaving one field can still be used elsewhere. FTFN's implication is that an intervention should have two separate scorecards: one for the user's service and productivity, and another for the wider resource balance. Neither is a substitute for the other.",
+            "Consider a hypothetical farmer whose irrigation equipment becomes easier to operate. Lower effort could be a worthwhile benefit even before any basin-wide saving is established. If the farmer changes crops or irrigates more land, however, a comparison based only on equipment performance no longer answers the conservation question. A useful assessment would retain those behavioural changes as part of the result, identify any restrictions on withdrawals and report who receives the remaining water. The point is not to presume rebound; it is to make an untested assumption visible."
+          ],
+          "source_ids": [
+            "water-food-water-accounting"
+          ]
+        },
+        {
+          "heading": "Read infrastructure, institutions and operations together",
+          "paragraphs": [
+            "PUB describes NEWater as an operating reclamation pathway with distinct industrial and indirect potable uses. Morocco's RESWAG approval instead describes a financed programme combining irrigation services, governance and advice. These records occupy different evidentiary positions. One should not be given a higher score simply because it supplies more concrete engineering language; the questions and source types differ.",
+            "FTFN would examine three linked responsibilities in either setting. Someone has to maintain the asset; someone has to make allocation and quality decisions; and someone has to respond when promised service is not delivered. Splitting those responsibilities among organizations can be sensible, but the interfaces need to be explicit. Who notices an outage? Who informs users? Who pays for a replacement part or an alternative supply? A readable account should identify the relevant institution where evidence permits and clearly name an unresolved responsibility when it does not."
+          ],
+          "source_ids": [
+            "water-food-newater-process",
+            "water-food-reswag-approval"
+          ]
+        },
+        {
+          "heading": "Treat the landscape as part of the system",
+          "paragraphs": [
+            "The completed Dutch Room for the River programme and its separately described successor illustrate why adaptation cannot be reduced to an isolated technology. The older programme's completion does not establish the completion of later policy or works. FTFN's interpretation is that both the engineering boundary and the time boundary matter: land reserved for future action is not the same accomplishment as a completed channel, but losing that option can also constrain later choices.",
+            "For readers, this suggests a practical way to compare alternatives. Ask which options preserve flexibility, which require irreversible land commitments and which shift risk to another place or group. A design that improves one neighbourhood's protection still needs evaluation at the connected-system scale. That is an analytical test, not an assertion of harm in this Dutch programme. Evidence of consultation, access, compensation, maintenance and changing hazard assumptions belongs alongside the physical design when judging its broader usefulness."
+          ],
+          "source_ids": [
+            "water-food-river-programme"
+          ]
+        },
+        {
+          "heading": "Measure close enough to the decision",
+          "paragraphs": [
+            "The Eastern India study provides a defined experimental comparison, not a national adoption estimate. The El Haouz account describes a separate effort to evaluate consumption and productivity rather than treating equipment adoption as sufficient evidence. Together they motivate a distinction between understanding a mechanism and measuring a programme. A carefully delimited experiment can illuminate how an intervention works; it does not automatically measure the consequences of scaling it.",
+            "FTFN's proposed reporting unit is therefore the smallest unit at which the claim and its evidence meet. For a field treatment that may be a crop-system trial. For a delivery service it may be an identified supply area and period. For adaptation it may be a hazard scenario and exposed population. Broader comparisons should explain the aggregation rather than silently relabel a local result as a national benefit. If definitions or boundaries change, the narrative can continue while a numerical trend stops."
+          ],
+          "source_ids": [
+            "water-food-india-field-study",
+            "water-food-haouz-study"
+          ]
+        },
+        {
+          "heading": "What readers should expect next",
+          "paragraphs": [
+            "The next valuable material is not necessarily a dramatic new capacity announcement. It may be an ordinary operating record that establishes service during a difficult season, a documented correction to a water balance, or a transparent explanation of who was excluded from an intervention. These are FTFN editorial priorities because they make the promise-to-use relationship inspectable. They are not a forecast that an agency will publish those records on a particular date.",
+            "This edition consequently keeps four different contributions visible: an established reuse pathway, a completed river programme with a newer successor, a financed irrigation-governance programme, and a bounded agricultural experiment. Their lessons can be connected without combining them into one performance ranking. The central judgment is conditional: an adaptation measure becomes more convincing as its physical mechanism, receiving service, resource effects and distributional consequences can each be examined. Where one remains unresolved, the useful answer is a precise limit and the next evidence needed."
+          ],
+          "source_ids": [
+            "water-food-aquastat-method",
+            "water-food-power-method",
+            "water-food-newater-process",
+            "water-food-river-programme",
+            "water-food-reswag-approval",
+            "water-food-india-field-study"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Specify the service and the affected people before evaluating the technology.",
+        "Keep field productivity, delivered service and basin-scale resource effects separate.",
+        "Treat FTFN's cross-case tests as interpretation, not additional findings by the cited institutions."
+      ],
+      "limits": "The edition is a bounded narrative synthesis, not a global effectiveness ranking, current project census or admitted outcome series.",
+      "next_evidence": "Seek matched operating periods, usable service measures and resource-boundary records for the most decision-relevant cases.",
+      "related_slugs": [
+        "water-food-newater",
+        "water-food-room-for-river",
+        "water-food-reswag",
+        "water-food-eastern-india-levelling"
+      ]
+    },
+    {
+      "id": "217-water-food-newater",
+      "slug": "water-food-newater",
+      "kind": "case",
+      "title": "Singapore NEWater: treatment becomes a delivery system",
+      "summary": "NEWater is useful as a case because its public documentation describes both a purification process and the routes by which the product reaches users. The narrow claim supported here concerns that documented system, not a newly audited performance record.",
+      "sections": [
+        {
+          "heading": "The documented pathway",
+          "paragraphs": [
+            "PUB describes further treatment of used water through membrane-based purification and ultraviolet disinfection. Its account distinguishes direct delivery to industrial customers through dedicated infrastructure from indirect potable use involving reservoirs and subsequent waterworks treatment. These are different service pathways and should remain separate when interpreting an industrial reuse claim or a drinking-water claim."
+          ],
+          "source_ids": [
+            "water-food-newater-process"
+          ]
+        },
+        {
+          "heading": "Why quality assurance is an operating function",
+          "paragraphs": [
+            "The utility's quality page describes continuing sampling across the supply chain rather than reliance only on an initial demonstration. It reports monitoring roughly 300 parameters. This supports a description of the published assurance programme; it is not an independent confirmation of every test, every customer connection or every day of service.",
+            "FTFN's interpretation is that a reclaimed-water product becomes meaningful through a chain of responsibilities. A purification result is valuable only for the intended use, and the interface between producer and user matters. An industrial customer may need particular specifications, continuity and contingency arrangements. A public reader therefore benefits from knowing which part of the chain a claimed result describes. Treating all reclaimed water as one commodity would hide those distinctions."
+          ],
+          "source_ids": [
+            "water-food-newater-quality"
+          ]
+        },
+        {
+          "heading": "What transfers—and what does not",
+          "paragraphs": [
+            "Another city can learn from the discipline of connecting treatment, monitoring and distribution without assuming it can reproduce the same economics. The useful transfer question is conditional: what collection system, receiving demand, technical capability and public accountability would be required locally? This case does not answer that question for any other jurisdiction.",
+            "An expanded FTFN assessment would compare delivered volumes with the relevant service obligation, retain the period and plant configuration, and include operating cost and energy boundaries when available. It would also distinguish temporary backup arrangements from normal supply. The public pages inspected for this reading do not provide that complete matched dataset. Their value here is to clarify a working system's components and the questions needed to assess its continuing usefulness."
+          ],
+          "source_ids": [
+            "water-food-newater-process",
+            "water-food-newater-quality"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Reuse is a supply chain, not only a treatment step.",
+        "Reported monitoring scope is not a fresh independent compliance finding."
+      ],
+      "limits": "No plant-level reliability, cost, energy or full water-balance series was reproduced. The source pages have different update contexts; inspection does not reset their publication dates.",
+      "next_evidence": "Acquire a dated, plant- and service-specific operating series with exclusions, quality definitions and a matching delivery boundary.",
+      "related_slugs": [
+        "water-food-quality-versus-quantity",
+        "water-food-is-reuse-new-supply"
+      ],
+      "country": "Singapore",
+      "region": "Southeast Asia",
+      "canonical_route": null
+    },
+    {
+      "id": "217-water-food-room-for-river",
+      "slug": "water-food-room-for-river",
+      "kind": "case",
+      "title": "Room for the River: completed works and a continuing adaptation problem",
+      "summary": "The Dutch case shows why completion should attach to a defined programme rather than to the idea of adaptation itself. The authority distinguishes the completed Room for the River programme from newer work under the same broad approach.",
+      "sections": [
+        {
+          "heading": "What the official account establishes",
+          "paragraphs": [
+            "Rijkswaterstaat describes the 2006–2019 programme as completed, with interventions at 34 locations and the opening of the Reevediep flood channel marking its official completion. Its account separately identifies Room for the River 2.0, launched in April 2025. Future-tense statements about decisions expected during 2026 are not treated here as proof that those decisions occurred."
+          ],
+          "source_ids": [
+            "water-food-river-programme"
+          ]
+        },
+        {
+          "heading": "Changing the shape of exposure",
+          "paragraphs": [
+            "The authority's Dutch technical overview explains measures including moving dikes, creating flood channels, removing obstructions and modifying floodplains. Its Lent example identifies both an inland dike move and a channel. This describes a change in the physical space available to water, not a promise that all floods have become harmless.",
+            "FTFN reads the case as an institutional and spatial intervention as well as an engineering one. Space used to carry or accommodate water cannot simultaneously be assumed available for every other desired use. The relevant question is therefore not simply whether the intervention works hydraulically, but how the chosen arrangement fits settlement, infrastructure and future options. Those are evaluation dimensions, not findings of a particular distributional outcome in the programme."
+          ],
+          "source_ids": [
+            "water-food-river-measures"
+          ]
+        },
+        {
+          "heading": "How to evaluate the next chapter",
+          "paragraphs": [
+            "A useful follow-up would connect the design basis with dated observations, maintenance responsibilities and changes in exposure. If settlement or infrastructure changes after a project opens, an account that repeats only the original completion milestone can miss an important change in the receiving system. Conversely, a newer programme does not invalidate the accomplishment of the earlier completed works.",
+            "The case should therefore carry a layered chronology. It can say what the authority records as delivered, what later work is described and what has not been verified by this review. FTFN would not infer a current property-level protection standard from the programme overview or calculate avoided losses from a photograph of a full channel. Stronger outcome claims would require the relevant hydraulic, exposure and event evidence."
+          ],
+          "source_ids": [
+            "water-food-river-programme",
+            "water-food-river-measures"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Programme completion and ongoing adaptation are compatible statements.",
+        "A successor's planned decisions require their own dated records."
+      ],
+      "limits": "No local protection guarantee, newly adopted 2026 decision, avoided-loss estimate or current engineering certification is asserted.",
+      "next_evidence": "Retrieve exact successor decisions and evaluate any outcome claim against its hazard assumptions, event period and exposure boundary.",
+      "related_slugs": [
+        "water-food-adaptation-that-changes-the-balance",
+        "water-food-what-does-completed-mean"
+      ],
+      "country": "Netherlands",
+      "region": "Europe",
+      "canonical_route": null
+    },
+    {
+      "id": "217-water-food-reswag",
+      "slug": "water-food-reswag",
+      "kind": "case",
+      "title": "Morocco RESWAG: irrigation technology meets water governance",
+      "summary": "RESWAG offers a concrete way to examine the difference between a financed modernization programme and demonstrated resource savings. The selected artifacts describe programme design and a related diagnostic effort; they do not furnish a complete outcome series for the project.",
+      "sections": [
+        {
+          "heading": "A defined programme, not a completed result",
+          "paragraphs": [
+            "The World Bank's March 25, 2022 announcement records approval of a US$180 million loan for Resilient and Sustainable Water in Agriculture. Its stated components combine governance, irrigation-service improvements and advice or access to on-farm technologies. The financing figure belongs to that announcement and is not presented as total disbursement or final cost."
+          ],
+          "source_ids": [
+            "water-food-reswag-approval"
+          ]
+        },
+        {
+          "heading": "The related diagnostic is a separate object",
+          "paragraphs": [
+            "A June 17, 2024 World Bank account discusses remote-sensing work in El Haouz under an earlier irrigation-modernization context. It describes examining biomass as a productivity proxy, evapotranspiration and groundwater use alongside surface-water allocation. The study is relevant to the questions RESWAG raises, but its geographic and programme identity must not be overwritten to make it a RESWAG impact evaluation.",
+            "FTFN's interpretation is that this combination exposes a productive tension. A farmer can value a more usable irrigation service while a basin manager needs to know whether total pressure on the resource changes. Those interests can align, but the alignment is an empirical and institutional question. A delivery programme should make the two objectives separately inspectable rather than allowing a count of installed systems to stand for both."
+          ],
+          "source_ids": [
+            "water-food-haouz-study"
+          ]
+        },
+        {
+          "heading": "The evidence that would move the account forward",
+          "paragraphs": [
+            "A deeper assessment would match the implemented service area to its dated operating records and distinguish surface-water delivery, groundwater extraction and crop consumption. It would retain changes in crop mix and irrigated area, rather than assuming that the same equipment always serves the same activity. These are proposed tests; no unobserved expansion or depletion is attributed to individual participating farmers.",
+            "The distributional account also matters. Access to advice, equipment and reliable delivery can vary among users even within a shared scheme. FTFN would ask how participation was defined, what obligations users accepted and what support remained after installation. The reviewed approval and feature provide useful orientation but do not settle those questions. Preserving that limit makes this a usable programme reading rather than a generic success narrative."
+          ],
+          "source_ids": [
+            "water-food-reswag-approval",
+            "water-food-haouz-study"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Financing, service improvement and water conservation are separate claims.",
+        "El Haouz diagnostic work is context, not a substituted RESWAG result."
+      ],
+      "limits": "No current disbursement, completion, beneficiary-impact or aquifer-recovery claim is made. The lender is a first-party programme source.",
+      "next_evidence": "Obtain the latest exact RESWAG implementation report and matched service-area water accounting before assessing delivered outcomes.",
+      "related_slugs": [
+        "water-food-field-versus-basin",
+        "water-food-does-drip-save-water"
+      ],
+      "country": "Morocco",
+      "region": "North Africa",
+      "canonical_route": null
+    },
+    {
+      "id": "217-water-food-eastern-india-levelling",
+      "slug": "water-food-eastern-india-levelling",
+      "kind": "case",
+      "title": "Eastern India land levelling: a bounded field result",
+      "summary": "A land-configuration experiment can be more informative than a broad technology promise when its intervention, comparator and outcome are kept intact. This reading concerns the 2021 paper's two-year experiment, not an estimate of present-day adoption across India.",
+      "sections": [
+        {
+          "heading": "What was compared",
+          "paragraphs": [
+            "The author abstract reports experiments in farmers' plots in the Eastern Gangetic Plains, comparing farmer levelling with laser levelling at zero and small gradients across rice–wheat and maize–wheat systems. It distinguishes irrigation amounts, irrigation water productivity, yield and gross margins rather than collapsing them into one measure."
+          ],
+          "source_ids": [
+            "water-food-india-field-study"
+          ]
+        },
+        {
+          "heading": "A result can be useful without being universal",
+          "paragraphs": [
+            "For the rice–wheat comparison, the abstract reports improved irrigation water productivity from zero-gradient laser levelling without a corresponding significant yield effect. It also reports different results for raised beds in the maize–wheat system. The important boundary is that the crop system and land configuration are part of the intervention; they cannot be dropped when explaining the result.",
+            "FTFN's reading is that such a study can help narrow a practical decision. A farmer or adviser considering a configuration should ask which local conditions resemble the experiment and which do not. Soil, field geometry, equipment availability, timing and irrigation arrangements would all belong in that transfer assessment. This article does not claim that the study tested every one of those factors or that a reader should adopt the treatment without local advice."
+          ],
+          "source_ids": [
+            "water-food-india-field-study"
+          ]
+        },
+        {
+          "heading": "From experimental finding to usable service",
+          "paragraphs": [
+            "The missing delivery layer is not necessarily another laboratory advance. It might be a way for a farmer to obtain the levelling service when needed, understand its suitability and maintain the resulting configuration. Those are plausible implementation questions, not measured bottlenecks established by this paper's abstract.",
+            "Likewise, a smaller amount applied to a trial plot is not enough to calculate a basin-wide conservation result. A broader claim would need a defined hydrological boundary, return-flow treatment and information about land use after adoption. FTFN keeps that extrapolation separate so that the experimental finding can retain its value without being burdened with an unsupported national conclusion. The next research step is detailed replication of the paper's methods and tables, followed by an explicitly scoped transfer assessment."
+          ],
+          "source_ids": [
+            "water-food-water-accounting"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Name the crop system and comparator when reporting the result.",
+        "Do not substitute irrigation productivity for yield or basin savings."
+      ],
+      "limits": "Only the author abstract and bibliographic record were inspected. No raw data, full tables, economic-price adjustments or modern adoption survey were reproduced.",
+      "next_evidence": "Review the full methods and observations, identify comparable local conditions and distinguish experiment replication from implementation evidence.",
+      "related_slugs": [
+        "water-food-field-versus-basin",
+        "water-food-can-a-trial-generalize"
+      ],
+      "country": "India",
+      "region": "South Asia",
+      "canonical_route": null
+    },
+    {
+      "id": "217-water-food-field-versus-basin",
+      "slug": "water-food-field-versus-basin",
+      "kind": "comparison",
+      "title": "Field efficiency and basin conservation answer different questions",
+      "summary": "The Eastern India experiment and Morocco's irrigation-governance programme can be read together without ranking them. The comparison is between levels of evidence and decision-making, not between national performance.",
+      "sections": [
+        {
+          "heading": "Choose the unit before choosing the metric",
+          "paragraphs": [
+            "The India paper tests specified field configurations in defined crop systems. The RESWAG announcement describes a programme intended to improve governance and service. Asking which is more successful would be premature because one is a research comparison and the other is a financed intervention with multiple objectives. A shared vocabulary does not create a shared denominator.",
+            "FTFN would instead ask what each record makes possible to judge. The experiment can inform a question about treatment differences under its stated conditions. The programme record identifies what delivery and governance results should later be sought. Comparing these evidentiary roles is useful: it prevents a precise experimental result from becoming an unearned programme claim and prevents a broad programme ambition from being mistaken for a tested mechanism."
+          ],
+          "source_ids": [
+            "water-food-india-field-study",
+            "water-food-reswag-approval"
+          ]
+        },
+        {
+          "heading": "Keep a user's gain visible",
+          "paragraphs": [
+            "It is possible to value a more predictable service without claiming that it reduces the basin's total consumption. That is a proposed evaluative distinction, not an adverse finding about either case. A reader should be able to see why the intervention matters to the user while also asking whether the resource account supports a broader public benefit.",
+            "The practical reporting format is two connected statements. One describes the observed service or production change with its local comparator. The other describes the wider balance, including unresolved components. If the second statement is unavailable, the first should not disappear; it should simply stop at its supported boundary. This is more informative than classifying every intervention as either an unqualified success or a failure."
+          ],
+          "source_ids": [
+            "water-food-haouz-study"
+          ]
+        },
+        {
+          "heading": "What a defensible comparison would require",
+          "paragraphs": [
+            "A numerical comparison would need matching definitions of applied water, consumption, output and area, plus comparable periods and treatment of groundwater or return flows. FAO's technical guidance explains why changing the accounting boundary can change the interpretation of flows. FTFN would also require transparent handling of missing observations and changes in crops or service coverage.",
+            "Until those elements exist, the defensible product is a comparative explanation: one case demonstrates how a local intervention was tested; the other illustrates why implementation includes governance and measurement. No aggregate saving, country ranking or relative return is calculated here. The useful next evidence is the piece that connects a specific intervention to its specific receiving system."
+          ],
+          "source_ids": [
+            "water-food-water-accounting"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Local benefit can be real while the wider conservation claim remains unresolved.",
+        "Compare like definitions, not attractive headline percentages."
+      ],
+      "limits": "The selected artifacts do not form a harmonized dataset or causal cross-country comparison.",
+      "next_evidence": "Obtain matched treatment, service and resource accounts before calculating comparative effects.",
+      "related_slugs": [
+        "water-food-reswag",
+        "water-food-eastern-india-levelling"
+      ]
+    },
+    {
+      "id": "217-water-food-quality-versus-quantity",
+      "slug": "water-food-quality-versus-quantity",
+      "kind": "comparison",
+      "title": "A reusable water product and an adaptable river landscape",
+      "summary": "Singapore's reuse pathway and the Dutch river programme address different failures. Reading them together reveals a useful distinction between making water suitable for a use and making a landscape capable of accommodating water.",
+      "sections": [
+        {
+          "heading": "Different outputs, different receiving systems",
+          "paragraphs": [
+            "NEWater documentation describes a quality-controlled product and its supply pathways. Room for the River documentation describes physical interventions across a river system and separates a completed programme from its successor. Litres of reclaimed water and river-discharge capacity are not interchangeable units of resilience, and this comparison does not attempt to make them so.",
+            "FTFN's interpretive question is what lies beyond the visible asset. For reuse, the receiving interface includes the user's requirements and the connection that delivers the product. For river adaptation, it includes the land and exposed activities around the waterway. In both settings, a photograph of construction can demonstrate that something exists without establishing the service or protection claim a reader cares about."
+          ],
+          "source_ids": [
+            "water-food-newater-process",
+            "water-food-river-programme"
+          ]
+        },
+        {
+          "heading": "Continuity is more than a completion date",
+          "paragraphs": [
+            "A treatment system's initial validation does not remove the need for continuing quality assurance. A completed river programme does not eliminate the relevance of later conditions. These are not symmetrical technologies, but they share an editorial requirement: retain the original achievement while giving later evidence a visible place.",
+            "FTFN proposes that both accounts explain who is responsible for detecting a problem, how the relevant operating boundary is maintained and what assumptions make the public benefit plausible. That framework is not a newly performed audit. It tells the reader what would have to be inspected before upgrading a descriptive account into a continuing performance assessment. A missing record should produce a precise question, not an invented adverse event."
+          ],
+          "source_ids": [
+            "water-food-newater-quality",
+            "water-food-river-measures"
+          ]
+        },
+        {
+          "heading": "A comparison that supports choices",
+          "paragraphs": [
+            "For a planner considering a different place, the transferable lesson is not to copy either project. It is to identify the service failure, the necessary physical connection and the institutional capacity needed to maintain the intervention. Some decisions can preserve future options; others can commit land or users to a particular operating arrangement. Those trade-offs should be stated explicitly.",
+            "Neither case is scored here for affordability, environmental impact or distributional fairness. A meaningful score would require its own evidence and a justified weighting of unlike outcomes. The paired reading instead helps a reader see which questions belong to water quality, which belong to spatial adaptation, and which require a social or financial assessment beyond the inspected technical descriptions."
+          ],
+          "source_ids": [
+            "water-food-newater-quality",
+            "water-food-river-programme"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Do not reduce unlike adaptation measures to one capacity ranking.",
+        "Preserve the distinction between an achieved milestone and a continuing service claim."
+      ],
+      "limits": "No cost-effectiveness, safety ranking or transferability guarantee is offered.",
+      "next_evidence": "Seek matched maintenance, operating and affected-user evidence for each case on its own terms.",
+      "related_slugs": [
+        "water-food-newater",
+        "water-food-room-for-river"
+      ]
+    },
+    {
+      "id": "217-water-food-is-reuse-new-supply",
+      "slug": "water-food-is-reuse-new-supply",
+      "kind": "answer",
+      "title": "Does recycled water count as new water supply?",
+      "summary": "It can provide a new usable supply pathway without creating water from nothing.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "The accounting question is what boundary is being used. A reclaimed product may replace a particular user's demand for another supply, but that does not by itself establish the change in the wider catchment balance. PUB's description is useful because it distinguishes different end uses. FTFN would ask where the used water previously went, which demand the new product serves and how the flows are counted. A reuse volume should not automatically be added to every other supply total if that double-counts the same water. This is a proposed accounting test, not a calculated water balance for Singapore."
+          ],
+          "source_ids": [
+            "water-food-newater-process",
+            "water-food-water-accounting"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A new usable supply pathway still needs a non-duplicative water balance."
+      ],
+      "limits": "A supply-pathway explanation is not an admitted basin balance.",
+      "next_evidence": "Obtain matched inflow, delivery, discharge and substitution records.",
+      "related_slugs": ["water-food-newater", "water-food-field-versus-basin"]
+    },
+    {
+      "id": "217-water-food-does-drip-save-water",
+      "slug": "water-food-does-drip-save-water",
+      "kind": "answer",
+      "title": "Does more efficient irrigation necessarily conserve a basin's water?",
+      "summary": "Not from an equipment specification alone.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "A field and a basin are different accounting units. The relevant evidence must identify which flows changed, whether they remain available elsewhere and what happened to the activity using them. FTFN would separately describe benefits such as a more manageable service, then test the broader conservation claim. Neither a positive nor a negative basin result should be assumed before that test. Morocco's programme context makes the governance question visible, but the approval itself cannot settle it. A responsible account should name the unmeasured component rather than converting an aspiration into a resource-saving number."
+          ],
+          "source_ids": [
+            "water-food-reswag-approval",
+            "water-food-water-accounting"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Test basin conservation separately from equipment efficiency or service quality."
+      ],
+      "limits": "No outcome is inferred for a participating farmer or basin.",
+      "next_evidence": "Seek compatible service and resource accounts across a defined period.",
+      "related_slugs": ["water-food-reswag", "water-food-field-versus-basin"]
+    },
+    {
+      "id": "217-water-food-what-does-completed-mean",
+      "slug": "water-food-what-does-completed-mean",
+      "kind": "answer",
+      "title": "What does a completed adaptation project establish?",
+      "summary": "Completion establishes a bounded delivery milestone, not permanent immunity to changing conditions.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "The Dutch programme account explicitly distinguishes an earlier completed programme from a later successor. FTFN applies the same principle more generally: attach completion to an identified scope, then examine continuing performance separately. Later work does not automatically mean the earlier intervention failed, and an old completion notice cannot prove that new works have finished. Readers should look for a clear chronology, an explicit boundary and the assumptions behind any protection or service claim. If those assumptions change, the account needs an update without silently erasing the original achievement."
+          ],
+          "source_ids": [
+            "water-food-river-programme"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Attach completion to its delivered scope and retain later obligations separately."
+      ],
+      "limits": "No present protection standard is inferred for individual properties.",
+      "next_evidence": "Retrieve the exact decision or completion record for the claimed scope.",
+      "related_slugs": ["water-food-room-for-river", "water-food-quality-versus-quantity"]
+    },
+    {
+      "id": "217-water-food-can-a-trial-generalize",
+      "slug": "water-food-can-a-trial-generalize",
+      "kind": "answer",
+      "title": "When can a field trial support a wider recommendation?",
+      "summary": "Only when the proposed use is assessed against the trial's actual conditions and limits.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "The Eastern India study distinguishes crop systems and configurations. A wider recommendation must retain those distinctions and identify what is known about the receiving setting. FTFN would examine whether the local intervention, comparator, service access and outcome definition match closely enough for the evidence to be useful. It would also separate a result measured in the experiment from an implementation hypothesis about equipment access or behaviour. The trial can narrow uncertainty without removing it. A national adoption claim or economic forecast requires additional evidence rather than a larger multiplier applied to the trial result."
+          ],
+          "source_ids": [
+            "water-food-india-field-study"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A larger intended audience does not enlarge a trial's tested conditions."
+      ],
+      "limits": "This is an evidence-reading framework, not agronomic advice for a specific farm.",
+      "next_evidence": "Review full methods, local constraints and implementation evidence.",
+      "related_slugs": ["water-food-eastern-india-levelling", "water-food-field-versus-basin"]
+    },
+    {
+      "id": "217-water-food-satellite-versus-farm",
+      "slug": "water-food-satellite-versus-farm",
+      "kind": "answer",
+      "title": "Can satellite-derived climate data prove a farm intervention worked?",
+      "summary": "Climate context can inform an assessment, but it is not automatically a farm-level outcome measurement.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "NASA POWER documents satellite and model-based inputs with defined spatial and temporal support. FTFN would preserve the product version, grid, parameter and period before using such information. A regional environmental estimate and an observed change in a particular farm's water use answer different questions. To connect them, an analysis needs a justified method, a suitable local comparison and a transparent uncertainty treatment. A convenient API does not remove that work. This edition reviews the documentation only; it has not extracted a grid-cell series or validated one against a named farm."
+          ],
+          "source_ids": [
+            "water-food-power-method"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Environmental context is not a substitute for a measured intervention outcome."
+      ],
+      "limits": "No intervention effect or local weather observation is asserted.",
+      "next_evidence": "Specify the exact product and validate its suitability for the proposed analysis.",
+      "related_slugs": ["water-food-reswag", "water-food-country-data-local-project"]
+    },
+    {
+      "id": "217-water-food-country-data-local-project",
+      "slug": "water-food-country-data-local-project",
+      "kind": "answer",
+      "title": "Can national water statistics evaluate an individual project?",
+      "summary": "They provide context but cannot, by themselves, attribute a result to an individual project.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "AQUASTAT's methodology describes national reporting and validation. That national boundary matters. A project may serve only part of a country, use a different period or change alongside other interventions. FTFN would not label a national change as the project's effect without a defensible linking method. The first task is to identify which statistic is being used, what it measures and whether its metadata remain compatible over time. Missing country observations should stay missing unless a separately disclosed estimation method is justified. Local project performance still needs evidence at the appropriate receiving-system level."
+          ],
+          "source_ids": [
+            "water-food-aquastat-method"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep national context separate from attribution to a named local project."
+      ],
+      "limits": "No national series was downloaded or attributed to a project.",
+      "next_evidence": "Inspect the exact variable, country records, flags and revision history.",
+      "related_slugs": ["water-food-reswag", "water-food-satellite-versus-farm"]
+    }
+  ],
+  "translations": []
+}

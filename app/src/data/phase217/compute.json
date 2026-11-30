@@ -1,0 +1,803 @@
+{
+  "id": "217-COMPUTE",
+  "slug": "compute",
+  "title": "Powering the Compute Economy",
+  "question": "What determines where advanced computing can actually operate?",
+  "summary": "Electricity, storage, cooling and rules are connected but non-interchangeable parts of delivering useful computing.",
+  "topics": [
+    "Chips and Compute",
+    "Energy",
+    "Water",
+    "Policy and Standards"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "compute-iea",
+      "title": "Energy and AI: executive summary (2025 edition)",
+      "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+      "publisher": "International Energy Agency",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "2025 model, scenario uncertainty and local grid-integration discussion.",
+      "limitations": "Modelled outlook, not a 2026 census or a named-facility commissioning record."
+    },
+    {
+      "id": "compute-lbnl",
+      "title": "2024 United States Data Center Energy Usage Report: publication record",
+      "url": "https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+      "publisher": "Lawrence Berkeley National Laboratory",
+      "published_date": "2024-12-19",
+      "inspected_date": "2026-11-29",
+      "scope": "Report identity, historical-estimation basis and scenario horizon.",
+      "limitations": "Publication page and abstract inspected; no workbook or plant-level observation extracted."
+    },
+    {
+      "id": "compute-cru",
+      "title": "Decision on new electricity connection policy for data centres",
+      "url": "https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/",
+      "publisher": "Commission for Regulation of Utilities, Ireland",
+      "published_date": "2025-12-12",
+      "inspected_date": "2026-11-29",
+      "scope": "Regulator's decision summary: generation/storage, additional renewables and location constraints.",
+      "limitations": "Summary is not the full application-specific legal instrument, connection offer or proof of compliance."
+    },
+    {
+      "id": "compute-singapore",
+      "title": "Response to parliamentary question on limits on Singapore's total data centre capacity",
+      "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-limits-on-singapore-s-total-data-centre-capacity/",
+      "publisher": "Singapore Ministry of Digital Development and Information",
+      "published_date": "2026-03-03",
+      "inspected_date": "2026-11-29",
+      "scope": "Resource-envelope approach, efficiency metrics and competitive allocation.",
+      "limitations": "Policy response, not allocated capacity, an enacted new statute or a commissioned facility."
+    },
+    {
+      "id": "compute-hornsdale",
+      "title": "Hornsdale expansion operations report H1 2023: ARENA report extract",
+      "url": "https://arena.gov.au/knowledge-bank/neoen-hornsdale-power-reserve-expansion-hprx-operations-report-h12023/",
+      "publisher": "Australian Renewable Energy Agency; report by Neoen",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "H1 2023 report description and inverter-headroom extract; page last updated October 25, 2023.",
+      "limitations": "Landing-page text inspected, not a new full-PDF or interval-data acquisition; no availability-series admission."
+    },
+    {
+      "id": "compute-manatee",
+      "title": "Manatee Energy Storage Center",
+      "url": "https://www.fpl.com/energy-my-way/battery-storage/manatee-battery.html",
+      "publisher": "Florida Power & Light",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Owner's 409 MW and 900 MWh description and prospective savings language.",
+      "limitations": "Undated owner overview; claimed future savings are not measured savings or independently established reliability."
+    }
+  ],
+  "articles": [
+    {
+      "id": "compute-powering-the-compute-economy",
+      "slug": "compute-powering-the-compute-economy",
+      "kind": "analysis",
+      "title": "Powering the compute economy: the place matters as much as the processor",
+      "summary": "A useful computing service depends on a chain of electrical, thermal, institutional and commercial decisions. FTFN's central interpretation is that the scarce resource is not simply electricity in the abstract: it is dependable service at a particular connection point, under enforceable conditions and within a local resource budget.",
+      "sections": [
+        {
+          "heading": "Start at the connection point",
+          "paragraphs": [
+            "A global forecast can explain why electricity deserves attention without telling a planner whether a particular campus can connect. The IEA's 2025 assessment treats geographic concentration and network constraints as important alongside the overall growth of computing. That distinction changes the reporting question. Instead of asking whether a country has enough annual generation, ask which substation serves the site, which reinforcement is required, who finances it, and whether the expected delivery dates align. A national surplus cannot by itself answer those questions.",
+            "FTFN would assess a proposed campus as a sequence of dependencies, not a single investment number. Land control, planning permission, connection terms, equipment procurement, construction, energization and occupied server capacity have different owners and clocks. An announcement can be credible while several of those dependencies remain open. Conversely, a modest expansion within an existing serviced site may become useful sooner than a much larger proposal. That is a delivery hypothesis to test with project records, not a ranking of technologies."
+          ],
+          "source_ids": [
+            "compute-iea"
+          ]
+        },
+        {
+          "heading": "An energy balance is not a reliability contract",
+          "paragraphs": [
+            "Annual electricity describes accumulated consumption. Connection capacity describes a permitted or designed rate of power transfer. Reliability concerns whether the service is available when required. Mixing those three concepts can make a campus appear either more secure or more demanding than the evidence supports. A sensible project account therefore keeps forecast annual use, contracted import capacity and observed interruption performance in separate fields. It also distinguishes facility consumption from the electricity used directly by information technology equipment.",
+            "Ireland's regulator illustrates how an electricity system can attach conditions to new computing demand. Its December 2025 decision summary links connections to generation or storage, additional renewable electricity and assessment of local network constraints. The important editorial lesson is that these are several obligations, not one green label. A renewable contract may address annual procurement while a connection assessment addresses a different physical problem. This edition describes the regulator's stated approach; it does not certify any applicant's compliance."
+          ],
+          "source_ids": [
+            "compute-cru"
+          ]
+        },
+        {
+          "heading": "Efficiency requires a denominator and a boundary",
+          "paragraphs": [
+            "Singapore's March 2026 parliamentary response describes data-centre growth within resource and environmental constraints, using power and water effectiveness in competitive capacity assessment. This frames efficiency as part of allocating a scarce urban resource. It does not establish that every efficient proposal should be built, or that all proposed capacity has already been delivered. The receiving system still has to support the chosen development.",
+            "For readers comparing facilities, a ratio is a beginning rather than a verdict. The useful questions are what sits inside the measurement boundary, which period was measured, how much useful computing work was delivered and whether the workload changed. A lower overhead ratio can coexist with higher absolute demand after expansion. Water accounting adds another boundary: direct facility use is different from water associated with electricity supply. A project should disclose both where material, rather than allowing improvement in one ledger to conceal pressure in another."
+          ],
+          "source_ids": [
+            "compute-singapore",
+            "compute-lbnl"
+          ]
+        },
+        {
+          "heading": "Storage buys specific services, not unlimited independence",
+          "paragraphs": [
+            "Two battery cases show why a storage label is insufficient. FPL describes Manatee using both a power rating and an energy rating. ARENA's Hornsdale report extract discusses inverter response and available headroom. These are distinct descriptions of capability. Neither can be reduced to the claim that installing a battery makes a computing campus continuously self-sufficient. This edition uses the cases to clarify questions, not to claim either battery supplies a particular data centre.",
+            "A reader evaluating storage should first name the service: brief interruption ride-through, shifting energy between hours, frequency response, or a longer supply shortage. Then identify the duty cycle, state-of-charge assumptions, recharge opportunity and competing commitments. Equipment may be technically capable of several services without being able to deliver all of them simultaneously. The commercial contract matters because it determines which obligation takes precedence. A credible resilience account explains that priority and tests adverse sequences, rather than showing only one favourable event."
+          ],
+          "source_ids": [
+            "compute-manatee",
+            "compute-hornsdale"
+          ]
+        },
+        {
+          "heading": "Who receives the benefit, and who carries the exposure?",
+          "paragraphs": [
+            "The distributional question is as important as the engineering question. A new campus can create demand for skilled work and infrastructure while also changing the timing of network investment. Whether that is beneficial to existing customers depends on the applicable arrangements and subsequent results. FTFN would look for cost allocation, enforceable commitments, cancellation provisions and the assets that remain useful if demand arrives late. It would not infer a subsidy or a consumer benefit from the size of the project alone.",
+            "The same discipline applies to environmental claims. Procurement, physical dispatch, local emissions, water consumption and regional resilience are related but separate accounts. A project might improve one while leaving another unresolved. Reporting them separately makes disagreement more productive: readers can identify whether the dispute concerns the facts, the choice of baseline or the allocation of benefits. None of the selected policy summaries supplies a complete household-cost or local-health evaluation; those outcomes remain questions for distinct evidence."
+          ],
+          "source_ids": [
+            "compute-cru",
+            "compute-singapore"
+          ]
+        },
+        {
+          "heading": "A practical reading order",
+          "paragraphs": [
+            "Begin with the local constraint, then the proposed remedy, the responsible party, the delivery milestone and the operating test. Read forecasts as scenarios with assumptions, not future observations. Berkeley Lab's report record explicitly distinguishes historical estimates from a scenario range; that is the right model for communicating uncertainty without abandoning useful analysis. A forecast can guide procurement and planning even when its point estimate is not guaranteed.",
+            "The strongest next stories will connect a promised remedy to a dated service outcome: a completed reinforcement, an accepted connection, a documented operating interval, or a correction to an earlier expectation. The ambition is explanatory precision, not automatic optimism or pessimism. A successful compute economy is one whose physical dependencies can be explained and whose benefits can be checked. This edition supplies the questions and bounded examples; it does not announce that any jurisdiction has solved the entire chain."
+          ],
+          "source_ids": [
+            "compute-lbnl",
+            "compute-iea"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Ask what can be delivered at the actual connection point, not only what is generated nationally.",
+        "Separate annual energy, connection capacity, resource efficiency and observed reliability.",
+        "Treat storage and procurement as defined services with conditions, not universal guarantees."
+      ],
+      "limits": "This is a comparative editorial framework grounded in selected primary artifacts, not a technical design, legal interpretation, current global inventory or admitted operating-performance series.",
+      "next_evidence": "The next useful evidence is exact connection terms, completed reinforcement and compatible operating observations for a named campus.",
+      "related_slugs": [
+        "compute-ireland-connection-conditions",
+        "compute-singapore-resource-envelope",
+        "compute-hornsdale-manatee-comparison"
+      ]
+    },
+    {
+      "id": "compute-hornsdale-service-headroom",
+      "slug": "compute-hornsdale-service-headroom",
+      "kind": "case",
+      "title": "Hornsdale: why the available headroom matters",
+      "summary": "Hornsdale is useful to this edition because its reported grid-forming work makes the limits of a battery's response visible. It is not presented as a data-centre battery or as proof that storage can meet every kind of reliability requirement.",
+      "sections": [
+        {
+          "heading": "What the selected artifact establishes",
+          "paragraphs": [
+            "ARENA's H1 2023 report landing page describes operations after grid-forming capability was introduced. Its technical extract explains that an inverter's response is constrained by its output limit and its operating setpoint. The date of this inspection does not move those observations into 2026. It is a historical operating example, and the underlying site remains the existing Hornsdale identity."
+          ],
+          "source_ids": [
+            "compute-hornsdale"
+          ]
+        },
+        {
+          "heading": "What the example changes",
+          "paragraphs": [
+            "FTFN's interpretation is that reserve capability must be described relative to the starting condition. Imagine two otherwise similar operating moments: in one, an asset is already heavily committed; in the other, it has more room to change output. The same equipment label does not imply the same response margin. A useful comparison therefore needs the duty being performed, the initial condition and the event being assessed. This is a methodological illustration, not a simulation of Hornsdale or a reconstructed dispatch event.",
+            "That distinction also separates a sophisticated technical capability from a complete public-benefit claim. A demonstrated response could be important without establishing year-round availability, customer savings or a quantified reduction in blackout risk. Those conclusions need additional records and their own comparison assumptions. Treating them separately gives the technical achievement credit without making it carry claims that were never tested."
+          ],
+          "source_ids": [
+            "compute-hornsdale"
+          ]
+        },
+        {
+          "heading": "How to use the case",
+          "paragraphs": [
+            "For a reader considering a storage proposal, Hornsdale suggests asking which service is promised and which operating conditions support it. For an editor, it suggests preserving changes in software, settings and service configuration before comparing periods. For a regulator or purchaser, it suggests examining whether obligations reserve the necessary capability. These are FTFN's applications of the example, not statements that the selected artifact authorizes a particular procurement choice."
+          ],
+          "source_ids": [
+            "compute-hornsdale"
+          ]
+        }
+      ],
+      "takeaways": [
+        "An asset's available response depends on operating conditions.",
+        "A technical service result is narrower than a whole-system benefit."
+      ],
+      "limits": "Only the ARENA landing-page extract was freshly inspected; the existing held measurement pilot and earlier reports are unchanged.",
+      "next_evidence": "Acquire defined service intervals, settings, exclusions and denominator information before any recurring-performance claim.",
+      "related_slugs": [
+        "compute-hornsdale-manatee-comparison",
+        "compute-what-is-grid-headroom"
+      ],
+      "country": "Australia",
+      "region": "Oceania",
+      "canonical_route": "/atlas/projects/hornsdale-power-reserve/"
+    },
+    {
+      "id": "compute-manatee-power-energy",
+      "slug": "compute-manatee-power-energy",
+      "kind": "case",
+      "title": "Manatee: power, stored energy and the claim about savings",
+      "summary": "Manatee shows how an operating battery can be described accurately without treating every owner's benefit statement as a measured result. The facility's nameplate information is useful, but it does not answer the complete question of dependable service.",
+      "sections": [
+        {
+          "heading": "Two ratings, two meanings",
+          "paragraphs": [
+            "FPL's overview gives Manatee a power rating of 409 MW and an energy figure of 900 MWh. It also locates the storage alongside its existing solar facility and presents a prospective lifetime-savings claim. This edition preserves the distinction between those equipment descriptors and an outcome that would need an evaluated baseline. The page is undated; its retrieval is not a commissioning date."
+          ],
+          "source_ids": [
+            "compute-manatee"
+          ]
+        },
+        {
+          "heading": "The operational questions",
+          "paragraphs": [
+            "The comparison a reader actually needs depends on the proposed job. A high-power response over a short interval is not the same product as supplying a smaller load across a long outage. Charging opportunities, operating reserve, equipment losses and other commitments can change the service that is feasible. Those are questions to investigate, not adjustments calculated here. Dividing nameplate quantities may produce a useful idealized duration, but it cannot establish an observed performance guarantee.",
+            "FTFN would also keep the battery, the nearby solar equipment and other generating units separate. Co-location can matter for planning, yet it does not make every adjacent asset's output a battery result. Similarly, a system-level customer saving cannot be attributed to one device merely because that device is part of a wider investment program. The selected overview supports the owner's account; a causal cost estimate would require a transparent alternative and the relevant spending and dispatch records."
+          ],
+          "source_ids": [
+            "compute-manatee"
+          ]
+        },
+        {
+          "heading": "A better public account",
+          "paragraphs": [
+            "A useful follow-up would explain the service obligation, show what was delivered during defined intervals and distinguish realized costs from expected lifetime benefits. The existing FTFN canonical account retains its earlier monthly acquisition; this new essay does not replace it or claim all operational evidence is missing. Its contribution is to show why a familiar headline figure cannot settle every question about an already operating asset."
+          ],
+          "source_ids": [
+            "compute-manatee"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep MW and MWh separate.",
+        "Owner forecasts deserve attribution and later evaluation."
+      ],
+      "limits": "No new monthly series, availability estimate, retirement finding or independent savings evaluation is admitted.",
+      "next_evidence": "Compare the named battery's operating records with an explicit service requirement and cost baseline.",
+      "related_slugs": [
+        "compute-hornsdale-manatee-comparison",
+        "compute-mw-versus-mwh"
+      ],
+      "country": "United States",
+      "region": "North America",
+      "canonical_route": "/atlas/projects/manatee-battery-storage/"
+    },
+    {
+      "id": "compute-ireland-connection-conditions",
+      "slug": "compute-ireland-connection-conditions",
+      "kind": "case",
+      "title": "Ireland: a connection policy is a delivery contract in stages",
+      "summary": "Ireland's data-centre connection debate is useful because it exposes the difference between accepting investment demand and establishing how the electricity system will support it. This case concerns a regulatory policy, not a new counted project.",
+      "sections": [
+        {
+          "heading": "The dated policy position",
+          "paragraphs": [
+            "The CRU's December 12, 2025 summary combines generation or storage requirements, additional renewable procurement and location-specific network assessment. It also describes an implementation process through system operators. These separate conditions address different parts of the electricity problem; the summary is not an applicant's approved connection offer."
+          ],
+          "source_ids": [
+            "compute-cru"
+          ]
+        },
+        {
+          "heading": "The important distinction",
+          "paragraphs": [
+            "FTFN reads the policy as an attempt to connect private expansion with public-system constraints. Its effectiveness cannot be inferred from publication alone. The consequential questions are whether the associated resources arrive when the new demand arrives, whether the relevant network can transfer power, and what happens when one part of the plan is delayed. A rule may clarify expectations while its implementation remains dependent on planning, construction and commercial arrangements.",
+            "The case also helps distinguish an annual renewable-energy commitment from continuous physical supply. Matching energy across a year answers a different question from meeting demand during a particular stressed interval. That difference is not an accusation that either approach is meaningless. It identifies what each claim can establish and why both may appear in the same policy. Readers should resist treating a favourable annual account as evidence that a local connection constraint has disappeared."
+          ],
+          "source_ids": [
+            "compute-cru"
+          ]
+        },
+        {
+          "heading": "What would make the next story stronger",
+          "paragraphs": [
+            "A project-level account would pair the specific offer and applicant commitments with the enabling asset's actual milestones. It would show who owns each obligation and what remains conditional. A public-interest evaluation would separately examine effects on other customers, resource use and service quality. None of those results is invented here. This is a policy-to-delivery case study, not legal advice about thresholds, exemptions or compliance for an individual applicant."
+          ],
+          "source_ids": [
+            "compute-cru"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Policy adoption and project compliance are different facts.",
+        "Annual energy and stressed-interval adequacy require different evidence."
+      ],
+      "limits": "The regulator's summary was inspected; this is not an exhaustive reading of the decision or later implementation instruments.",
+      "next_evidence": "Select an exact applicant only when its connection and enabling-resource documents are available.",
+      "related_slugs": [
+        "compute-ireland-singapore-comparison",
+        "compute-does-renewable-contract-guarantee-power"
+      ],
+      "country": "Ireland",
+      "region": "Europe",
+      "canonical_route": null
+    },
+    {
+      "id": "compute-singapore-resource-envelope",
+      "slug": "compute-singapore-resource-envelope",
+      "kind": "case",
+      "title": "Singapore: allocating computing capacity within a resource envelope",
+      "summary": "Singapore offers a contrasting way to frame digital growth: assess it alongside scarce resources rather than discussing demand as an unlimited entitlement. The selected evidence is a ministry's parliamentary response, not a facility acceptance certificate.",
+      "sections": [
+        {
+          "heading": "What the government said",
+          "paragraphs": [
+            "On March 3, 2026, MDDI stated that Singapore did not have a predetermined upper limit on data-centre capacity, while describing a calibrated approach within resource constraints and environmental commitments. It identified power and water effectiveness as assessment metrics for competitive allocation. The response also referred to forthcoming legislation; that reference is not evidence that the legislation was enacted."
+          ],
+          "source_ids": [
+            "compute-singapore"
+          ]
+        },
+        {
+          "heading": "Why the framing matters",
+          "paragraphs": [
+            "FTFN's interpretation is that the policy question becomes which additional computing activity should receive access to finite supporting systems. An allocation mechanism can compare proposals, but its criteria still need to be connected to observable delivery. Efficient design, realized operating efficiency and useful digital output are distinct stages of evidence. A promised ratio should not silently become a measured result after selection.",
+            "The case is especially useful for understanding absolute versus relative performance. A facility can become more efficient per unit of activity while its total demand rises as activity expands. Whether that is acceptable depends on the resource budget and public objectives, not on the ratio alone. The same reasoning applies to cooling: reducing one input may change another, and a local account should make those boundaries visible. This essay identifies the questions; it does not supply an unobserved water or carbon balance for Singapore."
+          ],
+          "source_ids": [
+            "compute-singapore"
+          ]
+        },
+        {
+          "heading": "A credible next comparison",
+          "paragraphs": [
+            "To compare successful proposals, FTFN would seek the exact allocation terms, the delivered facility, the measurement interval and any changes in scope. It would distinguish selected capacity from built and occupied capacity. It would also ask how compliance and corrective action are reported. An official statement of policy is valuable evidence of the government's approach, but it is not a census of results across every operator."
+          ],
+          "source_ids": [
+            "compute-singapore"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No fixed ceiling does not mean no constraints.",
+        "Compare measured resource use and useful output, not design claims alone."
+      ],
+      "limits": "This is a national policy-context case; it adds no project identity, capacity total or new statutory finding.",
+      "next_evidence": "Follow a named award into construction, commissioning and published operating measurements.",
+      "related_slugs": [
+        "compute-ireland-singapore-comparison",
+        "compute-does-efficiency-cut-total-demand"
+      ],
+      "country": "Singapore",
+      "region": "Asia",
+      "canonical_route": null
+    },
+    {
+      "id": "compute-ireland-singapore-comparison",
+      "slug": "compute-ireland-singapore-comparison",
+      "kind": "comparison",
+      "title": "Ireland and Singapore: different questions behind the capacity headline",
+      "summary": "The two selected policy accounts should be compared as approaches to governing new demand, not as a league table of national performance. One cannot infer which jurisdiction delivers better outcomes from the existence of a policy statement.",
+      "sections": [
+        {
+          "heading": "What is being allocated?",
+          "paragraphs": [
+            "Ireland's regulator emphasizes the conditions under which new electricity demand connects. Singapore's ministry describes growth within a resource envelope and competitive assessment. Both connect digital development with physical systems, but they are not the same instrument. A fair comparison starts by naming the decision each institution controls, the actors subject to it and the stage at which obligations become enforceable. A national policy can shape many projects without supplying a project-level result."
+          ],
+          "source_ids": [
+            "compute-cru",
+            "compute-singapore"
+          ]
+        },
+        {
+          "heading": "A useful comparison has several columns",
+          "paragraphs": [
+            "FTFN proposes comparing five questions: who requests capacity; what supporting resources are required; how location is assessed; what measurements are reported; and what happens if the plan changes. That structure makes institutional differences intelligible without flattening them into a single score. It also prevents an applicant's design from being confused with the system operator's acceptance or a ministry's long-term aspiration.",
+            "The reader should ask which constraints can be shifted and which cannot. A workload may have some scheduling or location options, while a local connection and cooling arrangement remain physical commitments. Whether flexibility is useful depends on the actual service being delivered and the terms under which it can change. Neither selected policy summary proves a universal flexibility capability. The relevant comparison is therefore how a framework tests and values flexibility, not whether an industry is labelled flexible."
+          ],
+          "source_ids": [
+            "compute-cru",
+            "compute-singapore"
+          ]
+        },
+        {
+          "heading": "Where a verdict would be premature",
+          "paragraphs": [
+            "An outcome comparison would require similar cohorts and observation windows: accepted applications, time to useful service, realized resource use, compliance and effects on existing customers. Different national sizes and industry structures complicate totals. A larger delivered capacity number could reflect a larger market rather than a better policy, while a smaller number could reflect deliberate resource priorities rather than failure. These are alternative interpretations to investigate, not conclusions about either country.",
+            "The next comparative edition should follow a small number of exact applications through the two systems. Until then, the defensible finding is that computing growth is mediated by institutions as well as hardware. The policy documents make those choices visible. They do not settle the distribution of benefits or establish that every promised supporting investment has arrived."
+          ],
+          "source_ids": [
+            "compute-cru",
+            "compute-singapore"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Compare decision mechanisms before comparing totals.",
+        "Do not convert a policy requirement into a verified applicant outcome."
+      ],
+      "limits": "The selected documents differ in purpose and coverage; no policy-effectiveness score, legal equivalence or causal result is offered.",
+      "next_evidence": "Acquire matched application-to-operation histories and document differences in coverage.",
+      "related_slugs": [
+        "compute-ireland-connection-conditions",
+        "compute-singapore-resource-envelope"
+      ]
+    },
+    {
+      "id": "compute-hornsdale-manatee-comparison",
+      "slug": "compute-hornsdale-manatee-comparison",
+      "kind": "comparison",
+      "title": "Hornsdale and Manatee: compare the service before comparing the battery",
+      "summary": "Both examples concern battery storage, but the selected artifacts answer different questions. Hornsdale's report extract concerns response conditions; Manatee's overview emphasizes equipment scale and owner-reported benefits. They cannot support a simple better-battery ranking.",
+      "sections": [
+        {
+          "heading": "Begin with the job",
+          "paragraphs": [
+            "A service comparison begins with the problem to be solved. A purchaser may need a rapid change in power, energy supplied across an extended interval, or a combination of duties. The required measurement follows from that choice. Counting equipment or comparing one headline rating without naming the job risks selecting evidence that is impressive but irrelevant. The same principle applies when a data centre evaluates its own backup system."
+          ],
+          "source_ids": [
+            "compute-hornsdale",
+            "compute-manatee"
+          ]
+        },
+        {
+          "heading": "Keep capability and commitment separate",
+          "paragraphs": [
+            "Hornsdale's selected extract highlights operating headroom; Manatee's selected overview reports power and energy. The first invites questions about the starting condition and response margin. The second invites questions about the intended interval and charging conditions. Those are complementary ways of understanding a storage resource. Neither source supplies a matched test in which both assets delivered the same service under equivalent conditions.",
+            "FTFN would compare documented capability, contracted commitment and actual delivery as separate layers. Capability says what an asset can do under stated conditions. Commitment says what it is obliged to reserve or supply. Delivery says what happened during the relevant period. A technical upgrade can change the first layer before a new commercial service changes the second. An operating report may demonstrate the third for one event without establishing repeat performance across a year."
+          ],
+          "source_ids": [
+            "compute-hornsdale",
+            "compute-manatee"
+          ]
+        },
+        {
+          "heading": "From engineering to public value",
+          "paragraphs": [
+            "Benefits require another comparison. Lower customer costs, avoided interruptions and environmental improvements need an explicit alternative, not merely the presence of new equipment. A well-designed asset might still be underused; a modest asset might be valuable at a particular constraint. These are possibilities, not findings about the two facilities. A credible article identifies the evidence needed to distinguish them and explains which stakeholder receives each benefit.",
+            "This is why FTFN keeps its held measurement work separate from this essay. The comparison adds explanatory value now without manufacturing a shared performance dataset. The next step is not to fill every missing cell with an estimate. It is to choose one well-defined service, obtain compatible observations and publish only the comparisons that survive that test. Unknown is a useful result when the alternative would be a misleading ranking."
+          ],
+          "source_ids": [
+            "compute-hornsdale",
+            "compute-manatee"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Choose the service and interval before selecting the metric.",
+        "Separate equipment capability, contractual commitment and observed delivery."
+      ],
+      "limits": "No common availability, cost or reliability series is admitted; both assets retain their own histories and scope.",
+      "next_evidence": "Seek equivalent service definitions and compatible observation periods before quantitative comparison.",
+      "related_slugs": [
+        "compute-hornsdale-service-headroom",
+        "compute-manatee-power-energy"
+      ]
+    },
+    {
+      "id": "compute-does-renewable-contract-guarantee-power",
+      "slug": "compute-does-renewable-contract-guarantee-power",
+      "kind": "answer",
+      "title": "Does a renewable-electricity contract guarantee continuous power?",
+      "summary": "No: procurement and physical service answer different questions.",
+      "sections": [
+        {
+          "heading": "Direct answer",
+          "paragraphs": [
+            "A renewable contract may support an annual energy or purchasing objective. Continuous service additionally depends on the relevant connection, available supply, network conditions and the service arrangements during disturbances. Ireland's selected policy summary is useful precisely because it describes renewable procurement alongside other connection considerations. FTFN would ask what the contract actually promises, whether timing and location matter, and which party must respond when conditions change. It would not infer that an annual match eliminates the need for separate reliability evidence. Nor does this distinction imply that renewable procurement has no value; it identifies the narrower claim that such a contract can substantiate."
+          ],
+          "source_ids": [
+            "compute-cru"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Check annual procurement and continuous physical supply separately."
+      ],
+      "limits": "Read the contract's actual scope; this is an explanatory distinction, not legal advice.",
+      "next_evidence": "Pair the procurement record with the exact supply and connection arrangements.",
+      "related_slugs": [
+        "compute-ireland-connection-conditions",
+        "compute-who-pays-grid-upgrade"
+      ]
+    },
+    {
+      "id": "compute-mw-versus-mwh",
+      "slug": "compute-mw-versus-mwh",
+      "kind": "answer",
+      "title": "Why are MW and MWh not interchangeable?",
+      "summary": "MW describes a rate of power; MWh describes an amount of energy.",
+      "sections": [
+        {
+          "heading": "Direct answer",
+          "paragraphs": [
+            "A battery can have a large power rating without holding enough energy to sustain that output across every desired interval. Manatee's owner publishes both quantities, which makes it a useful reading example. The right comparison depends on the service: a brief response and a prolonged supply interruption ask different things of the same equipment. Dividing energy by power describes an idealized duration only under simplifying assumptions. It is not an observed availability record, and it does not account for all operating limits, losses or reserved capacity. FTFN therefore retains the two units and asks for the actual duty cycle before making a service claim."
+          ],
+          "source_ids": [
+            "compute-manatee"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match power and energy ratings to the actual service interval."
+      ],
+      "limits": "No actual discharge test or dependable-duration estimate is calculated here.",
+      "next_evidence": "Obtain the operating conditions and measured output for the service interval.",
+      "related_slugs": [
+        "compute-manatee-power-energy",
+        "compute-hornsdale-manatee-comparison"
+      ]
+    },
+    {
+      "id": "compute-what-is-grid-headroom",
+      "slug": "compute-what-is-grid-headroom",
+      "kind": "answer",
+      "title": "What does headroom mean for a grid-forming battery?",
+      "summary": "It is the room available to change output relative to the operating condition and applicable limit.",
+      "sections": [
+        {
+          "heading": "Direct answer",
+          "paragraphs": [
+            "The Hornsdale extract explains why an inverter's response cannot be inferred from its equipment label alone. FTFN uses that lesson to ask what the asset was already doing when a response was needed. A resource heavily committed to one duty may have a different margin for another duty than the same resource at a different setpoint. The relevant answer must identify the service, settings and event rather than assuming a single permanent response value. This is a conceptual explanation, not a reconstructed Hornsdale event or a recommendation for control settings. The exact performance question belongs to a documented operating test."
+          ],
+          "source_ids": [
+            "compute-hornsdale"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Specify the initial operating condition before interpreting response."
+      ],
+      "limits": "The selected source is a historical report extract, not a current service certification.",
+      "next_evidence": "Read settings, starting conditions and event records together.",
+      "related_slugs": [
+        "compute-hornsdale-service-headroom",
+        "compute-hornsdale-manatee-comparison"
+      ]
+    },
+    {
+      "id": "compute-does-efficiency-cut-total-demand",
+      "slug": "compute-does-efficiency-cut-total-demand",
+      "kind": "answer",
+      "title": "Does better data-centre efficiency necessarily reduce total demand?",
+      "summary": "No. Relative efficiency and total resource consumption can move in different directions.",
+      "sections": [
+        {
+          "heading": "Direct answer",
+          "paragraphs": [
+            "A lower resource requirement per unit of activity can coexist with a larger total footprint when the scale of activity increases. Singapore's policy response makes resource effectiveness relevant to capacity assessment, but a ratio alone cannot describe the full public resource budget. A useful account reports the boundary, activity level, period and absolute consumption alongside any efficiency measure. It also explains whether the comparison reflects changed equipment, changed workloads or changed weather conditions. FTFN would treat a promised design ratio differently from an operating measurement. This is an accounting distinction, not a finding that a particular Singapore facility has increased or reduced its footprint."
+          ],
+          "source_ids": [
+            "compute-singapore"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Report absolute resource use beside the efficiency ratio."
+      ],
+      "limits": "No facility-level energy or water result is inferred.",
+      "next_evidence": "Compare measured ratios with absolute use and a consistent workload boundary.",
+      "related_slugs": [
+        "compute-singapore-resource-envelope",
+        "compute-can-forecast-prove-project-demand"
+      ]
+    },
+    {
+      "id": "compute-can-forecast-prove-project-demand",
+      "slug": "compute-can-forecast-prove-project-demand",
+      "kind": "answer",
+      "title": "Can a national forecast establish demand for a particular project?",
+      "summary": "A forecast supplies context, not the project's customer or connection evidence.",
+      "sections": [
+        {
+          "heading": "Direct answer",
+          "paragraphs": [
+            "Berkeley Lab's publication record distinguishes historical estimation from future scenarios. That distinction matters when a developer cites sector growth: even a sound aggregate forecast does not identify the contracts, utilization or timing of one proposed campus. FTFN would keep the scenario's assumptions visible and then seek the project's own evidence. Different demand paths can be explored without asserting that one will occur. A forecast can still be useful for stress testing and planning; its value does not require treating it as a completed observation. The project account becomes stronger when readers can see where the macro context ends and the named commitments begin."
+          ],
+          "source_ids": [
+            "compute-lbnl"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep sector scenarios separate from named customer commitments."
+      ],
+      "limits": "The report abstract was inspected; no new forecast model was reproduced.",
+      "next_evidence": "Seek exact customer commitments, connection terms and staged delivery dates.",
+      "related_slugs": [
+        "compute-powering-the-compute-economy",
+        "compute-does-efficiency-cut-total-demand"
+      ]
+    },
+    {
+      "id": "compute-who-pays-grid-upgrade",
+      "slug": "compute-who-pays-grid-upgrade",
+      "kind": "answer",
+      "title": "Who pays when a computing campus needs a grid upgrade?",
+      "summary": "The answer depends on the applicable arrangements and the exact project, not on its headline investment value.",
+      "sections": [
+        {
+          "heading": "Direct answer",
+          "paragraphs": [
+            "A responsible account should identify which assets are required, who funds them, how obligations are enforced and what happens if demand changes. Ireland's regulator explicitly places connection growth in the context of network constraints, but its summary is not a complete customer-cost allocation ledger. FTFN would not label an upgrade a subsidy or a public benefit without the relevant terms and evidence. Costs, risks and eventual benefits can fall on different parties at different times. The practical next step is to read the project-specific agreement and subsequent expenditure records, keeping forecasts separate from realized charges and results."
+          ],
+          "source_ids": [
+            "compute-cru"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Trace cost allocation and cancellation risk in the actual agreement."
+      ],
+      "limits": "No jurisdiction-wide tariff finding or individual bill impact is calculated.",
+      "next_evidence": "Obtain the relevant agreement, allowed-cost treatment and actual delivery record.",
+      "related_slugs": [
+        "compute-ireland-connection-conditions",
+        "compute-ireland-singapore-comparison"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "compute-powering-the-compute-economy-fr-ca",
+      "slug": "compute-powering-the-compute-economy-fr-ca",
+      "kind": "translation",
+      "title": "Alimenter l'économie informatique : le lieu compte autant que le processeur",
+      "summary": "Un service informatique utile dépend d'une chaîne de décisions électriques, thermiques, institutionnelles et commerciales. Selon l'interprétation centrale de FTFN, la ressource rare n'est pas simplement l'électricité abstraite, mais un service fiable à un point de raccordement précis, assorti de conditions exécutoires et compatible avec un budget local de ressources.",
+      "sections": [
+        {
+          "heading": "Commencer au point de raccordement",
+          "paragraphs": [
+            "Une prévision mondiale peut montrer pourquoi l'électricité mérite notre attention sans indiquer si un campus précis peut être raccordé. L'évaluation de l'AIE publiée en 2025 considère la concentration géographique et les contraintes des réseaux, en plus de la croissance globale de l'informatique. Cette distinction transforme la question journalistique. Plutôt que de demander si un pays produit assez d'électricité sur une année, il faut déterminer quel poste dessert le site, quel renforcement est nécessaire, qui le finance et si les échéances concordent. Un excédent national ne répond pas à lui seul à ces questions.",
+            "FTFN examinerait un campus proposé comme une chaîne de dépendances, et non comme un montant d'investissement unique. La maîtrise du terrain, l'autorisation d'urbanisme, les conditions de raccordement, l'achat d'équipements, la construction, la mise sous tension et l'occupation de la capacité informatique relèvent d'acteurs et d'échéanciers différents. Une annonce peut être crédible alors que plusieurs dépendances restent ouvertes. À l'inverse, une extension modeste sur un site déjà desservi pourrait devenir utile plus tôt qu'un projet beaucoup plus vaste. C'est une hypothèse à vérifier dans les dossiers, pas un classement technologique."
+          ],
+          "source_ids": [
+            "compute-iea"
+          ]
+        },
+        {
+          "heading": "Un bilan énergétique n'est pas un contrat de fiabilité",
+          "paragraphs": [
+            "L'électricité annuelle correspond à une consommation cumulée. La capacité de raccordement décrit un débit de puissance autorisé ou prévu. La fiabilité concerne la disponibilité du service au moment voulu. Confondre ces concepts peut faire paraître un campus plus sûr ou plus exigeant que ne l'indiquent les preuves. Un compte rendu rigoureux conserve donc séparément l'usage annuel prévu, la capacité d'importation contractuelle et les interruptions observées. Il distingue aussi la consommation de l'ensemble du centre de celle de ses seuls équipements informatiques.",
+            "Le régulateur irlandais illustre comment un réseau peut imposer des conditions à une nouvelle demande informatique. Son résumé de décision de décembre 2025 associe les raccordements à de la production ou du stockage, à de l'électricité renouvelable additionnelle et à l'examen des contraintes locales. La leçon éditoriale est qu'il s'agit de plusieurs obligations, pas d'une seule étiquette verte. Un contrat renouvelable peut répondre à un objectif annuel d'approvisionnement, tandis que l'étude de raccordement traite un autre problème physique. Cette édition décrit l'approche déclarée du régulateur; elle ne certifie la conformité d'aucun demandeur."
+          ],
+          "source_ids": [
+            "compute-cru"
+          ]
+        },
+        {
+          "heading": "L'efficacité exige un dénominateur et un périmètre",
+          "paragraphs": [
+            "La réponse parlementaire de Singapour de mars 2026 décrit une croissance des centres de données encadrée par les ressources et les engagements environnementaux, avec des indicateurs d'efficacité énergétique et hydrique dans l'évaluation concurrentielle de capacité. L'efficacité devient ainsi un élément de l'attribution d'une ressource urbaine limitée. Cela ne démontre pas que toute proposition efficace doit être construite, ni que toute capacité proposée a été livrée. Le système d'accueil doit encore soutenir le développement retenu.",
+            "Pour comparer des installations, un ratio est un point de départ plutôt qu'un verdict. Il faut préciser le périmètre de mesure, la période, le travail informatique utile réalisé et les changements de charge de travail. Un meilleur ratio de consommation auxiliaire peut coexister avec une hausse de la demande absolue après une expansion. L'eau ajoute une autre frontière: l'usage direct du centre diffère de l'eau associée à son approvisionnement électrique. Un projet devrait documenter les deux lorsque c'est important, plutôt que de laisser une amélioration dans un bilan masquer une pression dans l'autre."
+          ],
+          "source_ids": [
+            "compute-singapore",
+            "compute-lbnl"
+          ]
+        },
+        {
+          "heading": "Le stockage fournit des services précis, pas une indépendance illimitée",
+          "paragraphs": [
+            "Deux batteries montrent pourquoi l'étiquette stockage ne suffit pas. FPL décrit Manatee par une puissance nominale et une capacité énergétique. L'extrait du rapport Hornsdale publié par ARENA traite de la réponse des onduleurs et de leur marge disponible. Ce sont des capacités distinctes. Aucune ne permet d'affirmer que l'installation d'une batterie rend un campus informatique continuellement autonome. Cette édition utilise ces cas pour clarifier les questions, sans prétendre que l'une ou l'autre batterie alimente un centre de données particulier.",
+            "Pour évaluer un stockage, il faut d'abord nommer le service: traverser une brève interruption, déplacer de l'énergie entre certaines heures, répondre aux variations de fréquence ou couvrir une pénurie prolongée. Il faut ensuite préciser le cycle de fonctionnement, les hypothèses de charge, les possibilités de recharge et les engagements concurrents. Un équipement peut techniquement assurer plusieurs services sans pouvoir tous les fournir simultanément. Le contrat commercial importe, puisqu'il fixe la priorité des obligations. Un compte rendu crédible de résilience explique cette priorité et teste des séquences défavorables, plutôt que de présenter un seul événement favorable."
+          ],
+          "source_ids": [
+            "compute-manatee",
+            "compute-hornsdale"
+          ]
+        },
+        {
+          "heading": "Qui bénéficie, et qui porte le risque?",
+          "paragraphs": [
+            "La répartition des effets importe autant que l'ingénierie. Un nouveau campus peut créer une demande de travail qualifié et d'infrastructures tout en modifiant le calendrier des investissements du réseau. Le bénéfice pour les clients existants dépend des dispositions applicables et des résultats ultérieurs. FTFN rechercherait la répartition des coûts, les engagements exécutoires, les clauses d'annulation et les actifs encore utiles si la demande arrive en retard. La taille du projet ne suffit pas à conclure à une subvention ou à un avantage pour les consommateurs.",
+            "La même rigueur vaut pour les affirmations environnementales. Les achats d'énergie, la production effectivement mobilisée, les émissions locales, la consommation d'eau et la résilience régionale sont des bilans liés mais distincts. Un projet peut en améliorer un tout en laissant un autre irrésolu. Les présenter séparément rend les désaccords plus utiles: le lecteur peut distinguer un différend sur les faits, sur la référence choisie ou sur la répartition des avantages. Aucun résumé de politique retenu ne fournit une évaluation complète des coûts des ménages ou de la santé locale; ces résultats exigent des preuves distinctes."
+          ],
+          "source_ids": [
+            "compute-cru",
+            "compute-singapore"
+          ]
+        },
+        {
+          "heading": "Un ordre de lecture pratique",
+          "paragraphs": [
+            "Commencez par la contrainte locale, puis examinez la solution proposée, le responsable, le jalon de livraison et le test opérationnel. Lisez les prévisions comme des scénarios assortis d'hypothèses, pas comme des observations futures. La fiche du rapport de Berkeley Lab distingue explicitement les estimations historiques d'une plage de scénarios: c'est une bonne manière de communiquer l'incertitude sans renoncer à l'analyse. Une prévision peut guider les achats et la planification même si son estimation centrale n'est pas garantie.",
+            "Les prochains récits les plus solides relieront une solution promise à un résultat de service daté: un renforcement terminé, un raccordement accepté, une période d'exploitation documentée ou une correction d'une attente antérieure. L'ambition est la précision explicative, non l'optimisme ou le pessimisme automatique. Une économie informatique réussie doit permettre d'expliquer ses dépendances physiques et de vérifier ses bénéfices. Cette édition fournit les questions et des exemples délimités; elle n'annonce pas qu'un territoire a résolu toute la chaîne."
+          ],
+          "source_ids": [
+            "compute-lbnl",
+            "compute-iea"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Demander ce qui peut être livré au point de raccordement réel, pas seulement ce qui est produit nationalement.",
+        "Distinguer énergie annuelle, capacité de raccordement, efficacité des ressources et fiabilité observée.",
+        "Traiter stockage et approvisionnement comme des services définis et conditionnels, non des garanties universelles."
+      ],
+      "limits": "Cadre éditorial comparatif fondé sur des documents primaires sélectionnés, et non conception technique, interprétation juridique, inventaire mondial actuel ou série de performance admise.",
+      "next_evidence": "Les prochaines preuves utiles sont les conditions précises de raccordement, le renforcement terminé et des observations opérationnelles compatibles pour un campus nommé.",
+      "related_slugs": [
+        "compute-powering-the-compute-economy",
+        "compute-ireland-connection-conditions",
+        "compute-singapore-resource-envelope"
+      ],
+      "language": "fr-CA",
+      "translation_of": "compute-powering-the-compute-economy"
+    },
+    {
+      "id": "compute-powering-the-compute-economy-es-419",
+      "slug": "compute-powering-the-compute-economy-es-419",
+      "kind": "translation",
+      "title": "Alimentar la economía informática: el lugar importa tanto como el procesador",
+      "summary": "Un servicio informático útil depende de decisiones eléctricas, térmicas, institucionales y comerciales. La interpretación central de FTFN es que el recurso escaso no es solamente la electricidad en abstracto: es un servicio confiable en un punto concreto de conexión, con condiciones exigibles y dentro de un presupuesto local de recursos.",
+      "sections": [
+        {
+          "heading": "Comenzar en el punto de conexión",
+          "paragraphs": [
+            "Una previsión mundial puede explicar por qué la electricidad merece atención sin indicar si un campus específico puede conectarse. La evaluación de la AIE de 2025 considera importantes la concentración geográfica y las restricciones de la red, además del crecimiento general de la informática. Esa distinción cambia la pregunta periodística. En lugar de preguntar si un país genera suficiente energía al año, conviene identificar qué subestación abastece al sitio, qué refuerzo necesita, quién lo financia y si coinciden las fechas de entrega. Un excedente nacional no responde por sí solo esas preguntas.",
+            "FTFN evaluaría un campus propuesto como una secuencia de dependencias, no como una sola cifra de inversión. El control del terreno, los permisos urbanísticos, las condiciones de conexión, la compra de equipos, la construcción, la energización y la ocupación de capacidad informática tienen responsables y plazos distintos. Un anuncio puede ser creíble aunque varias dependencias sigan abiertas. A la inversa, una ampliación modesta en un sitio ya abastecido podría ser útil antes que una propuesta mucho mayor. Es una hipótesis que debe comprobarse con documentos del proyecto, no una clasificación de tecnologías."
+          ],
+          "source_ids": [
+            "compute-iea"
+          ]
+        },
+        {
+          "heading": "Un balance energético no es un contrato de confiabilidad",
+          "paragraphs": [
+            "La electricidad anual describe consumo acumulado. La capacidad de conexión describe una tasa de transferencia de potencia permitida o diseñada. La confiabilidad se refiere a la disponibilidad del servicio cuando se necesita. Mezclar esos conceptos puede hacer que un campus parezca más seguro o más exigente de lo que permiten las pruebas. Por eso, una descripción rigurosa mantiene separados el consumo anual previsto, la capacidad de importación contratada y las interrupciones observadas. También distingue el consumo de toda la instalación del que corresponde directamente a sus equipos informáticos.",
+            "El regulador irlandés muestra cómo un sistema eléctrico puede imponer condiciones a nueva demanda informática. Su resumen de decisión de diciembre de 2025 vincula las conexiones con generación o almacenamiento, electricidad renovable adicional y evaluación de restricciones locales. La lección editorial es que se trata de varias obligaciones, no de una sola etiqueta verde. Un contrato renovable puede atender la compra anual, mientras el estudio de conexión resuelve otro problema físico. Esta edición describe el enfoque declarado del regulador; no certifica el cumplimiento de ningún solicitante."
+          ],
+          "source_ids": [
+            "compute-cru"
+          ]
+        },
+        {
+          "heading": "La eficiencia necesita denominador y límites",
+          "paragraphs": [
+            "La respuesta parlamentaria de Singapur de marzo de 2026 describe el crecimiento de centros de datos dentro de restricciones de recursos y compromisos ambientales, utilizando indicadores de eficiencia energética e hídrica en la evaluación competitiva de capacidad. Así, la eficiencia forma parte de la asignación de un recurso urbano limitado. Eso no demuestra que deba construirse toda propuesta eficiente ni que toda capacidad propuesta ya se haya entregado. El sistema receptor todavía debe sostener el desarrollo elegido.",
+            "Para comparar instalaciones, un cociente es un comienzo, no un veredicto. Hay que identificar qué incluye la medición, su período, el trabajo informático útil realizado y si cambió la carga de trabajo. Una menor proporción de consumo auxiliar puede coexistir con mayor demanda absoluta después de una expansión. El agua añade otro límite: el uso directo de la instalación es distinto del agua asociada al suministro eléctrico. Un proyecto debería informar ambos cuando sean relevantes, sin permitir que una mejora en una cuenta oculte presiones en otra."
+          ],
+          "source_ids": [
+            "compute-singapore",
+            "compute-lbnl"
+          ]
+        },
+        {
+          "heading": "El almacenamiento compra servicios específicos, no independencia ilimitada",
+          "paragraphs": [
+            "Dos casos de baterías muestran por qué no basta la etiqueta de almacenamiento. FPL describe Manatee mediante una potencia nominal y una capacidad energética. El extracto del informe de Hornsdale publicado por ARENA trata la respuesta de los inversores y su margen disponible. Son descripciones diferentes de capacidad. Ninguna permite afirmar que instalar una batería vuelve continuamente autosuficiente a un campus informático. Esta edición utiliza los casos para aclarar preguntas, no para afirmar que alguna de esas baterías abastece a un centro de datos específico.",
+            "Al evaluar almacenamiento, primero debe nombrarse el servicio: superar una interrupción breve, desplazar energía entre horas, responder a variaciones de frecuencia o cubrir una escasez más larga. Después deben identificarse el ciclo operativo, los supuestos de carga, las oportunidades de recarga y otros compromisos. Un equipo puede ser técnicamente capaz de varios servicios sin poder prestarlos todos simultáneamente. El contrato comercial importa porque establece qué obligación tiene prioridad. Una explicación creíble de resiliencia aclara esa prioridad y prueba secuencias adversas, en lugar de mostrar un solo evento favorable."
+          ],
+          "source_ids": [
+            "compute-manatee",
+            "compute-hornsdale"
+          ]
+        },
+        {
+          "heading": "¿Quién recibe el beneficio y quién asume el riesgo?",
+          "paragraphs": [
+            "La distribución de efectos importa tanto como la ingeniería. Un nuevo campus puede generar demanda de trabajo especializado e infraestructura y, a la vez, cambiar el calendario de inversión de la red. Si eso beneficia a los clientes existentes depende de los acuerdos aplicables y de los resultados posteriores. FTFN buscaría la asignación de costos, los compromisos exigibles, las cláusulas de cancelación y los activos que siguen siendo útiles si la demanda llega tarde. El tamaño del proyecto no basta para inferir un subsidio o un beneficio al consumidor.",
+            "La misma disciplina corresponde a las afirmaciones ambientales. La compra de energía, el despacho físico, las emisiones locales, el consumo de agua y la resiliencia regional son cuentas relacionadas pero distintas. Un proyecto podría mejorar una y dejar otra sin resolver. Informarlas por separado hace más productivo el desacuerdo: permite identificar si se discuten hechos, la referencia elegida o la distribución de beneficios. Ninguno de los resúmenes de política seleccionados ofrece una evaluación completa de costos para hogares o de salud local; esos resultados siguen siendo preguntas para evidencia específica."
+          ],
+          "source_ids": [
+            "compute-cru",
+            "compute-singapore"
+          ]
+        },
+        {
+          "heading": "Un orden práctico de lectura",
+          "paragraphs": [
+            "Comience por la restricción local, después por la solución propuesta, el responsable, el hito de entrega y la prueba operativa. Lea las previsiones como escenarios con supuestos, no como observaciones futuras. La ficha del informe de Berkeley Lab distingue explícitamente estimaciones históricas de una gama de escenarios; es una forma adecuada de comunicar incertidumbre sin abandonar el análisis útil. Una previsión puede orientar compras y planificación aunque no esté garantizada su estimación central.",
+            "Las mejores próximas historias conectarán una solución prometida con un resultado de servicio fechado: un refuerzo terminado, una conexión aceptada, un intervalo operativo documentado o una corrección de expectativas anteriores. La ambición es precisión explicativa, no optimismo o pesimismo automáticos. Una economía informática exitosa permite explicar sus dependencias físicas y comprobar sus beneficios. Esta edición aporta preguntas y ejemplos acotados; no anuncia que alguna jurisdicción haya resuelto toda la cadena."
+          ],
+          "source_ids": [
+            "compute-lbnl",
+            "compute-iea"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Preguntar qué puede entregarse en el punto real de conexión, no solamente qué se genera nacionalmente.",
+        "Separar energía anual, capacidad de conexión, eficiencia de recursos y confiabilidad observada.",
+        "Tratar almacenamiento y compras como servicios definidos con condiciones, no como garantías universales."
+      ],
+      "limits": "Marco editorial comparativo basado en documentos primarios seleccionados, no diseño técnico, interpretación jurídica, inventario mundial actual ni serie admitida de desempeño operativo.",
+      "next_evidence": "Las próximas pruebas útiles son las condiciones exactas de conexión, el refuerzo terminado y observaciones operativas compatibles para un campus identificado.",
+      "related_slugs": [
+        "compute-powering-the-compute-economy",
+        "compute-ireland-connection-conditions",
+        "compute-singapore-resource-envelope"
+      ],
+      "language": "es-419",
+      "translation_of": "compute-powering-the-compute-economy"
+    }
+  ]
+}

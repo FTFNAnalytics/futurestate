@@ -1,0 +1,9 @@
+---
+import {practiceLinksFor} from '../../lib/phase217.mjs';
+const links = practiceLinksFor(Astro.url.pathname);
+---
+{links.length > 0 && <aside class="page-section prose-page" aria-label="Further case analysis" data-practice-connections>
+  <h2>Read this system in practice</h2>
+  <p>New comparative context, dated November 29, 2026. These readings do not replace the project's recorded stage or its separate evidence decisions.</p>
+  <ul>{links.map(link=><li><a href={link.route}>{link.title}</a><p>{link.summary}</p></li>)}</ul>
+</aside>}
