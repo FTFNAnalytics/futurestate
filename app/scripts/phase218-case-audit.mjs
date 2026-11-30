@@ -1,0 +1,22 @@
+import {practiceArticles} from '../src/lib/phase217.mjs';
+import {writeFile} from 'node:fs/promises';
+const reasons={
+ 'compute-ireland-connection-conditions':'The object is a national connection-policy framework, not one named data centre. A country or policy reference is related context, not an exact project identity.',
+ 'compute-singapore-resource-envelope':'The account concerns a national allocation and sustainability framework. Neither a generic Singapore place record nor a particular campus is the same object.',
+ '217-AUTOMATION-CASE-02':'Punggol shuttle deployment remains a bounded service narrative. No exact service/route/operator Atlas identity was verified; a Singapore district match would be broader.',
+ '217-AUTOMATION-CASE-03':'Changi baggage-tractor deployment is not the entire airport or a terminal construction project. Retain its operating-system boundary without inventing a counted airport project.',
+ '217-AUTOMATION-CASE-04':'EH216-S certification and production are aircraft/program objects, not interchangeable with an operating location, passenger route or other aviation dossier.',
+ '217-MATERIALS-CASE-02':'HYBRIT combines pilot, demonstration and industrial-development stages. No exact existing scoped project match was verified; Swedish industrial or hydrogen records are not automatic substitutes.',
+ '217-MATERIALS-CASE-03':'SALCOS is the named Salzgitter industrial transition, not HYBRIT or a generic low-carbon-steel identity. A new identity would require its own admission rather than a title similarity.',
+ '217-water-food-newater':'NEWater is a multi-facility reclaimed-water programme. Tuas Nexus is related infrastructure but is not the exact programme and cannot supply a borrowed project identity.',
+ '217-water-food-room-for-river':'Room for the River is a programme of multiple interventions. A Dutch place or one river works project cannot represent the entire programme as an exact match.',
+ '217-water-food-reswag':'RESWAG is a Morocco water-governance and irrigation programme. Retain that programme boundary; transport and urban-water dossiers in Morocco are different objects.',
+ '217-water-food-eastern-india-levelling':'The account is a bounded field-study intervention, not a named infrastructure asset or an entire agricultural region. No new project is counted from the study.',
+ '217-science-alphafold-db':'AlphaFold DB is a research resource and prediction database, not a treatment, laboratory building or generic AI project. Preserve resource identity and avoid a false Atlas match.',
+ '217-science-riken-fugaku-chemistry':'The hybrid RIKEN–IBM–Fugaku workflow is an experiment/system relationship. A supercomputer site, a quantum device and the reported workload are distinct objects.',
+ '217-science-nif-ignition':'NIF ignition is a named experimental achievement within a facility. A fusion-company or power-station dossier is not its exact identity; no power-project admission follows.',
+ '217-science-atlas-open-data':'ATLAS open data is a release/resource, not a new detector, accelerator or construction project. Dataset reuse and project counting remain separate.'
+};
+export const phase218CaseAudit=practiceArticles.filter(a=>a.kind==='case').map(a=>({id:a.id,title:a.title,reading_route:a.route,canonical_route:a.canonical_route??null,disposition:a.canonical_route?'retain_exact_existing_identity':'retain_narrative_only',rationale:a.canonical_route?'The saved exact project binding is retained. New comparative prose does not replace the canonical account, alter its stage or create another project.':reasons[a.id],audit_type:'local_identity_and_commissioning_review_not_new_primary_source_inspection',new_identity_admitted:false}));
+if(phase218CaseAudit.length!==24||phase218CaseAudit.some(a=>!a.rationale))throw new Error('Every prior case requires an individual disposition');
+if(process.argv.includes('--write')){await writeFile(new URL('../../docs/research/phase218-case-audit.json',import.meta.url),JSON.stringify({review_date:'2026-11-29',reviewer:'Codex — AI identity and commissioning review',scope:'Saved Phase217 cases compared with canonical project/reader and named-dossier registries. A non-match means no exact binding was verified; it does not assert that an external project or source does not exist.',cases:phase218CaseAudit,counts:{reviewed:24,exact_retained:9,narrative_retained:15,new_identities:0}},null,2)+'\n');console.log('24 individual dispositions saved; no new Atlas identities.');}

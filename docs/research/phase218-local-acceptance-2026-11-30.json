@@ -1,0 +1,61 @@
+{
+  "phase": 218,
+  "recorded_at": "2026-11-30T06:49:57Z",
+  "status": "Content package and minimum three-feature local milestone complete; publication and full six-feature ambition remain separate",
+  "candidate_digest": "36644cbe1696ebf28bbe88b15ecfd213105b25b141db63415637706d56304163",
+  "validation_receipt": "204-FULL-LOCAL-VALIDATION-2026-11-30-12aa268fc70d",
+  "candidate_artifacts": 4087,
+  "validation_log": "outputs/validation/2026-11-30T06-10-48.133Z-8xY7Er/results.json",
+  "current_validate_finished_at": "2026-11-30T06:48:15.169Z",
+  "all_requested_local_commands_finished_at": "2026-11-30T06:48:19.870Z",
+  "commands": {
+    "current:generate": 0,
+    "current:validate": 0,
+    "verify:phase62": 0,
+    "verify:phase63": 0,
+    "verify:phase64": 0,
+    "verify:phase65": 0,
+    "verify:phase66": 0,
+    "phase218:prototype-test": 0
+  },
+  "content": {
+    "editions": 10,
+    "readings_including_translations": 122,
+    "english_words": 66758,
+    "complete_flagship_translations": 20,
+    "named_case_readings": 30,
+    "source_entries_not_necessarily_unique_urls": 116,
+    "original_diagrams": 12,
+    "reading_paths": 4,
+    "collection_html_routes": 140,
+    "reader_catalog_entries": 544,
+    "portfolio_identities_added": 0
+  },
+  "data": {
+    "owner_approval": "PHASE218-BOUNDED-DATA-USE-2026-11-29",
+    "reproduced_features": ["power", "housing-current", "weather"],
+    "display_values": 125,
+    "supporting_monthly_housing_cells": 414,
+    "deferred_features": ["water", "minerals", "transport"],
+    "measured_series_admitted": 0
+  },
+  "production": {
+    "html_pages": 17135,
+    "top_level_json_exports": 163,
+    "updates": 429,
+    "canonical_source_profiles": 833,
+    "local_references_checked": 743800,
+    "missing_local_targets": 0
+  },
+  "browser_review": "docs/research/phase218-browser-review-2026-11-30.json",
+  "browser_boundary": "Bounded app-browser responsive, keyboard, language and chart/table checks completed. Two download actions reached their preparation state. Saved browser-download file capture was not verified; all three CSV payloads and recipient-gate behavior passed isolated production-handler tests. The failed zero-check headless run remains recorded.",
+  "social": {"x_drafts": 12, "relative_weeks": 4, "scheduled": 0, "published": 0},
+  "independent_human_review": false,
+  "source_health_scope": "Metadata only, not fresh live endpoint verification",
+  "commit_performed": false,
+  "push_performed": false,
+  "hosting_change_performed": false,
+  "publication_authorized": false,
+  "phase216_stewardship_changed": false,
+  "next_action": "Obtain exact-candidate commit/publication approval, then run staged and live deployment checks while retaining Phase 217 for rollback. Do not treat local acceptance as public release or completion of the three deferred data features."
+}

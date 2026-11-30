@@ -5,6 +5,7 @@ import { v1refPhaseDefinitions, v1refProgramId } from "./lib/v1ref-config.mjs";
 import { collectPrimaryRecords, recordId } from "./lib/v1ref-records.mjs";
 import { readerCatalog } from "../src/lib/reader-catalog.mjs";
 import { practiceArticles } from "../src/lib/phase217.mjs";
+import { publicValueArticles } from "../src/lib/phase218-public.mjs";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const appRoot = path.resolve(scriptDir, "..");
@@ -478,7 +479,20 @@ for (const [id, record] of practiceReaderIds) {
   }
 }
 
+const publicValueReaderIds = new Map(publicValueArticles.map((article) => [article.id, {
+  collectionName: "From Possibility to Public Value reader",
+  filePath: article.edition_slug ? path.join(dataRoot, "phase218", "editions", `${article.edition_slug}.json`) : path.join(dataRoot, "phase218", "syntheses.json"),
+  data: article,
+}]));
+for (const [id, record] of publicValueReaderIds) {
+  const matches = readerCatalog.filter((entry) => entry.id === id);
+  if (matches.length !== 1 || matches[0].route !== record.data.route) {
+    errors.push(`${toPosixPath(record.filePath)} contains an unresolved Phase 218 reader route for "${id}".`);
+  }
+}
+
 const allPublicRecordIds = new Map([
+  ...publicValueReaderIds,
   ...practiceReaderIds,
   ...currentReaderIds,
   ...nevadaReaderIds,

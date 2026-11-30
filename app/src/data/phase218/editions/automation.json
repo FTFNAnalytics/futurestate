@@ -1,0 +1,1044 @@
+{
+  "id": "218-AUTOMATION",
+  "slug": "automation",
+  "title": "Automation and Human Work",
+  "question": "When does automation improve a real service, and whose work changes?",
+  "summary": "Follow the whole service from task allocation to recovery, cost and human consequences.",
+  "topics": [
+    "Mobility",
+    "Aviation",
+    "Advanced Manufacturing",
+    "Human Futures"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "218-auto-levels",
+      "title": "Automated vehicle safety",
+      "url": "https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety",
+      "publisher": "NHTSA",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Responsibility distinctions between assistance, conditional automation and bounded automated driving.",
+      "limitations": "General definitions, not a safety endorsement or live service map."
+    },
+    {
+      "id": "218-auto-permits",
+      "title": "Autonomous vehicle program permits issued",
+      "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/autonomous-vehicle-program-permits-issued",
+      "publisher": "California Public Utilities Commission",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Waymo driverless deployment listing and separate airport authorizations.",
+      "limitations": "Listing does not resolve every later operating restriction or establish performance."
+    },
+    {
+      "id": "218-auto-reporting",
+      "title": "AV program quarterly reporting",
+      "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting",
+      "publisher": "California Public Utilities Commission",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Reporting categories and availability of filed operational records.",
+      "limitations": "Index inspected; no operating series extracted or admitted."
+    },
+    {
+      "id": "218-auto-recall",
+      "title": "Recall acknowledgment 26E086",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26E086-9086.pdf",
+      "publisher": "NHTSA",
+      "published_date": "2026-11-23",
+      "inspected_date": "2026-11-29",
+      "scope": "Closed freeway lane risk, scope changes and unfinished final remedy.",
+      "limitations": "Acknowledgment of manufacturer recall; not an independent crash-rate estimate."
+    },
+    {
+      "id": "218-auto-recall-report",
+      "title": "Part 573 safety recall report 26E086",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E086-1357.pdf",
+      "publisher": "Waymo LLC, filed with NHTSA",
+      "published_date": "2026-11-19",
+      "inspected_date": "2026-11-29",
+      "scope": "Manufacturer chronology and interim operating constraints.",
+      "limitations": "Manufacturer account; affected population is not the number of crashes or California passenger trips."
+    },
+    {
+      "id": "218-auto-punggol-plan",
+      "title": "Punggol autonomous shuttle deployment plan",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/9/news-releases/new-autonomous-shuttle-services-to-be-progressively-deployed-in-.html",
+      "publisher": "Land Transport Authority Singapore",
+      "published_date": "2025-09-20",
+      "inspected_date": "2026-11-29",
+      "scope": "Phased route testing, community rides and onboard safety-operator design.",
+      "limitations": "Announcement and stated design; future stages are not assumed completed."
+    },
+    {
+      "id": "218-auto-punggol-open",
+      "title": "Punggol public rides from April 2026",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/3/news-releases/autonomous-shuttle-services-in-punggol-open-for-public-rides-fro.html",
+      "publisher": "Land Transport Authority Singapore",
+      "published_date": "2026-03-04",
+      "inspected_date": "2026-11-29",
+      "scope": "Public opening announcement and distinction between initial free rides and expected revenue service.",
+      "limitations": "Proposed midyear fare and travel-time benefits are not verified current tariff or measured average savings."
+    },
+    {
+      "id": "218-auto-singapore",
+      "title": "Automated and autonomous vehicles",
+      "url": "https://www.mot.gov.sg/what-we-do/automated-autonomous-vehicles/",
+      "publisher": "Singapore Ministry of Transport",
+      "published_date": "2026-10-13",
+      "inspected_date": "2026-11-29",
+      "scope": "Current overview confirms public Punggol rides since April and deployed airside baggage tractors.",
+      "limitations": "Policy overview; employment and productivity language expresses intended benefits, not an independent evaluation."
+    },
+    {
+      "id": "218-auto-changi",
+      "title": "Changi rolls out autonomous tractors",
+      "url": "https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/autonomous-tractors.html",
+      "publisher": "Changi Airport Group",
+      "published_date": "2026-01-20",
+      "inspected_date": "2026-11-29",
+      "scope": "Official indexed release describes two live tractors, remote supervision, test-trip programme and planned expansion.",
+      "limitations": "Substantive official indexed release text inspected; direct text opening returned navigation. Operator report is not audited operating economics."
+    },
+    {
+      "id": "218-auto-changi-work",
+      "title": "Inside Changi's driverless tractor deployment",
+      "url": "https://www.changiairport.com/en/corporate/our-media-hub/publications/changi-journeys/2026/inside-changi-airport-driverless-tractor-success.html",
+      "publisher": "Changi Airport Group",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Official indexed account of multi-year development and planned new operating route.",
+      "limitations": "Direct text opening returned navigation; no claimed measured labour savings drawn from this account."
+    },
+    {
+      "id": "218-auto-work",
+      "title": "What AI exposure indicators reveal about jobs",
+      "url": "https://www.ilo.org/resource/news/new-ilo-brief-explains-what-ai-exposure-indicators-reveal-about-jobs",
+      "publisher": "International Labour Organization",
+      "published_date": "2026-04-17",
+      "inspected_date": "2026-11-29",
+      "scope": "Exposure indicators are not predictions of employment outcomes.",
+      "limitations": "Generative-AI labour research cannot be transferred quantitatively to vehicle automation."
+    },
+    {
+      "id": "218-auto-robots",
+      "title": "Industrial robot systems and safety",
+      "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4",
+      "publisher": "US Occupational Safety and Health Administration",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Integration, maintenance and non-routine work as safety concerns.",
+      "limitations": "Technical guidance, not a safety certification for any featured installation."
+    }
+  ],
+  "articles": [
+    {
+      "id": "218-automation-service-and-work",
+      "slug": "218-automation-service-and-work",
+      "kind": "analysis",
+      "title": "Automation changes the work before it changes the service",
+      "summary": "Automation creates public value when a defined task becomes more dependable, affordable or accessible without hiding the people and institutions needed to keep it working. The practical unit of analysis is the whole service, including recovery, maintenance and assistance, rather than the unattended machine.",
+      "sections": [
+        {
+          "heading": "Define the task and the promise",
+          "paragraphs": [
+            "Start with an ordinary journey. A passenger needs to reach a clinic, not experience a particular driving technology. An airport needs a bag delivered to the correct handling point before a connection closes, not merely a tractor that can navigate. These purposes define different success tests. The passenger service must include booking, boarding, help during disruption and arrival at a usable destination. The baggage service must include custody, dispatch, coupling, routing and recovery. Automating one movement can matter greatly, but it cannot inherit credit for every surrounding step.",
+            "NHTSA's distinctions between assistance and automated driving focus attention on who performs the driving task and who must remain available. For a purchaser or passenger, that division of responsibility is more useful than the word autonomous alone. A system that requires continuous human supervision offers a different service from one that can finish or safely stop within a bounded domain without a passenger taking control. Neither label tells us the fare, the accessibility arrangements or the reliability of the complete journey. Those questions need their own operational account."
+          ],
+          "source_ids": [
+            "218-auto-levels"
+          ]
+        },
+        {
+          "heading": "The operating boundary is part of the product",
+          "paragraphs": [
+            "An automated service works somewhere, under particular conditions, with specific permitted behaviour. Route geometry, roadworks, rain, loading areas and communication coverage can all affect the service design. Treating those boundaries as incidental makes expansion look easier than it is. Adding a new neighbourhood or aircraft stand can introduce a different intersection, an unfamiliar dispatch sequence or a new group of people sharing the space. A useful expansion decision asks which assumptions remain valid and which must be tested again.",
+            "Punggol's phased shuttle programme illustrates bounded deployment: a route is prepared, tested and opened through successive stages. The analytical lesson is not that a fixed route is inherently safe. It is that a narrow domain makes some uncertainties identifiable and gives operators a repeatable setting in which to learn. That learning has value only if it changes procedures, training or system behaviour. A larger route map is therefore neither a substitute for a service record nor an inevitable next step after a successful demonstration."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan"
+          ]
+        },
+        {
+          "heading": "Restrictions can be evidence of learning and of a real limitation",
+          "paragraphs": [
+            "An operating permit and a later corrective action can both be true. California's passenger-service register lists Waymo's driverless deployment authority, while a November 2026 NHTSA recall acknowledgment records a closed-freeway-lane hazard, operating-scope changes and a final remedy still under development. A responsible account retains both facts. It should neither erase the service because a restriction exists nor imply unrestricted capability because a permit was granted earlier.",
+            "For the user, a narrower operating domain can mean a longer journey, a transfer or an unavailable trip. For the operator, it can change dispatch, vehicle utilization and the economics of a service area. For road workers, it can be a necessary protection while a defect is addressed. These effects deserve separate measures. The useful question after a remedy is not simply whether software was installed, but whether the relevant hazardous situation is handled reliably, whether the revised scope is clear, and whether evidence supports restoring the affected service."
+          ],
+          "source_ids": [
+            "218-auto-permits",
+            "218-auto-recall"
+          ]
+        },
+        {
+          "heading": "Recovery is a normal part of the service",
+          "paragraphs": [
+            "A machine can perform many ordinary movements while still needing help in unusual circumstances. The support system must decide when to stop, how to contact a person, who has authority to intervene and how a stranded user or load will be recovered. Those decisions are operational design, not embarrassing exceptions to be omitted from a demonstration. A service with a modest automation domain and dependable recovery may be more useful than a more ambitious service that leaves people uncertain when something goes wrong.",
+            "Changi's January 2026 deployment description pairs driverless baggage tractors with remote supervision. That pairing helps explain why removing a person from a vehicle does not remove human work from the system. Remote staff need usable information, manageable workloads and clear handovers. Field staff still need a safe way to approach equipment. FTFN's interpretation is that recovery capacity should be specified before fleet growth: otherwise a small number of simultaneous exceptions can consume the attention on which the larger automated fleet depends.",
+            "A commissioning plan can make those expectations concrete before the service opens. It can define a normal completed task, the conditions that require assistance and the maximum unresolved workload that triggers a pause. Staff should know who makes that decision and how users are informed. These are proposed evaluation conditions, not results measured in the featured deployments. Their value is that they connect technical performance to an operating choice: continue, limit the service, send support or stop. A purchaser can then ask whether the supplier and the local operator have both funded the required response. Without that shared arrangement, an apparently capable machine can leave a gap between the organization selling movement and the organization responsible for the person or load when movement fails."
+          ],
+          "source_ids": [
+            "218-auto-changi",
+            "218-auto-robots"
+          ]
+        },
+        {
+          "heading": "Count completed service rather than impressive motion",
+          "paragraphs": [
+            "Distance travelled is useful exposure information, but it is not the same as completed passenger service. Trips, passenger miles, empty repositioning, cancellations and assistance requests answer different questions. A change in one metric may have several explanations. More vehicle miles could mean more useful travel or longer empty movements; fewer interventions could mean improvement or a narrower operating domain. A comparison needs the same geography, reporting period, definitions and relevant operating conditions before it can support a conclusion.",
+            "The CPUC's quarterly reporting framework provides a route into operational records, but the existence of a reporting portal is not itself a performance result. For a practical service review, retain the original definitions and explain the denominator. A rider cares about whether a requested trip can be completed, while a city also cares about street use and people outside the vehicle. Both perspectives are legitimate. A dashboard should not compress them into a single success score that makes the underlying trade-offs disappear."
+          ],
+          "source_ids": [
+            "218-auto-reporting"
+          ]
+        },
+        {
+          "heading": "Costs move between tasks and organizations",
+          "paragraphs": [
+            "The economic question is not whether a driver is absent from a seat. It is whether the full service can deliver the required outcome at a sustainable cost. An evaluation would include vehicles, sensors, software, connectivity, cleaning, charging, insurance, support, maintenance, training and recovery. Some costs are paid by the operator, others by an airport, public authority or customer. A low introductory fare cannot reveal this allocation, especially when a pilot is subsidized or designed to collect experience rather than cover costs.",
+            "Compare a manual and automated service over the same duty cycle and demand pattern. A system that works well at steady demand may still need reserve capacity for peaks. A vehicle that saves labour while moving can create new work when loading, securing a passenger or handling an exception. None of this proves automation is uneconomic. It identifies the evidence required to distinguish a genuine productivity gain from costs shifted to another team. Procurement should reward the delivered outcome and make the support obligations visible."
+          ],
+          "source_ids": [
+            "218-auto-punggol-open",
+            "218-auto-changi"
+          ]
+        },
+        {
+          "heading": "The human transition needs its own evidence",
+          "paragraphs": [
+            "A task becoming technically automatable does not establish how many jobs disappear, which workers benefit or whether pay improves. The ILO's warning about AI exposure measures is useful here as a methodological principle, not as a numerical estimate for transport. Exposure describes a possibility; employment outcomes also depend on demand, adoption choices, institutions and the organization of work. A company can automate a task and expand total service, or retain staff while changing their responsibilities. The actual transition must be observed.",
+            "Ask who receives paid training, which qualifications are recognized, how shifts change and whether workers can challenge unsafe demands. Remote supervision may reduce some physical burdens while increasing concentration or responsibility. Maintenance may become more technically complex. Passenger assistance may become more important when there is no driver to improvise help. A credible account therefore follows a cohort of workers and jobs through the change rather than counting only the new job titles announced at launch. Better work is a result to demonstrate, not a property of a machine."
+          ],
+          "source_ids": [
+            "218-auto-work",
+            "218-auto-singapore"
+          ]
+        },
+        {
+          "heading": "Accessibility begins before boarding",
+          "paragraphs": [
+            "An automated journey can be inaccessible before a vehicle arrives. A person may be unable to use the booking interface, reach the pickup point, identify the correct vehicle or communicate a support need. Once inside, the ability to secure mobility equipment, understand instructions and obtain help matters as much as navigation. These are service-design questions that cannot be answered by counting autonomous kilometres. The user journey should be tested with people whose needs differ, and observed barriers should change the service rather than become footnotes.",
+            "FTFN would distinguish technical availability from equitable availability. A route might exist but operate at unsuitable hours; a price might be acceptable for an occasional trip but unaffordable for repeated appointments. A service can improve one group's connection while leaving another dependent on an older option. Keeping that alternative usable may be part of a successful transition. The practical test is whether the new arrangement expands usable choices, including during disruption, without quietly removing assistance on which existing users rely."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan",
+            "218-auto-permits"
+          ]
+        },
+        {
+          "heading": "Make change control part of the contract",
+          "paragraphs": [
+            "A service continues changing after launch. A software revision may alter how a vehicle handles an obstacle; a new terminal layout may alter where it can stop; a supplier change may affect replacement parts. These changes should have an accountable owner and an intelligible record. Otherwise an apparently continuous service can conceal several different systems, making before-and-after comparisons unreliable. A procurement document should say who tests revisions, who authorizes release, who informs users and what happens if a change must be reversed.",
+            "The recall record provides a concrete reason to distinguish an interim operating restriction from a final technical remedy. Both can reduce exposure, but they answer different questions. Restricting a route can be an appropriate immediate response without proving that the underlying behaviour has been corrected. Likewise, installing a revision does not by itself establish the quality of its field performance. A useful contract gives the operator room to pause safely while requiring evidence before a broader claim is restored.",
+            "Long-term ownership also matters when a supplier withdraws a product or a project ends. The customer needs access to records, a transition arrangement and a safe way to retire equipment. Those obligations may never appear in a launch video, yet they determine whether the service remains usable after its first enthusiastic team moves on."
+          ],
+          "source_ids": [
+            "218-auto-recall",
+            "218-auto-recall-report"
+          ]
+        },
+        {
+          "heading": "Scale the support system as deliberately as the fleet",
+          "paragraphs": [
+            "A successful pilot is a reason to examine expansion, not to assume identical results at larger scale. More vehicles bring more maintenance, dispatch decisions, data handling and interactions with other road or airside users. The rare events that one team managed informally can become a routine workload. Scaling should therefore include thresholds for support staffing, response time, spare equipment and pause decisions. The authority to stop or limit service must remain practical when commercial pressure favours growth.",
+            "Three observations would make the public-value case stronger: repeated service outcomes within a clear domain, transparent full-service economics, and documented improvements for users and workers. None requires every uncertainty to vanish. They require an honest relationship between the promised benefit and the evidence collected. Automation is most persuasive when it makes an ordinary activity better in a way people can recognize, while preserving a competent response when the extraordinary happens. The machine matters, but the institution around it determines whether its capability becomes a dependable service."
+          ],
+          "source_ids": [
+            "218-auto-changi-work",
+            "218-auto-recall-report",
+            "218-auto-robots"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Define the service outcome before selecting the technology.",
+        "Treat operating limits, human support and recovery as parts of the product.",
+        "Track user experience, full costs and worker transitions separately."
+      ],
+      "limits": "This analysis compares service-design questions, not operator safety rankings or labour forecasts. Reported deployments and corrective actions retain their specific dates and scopes.",
+      "next_evidence": "A comparable operating record linking completed service, exceptions, full costs, accessibility and worker outcomes would strengthen the public-value assessment.",
+      "related_slugs": []
+    },
+    {
+      "id": "218-waymo-changing-operating-boundary",
+      "slug": "218-waymo-changing-operating-boundary",
+      "kind": "case",
+      "title": "Waymo in California: a permit does not freeze the operating boundary",
+      "summary": "Waymo's California passenger service illustrates why a mature account must preserve operating authority and later corrective actions together. The useful question is which journeys can be offered under the current conditions, not whether the technology has crossed a permanent threshold called deployment.",
+      "sections": [
+        {
+          "heading": "The exact service and the institutions around it",
+          "paragraphs": [
+            "This case concerns Waymo's fared driverless passenger service in California, the same identity already represented in FTFN's Atlas. It is not a claim about every Waymo market or a generic score for autonomous driving. The CPUC register lists driverless deployment authority and separately identifies airport authorizations. That structure matters because a passenger journey can depend on several permissions, not one universal licence.",
+            "A rider may experience these arrangements as a single app, but the service sits within a wider public system. Roads, curbs, airport pickup arrangements and emergency response are shared with people who did not choose the operator. A useful public account therefore includes both the passenger's trip and the effects of running that trip in a common space. Counting customers alone cannot represent everyone affected."
+          ],
+          "source_ids": [
+            "218-auto-permits"
+          ]
+        },
+        {
+          "heading": "A November corrective action changes the reading",
+          "paragraphs": [
+            "NHTSA's November 23, 2026 acknowledgment of recall 26E086 identifies software that may allow entry into a closed freeway lane. It records scope changes beginning November 11 and a final remedy still being developed. The manufacturer's November 19 filing describes interim restrictions on planned commercial freeway trips. These are dated records of an unresolved safety issue, not a prediction that service will never recover.",
+            "The chronology prevents two opposite errors. An earlier approval cannot be used to imply that all formerly contemplated routes remain appropriate. Equally, a freeway-related restriction should not be expanded into an unsupported statement that every surface-street trip has stopped. The account must stay at the resolution of the actual instrument. Readers need the distinction because a change in route availability may alter a trip even while the wider service continues."
+          ],
+          "source_ids": [
+            "218-auto-recall",
+            "218-auto-recall-report"
+          ]
+        },
+        {
+          "heading": "Why a map and a trip count answer different questions",
+          "paragraphs": [
+            "An authorized area shows where a service may operate subject to its conditions. It does not show whether a vehicle is available at a particular time, whether a requested trip is accepted, or whether a passenger can obtain necessary assistance. Operational reporting can address parts of that experience, but its definitions must be retained. CPUC's quarterly reporting framework offers a route to those records; this dossier does not extract a new rate from the index.",
+            "FTFN would examine completed requests, cancellations, empty movements and disruption separately before inferring a service improvement. The comparison period should identify important changes in geography or operating scope. If a system avoids a difficult condition, the resulting record may be safer while representing a narrower service. That can be a sensible decision, but it should not be described as an unchanged product performing better under identical conditions."
+          ],
+          "source_ids": [
+            "218-auto-reporting"
+          ]
+        },
+        {
+          "heading": "Costs and accountability during a restriction",
+          "paragraphs": [
+            "A temporary restriction has distributional effects even when no fare changes. Passengers can spend more time travelling or need another mode; the operator may lose productive vehicle time; public agencies may need additional coordination. The reviewed records do not provide a comparable complete cost account for these effects, so this dossier does not calculate a cost per trip or claim a profitability result.",
+            "The practical governance question is who can authorize a pause and what evidence supports reopening the affected operation. An organization that cannot pause without threatening its commercial survival has a different risk structure from one with funded recovery capacity. This is FTFN's analytical concern, not an allegation about Waymo's finances. A procurement or service partnership should make the response obligations clear before an incident creates pressure to improvise them.",
+            "For a passenger-facing explanation, the practical information is the currently available journey and the route to assistance if it cannot be completed. That communication should not require the passenger to interpret a regulator's technical filing. The regulator's record and the operator's service notice have different audiences, but their descriptions of the affected scope should remain consistent."
+          ],
+          "source_ids": [
+            "218-auto-recall",
+            "218-auto-permits"
+          ]
+        },
+        {
+          "heading": "What would count as progress from here",
+          "paragraphs": [
+            "The next useful evidence is a documented final remedy and a clearly scoped account of its validation, followed by operating observations that match the restored service. A software release date alone would not answer whether the relevant closed-lane situations are now handled adequately. Neither would an aggregate corporate ride total establish the performance of California freeway operations.",
+            "For readers, the durable lesson is that deployment remains conditional and revisable. An operating service can create value while also requiring correction. Keeping both in view supports a more demanding assessment than either a victory narrative or a blanket dismissal. The standard is whether the organization can recognize a problem, limit exposure, correct the relevant behaviour and explain what service is actually available."
+          ],
+          "source_ids": [
+            "218-auto-recall-report",
+            "218-auto-reporting"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep passenger authority and later operating restrictions together.",
+        "Match performance claims to the geography and scope actually operated.",
+        "Treat a final remedy and demonstrated operating results as separate milestones."
+      ],
+      "limits": "The recall population is not a crash count. This dossier neither estimates a comparative safety rate nor changes the underlying Atlas or Phase 61 decision.",
+      "next_evidence": "Retrieve the final remedy and applicable current operating conditions, then examine a compatible post-change service record.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ],
+      "country": "United States",
+      "region": "North America",
+      "canonical_route": "/atlas/projects/waymo-california-service/",
+      "outcome_class": "mixed",
+      "outcome_rationale": "Deployed passenger service coexists with a documented November 2026 recall and interim operating constraints."
+    },
+    {
+      "id": "218-punggol-service-before-autonomy",
+      "slug": "218-punggol-service-before-autonomy",
+      "kind": "case",
+      "title": "Punggol: judge the shuttle by the connection it adds",
+      "summary": "Singapore's Punggol shuttles are a specific first-and-last-mile intervention. Their value depends on whether people can reach useful destinations more conveniently, not on whether the vehicle demonstrates automation in isolation.",
+      "sections": [
+        {
+          "heading": "A neighbourhood connection rather than a universal vehicle",
+          "paragraphs": [
+            "LTA's September 2025 programme set out three fixed routes linking residential areas with amenities and transport nodes. The deployment sequence included preparation, community rides and commercial service, with onboard safety operators specified in the plan. This gives the case a bounded purpose: improve selected local connections within Punggol rather than replace the whole transport network.",
+            "That framing changes how success should be judged. A shuttle can be useful if it removes an awkward transfer or makes a clinic easier to reach, even if it never serves every street. Conversely, a technically impressive vehicle adds little if its stops, hours or booking process do not fit residents' journeys. The place and the service design are therefore central parts of the case, not background scenery around the technology."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan"
+          ]
+        },
+        {
+          "heading": "Opening and pricing are different milestones",
+          "paragraphs": [
+            "LTA's March 2026 release announced public rides from April 1 and distinguished an initial free period from expected later revenue service. The Ministry of Transport's October overview confirms public rides since April. The earlier announcement's prospective fare and time-saving claims are not treated here as a verified current tariff or an observed average benefit.",
+            "This distinction is important for interpreting demand. People may try a free demonstration out of curiosity while making different choices for a recurring paid journey. A launch survey can reveal useful reactions without measuring sustained use. FTFN would therefore compare repeated travel behaviour after the relevant service and pricing arrangements are in place, while keeping any trial feedback in its original context."
+          ],
+          "source_ids": [
+            "218-auto-punggol-open",
+            "218-auto-singapore"
+          ]
+        },
+        {
+          "heading": "The missing driver is not the missing support system",
+          "paragraphs": [
+            "The original design retained safety operators through its stages. Their presence should be understood as an explicit allocation of responsibility, not hidden because it complicates an autonomy label. Passengers may need help with boarding, route understanding or an unexpected stop. A service can use automation for movement while still depending on people for reassurance and assistance.",
+            "The operational question is which tasks those workers perform and how the arrangement changes over time. If a later configuration removes or relocates a role, the service should explain how its functions are covered. A passenger should not have to infer the support available from the shape of the vehicle. Nor should a productivity claim assume every human task disappears when one driving function becomes automated."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan",
+            "218-auto-levels"
+          ]
+        },
+        {
+          "heading": "Public value depends on the alternative journey",
+          "paragraphs": [
+            "A claim about shorter travel time needs an explicit comparison: walking, an existing bus, a bus-and-rail transfer, or another route at a particular time of day. The benefit can vary sharply among residents. Someone whose destination lies beside a shuttle stop may gain substantially while someone outside the route receives little benefit. Average journey time alone can conceal that distribution.",
+            "FTFN's proposed evaluation would follow complete door-to-door trips, including waiting and transfers, and ask whether the service is usable for people with different mobility and communication needs. It would also record missed connections and unavailable requests. These are suggested measures, not results already observed in this dossier. They connect the technology decision to the household's actual choice."
+          ],
+          "source_ids": [
+            "218-auto-punggol-open"
+          ]
+        },
+        {
+          "heading": "Expansion should carry the lessons, not just the vehicles",
+          "paragraphs": [
+            "The Ministry describes a calibrated approach to deployment and consideration of further areas. For another neighbourhood, the transferable asset is not simply a vehicle platform. It is the tested operating practice: how routes are prepared, how users receive information, how staff respond and how feedback changes the service. A different street layout or travel pattern can require a different design.",
+            "This makes Punggol valuable as a learning case without turning it into a universal template. An authority can learn that a particular route needs different hours or that a support task takes more time than expected. Such findings are useful even when they constrain expansion. The next stage should state what was learned, which assumptions travel to the new place and which must be tested again."
+          ],
+          "source_ids": [
+            "218-auto-singapore",
+            "218-auto-punggol-plan"
+          ]
+        },
+        {
+          "heading": "A bounded conclusion",
+          "paragraphs": [
+            "The observed official record supports a phased public shuttle service with a defined local connectivity purpose. It does not, on its own, establish lower total costs, better jobs or a quantified accessibility improvement. Those outcomes need their own evidence. The strongest next account would connect recurring service data with actual user journeys and a transparent explanation of the continuing human roles.",
+            "Keeping these questions separate avoids demanding that one pilot solve every transport problem. It also prevents an opening milestone from receiving credit for benefits that depend on later choices. Punggol's central lesson is that automation should be evaluated as part of a neighbourhood service, with the destination and the person travelling placed ahead of the technology label."
+          ],
+          "source_ids": [
+            "218-auto-punggol-open",
+            "218-auto-work"
+          ]
+        }
+      ],
+      "takeaways": [
+        "The route's purpose is local connectivity.",
+        "Free trial use and sustained paid use are different observations.",
+        "Any change in staffing must preserve the functions passengers need."
+      ],
+      "limits": "No current fare, average time saving, workforce reduction or comparative safety rate is inferred. Punggol remains a narrative case, not a newly counted Atlas project.",
+      "next_evidence": "A dated service specification and repeated door-to-door, accessibility, cost and staffing outcomes would permit a stronger evaluation.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ],
+      "country": "Singapore",
+      "region": "Southeast Asia",
+      "canonical_route": null,
+      "outcome_class": "bounded_deployment",
+      "outcome_rationale": "Official sources establish public rides and a staged operating design; outcomes remain distinct from opening."
+    },
+    {
+      "id": "218-changi-airside-work-redesign",
+      "slug": "218-changi-airside-work-redesign",
+      "kind": "case",
+      "title": "Changi: driverless baggage movement still needs an operating team",
+      "summary": "At Changi Airport, autonomous baggage tractors provide a clear example of automating a bounded movement inside a larger service. The important transition is from a vehicle demonstration to dependable baggage handling supported by people, facilities and recovery procedures.",
+      "sections": [
+        {
+          "heading": "The live task is specific",
+          "paragraphs": [
+            "Changi Airport Group's January 20, 2026 release describes two driverless tractors moving baggage between the Terminal 1 and Terminal 4 handling areas under remote supervision. The release also describes later fleet and route expansion as plans. Those categories remain separate: the initial live movement is evidence of deployment, while the announced additions are not counted as completed merely because time has passed.",
+            "The distinction protects the usefulness of the case. Moving baggage between handling areas is not the same operating task as approaching every aircraft stand, mixing with every type of airside traffic or completing the passenger's entire baggage journey. A focused deployment can still be valuable. It should be assessed against the work it actually performs rather than the much larger system implied by a phrase such as an automated airport."
+          ],
+          "source_ids": [
+            "218-auto-changi"
+          ]
+        },
+        {
+          "heading": "A controlled setting still contains difficult interfaces",
+          "paragraphs": [
+            "Airside operations have organized access and established procedures, but that does not make the environment empty or unchanging. A tractor must fit into dispatch priorities, baggage custody and the movement of other equipment. The analytical question is where the automated movement begins and ends, and who owns the handover at each boundary.",
+            "A delay at loading can leave a technically available vehicle idle. An arrival at the wrong time can create congestion at a handling point. A recovery procedure can interfere with another operation if responsibilities are unclear. These are general integration risks, not claims of observed failures at Changi. They explain why a vehicle's navigation capability cannot be evaluated separately from the surrounding process when the promised benefit concerns baggage service."
+          ],
+          "source_ids": [
+            "218-auto-changi-work",
+            "218-auto-robots"
+          ]
+        },
+        {
+          "heading": "Remote supervision changes rather than abolishes work",
+          "paragraphs": [
+            "The official deployment description includes a control-centre operator able to intervene. That is a concrete reminder that driverless describes the vehicle, not the absence of staff. The operator needs information that makes the situation understandable and an intervention path appropriate to the hazard. Other workers need to know how to approach, secure or recover the equipment safely.",
+            "FTFN would examine the distribution of tasks across dispatchers, remote supervisors, maintenance workers and baggage teams. The relevant labour outcome is not just a smaller number of people riding tractors. It includes training time, shift arrangements, concentration demands and opportunities for workers whose previous duties change. An improved working environment is possible, but the fact that a role moves indoors does not by itself establish a complete improvement in job quality."
+          ],
+          "source_ids": [
+            "218-auto-changi",
+            "218-auto-work",
+            "218-auto-robots"
+          ]
+        },
+        {
+          "heading": "Measure the bag's journey through the system",
+          "paragraphs": [
+            "An operating review should connect vehicle movements with the service they support. Useful measures could include dispatch-to-arrival time for a defined task, completed movements, exceptions, recovery time and missed handling deadlines. Each needs a clear definition. A vehicle trip can contain different loads, and a late bag can have causes outside the automated segment.",
+            "These measures should not be collapsed into a claim that autonomy caused a change in airport-wide baggage performance. Such a claim would require a design that accounts for other changes in staffing, schedules, demand and handling equipment. A narrower result can be more informative: whether a specified route delivers its load reliably under its declared conditions, and how much support is required to do so."
+          ],
+          "source_ids": [
+            "218-auto-changi",
+            "218-auto-singapore"
+          ]
+        },
+        {
+          "heading": "The economics depend on the whole duty cycle",
+          "paragraphs": [
+            "The reviewed release establishes public co-funding and an operating milestone but does not provide a comparable full cost-per-movement series. This dossier therefore makes no payback estimate. A serious comparison would include equipment, software support, connectivity, maintenance, spare capacity and recovery alongside changes in labour time.",
+            "Utilization also matters. Equipment that is productive on a repeatable route may have different economics when demand is irregular or when the next route introduces more complex interactions. Expanding the fleet can spread some fixed costs while increasing coordination needs. The business case should explain both effects rather than assuming that every additional automated vehicle repeats the first one's benefits."
+          ],
+          "source_ids": [
+            "218-auto-changi"
+          ]
+        },
+        {
+          "heading": "What the next route must prove",
+          "paragraphs": [
+            "Changi's planned route and fleet expansion offers a natural test of transferability. The important question is which operating assumptions remain valid when the vehicle serves another handling area or interacts with aircraft-stand activity. A change in environment should trigger a review of procedures and training as well as the technology itself.",
+            "The case supports a measured conclusion: a defined airside movement has entered live driverless operation with human supervision, while larger productivity and service claims remain questions for repeated evidence. That is already a meaningful development. The next useful account would follow the route through ordinary peaks, disruptions and maintenance cycles, showing whether its support arrangements remain dependable as the operation grows."
+          ],
+          "source_ids": [
+            "218-auto-changi-work",
+            "218-auto-singapore"
+          ]
+        }
+      ],
+      "takeaways": [
+        "The automated segment is narrower than the whole baggage journey.",
+        "Remote supervision and field recovery remain operational work.",
+        "Expansion must revalidate the interfaces at each new route."
+      ],
+      "limits": "The initial deployment is described from official operator material; no independent cost, labour-productivity or baggage-reliability series is admitted. Planned fleet additions are not assumed delivered.",
+      "next_evidence": "A route-specific recurring service record, support workload and transparent cost account would test whether the deployment scales.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ],
+      "country": "Singapore",
+      "region": "Southeast Asia",
+      "canonical_route": null,
+      "outcome_class": "bounded_deployment",
+      "outcome_rationale": "Two tractors reported in live operation; broader route and fleet additions retain prospective status."
+    },
+    {
+      "id": "218-fixed-routes-and-open-service-areas",
+      "slug": "218-fixed-routes-and-open-service-areas",
+      "kind": "comparison",
+      "title": "Fixed routes and larger service areas require different evidence",
+      "summary": "Punggol's fixed-route shuttles and Waymo's California passenger service can be compared as service designs, but their mileage, prices and incidents cannot be placed in a simple league table without compatible definitions.",
+      "sections": [
+        {
+          "heading": "What is being offered",
+          "paragraphs": [
+            "A fixed route gives the operator repeated exposure to a defined sequence of roads and stops. A larger passenger-service area allows more origin-and-destination combinations but also creates more variation in the journey. The relevant contrast is not cautious versus advanced technology. It is a different promise to the user. The first may improve a specific missing connection; the second may offer a wider range of direct trips.",
+            "Punggol's official plan states a local connectivity purpose. Waymo's California authorization is attached to a carrier and operational design domain. Both are bounded, but the boundaries are expressed differently. A useful comparison begins by drawing those boundaries and explaining which travel needs each service is intended to meet. It should not assume that breadth of geography is automatically a greater public benefit."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan",
+            "218-auto-permits"
+          ]
+        },
+        {
+          "heading": "Repetition helps learning but does not settle the result",
+          "paragraphs": [
+            "A repeated route can make stop placement, dispatch and staff familiarization more predictable. It can also leave the service exposed to a recurring problem at one junction or an obstruction on its only route. A larger service area may provide alternative routes while creating a more complex set of situations. These are design trade-offs to investigate, not measured advantages established for the two cases.",
+            "The November Waymo recall is relevant because it shows that operating scope can narrow after deployment. A fixed-route service can also change its conditions or staffing. Comparisons should therefore use the actual configuration during the observed period. Otherwise a later restriction, a revised route or a different support arrangement can make apparently similar mileage totals represent different services."
+          ],
+          "source_ids": [
+            "218-auto-recall",
+            "218-auto-punggol-plan"
+          ]
+        },
+        {
+          "heading": "Compare the complete journey",
+          "paragraphs": [
+            "For a passenger, a direct trip and a feeder shuttle are not interchangeable products. Waiting, walking, transfers, operating hours, booking requirements and assistance all affect usefulness. A route that saves time for one estate may do little for another. A larger service area may still be unavailable at a specific time or unaffordable for a frequent trip.",
+            "FTFN would compare each service with the realistic alternative available to its users, then report the results separately. A common framework could ask about completed requests, door-to-door time, accessibility and disruption. It would not force the same fare or vehicle-mile denominator onto unlike services. A credible comparison makes the non-comparable parts visible instead of allowing one convenient metric to stand in for the whole journey."
+          ],
+          "source_ids": [
+            "218-auto-punggol-open",
+            "218-auto-reporting"
+          ]
+        },
+        {
+          "heading": "Compare support obligations before claiming efficiency",
+          "paragraphs": [
+            "An onboard safety operator, a remote supervisor and a passenger-support team perform different functions. Counting only people inside vehicles would make a remotely supported system appear to have no human cost. Counting every staff member without considering service volume would be equally unhelpful. The comparison needs tasks, hours, responsibilities and the conditions under which support is required.",
+            "Neither reviewed case provides a matched full-service cost experiment against the other. The sound conclusion is therefore about evaluation design: specify the service promise, identify its operating boundary, retain configuration changes and compare the outcome people receive. That approach can reveal whether a narrow service solves a problem well or whether a broader service justifies its greater complexity. It does not require declaring one model the universal winner.",
+            "A practical commissioning decision can still be made without a league table: select the travel problem, define the acceptable service boundary and fund the support needed to test that particular proposition.",
+            "It also matters whether the proposed service complements or replaces an existing option. A feeder route added to a network can be assessed for the connection it contributes. A service replacing another option must also demonstrate that users retain a workable journey during disruption. These are different commissioning questions. Naming the relationship to the existing network helps prevent a technology comparison from overlooking the people whose current travel arrangement may change."
+          ],
+          "source_ids": [
+            "218-auto-work",
+            "218-auto-levels"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Compare service promises before vehicle performance.",
+        "Use actual operating conditions for each period.",
+        "Include the full support system and door-to-door journey."
+      ],
+      "limits": "This is a structured comparison, not a safety, cost or labour ranking. The two cases use different operating and reporting arrangements.",
+      "next_evidence": "Compatible user-journey and full-service cost studies would permit a narrower quantitative comparison.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ]
+    },
+    {
+      "id": "218-driverless-vehicles-and-automated-workplaces",
+      "slug": "218-driverless-vehicles-and-automated-workplaces",
+      "kind": "comparison",
+      "title": "A driverless vehicle and an automated workplace move responsibility differently",
+      "summary": "Passenger vehicles and airside baggage tractors both automate movement, but their users, handovers and consequences differ. Comparing them is useful when the focus is responsibility rather than an autonomy score.",
+      "sections": [
+        {
+          "heading": "The person served is in a different position",
+          "paragraphs": [
+            "In a passenger vehicle, the customer is inside the moving system and may need immediate help. In a baggage operation, the person whose bag is being moved is elsewhere, and the movement is part of a chain managed by several teams. A safe stop can therefore have different practical consequences. A passenger may need an accessible exit or a replacement ride; a baggage team may need to protect custody and meet a connection deadline.",
+            "These differences should shape the interface and recovery plan. The same display or support process will not necessarily work for both. A public service must accommodate people unfamiliar with the technology, while an industrial setting can train staff for defined duties. Training, however, does not eliminate the need for clear controls or a safe response when equipment behaves unexpectedly."
+          ],
+          "source_ids": [
+            "218-auto-levels",
+            "218-auto-robots"
+          ]
+        },
+        {
+          "heading": "Automation removes one action, not every handover",
+          "paragraphs": [
+            "Changi's initial deployment automates a defined movement between baggage handling areas under remote supervision. Punggol's shuttle design includes human support during its staged rollout. The examples illustrate different allocations of responsibility rather than a simple ladder in which every system must remove staff in the same order.",
+            "An automated movement can still depend on someone loading correctly, confirming a destination, securing a passenger or clearing an obstruction. If these tasks are left outside the evaluation, the apparent productivity gain can be misleading. A process map should identify who receives the task before and after automation, including who resolves an error at the boundary. The handover is often where a technically capable machine meets a less predictable real service."
+          ],
+          "source_ids": [
+            "218-auto-changi",
+            "218-auto-punggol-plan"
+          ]
+        },
+        {
+          "heading": "The denominator follows the purpose",
+          "paragraphs": [
+            "Passenger service might be assessed per completed requested journey, with separate measures for accessibility, waiting and empty travel. A baggage movement might be assessed per defined load or dispatch task, with timeliness and custody retained. Neither denominator is inherently superior. It reflects the purpose of the operation and must remain stable enough for comparison over time.",
+            "A count of autonomous kilometres cannot answer whether bags reached the correct flight or whether a passenger could complete an appointment. It also cannot distinguish productive movement from repositioning. FTFN would keep exposure measures because they help interpret risk and workload, but place them beside service outcomes rather than letting them replace those outcomes. A technically impressive distance total can coexist with an inconvenient or poorly integrated service."
+          ],
+          "source_ids": [
+            "218-auto-reporting",
+            "218-auto-singapore"
+          ]
+        },
+        {
+          "heading": "Workers need a transition design in both settings",
+          "paragraphs": [
+            "Remote supervision can change where and how work is performed. Maintenance can become more specialized, and the remaining manual tasks can become more concentrated around exceptions. These possibilities call for observation, not assumptions about inevitable job loss or improvement. The ILO's exposure warning helps explain why a capability estimate is not an employment forecast.",
+            "A responsible transition would document training access, new responsibilities, staffing during disruption and how workers can report unsafe conditions. It would also examine whether the people carrying the new responsibilities receive appropriate authority. A supervisor who is accountable for many vehicles but cannot stop an unsafe operation has not been given a coherent role. This is a governance test that applies across passenger and industrial settings, even though their technical and commercial details differ."
+          ],
+          "source_ids": [
+            "218-auto-work",
+            "218-auto-robots"
+          ]
+        },
+        {
+          "heading": "A useful comparison ends with a decision",
+          "paragraphs": [
+            "The comparison can help a purchaser decide where a bounded deployment is worth testing and what support must be funded. It cannot establish that an airport result transfers to a public road or that a successful passenger service predicts industrial productivity. The common lesson is to design the service around the task, the handovers and the people affected, then collect evidence at that level.",
+            "A purchaser can make that decision more concrete by assigning each handover to an owner and testing what happens when the next team is unavailable. The useful result is a process that can recover, not simply a movement that succeeds when every surrounding condition is ideal."
+          ],
+          "source_ids": [
+            "218-auto-changi",
+            "218-auto-permits"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Different users require different recovery arrangements.",
+        "Keep handovers and support tasks inside the evaluation.",
+        "Measure worker outcomes rather than inferring them from capability."
+      ],
+      "limits": "No industrial safety result is transferred to passenger service, or vice versa. Proposed evaluation measures are not presented as observed outcomes.",
+      "next_evidence": "Comparable before-and-after records of the complete task and the associated work would clarify the actual trade-offs.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ]
+    },
+    {
+      "id": "218-does-driverless-mean-no-workers",
+      "slug": "218-does-driverless-mean-no-workers",
+      "kind": "answer",
+      "title": "Does driverless mean there are no workers?",
+      "summary": "No. Driverless describes how a vehicle performs movement, not the staffing of the whole service.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "An operator may still need dispatchers, remote supervisors, passenger support, maintenance, cleaning, charging and field recovery. Changi's official baggage-tractor description explicitly includes remote supervision. Punggol's original shuttle design specifies onboard safety operators through its deployment stages. These are different operating arrangements, not contradictory uses of automation.",
+            "To understand the labour effect, ask which tasks moved, which disappeared and which were added. Then examine actual hours, training, pay and working conditions. A new job title is not proof of better work; an absent driver seat is not proof that every labour cost vanished. The relevant comparison is the work required to deliver the same useful service, including unusual situations.",
+            "That comparison also needs a period. Support demands during commissioning may differ from routine operation, and expansion may change them again. Report those stages separately rather than treating a launch-day staffing arrangement as a permanent outcome.",
+            "A staffing comparison should also include the people who cover leave and unusual peaks, not only the team present during a demonstration."
+          ],
+          "source_ids": [
+            "218-auto-changi",
+            "218-auto-punggol-plan",
+            "218-auto-work"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Follow the complete service and the people who support it."
+      ],
+      "limits": "The answer describes an evaluation principle, not a universal operating arrangement.",
+      "next_evidence": "Check the exact service specification and dated operating evidence.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ]
+    },
+    {
+      "id": "218-why-autonomous-miles-not-safety-rate",
+      "slug": "218-why-autonomous-miles-not-safety-rate",
+      "kind": "answer",
+      "title": "Why are autonomous miles not a safety rate?",
+      "summary": "Distance is an exposure measure. A safety rate also needs a defined event count and a compatible denominator.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "The geography, road types, operating conditions, reporting rules and system configuration matter. A service that avoids a difficult condition is not operating the same task as one that includes it. Comparing total incidents without exposure can punish a larger service; comparing miles without severity or context can hide important risks.",
+            "CPUC operational reporting and NHTSA recall records answer different questions. One can describe service activity; another can identify a defect requiring action. Neither should be converted automatically into a universal ranking. A recall's affected equipment population, for example, is not a count of crashes.",
+            "Before accepting a comparative claim, look for the period, the event definition, the relevant exposure and changes in the operating domain. If those are not compatible, the honest result is a bounded account of each record, not a numerical winner. Safety remains a property to evaluate in the actual service and conditions.",
+            "Even a well-defined rate needs uncertainty and scope before it can support a broader claim."
+          ],
+          "source_ids": [
+            "218-auto-reporting",
+            "218-auto-recall"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Follow the complete service and the people who support it."
+      ],
+      "limits": "The answer describes an evaluation principle, not a universal operating arrangement.",
+      "next_evidence": "Check the exact service specification and dated operating evidence.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ]
+    },
+    {
+      "id": "218-who-helps-when-shuttle-stops",
+      "slug": "218-who-helps-when-shuttle-stops",
+      "kind": "answer",
+      "title": "Who helps when an automated shuttle stops?",
+      "summary": "The service provider should make that responsibility clear before a passenger boards.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "A complete arrangement identifies how the passenger contacts support, what the vehicle does while waiting, who can intervene and how a replacement journey is provided if needed. People may require different kinds of assistance, including communication support or help with mobility equipment. A safe technical stop does not automatically complete the person's journey.",
+            "The exact answer depends on the service. Punggol's published staged design includes onboard safety operators; other systems may allocate tasks differently. Do not infer the support available from an autonomy label or from another operator's practice.",
+            "For a reader assessing a proposed service, the useful evidence is a current passenger-support description and observed response during real disruptions. Ask whether the arrangement works without a smartphone and whether assistance remains available throughout operating hours. Those are questions about usable service, not an objection to automation itself. Clear recovery can be one of the most valuable parts of the design."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan",
+            "218-auto-levels"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Follow the complete service and the people who support it."
+      ],
+      "limits": "The answer describes an evaluation principle, not a universal operating arrangement.",
+      "next_evidence": "Check the exact service specification and dated operating evidence.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ]
+    },
+    {
+      "id": "218-can-ai-exposure-predict-job-losses",
+      "slug": "218-can-ai-exposure-predict-job-losses",
+      "kind": "answer",
+      "title": "Can an AI exposure score predict job losses?",
+      "summary": "Not by itself. Exposure estimates identify tasks that technology might affect, not the employment outcome that will necessarily occur.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "The ILO cautions that exposure measures depend on assumptions and do not capture all adoption and economic constraints. Their findings about generative AI cannot be transferred as numerical forecasts for vehicle automation. The broader methodological lesson is to separate capability, adoption and observed employment change.",
+            "An organization may use automation to expand service, reorganize duties, reduce staffing or combine these responses. Demand, training, institutions and management choices influence what happens. A useful employment account follows actual workers and roles over a defined period, including pay, hours, responsibilities and transitions.",
+            "For planning, an exposure measure can identify where to ask questions or prepare training. It should not be presented as a count of people who will lose jobs. Treat it as an early signal and pair it with observed labour-market and workplace evidence before drawing a conclusion about human consequences.",
+            "The people performing the changed work should be visible in that account, rather than represented only by an abstract task category."
+          ],
+          "source_ids": [
+            "218-auto-work"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Follow the complete service and the people who support it."
+      ],
+      "limits": "The answer describes an evaluation principle, not a universal operating arrangement.",
+      "next_evidence": "Check the exact service specification and dated operating evidence.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "218-automation-service-and-work-fr-ca",
+      "slug": "218-automation-service-and-work-fr-ca",
+      "kind": "translation",
+      "language": "fr-CA",
+      "translation_of": "218-automation-service-and-work",
+      "title": "L’automatisation transforme le travail avant de transformer le service",
+      "summary": "L’automatisation crée de la valeur publique lorsqu’une tâche définie devient plus fiable, abordable ou accessible sans cacher les personnes et les institutions nécessaires à son fonctionnement. L’unité d’analyse utile est le service complet, y compris la récupération, l’entretien et l’aide, plutôt que la machine sans opérateur.",
+      "sections": [
+        {
+          "heading": "Définir la tâche et la promesse",
+          "paragraphs": [
+            "Partons d’un déplacement ordinaire. Une personne veut se rendre à une clinique, pas faire l’expérience d’une technologie de conduite. Un aéroport veut qu’un bagage arrive au bon point de traitement avant la fermeture d’une correspondance, pas simplement qu’un tracteur sache se diriger. Ces objectifs imposent des critères différents. Le service aux passagers comprend la réservation, l’embarquement, l’aide en cas de perturbation et l’arrivée à une destination utilisable. Le service de bagages comprend la garde, l’affectation, l’attelage, l’itinéraire et la récupération. Automatiser un mouvement peut avoir beaucoup de valeur sans remplacer toutes les étapes qui l’entourent.",
+            "Les distinctions de la NHTSA entre l’aide à la conduite et la conduite automatisée attirent l’attention sur la personne ou le système qui conduit et sur la personne qui doit rester disponible. Pour un acheteur ou un passager, ce partage des responsabilités est plus utile que le seul mot autonome. Un système exigeant une surveillance humaine continue offre un service différent de celui qui peut terminer son déplacement ou s’arrêter en sécurité dans un domaine défini sans que le passager reprenne les commandes. Aucune de ces étiquettes ne précise le tarif, les dispositions d’accessibilité ou la fiabilité du trajet complet. Ces questions exigent leur propre description opérationnelle."
+          ],
+          "source_ids": [
+            "218-auto-levels"
+          ]
+        },
+        {
+          "heading": "Le périmètre d’exploitation fait partie du produit",
+          "paragraphs": [
+            "Un service automatisé fonctionne quelque part, dans certaines conditions, avec des comportements autorisés précis. La géométrie du trajet, les travaux routiers, la pluie, les zones de chargement et la couverture des communications peuvent influencer sa conception. Présenter ces limites comme accessoires donne l’impression que l’expansion est plus facile qu’elle ne l’est. Ajouter un quartier ou un poste de stationnement d’aéronef peut introduire une intersection différente, une nouvelle séquence d’affectation ou d’autres personnes dans l’espace partagé. Une décision d’expansion utile distingue les hypothèses qui restent valides de celles à vérifier de nouveau.",
+            "Le programme progressif de navettes de Punggol illustre un déploiement délimité : un itinéraire est préparé, testé et ouvert par étapes. Cela ne signifie pas qu’un trajet fixe est intrinsèquement sûr. Un domaine restreint permet plutôt de cerner certaines incertitudes et offre un contexte répétable pour apprendre. Cet apprentissage n’a de valeur que s’il modifie les procédures, la formation ou le comportement du système. Une carte de desserte plus étendue ne remplace donc pas un bilan de service et ne constitue pas une étape inévitable après une démonstration réussie."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan"
+          ]
+        },
+        {
+          "heading": "Les restrictions révèlent un apprentissage et une limite réelle",
+          "paragraphs": [
+            "Une autorisation d’exploitation et une mesure corrective ultérieure peuvent être vraies simultanément. Le registre californien des services aux passagers mentionne l’autorisation de déploiement sans conducteur de Waymo, tandis qu’un accusé de réception de rappel de la NHTSA de novembre 2026 décrit un risque lié aux voies d’autoroute fermées, des changements au périmètre d’exploitation et une correction définitive encore en développement. Un compte rendu responsable conserve ces deux faits. Il ne devrait ni effacer le service parce qu’une restriction existe ni suggérer une capacité illimitée parce qu’une autorisation a été accordée auparavant.",
+            "Pour l’utilisateur, un domaine d’exploitation réduit peut signifier un trajet plus long, une correspondance ou un déplacement indisponible. Pour l’exploitant, il peut modifier l’affectation, l’utilisation des véhicules et l’économie de la zone desservie. Pour les travailleurs routiers, il peut constituer une protection nécessaire pendant la correction d’un défaut. Ces effets méritent des mesures distinctes. Après une correction, la question utile n’est pas seulement de savoir si un logiciel a été installé, mais si la situation dangereuse concernée est gérée de façon fiable, si le périmètre révisé est clair et si les preuves justifient le rétablissement du service touché."
+          ],
+          "source_ids": [
+            "218-auto-permits",
+            "218-auto-recall"
+          ]
+        },
+        {
+          "heading": "La récupération fait normalement partie du service",
+          "paragraphs": [
+            "Une machine peut réaliser de nombreux déplacements ordinaires tout en ayant besoin d’aide dans des circonstances inhabituelles. Le système de soutien doit déterminer quand s’arrêter, comment joindre une personne, qui peut intervenir et comment récupérer un utilisateur ou un chargement immobilisé. Ces décisions relèvent de la conception opérationnelle, pas d’exceptions gênantes à retirer d’une démonstration. Un service au domaine d’automatisation modeste et doté d’une récupération fiable peut être plus utile qu’un service ambitieux qui laisse les personnes dans l’incertitude lorsqu’un problème survient.",
+            "La description du déploiement de Changi de janvier 2026 associe les tracteurs de bagages sans conducteur à une supervision à distance. Cela explique pourquoi retirer une personne d’un véhicule ne retire pas le travail humain du système. Le personnel à distance a besoin d’information exploitable, d’une charge de travail raisonnable et de transferts de responsabilité clairs. Le personnel sur place doit toujours pouvoir approcher l’équipement en sécurité. Selon l’interprétation de FTFN, la capacité de récupération devrait être définie avant l’agrandissement de la flotte : sinon, quelques exceptions simultanées peuvent mobiliser l’attention dont dépend une flotte automatisée plus importante.",
+            "Un plan de mise en service peut préciser ces attentes avant l’ouverture. Il peut définir une tâche normalement achevée, les conditions exigeant de l’aide et la charge non résolue maximale qui déclenche une pause. Le personnel doit savoir qui décide et comment informer les utilisateurs. Il s’agit de conditions d’évaluation proposées, pas de résultats mesurés dans les déploiements présentés. Leur valeur est de relier la performance technique à un choix opérationnel : continuer, limiter le service, envoyer du soutien ou arrêter. L’acheteur peut alors demander si le fournisseur et l’exploitant local ont tous deux financé la réponse requise. Sans cette entente, une machine apparemment capable peut laisser un vide entre l’organisation qui vend le déplacement et celle responsable de la personne ou du chargement lorsque ce déplacement échoue."
+          ],
+          "source_ids": [
+            "218-auto-changi",
+            "218-auto-robots"
+          ]
+        },
+        {
+          "heading": "Compter le service accompli plutôt que le mouvement impressionnant",
+          "paragraphs": [
+            "La distance parcourue fournit une information utile sur l’exposition, mais elle n’équivaut pas au service accompli pour les passagers. Les trajets, les distances-passagers, les déplacements à vide, les annulations et les demandes d’aide répondent à des questions différentes. Une variation peut avoir plusieurs explications. Davantage de kilomètres-véhicules peut représenter plus de déplacements utiles ou davantage de repositionnement à vide; moins d’interventions peut refléter une amélioration ou un domaine d’exploitation plus étroit. Pour conclure, une comparaison exige une géographie, une période, des définitions et des conditions pertinentes compatibles.",
+            "Le cadre de rapports trimestriels de la CPUC donne accès à des dossiers opérationnels, mais l’existence d’un portail ne constitue pas en soi un résultat de performance. Une analyse pratique doit conserver les définitions originales et expliquer le dénominateur. Le passager veut savoir si le trajet demandé peut être effectué; la ville s’intéresse aussi à l’utilisation des rues et aux personnes à l’extérieur du véhicule. Les deux perspectives sont légitimes. Un tableau de bord ne devrait pas les réduire à une seule note de réussite qui masque les arbitrages."
+          ],
+          "source_ids": [
+            "218-auto-reporting"
+          ]
+        },
+        {
+          "heading": "Les coûts se déplacent entre tâches et organisations",
+          "paragraphs": [
+            "La question économique n’est pas l’absence d’un conducteur sur un siège. Il faut savoir si le service complet peut produire le résultat requis à un coût soutenable. Une évaluation comprendrait les véhicules, les capteurs, les logiciels, les communications, le nettoyage, la recharge, l’assurance, le soutien, l’entretien, la formation et la récupération. Certains coûts sont payés par l’exploitant, d’autres par un aéroport, une autorité publique ou un client. Un faible tarif de lancement ne révèle pas cette répartition, surtout si le projet pilote est subventionné ou vise l’apprentissage plutôt que le recouvrement des coûts.",
+            "Comparons un service manuel et un service automatisé sur le même cycle de travail et avec la même demande. Un système efficace lorsque la demande est stable peut encore avoir besoin d’une réserve pour les pointes. Un véhicule qui économise du travail en mouvement peut en créer lors du chargement, de l’installation sécuritaire d’un passager ou du traitement d’une exception. Cela ne prouve pas que l’automatisation est non rentable. Cela précise les preuves nécessaires pour distinguer un véritable gain de productivité d’un transfert de coûts vers une autre équipe. L’approvisionnement devrait récompenser le résultat livré et rendre visibles les obligations de soutien."
+          ],
+          "source_ids": [
+            "218-auto-punggol-open",
+            "218-auto-changi"
+          ]
+        },
+        {
+          "heading": "La transition humaine exige ses propres preuves",
+          "paragraphs": [
+            "Le fait qu’une tâche devienne techniquement automatisable ne détermine ni combien d’emplois disparaissent, ni quels travailleurs en bénéficient, ni si la rémunération augmente. L’avertissement de l’OIT sur les mesures d’exposition à l’IA est utile ici comme principe méthodologique, et non comme estimation numérique pour le transport. L’exposition décrit une possibilité; les résultats d’emploi dépendent aussi de la demande, des choix d’adoption, des institutions et de l’organisation du travail. Une entreprise peut automatiser une tâche et élargir le service, ou garder son personnel en modifiant ses responsabilités. Il faut observer la transition réelle.",
+            "Il faut demander qui reçoit une formation payée, quelles qualifications sont reconnues, comment les horaires changent et si les travailleurs peuvent contester des exigences dangereuses. La supervision à distance peut réduire certaines contraintes physiques tout en augmentant la concentration ou la responsabilité. L’entretien peut devenir plus technique. L’aide aux passagers peut prendre davantage d’importance sans conducteur pour improviser une solution. Un compte rendu crédible suit donc des travailleurs et des emplois au fil du changement plutôt que de compter seulement les nouveaux titres annoncés au lancement. Un meilleur travail est un résultat à démontrer, pas une propriété de la machine."
+          ],
+          "source_ids": [
+            "218-auto-work",
+            "218-auto-singapore"
+          ]
+        },
+        {
+          "heading": "L’accessibilité commence avant l’embarquement",
+          "paragraphs": [
+            "Un trajet automatisé peut être inaccessible avant l’arrivée du véhicule. Une personne peut ne pas pouvoir utiliser l’interface de réservation, atteindre le point de prise en charge, reconnaître le bon véhicule ou communiquer un besoin d’aide. À bord, pouvoir fixer un équipement de mobilité, comprendre les consignes et obtenir de l’aide compte autant que la navigation. Ce sont des questions de conception du service auxquelles le nombre de kilomètres autonomes ne répond pas. Le parcours doit être testé avec des personnes aux besoins différents, et les obstacles observés doivent modifier le service plutôt que devenir des notes en bas de page.",
+            "FTFN distinguerait la disponibilité technique de la disponibilité équitable. Un itinéraire peut exister à des heures inadéquates; un prix acceptable pour un trajet occasionnel peut être inabordable pour des rendez-vous répétés. Un service peut améliorer les déplacements d’un groupe tout en laissant un autre dépendre d’une solution antérieure. Maintenir cette solution utilisable peut faire partie d’une transition réussie. Le critère pratique est de savoir si le nouvel arrangement élargit les choix utilisables, y compris en cas de perturbation, sans retirer discrètement l’aide dont dépendent les utilisateurs actuels."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan",
+            "218-auto-permits"
+          ]
+        },
+        {
+          "heading": "Intégrer la gestion des changements au contrat",
+          "paragraphs": [
+            "Un service continue d’évoluer après son lancement. Une révision logicielle peut modifier la réaction à un obstacle; un nouvel aménagement de terminal peut changer les arrêts possibles; un changement de fournisseur peut affecter les pièces de rechange. Ces changements devraient avoir un responsable et un historique compréhensible. Sinon, un service apparemment continu peut cacher plusieurs systèmes différents, ce qui fragilise les comparaisons avant-après. Un contrat devrait préciser qui teste les révisions, qui autorise leur mise en service, qui informe les utilisateurs et ce qui arrive si un changement doit être annulé.",
+            "Le dossier de rappel explique concrètement pourquoi une restriction opérationnelle provisoire se distingue d’une correction technique définitive. Les deux peuvent réduire l’exposition, mais répondent à des questions différentes. Restreindre un itinéraire peut être une réaction immédiate appropriée sans prouver que le comportement sous-jacent a été corrigé. De même, installer une révision ne démontre pas à lui seul sa performance sur le terrain. Un contrat utile permet une pause sécuritaire tout en exigeant des preuves avant de rétablir une affirmation plus large.",
+            "La responsabilité à long terme compte aussi lorsqu’un fournisseur abandonne un produit ou qu’un projet prend fin. Le client a besoin d’un accès aux dossiers, d’un arrangement de transition et d’une façon sûre de retirer l’équipement. Ces obligations n’apparaissent peut-être jamais dans une vidéo de lancement, mais elles déterminent si le service reste utilisable après le départ de sa première équipe enthousiaste."
+          ],
+          "source_ids": [
+            "218-auto-recall",
+            "218-auto-recall-report"
+          ]
+        },
+        {
+          "heading": "Faire grandir le soutien aussi délibérément que la flotte",
+          "paragraphs": [
+            "Un projet pilote réussi justifie d’examiner l’expansion, pas de supposer des résultats identiques à plus grande échelle. Davantage de véhicules signifie plus d’entretien, de décisions d’affectation, de gestion de données et d’interactions avec les autres usagers routiers ou aéroportuaires. Les événements rares qu’une équipe gérait de façon informelle peuvent devenir une charge régulière. L’expansion devrait donc prévoir des seuils pour les effectifs de soutien, les délais d’intervention, l’équipement de réserve et les décisions de pause. La capacité d’arrêter ou de limiter le service doit demeurer concrète malgré les pressions commerciales en faveur de la croissance.",
+            "Trois observations renforceraient l’argument de valeur publique : des résultats répétés dans un domaine clair, une économie du service complet transparente et des améliorations documentées pour les utilisateurs et les travailleurs. Il n’est pas nécessaire que toute incertitude disparaisse. Il faut une relation honnête entre le bénéfice promis et les preuves recueillies. L’automatisation est la plus convaincante lorsqu’elle améliore une activité ordinaire d’une manière reconnaissable, tout en préservant une réponse compétente à l’extraordinaire. La machine compte, mais l’institution qui l’entoure détermine si sa capacité devient un service fiable."
+          ],
+          "source_ids": [
+            "218-auto-changi-work",
+            "218-auto-recall-report",
+            "218-auto-robots"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Définir le résultat du service avant de choisir la technologie.",
+        "Traiter les limites d’exploitation, le soutien humain et la récupération comme des parties du produit.",
+        "Suivre séparément l’expérience des utilisateurs, les coûts complets et les transitions des travailleurs."
+      ],
+      "limits": "Cette analyse compare des questions de conception du service, pas des classements de sécurité ou des prévisions d’emploi. Les déploiements et mesures correctives conservent leurs dates et périmètres précis.",
+      "next_evidence": "Un bilan opérationnel comparable reliant service accompli, exceptions, coûts complets, accessibilité et résultats pour les travailleurs renforcerait l’évaluation de la valeur publique.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ],
+      "review_status": "AI translated and checked; independent native-language review pending"
+    },
+    {
+      "id": "218-automation-service-and-work-es-419",
+      "slug": "218-automation-service-and-work-es-419",
+      "kind": "translation",
+      "language": "es-419",
+      "translation_of": "218-automation-service-and-work",
+      "title": "La automatización cambia el trabajo antes de cambiar el servicio",
+      "summary": "La automatización crea valor público cuando una tarea definida se vuelve más confiable, asequible o accesible sin ocultar a las personas e instituciones necesarias para mantenerla. La unidad de análisis práctica es el servicio completo, incluida recuperación, mantenimiento y asistencia, no la máquina desatendida.",
+      "sections": [
+        {
+          "heading": "Definir la tarea y la promesa",
+          "paragraphs": [
+            "Empecemos por un viaje corriente. Una persona necesita llegar a una clínica, no experimentar una tecnología de conducción. Un aeropuerto necesita que una maleta llegue al punto correcto antes del cierre de una conexión, no simplemente un tractor capaz de orientarse. Estos propósitos exigen pruebas diferentes. El servicio de pasajeros incluye reserva, abordaje, ayuda durante una interrupción y llegada a un destino utilizable. El servicio de equipaje incluye custodia, despacho, enganche, recorrido y recuperación. Automatizar un movimiento puede aportar mucho, pero no puede atribuirse el mérito de todos los pasos que lo rodean.",
+            "Las distinciones de la NHTSA entre asistencia y conducción automatizada centran la atención en quién conduce y quién debe permanecer disponible. Para quien compra el servicio o viaja, esa distribución de responsabilidades es más útil que la palabra autónomo. Un sistema que exige supervisión humana continua ofrece algo distinto de uno que puede terminar el recorrido o detenerse de forma segura dentro de un ámbito definido sin que el pasajero tome el control. Ninguna etiqueta informa la tarifa, los apoyos de accesibilidad o la confiabilidad del viaje completo. Esas preguntas requieren su propia descripción operativa."
+          ],
+          "source_ids": [
+            "218-auto-levels"
+          ]
+        },
+        {
+          "heading": "El ámbito de operación forma parte del producto",
+          "paragraphs": [
+            "Un servicio automatizado funciona en un lugar, bajo ciertas condiciones y con comportamientos permitidos específicos. La geometría del recorrido, las obras viales, la lluvia, las zonas de carga y la cobertura de comunicaciones pueden influir en su diseño. Tratar esos límites como detalles hace que la expansión parezca más fácil de lo que es. Añadir un barrio o una posición de estacionamiento de aeronaves puede introducir otra intersección, una secuencia de despacho distinta o nuevas personas en el espacio compartido. Una decisión útil distingue qué supuestos siguen siendo válidos y cuáles deben probarse de nuevo.",
+            "El programa gradual de Punggol ilustra una implementación delimitada: una ruta se prepara, se prueba y se abre por etapas. La enseñanza no es que una ruta fija sea inherentemente segura. Un ámbito reducido permite identificar algunas incertidumbres y ofrece un entorno repetible para aprender. Ese aprendizaje tiene valor solo si cambia procedimientos, capacitación o comportamiento del sistema. Por tanto, un mapa más amplio no reemplaza un historial de servicio ni constituye una etapa inevitable después de una demostración exitosa."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan"
+          ]
+        },
+        {
+          "heading": "Las restricciones muestran aprendizaje y una limitación real",
+          "paragraphs": [
+            "Un permiso de operación y una medida correctiva posterior pueden ser ciertos al mismo tiempo. El registro californiano de servicios de pasajeros incluye la autorización de despliegue sin conductor de Waymo, mientras que un acuse de recibo de retiro de la NHTSA de noviembre de 2026 registra un riesgo relacionado con carriles cerrados de autopista, cambios en el ámbito operativo y una solución definitiva todavía en desarrollo. Un relato responsable conserva ambos hechos. No debe borrar el servicio porque exista una restricción ni sugerir capacidad ilimitada porque antes se concedió un permiso.",
+            "Para el usuario, un ámbito más reducido puede significar un viaje más largo, un transbordo o un viaje no disponible. Para el operador, puede modificar el despacho, la utilización de vehículos y la economía del área atendida. Para quienes trabajan en la carretera, puede ser una protección necesaria mientras se corrige un defecto. Estos efectos merecen medidas separadas. Después de una solución, la pregunta útil no es solo si se instaló software, sino si la situación peligrosa se maneja de manera confiable, si el ámbito revisado es claro y si la evidencia respalda restablecer el servicio afectado."
+          ],
+          "source_ids": [
+            "218-auto-permits",
+            "218-auto-recall"
+          ]
+        },
+        {
+          "heading": "La recuperación es una parte normal del servicio",
+          "paragraphs": [
+            "Una máquina puede realizar muchos movimientos ordinarios y aun necesitar ayuda en circunstancias poco habituales. El sistema de apoyo debe decidir cuándo detenerse, cómo contactar a una persona, quién puede intervenir y cómo recuperar a un usuario o una carga inmovilizados. Son decisiones de diseño operativo, no excepciones incómodas que deban omitirse de una demostración. Un servicio con un ámbito de automatización modesto y recuperación confiable puede ser más útil que uno ambicioso que deja a las personas sin saber qué hacer cuando surge un problema.",
+            "La descripción de Changi de enero de 2026 combina tractores de equipaje sin conductor con supervisión remota. Esto ayuda a explicar por qué retirar a una persona del vehículo no elimina el trabajo humano del sistema. El personal remoto necesita información utilizable, cargas de trabajo manejables y relevos claros. El personal de campo todavía necesita acercarse al equipo de forma segura. La interpretación de FTFN es que la capacidad de recuperación debe definirse antes de ampliar la flota: de otro modo, unas pocas excepciones simultáneas pueden consumir la atención de la que depende una flota automatizada mayor.",
+            "Un plan de puesta en servicio puede concretar esas expectativas antes de abrir. Puede definir una tarea normalmente completada, las condiciones que requieren asistencia y la carga pendiente máxima que activa una pausa. El personal debe saber quién decide y cómo se informa a los usuarios. Son condiciones propuestas de evaluación, no resultados medidos en los despliegues presentados. Su valor es conectar desempeño técnico y decisión operativa: continuar, limitar, enviar apoyo o detener. El comprador puede preguntar si tanto el proveedor como el operador local financiaron la respuesta necesaria. Sin ese acuerdo, una máquina aparentemente capaz puede dejar una brecha entre la organización que vende movimiento y la responsable de la persona o carga cuando el movimiento falla."
+          ],
+          "source_ids": [
+            "218-auto-changi",
+            "218-auto-robots"
+          ]
+        },
+        {
+          "heading": "Contar servicio completado y no solo movimiento",
+          "paragraphs": [
+            "La distancia recorrida es información útil sobre exposición, pero no equivale al servicio completado para los pasajeros. Viajes, distancia de pasajeros, recorridos vacíos, cancelaciones y solicitudes de ayuda responden preguntas diferentes. Un cambio en una medida puede tener varias explicaciones. Más kilómetros de vehículos pueden significar más viajes útiles o más movimiento vacío; menos intervenciones pueden reflejar mejora o un ámbito operativo más estrecho. Una comparación necesita geografía, período, definiciones y condiciones relevantes compatibles antes de sostener una conclusión.",
+            "El marco trimestral de la CPUC ofrece acceso a registros operativos, pero la existencia de un portal no es un resultado de desempeño. Una evaluación práctica debe conservar las definiciones originales y explicar el denominador. Al pasajero le interesa si puede completar el viaje solicitado; a la ciudad también le importan el uso de las calles y las personas fuera del vehículo. Ambas perspectivas son legítimas. Un tablero no debería comprimirlas en una sola calificación que haga desaparecer las decisiones y sus consecuencias."
+          ],
+          "source_ids": [
+            "218-auto-reporting"
+          ]
+        },
+        {
+          "heading": "Los costos cambian de tarea y de organización",
+          "paragraphs": [
+            "La pregunta económica no es si falta un conductor en un asiento. Es si el servicio completo puede entregar el resultado requerido a un costo sostenible. Una evaluación incluiría vehículos, sensores, software, conectividad, limpieza, recarga, seguros, apoyo, mantenimiento, capacitación y recuperación. Algunos costos recaen en el operador; otros, en un aeropuerto, una autoridad pública o el cliente. Una tarifa introductoria baja no revela esa distribución, sobre todo si el piloto está subsidiado o busca experiencia y no cubrir costos.",
+            "Comparemos un servicio manual y uno automatizado durante el mismo ciclo de trabajo y con el mismo patrón de demanda. Un sistema eficaz con demanda estable puede necesitar reservas para las horas pico. Un vehículo que ahorra trabajo mientras se mueve puede crear nuevas tareas al cargar, asegurar a un pasajero o resolver una excepción. Esto no demuestra que la automatización sea antieconómica. Identifica la evidencia necesaria para distinguir una ganancia real de productividad de costos trasladados a otro equipo. La contratación debe premiar el resultado entregado y hacer visibles las obligaciones de apoyo."
+          ],
+          "source_ids": [
+            "218-auto-punggol-open",
+            "218-auto-changi"
+          ]
+        },
+        {
+          "heading": "La transición humana necesita su propia evidencia",
+          "paragraphs": [
+            "Que una tarea sea técnicamente automatizable no establece cuántos empleos desaparecen, qué trabajadores ganan o si mejora la remuneración. La advertencia de la OIT sobre medidas de exposición a la IA sirve aquí como principio metodológico, no como estimación numérica para el transporte. La exposición describe una posibilidad; los resultados laborales también dependen de demanda, decisiones de adopción, instituciones y organización del trabajo. Una empresa puede automatizar una tarea y ampliar el servicio, o conservar al personal y cambiar sus funciones. La transición real debe observarse.",
+            "Hay que preguntar quién recibe capacitación pagada, qué credenciales se reconocen, cómo cambian los turnos y si los trabajadores pueden cuestionar exigencias inseguras. La supervisión remota puede reducir cargas físicas y aumentar la concentración o responsabilidad. El mantenimiento puede volverse más técnico. La asistencia al pasajero puede ser más importante sin un conductor que improvise ayuda. Un relato creíble sigue a trabajadores y puestos durante el cambio, en vez de contar solo los nuevos títulos anunciados al comienzo. Mejor trabajo es un resultado que debe demostrarse, no una propiedad de una máquina."
+          ],
+          "source_ids": [
+            "218-auto-work",
+            "218-auto-singapore"
+          ]
+        },
+        {
+          "heading": "La accesibilidad comienza antes de abordar",
+          "paragraphs": [
+            "Un viaje automatizado puede resultar inaccesible antes de que llegue el vehículo. Una persona puede no poder usar la reserva, llegar al punto de recogida, identificar el vehículo correcto o comunicar una necesidad de apoyo. Dentro, asegurar un equipo de movilidad, comprender instrucciones y obtener ayuda importa tanto como la navegación. Son preguntas de diseño que no se responden contando kilómetros autónomos. El recorrido debe probarse con personas de distintas necesidades, y las barreras observadas deben modificar el servicio en lugar de quedar como notas al pie.",
+            "FTFN distinguiría disponibilidad técnica de disponibilidad equitativa. Una ruta puede existir en horarios inadecuados; un precio aceptable para un viaje ocasional puede ser inasequible para citas repetidas. Un servicio puede mejorar la conexión de un grupo y dejar a otro dependiendo de una opción anterior. Mantener esa alternativa utilizable puede formar parte de una transición exitosa. La prueba práctica es si el nuevo arreglo amplía opciones que realmente se pueden usar, también durante interrupciones, sin retirar silenciosamente la ayuda de la que dependen usuarios actuales."
+          ],
+          "source_ids": [
+            "218-auto-punggol-plan",
+            "218-auto-permits"
+          ]
+        },
+        {
+          "heading": "Incluir el control de cambios en el contrato",
+          "paragraphs": [
+            "Un servicio sigue cambiando después del lanzamiento. Una revisión de software puede modificar la respuesta ante un obstáculo; una nueva distribución de terminal puede cambiar dónde se detiene; otro proveedor puede afectar las piezas de repuesto. Estos cambios necesitan un responsable y un registro comprensible. De lo contrario, un servicio aparentemente continuo puede ocultar varios sistemas distintos y debilitar comparaciones antes y después. El contrato debe indicar quién prueba las revisiones, autoriza su instalación, informa a los usuarios y actúa si hay que revertir un cambio.",
+            "El expediente de retiro ofrece una razón concreta para distinguir una restricción operativa provisional de una solución técnica definitiva. Ambas pueden reducir exposición, pero responden preguntas diferentes. Restringir una ruta puede ser una respuesta inmediata adecuada sin demostrar que se corrigió el comportamiento subyacente. Asimismo, instalar una revisión no establece por sí solo su desempeño en campo. Un contrato útil permite una pausa segura y exige evidencia antes de recuperar una afirmación más amplia.",
+            "La responsabilidad a largo plazo también importa cuando un proveedor abandona un producto o termina un proyecto. El cliente necesita acceso a registros, un arreglo de transición y una manera segura de retirar equipos. Estas obligaciones quizá nunca aparezcan en un video de lanzamiento, pero determinan si el servicio sigue siendo útil después de que su primer equipo entusiasta se marcha."
+          ],
+          "source_ids": [
+            "218-auto-recall",
+            "218-auto-recall-report"
+          ]
+        },
+        {
+          "heading": "Ampliar el apoyo con tanto cuidado como la flota",
+          "paragraphs": [
+            "Un piloto exitoso justifica examinar la expansión, no suponer resultados idénticos a mayor escala. Más vehículos implican más mantenimiento, decisiones de despacho, gestión de datos e interacciones con otras personas en calles o zonas aeroportuarias. Los eventos raros que un equipo manejaba informalmente pueden convertirse en trabajo habitual. La expansión debe incluir umbrales para personal de apoyo, tiempos de respuesta, equipos de reserva y decisiones de pausa. La autoridad para detener o limitar el servicio debe seguir siendo efectiva cuando la presión comercial favorezca crecer.",
+            "Tres observaciones fortalecerían el argumento de valor público: resultados repetidos dentro de un ámbito claro, economía transparente del servicio completo y mejoras documentadas para usuarios y trabajadores. Ninguna exige eliminar toda incertidumbre. Exigen una relación honesta entre el beneficio prometido y la evidencia reunida. La automatización convence más cuando mejora una actividad cotidiana de una forma reconocible y conserva una respuesta competente ante lo extraordinario. La máquina importa, pero la institución que la rodea determina si su capacidad se convierte en un servicio confiable."
+          ],
+          "source_ids": [
+            "218-auto-changi-work",
+            "218-auto-recall-report",
+            "218-auto-robots"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Definir el resultado del servicio antes de elegir la tecnología.",
+        "Tratar límites operativos, apoyo humano y recuperación como partes del producto.",
+        "Seguir por separado experiencia del usuario, costos completos y transiciones laborales."
+      ],
+      "limits": "Este análisis compara preguntas de diseño del servicio, no clasificaciones de seguridad ni pronósticos laborales. Los despliegues y medidas correctivas conservan sus fechas y ámbitos específicos.",
+      "next_evidence": "Un registro operativo comparable que vincule servicio completado, excepciones, costos completos, accesibilidad y resultados laborales fortalecería la evaluación del valor público.",
+      "related_slugs": [
+        "218-automation-service-and-work"
+      ],
+      "review_status": "AI translated and checked; independent native-language review pending"
+    }
+  ]
+}

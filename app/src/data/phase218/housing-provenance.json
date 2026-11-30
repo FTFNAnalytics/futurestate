@@ -1,0 +1,36 @@
+{
+  "id":"housing",
+  "title":"Historical housing starts and completions in three Canadian CMAs",
+  "status":"research_prototype_not_admitted",
+  "admitted":false,
+  "geography":"Calgary, Toronto and Vancouver census metropolitan areas",
+  "period":"Calendar years 2020–2022, historical sample",
+  "source_unit":"dwelling units",
+  "display_unit":"dwelling units",
+  "display_divisor":1,
+  "observation_type":"Published annual total-unit construction flows; not seasonally adjusted annual rates or matched project cohorts",
+  "release_date":"2026-01-21",
+  "inspected_date":"2026-11-29",
+  "inspection_timezone":"America/Cambridge_Bay",
+  "attribution":"Adapted from Canada Mortgage and Housing Corporation, housing starts, under construction and completions in selected census metropolitan areas, annual, 2020–2022, as distributed in Statistics Canada Table 34-10-0134-01, released January 21, 2026. This does not constitute an endorsement by Canada Mortgage and Housing Corporation of this product.",
+  "reuse_url":"https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/cmhc-licence-agreement-use-of-data",
+  "reuse_note":"CMHC-specific data licence applies. Public redistribution/download remains held pending the required recipient terms and release review. Raw inputs are retained outside the public web directory. This is not an Open Government Licence dataset.",
+  "public_download_enabled":false,
+  "method":"Parse the pinned source CSV with quoted fields preserved. Select total units, housing starts or housing completions, the three exact GEO values and 2020–2022. Validate units, scalar, flags, coordinates and vectors. Retain raw DGUID as publisher metadata. Reconcile each total to its four dwelling-type components; do not combine starts and completions into a conversion rate.",
+  "denominator":"No population or household denominator is available in this selected input. No per-capita rate, affordability measure or start-to-completion ratio is calculated.",
+  "missingness":"The retrieved full archive has no 2023 or 2024 rows. Selected 2020–2022 values are present with blank status/symbol/termination flags. Missing values are never interpolated or filled with zero.",
+  "revision_policy":"Pinned retrieval of November 29, 2026 local time. Resolve the absent recent years with another compatible official release before presenting a current-market trend. Census-boundary changes must be reconciled separately.",
+  "limits":[
+    "Historical 2020–2022 observations, not a current housing-market assessment. The source archive's 2023–2024 gap remains unresolved.",
+    "CMA boundaries are not municipal boundaries; do not compare 2022 and 2025 as fixed-boundary growth without reconciliation.",
+    "Starts and completions may concern different buildings. No duration, conversion rate, stalled-project count, occupancy or affordability result is inferred."
+  ],
+  "source_members":[
+    {"geography":"Calgary, Alberta","label":"Calgary CMA","starts_coordinate":"2.1.1","starts_vector":"v42127880","completions_coordinate":"2.3.1","completions_vector":"v42127890"},
+    {"geography":"Toronto, Ontario","label":"Toronto CMA","starts_coordinate":"24.1.1","starts_vector":"v42127955","completions_coordinate":"24.3.1","completions_vector":"v42127965"},
+    {"geography":"Vancouver, British Columbia","label":"Vancouver CMA","starts_coordinate":"26.1.1","starts_vector":"v42127985","completions_coordinate":"26.3.1","completions_vector":"v42127995"}
+  ],
+  "sources":[
+    {"id":"statcan-cmhc","title":"Statistics Canada Table 34-10-0134-01, CMHC annual construction data","url":"https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013401","download_url":"https://www150.statcan.gc.ca/n1/tbl/csv/34100134-eng.zip","file":"docs/research/phase218-inputs/34100134.csv","sha256":"d4b2cfdf66b2c7a64977fa74596765788b7a8e651ad29e2cc7c695b9673cb5a6","retrieved_at":"2026-11-30T03:39:12.564538Z","archive_file":"docs/research/phase218-inputs/34100134-eng.zip","archive_sha256":"b72f17d6d9f419cd5881500e60e9f7399f1a50c06aa88ef3e629705ac2b8b95f","metadata_file":"docs/research/phase218-inputs/34100134_MetaData.csv","metadata_sha256":"68cc606e82dc81a61ac514f611010818572d2af8bd4fe9f4d021a840df2e2443"}
+  ]
+}

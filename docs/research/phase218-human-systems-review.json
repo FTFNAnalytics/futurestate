@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.0",
+  "receipt_id": "PHASE218-HUMAN-SYSTEMS-REVIEW-2026-11-29",
+  "review_date": "2026-11-29",
+  "review_timezone": "America/Cambridge_Bay",
+  "recorded_at": "2026-11-30T04:49:03Z",
+  "reviewer": "Codex — bounded content-author AI substantive editorial and translation review",
+  "authority": "OWNER-AUTHORIZED-AI-REVIEW-2026-09-25",
+  "independent_human_review": false,
+  "source_digest": "aea40d5e5e25840d102e31ea9893d6d01a96703f3af3c83ef1d585e6e4c67dc4",
+  "edition_digests": [
+    {
+      "slug": "water-food",
+      "sha256": "1c5ea3613dd55e20df6579d52843c2ec0b94ba0cc9508fee081758e38afa5463",
+      "source_digest": "299a46290dfb415f3c38627de2ae756d490e98bf802e6088766d6c6cbc74455b"
+    },
+    {
+      "slug": "discovery",
+      "sha256": "87eebcbafc65d5de0204402579b04d6975ed42e3a84b249b1a1b75e76b08ed3f",
+      "source_digest": "661da6dcf9ee5ee1b8521a522337a567e65fbd3e6a1575d7c6c84f0732f45be3"
+    },
+    {
+      "slug": "governance",
+      "sha256": "754a7d28b8a57cfb4d5888f7d1167ec8ab7e85194df08e5e50f90dee7a07b7a7",
+      "source_digest": "ab79e209fdbca593211da937f10115f9fe193d8b202e9ae046a4e56f7d2fd173"
+    }
+  ],
+  "scope": [
+    "app/src/data/phase218/editions/water-food.json",
+    "app/src/data/phase218/editions/discovery.json",
+    "app/src/data/phase218/editions/governance.json"
+  ],
+  "method": "Full authored English articles and both full flagship translations were reviewed for factual scope, chronology, identity, attribution, causal restraint, costs and user implications. Retrieved primary-source anchors were checked separately from original analytical and hypothetical passages. Structural and hash checks complement, but do not substitute for, substantive AI judgment.",
+  "checks_performed": {
+    "json_parse": "passed for all three editions",
+    "deliverables": "36: three analyses, nine cases, six comparisons, twelve answers and six complete translations",
+    "word_depth": "All contract floors met using summary, paragraphs, takeaways, limits and next_evidence; 18,126 English words.",
+    "sources": "36 edition-specific primary/first-party source records inspected November 29; no independent-human verification inferred from official provenance.",
+    "citation_bindings": "Every section cites an existing local source ID; original analytical implications are distinguished from reported facts.",
+    "canonical_identity": "Seven exact existing bindings checked in named registries: five Atlas routes and two reference delivery-case routes; Casgevy and REM retain null canonical_route.",
+    "translation_structure": "All six preserve ten sections, twenty paragraphs and identical per-section source IDs; numeric token sequences match English.",
+    "translation_semantics": "AI review checked quantities, chronological direction, negations, hypothetical framing, attribution and product/approval/operation boundaries in both locales.",
+    "dates": "Actual inspection November 29 is distinct from historical publication, revision, issuance and future effective/forecast dates. Unknown publication years remain null.",
+    "formatting": "Corrected compressed English date/quantity spacing; normalized edition slugs and topic names; corrected French ordinal date.",
+    "git_diff_check": "Passed for the three edition files before this review receipt was added."
+  },
+  "content_limits": [
+    "No independent human editorial, specialist, clinical, legal or native-language review is claimed.",
+    "No new measured-series admission, named-project qualification or Phase 60/61 decision is created.",
+    "Official sources and participant publications retain their respective scopes; contractor/operator promotional claims are not upgraded to independent audit.",
+    "The NIST report PDF fetch failed in one bounded retrieval; the successfully inspected official publication page and program page support the included pilot facts. No inaccessible PDF-only finding is asserted.",
+    "Atacama ministry publication year remains unresolved and null; coastal research is not a completed impact conclusion.",
+    "Casgevy is health-system reporting, not individual medical advice. Current regulatory scope does not establish universal access.",
+    "Full application build, release checks, public publication and social posting belong to the coordinating task and are not claimed by this receipt."
+  ],
+  "unresolved_editorial_blockers": [],
+  "records": [
+    {
+      "id": "218-water-service-before-volume",
+      "sha256": "cf24432a3b0d340e231f35569a447b3593061d278b7c36213aa1f0743cfb8061",
+      "words": 1868,
+      "kind": "analysis",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed the complete service-chain argument against WHO, FAO and named-project sources. Design, delivery, household outcomes and future restrictions remain separate; hypothetical grower examples are identified as analysis."
+    },
+    {
+      "id": "218-water-tuas-nexus",
+      "sha256": "380d91e0534562020c70aa04575a59fe7ec6d789e9c613ae1bfe114be4566d2e",
+      "words": 785,
+      "kind": "case",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked PUB/NEA identity, separate 650,000 and 150,000 cubic-metre design modules, 2027 forecasts, the August 2023 tunnelling milestone and the wider DTSS cost boundary. No integrated operating or energy acceptance is inferred."
+    },
+    {
+      "id": "218-water-atacama",
+      "sha256": "7a4db47a0b43bb008389177b7530546c7a8757d18d5b7d460a90d035325cc136",
+      "words": 802,
+      "kind": "case",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked the exact Caldera/Atacama identity, first-stage versus expandable output and contractor attribution. Coquimbo costs are excluded, the ambiguous ministry publication year remains null and the UC visit is not promoted to a completed ecological finding."
+    },
+    {
+      "id": "218-water-cape-town",
+      "sha256": "b0ea3c6577c93b7747c6a4b5d85afde234275c3c9c217dafca146052600b5f2c",
+      "words": 772,
+      "kind": "case",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked the November 16 announcement, December 1 future effective date and dated consumption figures. Actual August procurement, financing and siting constraints support the mixed classification; no restriction effect or household survey is fabricated."
+    },
+    {
+      "id": "218-water-reuse-desalination",
+      "sha256": "9453864fe8629d1592798fd5192760721b85e4d08e9b0bb49cd82dab40750c0e",
+      "words": 618,
+      "kind": "comparison",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed the comparison for equal service boundaries, source-stream differences, whole-route costs and environmental obligations. It offers an analytical decision framework, not an unsupported numerical technology ranking."
+    },
+    {
+      "id": "218-water-prevention-recovery",
+      "sha256": "91fb227fd742e2af7f0a5a6d6eb0e389382332da4efd7777ec56a153fc1be780",
+      "words": 627,
+      "kind": "comparison",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed prevention versus recovery definitions and the risk of double-counting one material stream. The NEA pilot remains bounded and hypothetical contracting incentives are explicitly not findings about Tuas contracts."
+    },
+    {
+      "id": "218-water-capacity-delivery",
+      "sha256": "a1cb117e44e635362bc2e6cca94c6eb2385738658c30bb34e90ce613d6c1be50",
+      "words": 179,
+      "kind": "answer",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked that the answer does not annualize a maximum design rate into observed delivery and preserves quality, timing and receiving-network limits."
+    },
+    {
+      "id": "218-water-missing-observations",
+      "sha256": "a41ce5c005b6bc4351d32aaa4ae3c23b94a40ff616f1e4f891eb1d2f370705fc",
+      "words": 180,
+      "kind": "answer",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed missingness, estimation and interpolation distinctions. The answer gives methodological guidance without claiming validation of a new AQUASTAT extract."
+    },
+    {
+      "id": "218-water-restrictions-timing",
+      "sha256": "1aa26d931c0d4b242820ff8d3e5e57bb51baeb14a9b8ec43aad2cecfcb279221",
+      "words": 169,
+      "kind": "answer",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked all three dates against the official restriction announcement and actual November 29 inspection. Future policy effect is explicitly not admitted as a past observation."
+    },
+    {
+      "id": "218-water-pilot-scale",
+      "sha256": "c5b2bc1930a815b5586817d0067ed608c808d29fe46416aa629832cc892170a2",
+      "words": 183,
+      "kind": "answer",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed the Ulu Pandan-to-Tuas identity boundary and the additional input, interface and acceptance obligations of scale-up. No pilot result is transferred into whole-plant performance."
+    },
+    {
+      "id": "218-water-service-before-volume-fr-ca",
+      "sha256": "4660ef0e7a09142c07dd85bd8babf9184ee4340e659e09d6f810977590a483cf",
+      "words": 2120,
+      "kind": "translation",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Completed substantive AI Canadian French review against the entire English flagship, including Cape Town's November 16, 2026 announcement, level 1 and December 1 future effect; Tuas design/operation and Atacama/Coquimbo boundaries. All ten sections, twenty paragraphs, takeaways, limits, next-evidence content and source-ID sets are preserved. Numeric token sequences match; negations and conditional claims remain intact. This is not independent human language review."
+    },
+    {
+      "id": "218-water-service-before-volume-es-419",
+      "sha256": "91e15bc55e493c31a7065e508a11242145f7dd0f7862407b0d23e5fa35dea146",
+      "words": 2019,
+      "kind": "translation",
+      "edition": "water-food",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Completed substantive AI Latin American Spanish review against the entire English flagship, including Cape Town's November 16, 2026 announcement, level 1 and December 1 future effect; Tuas design/operation and Atacama/Coquimbo boundaries. All ten sections, twenty paragraphs, takeaways, limits, next-evidence content and source-ID sets are preserved. Numeric token sequences match; negations and conditional claims remain intact. This is not independent human language review."
+    },
+    {
+      "id": "218-discovery-useful-capability",
+      "sha256": "27923a011d2094d2d8f4703e4c43d4be5b2922091b00e63f4a05af74e4107ae6",
+      "words": 1812,
+      "kind": "analysis",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed prediction, experiment, evaluation, regulatory scope, production and access as separate evidence stages. Concrete examples are bounded by the inspected sources and broader implications are explicitly analytical rather than invented performance claims."
+    },
+    {
+      "id": "218-discovery-aria",
+      "sha256": "43900e07c6f698f7ef32b8957b30d48aeb8cb6803ab809be60deef2e029fabb6",
+      "words": 779,
+      "kind": "case",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked the November 2025 published pilot, participating-organization/application counts and exact existing reference-case identity. Participation is not described as certification and hypothetical public-service use is not attributed to the pilot."
+    },
+    {
+      "id": "218-discovery-cfia",
+      "sha256": "39c9f383503b426a19025be7287072ec21b06f80cea91279f192571d0dc14f27",
+      "words": 776,
+      "kind": "case",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked May 2026 revised directives and the exact Canadian delivery-case identity. General criteria, regulatory scope, product-specific authorization and post-release observations remain distinct; no unnamed crop approval is invented."
+    },
+    {
+      "id": "218-discovery-casgevy",
+      "sha256": "fe0c9222bcf0d07e01dd208ab1a2b872b987c0fb8c52cdbf4408bf21293ef988",
+      "words": 750,
+      "kind": "case",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked the July 2026 FDA expansion to eligible patients aged two and older against current official information. The label's delivery chain and CMS implementation model are not used to claim universal access or mature clinical outcomes; no treatment instructions are given."
+    },
+    {
+      "id": "218-discovery-prediction-experiment",
+      "sha256": "aa7df97f012eb051ac8668b0c466517b8e853685d8c7c186e1cd6b012deace7a",
+      "words": 611,
+      "kind": "comparison",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed AlphaFold local confidence and fusion energy boundaries without treating the technologies as direct competitors. Reproducibility, generalization and workflow-cost examples remain clearly analytical."
+    },
+    {
+      "id": "218-discovery-authorization-access",
+      "sha256": "5b086239c65f8296e3f8c067e2f18714a85114620af45162d99809cf5e7d9390",
+      "words": 603,
+      "kind": "comparison",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed the distinction between a Canadian framework and a US product-specific decision. The comparison does not imply interchangeable laws, automatic access or a completed CMS outcome evaluation."
+    },
+    {
+      "id": "218-discovery-answer-confidence",
+      "sha256": "0fe676fd11eabd5249b2211e0204cb2ce1fea3974c8f27c836dc766a52c6ce76",
+      "words": 180,
+      "kind": "answer",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked that local model confidence is not represented as experimental or clinical confirmation. The next-evidence guidance remains application-specific."
+    },
+    {
+      "id": "218-discovery-answer-approval",
+      "sha256": "acf55efa8423b8e8e4fb8344919d7f94940547417b11848e3b2fc95a3ea09f43",
+      "words": 174,
+      "kind": "answer",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed authorization versus actual availability and avoided individual clinical recommendations. The answer uses the current FDA expansion only for its regulatory scope."
+    },
+    {
+      "id": "218-discovery-answer-certification",
+      "sha256": "54a5046d907346290c3686b24312184e1df6c89a0cf88d016a1a5d72108c64f5",
+      "words": 175,
+      "kind": "answer",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed the pilot/certification distinction and retained version, task and context limitations. No organizational responsibility is treated as discharged by a pilot label."
+    },
+    {
+      "id": "218-discovery-answer-repeatability",
+      "sha256": "9e0983939281919b266642ec6a37ad90f6a7d593d9be239adc75fd27fd1cbdbf",
+      "words": 184,
+      "kind": "answer",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed the possibility-versus-dependability explanation and the need for denominators, variation and failed attempts. It does not invent a universal numerical threshold or a new operating series."
+    },
+    {
+      "id": "218-discovery-useful-capability-fr-ca",
+      "sha256": "4d893ca0469a7b1439b49d48678a5a296094e470caf0b5f52d32f0faa3f991f0",
+      "words": 1871,
+      "kind": "translation",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Completed substantive AI Canadian French review against the entire English flagship, including May 2026 Directive 94-08, prediction versus observation, patient-specific delivery, and the absence of universal certification or access claims. All ten sections, twenty paragraphs, takeaways, limits, next-evidence content and source-ID sets are preserved. Numeric token sequences match; negations and conditional claims remain intact. This is not independent human language review."
+    },
+    {
+      "id": "218-discovery-useful-capability-es-419",
+      "sha256": "f1322a423175d013a72450e5f4596d1b48adc06c5fdea917323769344a372a39",
+      "words": 1746,
+      "kind": "translation",
+      "edition": "discovery",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Completed substantive AI Latin American Spanish review against the entire English flagship, including May 2026 Directive 94-08, prediction versus observation, patient-specific delivery, and the absence of universal certification or access claims. All ten sections, twenty paragraphs, takeaways, limits, next-evidence content and source-ID sets are preserved. Numeric token sequences match; negations and conditional claims remain intact. This is not independent human language review."
+    },
+    {
+      "id": "218-governance-money-responsibility",
+      "sha256": "4d423be1ebfc24c825da30bfffa6bc2ad9ff6477db1ce1fc6da7f5dbd394bd08",
+      "words": 1867,
+      "kind": "analysis",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed funding versus financing, cost scope, contingent obligations and service accountability. Cases illustrate distinct claims, not a common benefit-cost ranking; numerical/source boundaries and hypothetical distribution questions remain explicit."
+    },
+    {
+      "id": "218-governance-gautrain",
+      "sha256": "574972433c249ba08c5796970e4c748f2c041d2e8e5c5399a87b6326ae2dd110",
+      "words": 719,
+      "kind": "case",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked the audited R3,051,626,000 patronage-guarantee payment and unmodified opinion, then distinguished the March historical holdover from the September new-concession announcement. Promotional reliability claims are not independently adopted."
+    },
+    {
+      "id": "218-governance-quito",
+      "sha256": "52566573a7bd38da4fe7c9d256fab62e7b14c825c015c58bf5ca5b2371549cd4",
+      "words": 712,
+      "kind": "case",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked December 2023 opening, January-April 2026 trips, the April survey and documented disruptions. The USD 80 million extension credit remains financing, and the separate page's inconsistent operating-duration statement is explicitly excluded."
+    },
+    {
+      "id": "218-governance-rem",
+      "sha256": "0fdadbb9b36c1bda73a901f23670bb882cc61ca33e6494141ea079f39da96b58",
+      "words": 701,
+      "kind": "case",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked CIB investment components without double-counting the station loan or calling investment total project cost. Historical agreement and delay remain dated; current main-network status and 2027/2029 forecasts are separate. No canonical route is invented."
+    },
+    {
+      "id": "218-governance-payments",
+      "sha256": "63b590b89066def2e58a440afbecbe443ad162bdf741f51224974345c8528cc6",
+      "words": 626,
+      "kind": "comparison",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed availability and usage-linked payment categories against the World Bank and case-specific mechanisms. It does not treat Gautrain and REM contracts as interchangeable or offer legal/investment advice."
+    },
+    {
+      "id": "218-governance-build-renew",
+      "sha256": "bc8c218040e506e7442375b0d69d33666c44b3b70cc962d97ef855af26c168a1",
+      "words": 619,
+      "kind": "comparison",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed renewal and expansion against distinct service objectives and lifecycle obligations. Future additions do not replace current operating evidence, and no common-cost ranking is fabricated."
+    },
+    {
+      "id": "218-governance-answer-loan-grant",
+      "sha256": "7342cc9482811b43f3ddc8decdaabaa7053a7eb5cc8e990910891292edb3e35a",
+      "words": 161,
+      "kind": "answer",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed loan, grant, commitment and disbursement distinctions, plus overlapping-scope cautions. The answer explains instruments rather than recommending a financial decision."
+    },
+    {
+      "id": "218-governance-answer-financial-close",
+      "sha256": "e226388cad46cac14550818f703c6c07d5d7cb991c9353b314169e27f78f5a54",
+      "words": 159,
+      "kind": "answer",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked that Gautrain's close is a new contractual stage for an existing railway, not completion of all refurbishment work."
+    },
+    {
+      "id": "218-governance-answer-guarantee",
+      "sha256": "c94a9d0994fe04c0459997639139aff3896912117638ff7e653b417571060c94",
+      "words": 169,
+      "kind": "answer",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed contingent obligations versus actual payments and avoided treating a guarantee as either automatically costless or automatically undesirable."
+    },
+    {
+      "id": "218-governance-answer-survey",
+      "sha256": "f178c111f09e666b492038bc4af64be948b35346a4acc8eaadbe8c0a3714339b",
+      "words": 166,
+      "kind": "answer",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed satisfaction versus reliability and the need for respondent and operating denominators. Quito's interruptions remain visible alongside favorable survey results."
+    },
+    {
+      "id": "218-governance-money-responsibility-fr-ca",
+      "sha256": "cb02f675a6e19386f28220b30e0d8548dba9277cc2b22879197341031cc92018",
+      "words": 1847,
+      "kind": "translation",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Completed substantive AI Canadian French review against the entire English flagship, including 2024/25 audited-period language, May/September 2026 events, financing/funding terminology and the distinction between forecast and delivered service. All ten sections, twenty paragraphs, takeaways, limits, next-evidence content and source-ID sets are preserved. Numeric token sequences match; negations and conditional claims remain intact. This is not independent human language review."
+    },
+    {
+      "id": "218-governance-money-responsibility-es-419",
+      "sha256": "e293900cc18eae136b54eefdc370311a73832467008a9fec6a8a03f453f06971",
+      "words": 1690,
+      "kind": "translation",
+      "edition": "governance",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Completed substantive AI Latin American Spanish review against the entire English flagship, including 2024/25 audited-period language, May/September 2026 events, financing/funding terminology and the distinction between forecast and delivered service. All ten sections, twenty paragraphs, takeaways, limits, next-evidence content and source-ID sets are preserved. Numeric token sequences match; negations and conditional claims remain intact. This is not independent human language review."
+    }
+  ]
+}

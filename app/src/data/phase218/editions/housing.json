@@ -1,0 +1,1206 @@
+{
+  "id": "218-HOUSING",
+  "slug": "housing",
+  "title": "Homes and Cities That Work",
+  "question": "What turns construction into affordable, accessible daily life?",
+  "summary": "Follow housing from construction counts to the services, costs and institutions that make a place usable.",
+  "topics": [
+    "Mobility",
+    "Human Futures",
+    "Finance and Risk",
+    "Policy and Standards"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "218-housing-monthly",
+      "title": "Housing starts, under construction and completions, census metropolitan areas, monthly",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410015401",
+      "publisher": "Statistics Canada / Canada Mortgage and Housing Corporation",
+      "published_date": "2026-11-18",
+      "inspected_date": "2026-11-29",
+      "scope": "CMHC construction observations distributed through Table 34-10-0154-01; root acquisition reproduced selected 2023–October 2026 flows and stocks.",
+      "limitations": "CMA rather than municipality; flows are not a matched cohort. CMHC-specific reuse terms apply. Reproduction does not itself constitute dataset admission."
+    },
+    {
+      "id": "218-housing-need",
+      "title": "Identifying core housing need",
+      "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/core-housing-need/identifying-core-housing-need",
+      "publisher": "Canada Mortgage and Housing Corporation",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Definition combining adequacy, suitability or affordability shortfall with inability to obtain acceptable local housing below the defined income threshold.",
+      "limitations": "Not equivalent to every household spending at least 30% of income on shelter; not a construction-causality measure."
+    },
+    {
+      "id": "218-housing-households",
+      "title": "Canadian Housing Survey, 2024",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260921/dq260921a-eng.htm",
+      "publisher": "Statistics Canada",
+      "published_date": "2026-09-21",
+      "inspected_date": "2026-11-29",
+      "scope": "Household housing-cost findings for the ten provinces in the 2024 survey.",
+      "limitations": "Publication year differs from observation year; no causal link to the three-CMA construction series is established."
+    },
+    {
+      "id": "218-housing-seestadt-report",
+      "title": "EVA Reporting 2026",
+      "url": "https://www.seestadt.at/de/blog/post/19112026-eva-reporting-2026",
+      "publisher": "Wien 3420 aspern Development AG",
+      "published_date": "2026-11-19",
+      "inspected_date": "2026-11-29",
+      "scope": "Developer report of resident satisfaction and mobility observations, with separate survey and observation years.",
+      "limitations": "Issuer account; underlying sample design and independent reproduction were not established in the bounded review."
+    },
+    {
+      "id": "218-housing-seestadt-groups",
+      "title": "Baugruppen in der Seestadt",
+      "url": "https://www.seestadt.at/de/leben/wohnen/baugruppen",
+      "publisher": "Wien 3420 aspern Development AG",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Self-organized building groups, mixed financing and first residents in autumn 2014.",
+      "limitations": "A housing model and institutional account, not a controlled affordability evaluation."
+    },
+    {
+      "id": "218-housing-seestadt-downloads",
+      "title": "Seestadt downloads and factsheets",
+      "url": "https://www.seestadt.at/de/services-und-support/downloads",
+      "publisher": "Wien 3420 aspern Development AG",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Current download index includes an October 2026 factsheet; separates dated versions.",
+      "limitations": "Index is not a household-level outcome dataset; older June factsheet must not be called the latest."
+    },
+    {
+      "id": "218-housing-auckland-opening",
+      "title": "CRL opening puts Auckland on track for the future",
+      "url": "https://www.beehive.govt.nz/release/crl-opening-puts-auckland-track-future",
+      "publisher": "New Zealand Government",
+      "published_date": "2026-09-11",
+      "inspected_date": "2026-11-29",
+      "scope": "Opening announcement, with passenger services from September 13.",
+      "limitations": "Opening is not evidence of long-run reliability or completed housing development."
+    },
+    {
+      "id": "218-housing-auckland-trips",
+      "title": "City Rail Link: one million trips and counting",
+      "url": "https://www.beehive.govt.nz/release/city-rail-link-one-million-trips-and-counting",
+      "publisher": "New Zealand Government",
+      "published_date": "2026-09-30",
+      "inspected_date": "2026-11-29",
+      "scope": "First two weeks of Auckland rail-network boardings after opening.",
+      "limitations": "Network boardings, not unique people, CRL-only use or an identified causal change."
+    },
+    {
+      "id": "218-housing-auckland-cost",
+      "title": "Announcement of CRL opening date",
+      "url": "https://www.beehive.govt.nz/speech/announcement-crl-opening-date",
+      "publisher": "New Zealand Government",
+      "published_date": "2026-08-06",
+      "inspected_date": "2026-11-29",
+      "scope": "Ministerial statement on tunnel, stations, reported project cost and construction disruption.",
+      "limitations": "NZ$5.5 billion reported amount; price-year and consistent comparator basis not specified here. No cost-per-home inference."
+    },
+    {
+      "id": "218-housing-auckland-planning",
+      "title": "Unlocking Auckland's city centre after the City Rail Link",
+      "url": "https://www.beehive.govt.nz/release/unlocking-auckland-city-centre-after-city-rail-link",
+      "publisher": "New Zealand Government",
+      "published_date": "2026-09-18",
+      "inspected_date": "2026-11-29",
+      "scope": "Consultation proposal and modeled city-centre development capacity.",
+      "limitations": "Proposal is not enacted rules; theoretical or feasible modeled floor area is not built dwellings."
+    },
+    {
+      "id": "218-housing-jakarta-opening",
+      "title": "Inauguration of Jakarta MRT",
+      "url": "https://www.id.emb-japan.go.jp/news19_04en.html",
+      "publisher": "Embassy of Japan in Indonesia",
+      "published_date": "2019-03-24",
+      "inspected_date": "2026-11-29",
+      "scope": "Inauguration of the first north–south MRT section.",
+      "limitations": "Opening record does not establish current network reliability, affordability or later phase completion."
+    },
+    {
+      "id": "218-housing-jakarta-loan",
+      "title": "Jakarta Mass Rapid Transit Project Phase 2 (II)",
+      "url": "https://www.jica.go.jp/oda/project/IP-585/?wovn=en",
+      "publisher": "Japan International Cooperation Agency",
+      "published_date": "2023-03",
+      "inspected_date": "2026-11-29",
+      "scope": "Specific loan, north–south phase scope and depot-land-driven route revision.",
+      "limitations": "¥87.9 billion is this loan, not total project cost; Phase 2B is outside this financing scope. Do not import East–West project financing."
+    },
+    {
+      "id": "218-housing-jakarta-planning",
+      "title": "JICA cooperation for metropolitan transport planning in Jakarta",
+      "url": "https://www.jica.go.jp/english/information/press/2026/20260831_14.html",
+      "publisher": "Japan International Cooperation Agency",
+      "published_date": "2026-09-02",
+      "inspected_date": "2026-11-29",
+      "scope": "Agreement event August 26, 2026; 36-month technical cooperation for metropolitan planning and feeder integration.",
+      "limitations": "Cooperation objectives are not delivered service or household outcomes."
+    }
+  ],
+  "articles": [
+    {
+      "id": "218-homes-cities-and-daily-life",
+      "slug": "218-homes-cities-and-daily-life",
+      "kind": "analysis",
+      "title": "A completed building is the beginning of a working city",
+      "summary": "Housing construction matters, but daily life depends on what households can afford, reach and maintain. The useful evidence chain connects construction stages to services and lived outcomes without pretending that one number measures them all.",
+      "sections": [
+        {
+          "heading": "Start with the household, then follow the delivery chain",
+          "paragraphs": [
+            "A household needs more than a unit appearing in a construction count. It needs a suitable place that it can afford, a dependable route to work and services, and a building that remains usable. Those requirements connect housing to transport, utilities, finance and maintenance. They also explain why a development can be physically impressive while leaving important everyday constraints unresolved.",
+            "This is not an argument against counting construction. Starts and completions are essential evidence about delivery. It is an argument for connecting each count to the question it can answer. A start describes activity entering construction; a completion describes a later milestone. Neither automatically records occupancy, household costs or access to a school. A useful public account shows how these stages relate without treating them as interchangeable proof of success."
+          ],
+          "source_ids": [
+            "218-housing-monthly",
+            "218-housing-need"
+          ]
+        },
+        {
+          "heading": "Read construction as flows and stock, not a conversion funnel",
+          "paragraphs": [
+            "The Canadian feature in this edition separates starts and completions during a period from units under construction at its end. The former are flows; the latter is a stock. Adding twelve monthly stock observations would repeatedly count units that remain under construction. Dividing a year's completions by that year's starts would not identify the share of those starts that finished, because the groups can contain different projects.",
+            "Toronto CMA's reproduced 2025 totals illustrate the issue: 26,087 starts and 36,063 completions. More completions than starts is not a mathematical failure. Buildings started earlier can finish while fewer new projects begin. The figures do not reveal the construction time of a matched building cohort, nor do they establish why the pattern occurred. That requires project histories or other evidence beyond these aggregate observations."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        },
+        {
+          "heading": "Respect the calendar and the geography",
+          "paragraphs": [
+            "The feature retains complete years for 2023–2025 and a matched January–October comparison for 2025 and 2026. Ten months of activity should not be placed beside a full year as though the periods were equivalent. A projection of the missing months would be a separate estimate with assumptions, not an observed annual result. The displayed partial-year boundary is therefore part of the finding, not a footnote to hide.",
+            "The geographic unit is the census metropolitan area, not the municipality that shares its name. A metropolitan housing market can cross administrative boundaries, while planning authority and infrastructure responsibilities remain divided. Readers should not attribute the entire metropolitan count to one city government's decision. The data offers a consistent regional view, but a local policy evaluation needs the appropriate jurisdiction, dates and counterfactual."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        },
+        {
+          "heading": "Affordability needs its own evidence",
+          "paragraphs": [
+            "Construction counts do not measure whether a particular household can obtain adequate and suitable housing at an affordable cost. CMHC's core-housing-need definition combines a housing-standard shortfall with a test of whether an acceptable local alternative is affordable. It is not simply a count of everyone whose shelter spending reaches the familiar income threshold. The distinction protects against replacing a defined measure with an appealing shorthand.",
+            "The 2024 Canadian Housing Survey provides household evidence on a different population and observation schedule from the construction feature. Its results can inform the broader story, but placing two series on the same page does not establish causation. A convincing explanation of household outcomes would consider tenure, income, location and the housing actually available. It would not assume that every additional completion reaches the households facing the greatest constraint."
+          ],
+          "source_ids": [
+            "218-housing-need",
+            "218-housing-households"
+          ]
+        },
+        {
+          "heading": "Ask which household can use the new supply",
+          "paragraphs": [
+            "A dwelling count does not describe the allocation process. A home may be offered for ownership, rental or another tenure arrangement, and entry can depend on income, savings, eligibility rules and timing. A household might find the location attractive but be unable to obtain the unit. Another might afford the payment while finding the size or accessibility unsuitable. These are different constraints and should not be collapsed into a single statement that housing has been delivered.",
+            "For a public programme, the intended beneficiaries and the actual users should therefore remain distinguishable. The relevant evaluation might ask whether eligible households obtained suitable homes, whether the ongoing costs stayed manageable and whether the location improved access to daily needs. Those questions require evidence beyond construction totals. They also require a clear period: an initially affordable arrangement may change, while a benefit that emerges gradually should not be declared absent solely because it was not immediate."
+          ],
+          "source_ids": [
+            "218-housing-need",
+            "218-housing-households"
+          ]
+        },
+        {
+          "heading": "Access is a service, not a circle around a station",
+          "paragraphs": [
+            "A station can make more destinations reachable, but the useful service depends on walking routes, fares, frequency, connections and accessibility. Distance on a map is only one part of the journey. A resident may live near a station yet face an unsafe crossing or an inconvenient transfer. Conversely, a dependable feeder service can connect a more distant neighbourhood effectively.",
+            "Auckland's City Rail Link opening provides a concrete transport milestone. The separate planning proposal for the city centre addresses what development rules might allow. Those are connected decisions, not the same result. A new railway does not itself build homes, and modeled development capacity is not completed housing. The public-value question is how transport service, development and household access evolve together after the infrastructure opens."
+          ],
+          "source_ids": [
+            "218-housing-auckland-opening",
+            "218-housing-auckland-planning"
+          ]
+        },
+        {
+          "heading": "Compare a new district with a network retrofit",
+          "paragraphs": [
+            "Seestadt offers a district-development perspective: homes, shared spaces and mobility choices can be organized as parts of one place. Auckland and Jakarta illustrate investment in metropolitan networks serving a city that already exists. These approaches face different opportunities and constraints. A planned district can coordinate some decisions early; a network retrofit must work around established buildings, businesses and travel patterns.",
+            "Neither model automatically wins. A district may still depend on connections beyond its boundary, and an upgraded network may require changes in local access to realize its usefulness. Comparing them fairly means asking which responsibilities can be coordinated, which people experience disruption and how benefits are measured. It does not mean turning unlike projects into a league table based on one headline cost or a photograph of a new station."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-groups",
+            "218-housing-auckland-cost",
+            "218-housing-jakarta-planning"
+          ]
+        },
+        {
+          "heading": "Land and sequence are operating constraints",
+          "paragraphs": [
+            "Jakarta's north–south extension shows why land arrangements belong in an infrastructure story. JICA's account describes a route revision associated with difficulty securing depot land, alongside a defined financing scope. A line on an early map is therefore not a fixed guarantee of the eventual delivery sequence. Land access, construction and operations have to be made compatible.",
+            "The lesson is not that every changed alignment is failure. A revision may be a practical response to a real constraint. The evidence should show what changed, why the responsible institution says it changed and what remains in scope. Readers also need to know which communities and connections are affected. Those consequences should be investigated rather than assumed from the fact that a project retains its original name."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "Money has a scope and a payer",
+          "paragraphs": [
+            "A project's total reported cost, a loan agreement, a subsidy and a household's monthly payment are different financial objects. A loan finances expenditure; it is not necessarily the entire project budget. A public capital allocation does not show the future maintenance obligation. A rent or mortgage payment does not include every cost of reaching work or obtaining essential services.",
+            "FTFN therefore keeps the reported New Zealand project amount separate from the Japanese loan supporting a specific Jakarta phase. Converting their currencies would not make their scopes comparable. A useful economic account identifies what is included, the price basis where available, who pays and which costs remain. Where those details are missing, the honest result is a bounded amount, not a fabricated cost-per-home or universal return on investment."
+          ],
+          "source_ids": [
+            "218-housing-auckland-cost",
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "Potential floor area is not a delivery schedule",
+          "paragraphs": [
+            "A planning model can estimate what rules theoretically permit and what might be commercially feasible under its assumptions. Neither quantity is a construction commitment. Landowners still make decisions, financing must be arranged, infrastructure must be available and buildings must be completed. Auckland's city-centre proposal is useful context precisely because it exposes a separate planning step after a major transport investment, rather than treating the railway opening as the end of the urban-development story.",
+            "Readers should look for the assumptions behind any capacity estimate and avoid translating floor area directly into a promised number of homes. The eventual mix may include different uses, sizes and timings. A meaningful follow-up would compare enacted rules, actual applications, construction and occupation over time. That sequence allows the proposal to be evaluated without declaring its modeled potential either achieved at publication or worthless because delivery takes longer than an announcement."
+          ],
+          "source_ids": [
+            "218-housing-auckland-planning"
+          ]
+        },
+        {
+          "heading": "Construction disruption belongs in the benefit account",
+          "paragraphs": [
+            "A future benefit can coexist with a present burden. Auckland's ministerial opening-date speech acknowledges the disruption experienced during a long construction period. That does not by itself quantify every business loss, but it makes the burden part of the official account rather than an inconvenience outside the story. A project assessment should preserve both the delivered asset and the people who lived through its delivery.",
+            "The analytical challenge is to avoid cancelling one side with the other. An opening does not prove that all disruption was fairly managed; disruption does not prove that the completed service has no value. The next useful evidence would connect actual operating benefits with a documented account of mitigation and remaining impacts. A balanced narrative can recognize a mixed outcome without forcing a single celebratory or dismissive verdict."
+          ],
+          "source_ids": [
+            "218-housing-auckland-cost",
+            "218-housing-auckland-opening"
+          ]
+        },
+        {
+          "heading": "Resident experience needs careful attribution",
+          "paragraphs": [
+            "Seestadt's developer reports high resident satisfaction and a substantial share of walking, cycling and public-transport trips. These are relevant observations about a lived place, not merely an architectural plan. They should remain attributed to the reporting institution, with the survey and mobility observation years distinguished from the publication date.",
+            "Those observations do not by themselves establish a causal effect of one design feature or prove that every household benefits equally. A stronger assessment would examine the underlying sample, changes over time and the experience of different residents. It would also ask who could enter the housing offered and who could not. Positive reported experience is useful evidence; preserving its limits makes it more credible, not less valuable."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-report"
+          ]
+        },
+        {
+          "heading": "Maintenance is where a promise becomes routine",
+          "paragraphs": [
+            "After opening, buildings and networks require repair, staffing, energy and continuing decisions. A household's experience can deteriorate even when the original construction milestone remains true. A working city therefore needs institutions that can maintain the shared systems on which homes depend. Responsibility should remain identifiable after the launch event and after the first occupants arrive.",
+            "This edition does not infer maintenance performance from a project announcement. It treats maintenance as the next part of the reporting agenda: who operates the asset, what service level is expected, how failures are handled and how costs are funded. These questions are especially important where several organizations share a journey or a building's supporting infrastructure. The resident experiences one service even when responsibility is split across many contracts."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-planning",
+            "218-housing-seestadt-groups"
+          ]
+        },
+        {
+          "heading": "Choose a decision-sized evidence package",
+          "paragraphs": [
+            "A useful housing decision rarely needs every available statistic at once. It needs the evidence appropriate to its stage. A planner may need to know what can legally be built and connected. A delivery team needs the constraints on construction. A resident needs to understand cost, suitability and access. A public evaluator needs to know whether the claimed outcome actually occurred.",
+            "The strongest account connects these perspectives without pretending that one replaces the others. Construction data can reveal a change worth investigating. A named project can explain a specific delivery constraint. Household evidence can show whether daily life became easier or more secure. Together they support better questions and more accountable choices. Separately, each remains bounded evidence, and the boundary is part of what makes the resource useful."
+          ],
+          "source_ids": [
+            "218-housing-monthly",
+            "218-housing-need",
+            "218-housing-households"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Construction flows, period-end stock and household outcomes answer different questions.",
+        "Transport access and housing delivery depend on coordinated services, not proximity alone.",
+        "Keep project costs, financing and household burdens separate."
+      ],
+      "limits": "No causal affordability effect, matched construction-time estimate or cross-project cost ranking is inferred. Data reproduction is separate from formal dataset admission and publication approval.",
+      "next_evidence": "Matched project delivery records, household outcomes and operating-service evidence would connect the stages more directly.",
+      "related_slugs": []
+    },
+    {
+      "id": "218-seestadt-place-and-household-outcomes",
+      "slug": "218-seestadt-place-and-household-outcomes",
+      "kind": "case",
+      "title": "Seestadt: a district becomes credible through the lives inside it",
+      "summary": "The Vienna development's resident and mobility reporting moves the story beyond construction. Its meaning still depends on who was measured and what the figures can establish.",
+      "country": "Austria",
+      "region": "Europe",
+      "canonical_route": "/atlas/projects/seestadt-aspern/",
+      "outcome_class": "reported_positive_outcomes_with_limits",
+      "outcome_rationale": "The developer reports positive resident and mobility observations; the bounded review does not establish independent causal evaluation or equal benefits for every household.",
+      "sections": [
+        {
+          "heading": "A place rather than a single building",
+          "paragraphs": [
+            "Seestadt aspern is useful to this edition because its unit of analysis is a district. Housing, shared spaces and mobility choices interact in daily life. The first residents of its self-organized building groups arrived in autumn 2014, according to the developer's account. By the November 2026 reporting point, the story includes lived experience rather than only design intentions.",
+            "A district perspective changes the question. Instead of asking whether a building was completed, readers can ask whether residents can organize ordinary routines around the place: obtaining services, meeting neighbours and travelling beyond it. Those outcomes are not automatic consequences of a master plan. They have to emerge through occupation, management and connections to the surrounding city."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-groups",
+            "218-housing-seestadt-report"
+          ]
+        },
+        {
+          "heading": "The reported outcome has several dates",
+          "paragraphs": [
+            "The developer's November 19, 2026 EVA report says that 95% of respondents in a 2024 survey liked living in Seestadt. It separately reports that walking, cycling and public transport accounted for 84.6% of trips in 2025. The publication date, survey year and mobility observation year are therefore different. Keeping them separate prevents a reader from treating all figures as a single current measurement.",
+            "These are attributed issuer findings. The bounded review did not independently reproduce the underlying samples or methods. They are relevant evidence, but not proof that every resident has the same experience or that one design choice caused the results. A careful account can present positive findings without upgrading them into a universal claim."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-report"
+          ]
+        },
+        {
+          "heading": "Building groups change the institutional question",
+          "paragraphs": [
+            "The developer describes self-organized building groups with mixed financing arrangements. This places residents' organization alongside the physical design. The analytical interest is that a housing project can involve collective decisions about shared space and responsibilities, rather than only an individual transaction for a finished unit.",
+            "That model should not be romanticized as costless participation. Organizing a group requires time, coordination and clear rules. Different households have different capacities to participate. The inspected account establishes the model's presence, not a controlled comparison proving that it is cheaper or more inclusive than every alternative. A stronger evaluation would connect the financing and governance arrangements to actual entry conditions and continuing household costs."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-groups"
+          ]
+        },
+        {
+          "heading": "Mobility is a household choice within a service system",
+          "paragraphs": [
+            "A high reported share of walking, cycling and public-transport trips is meaningful because it concerns how people move, not simply whether infrastructure exists. The useful next question is which journeys those options serve well and which remain difficult. Commuting, care trips, shopping and travel with mobility limitations can impose different requirements.",
+            "The district cannot be evaluated only within its own boundary. Residents also need connections to jobs, education and relationships elsewhere. A local environment that supports short trips can be valuable while regional journeys still depend on other institutions. FTFN treats this as a reason to connect district reporting with transport-service evidence, not as a basis for inventing an unmeasured accessibility score."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-report"
+          ]
+        },
+        {
+          "heading": "Affordability remains a separate outcome",
+          "paragraphs": [
+            "Resident satisfaction does not establish whether households excluded by price could have moved into the district. Nor does a mobility share reveal the full cost of living there. A useful affordability account would consider the housing arrangement, ongoing charges, transport costs and the income of the households concerned. Those measures answer a different question from whether current respondents enjoy the place.",
+            "This distinction is important when transferring lessons. Another city might copy visible design features without reproducing the institutions that support them. Conversely, a different physical form might achieve useful outcomes through another arrangement. The case should therefore be read as a set of connected questions about delivery and operation, not a ready-made formula that guarantees the same result elsewhere.",
+            "The transferable question is therefore institutional as much as spatial: which organization keeps shared promises working after residents move in, and what recourse do residents have when the promised service or cost arrangement changes?"
+          ],
+          "source_ids": [
+            "218-housing-seestadt-groups",
+            "218-housing-need"
+          ]
+        },
+        {
+          "heading": "Version control protects the public account",
+          "paragraphs": [
+            "The developer's download index includes an October 2026 factsheet. Older versions remain historical context, but an earlier June document should not silently be described as the newest account. A growing district changes over time, and a source date helps readers understand which stage a figure describes.",
+            "This case does not create a new Atlas project or replace the existing Seestadt identity. It adds a dated reader-facing interpretation of the district's reported outcomes. The next stronger evidence would be transparent survey methods, comparable observations over time and household-cost information that can test whether the positive experience is broadly accessible. The present conclusion remains positive but bounded: the developer reports useful lived outcomes, and their distribution and causes require further evidence."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-downloads",
+            "218-housing-seestadt-report"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Reported resident experience is more informative than a construction image alone.",
+        "Survey, observation and publication dates must remain distinct."
+      ],
+      "limits": "Issuer findings are attributed; no independent causal effect, universal affordability or representative experience for every household is established.",
+      "next_evidence": "Underlying survey methods, repeated comparable observations and household entry/cost evidence.",
+      "related_slugs": [
+        "218-homes-cities-and-daily-life"
+      ]
+    },
+    {
+      "id": "218-auckland-rail-opening-and-city-delivery",
+      "slug": "218-auckland-rail-opening-and-city-delivery",
+      "kind": "case",
+      "title": "Auckland: the railway opened, but city-building remains a separate job",
+      "summary": "City Rail Link's September 2026 opening is an operating milestone. Early network use, construction disruption and a planning proposal each need their own interpretation.",
+      "country": "New Zealand",
+      "region": "Oceania",
+      "canonical_route": "/atlas/projects/auckland-city-rail-link/",
+      "outcome_class": "mixed",
+      "outcome_rationale": "The railway opened and early network use was reported, while the official account acknowledges prolonged construction disruption; later housing and long-run service outcomes are not established.",
+      "sections": [
+        {
+          "heading": "An opening with a defined physical scope",
+          "paragraphs": [
+            "The New Zealand Government's September 11, 2026 announcement marked the City Rail Link opening, with passenger services beginning September 13. The earlier ministerial speech described a 3.45-kilometre tunnel and three stations. These details identify a real transport asset and an actual transition into passenger service, not merely an announced construction intention.",
+            "That distinction matters after a long delivery period. An operating opening permits a new set of questions: how the service works for riders, how connections perform and how use develops. It does not answer those questions in advance. The completed asset is a starting point for an operating record, not a substitute for one."
+          ],
+          "source_ids": [
+            "218-housing-auckland-opening",
+            "218-housing-auckland-cost"
+          ]
+        },
+        {
+          "heading": "The first use figures describe the network",
+          "paragraphs": [
+            "The September 30 government release reports more than one million Auckland rail-network boardings over the first two weeks. Those observations are not unique people and are not restricted to trips through the new link. A rider can board more than once, and the network total includes activity beyond the new infrastructure.",
+            "The figures show reported early use at the stated network level. They do not by themselves establish a sustained trend or identify how much change was caused by the link. A causal assessment would need an appropriate baseline and attention to the opening period's unusual circumstances. A dependable-service assessment would need more than demand: it would also examine the experience of making the journey."
+          ],
+          "source_ids": [
+            "218-housing-auckland-trips"
+          ]
+        },
+        {
+          "heading": "The reported cost is not a housing denominator",
+          "paragraphs": [
+            "The August opening-date speech gives a reported project amount of NZ$5.5 billion. This case preserves the currency and reported scope; the inspected speech does not provide a common price-year basis for an international comparison. Dividing that amount by a speculative number of future homes would create a misleading cost-per-home claim.",
+            "Transport infrastructure serves multiple purposes and users, while development around it depends on separate decisions. A useful economic evaluation should identify the benefits and costs it includes rather than borrowing an attractive housing denominator. The reported amount is important context, but it is not a complete account of operating costs, financing terms or household savings."
+          ],
+          "source_ids": [
+            "218-housing-auckland-cost"
+          ]
+        },
+        {
+          "heading": "Construction imposed a burden before service began",
+          "paragraphs": [
+            "The ministerial speech acknowledges a decade of construction disruption for businesses and the city. This gives the case a documented mixed outcome: a major asset entered service after a period with real burdens. The speech does not quantify every affected business's loss, and this edition does not invent such a total.",
+            "The practical question is how disruption was managed and how remaining effects are addressed. An opening celebration cannot establish that every burden was compensated or that every business recovered. Equally, disruption does not erase the possibility of valuable long-term service. Keeping both sides visible allows the project to be judged across its delivery and operating life rather than only at its most photogenic moment."
+          ],
+          "source_ids": [
+            "218-housing-auckland-cost"
+          ]
+        },
+        {
+          "heading": "The planning proposal is another decision",
+          "paragraphs": [
+            "The September 18 city-centre announcement launched consultation on a development proposal. Its modeled theoretical and commercially feasible floor-area estimates describe potential under assumptions, not completed buildings or occupied homes. Consultation itself does not enact the proposed rules. The railway opening and planning process therefore have different evidentiary statuses.",
+            "This separation is central to housing-led claims about transport investment. Better access can create an opportunity, but landowners, developers, public agencies and households still make decisions. Financing, utilities and construction capacity also matter. A future assessment should follow what rules actually change, which projects proceed and what space is ultimately used. It should not treat modeled capacity as a delivery commitment."
+          ],
+          "source_ids": [
+            "218-housing-auckland-planning"
+          ]
+        },
+        {
+          "heading": "Judge the whole journey and the surrounding place",
+          "paragraphs": [
+            "For residents, the value of the link depends on journeys that begin and end beyond a station platform. Walking access, transfers, fares, service patterns and accessibility shape whether the new option is useful. These are evaluation dimensions, not findings that every local problem has been solved. The inspected opening releases are insufficient to establish a long-run passenger-experience record.",
+            "The next useful account would connect repeated operating evidence with actual development around the network and documented effects on households and businesses. That would move the story from a major opening to a working urban system. The current conclusion remains bounded but substantive: City Rail Link opened, early network use was reported, construction disruption was acknowledged, and city-building decisions continued on their own track.",
+            "For example, a faster central rail segment may not shorten a household's complete trip if a connecting service is poorly timed. Measuring the whole journey would reveal that constraint without denying the value of the new tunnel."
+          ],
+          "source_ids": [
+            "218-housing-auckland-opening",
+            "218-housing-auckland-trips",
+            "218-housing-auckland-planning"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Opening, early network use and planning capacity are different outcomes.",
+        "The official construction-disruption account remains part of the project's history."
+      ],
+      "limits": "No CRL-only ridership total, causal uplift, completed housing yield or comparable international cost rate is inferred.",
+      "next_evidence": "Repeated operating-service records and actual planning, construction and household outcomes.",
+      "related_slugs": [
+        "218-homes-cities-and-daily-life"
+      ]
+    },
+    {
+      "id": "218-jakarta-land-scope-and-connected-service",
+      "slug": "218-jakarta-land-scope-and-connected-service",
+      "kind": "case",
+      "title": "Jakarta: a metro extension must solve land and network problems together",
+      "summary": "The north–south project combines an operating first section, a revised extension scope and a later metropolitan-planning effort. Those records describe different stages.",
+      "country": "Indonesia",
+      "region": "Southeast Asia",
+      "canonical_route": "/atlas/projects/jakarta-mrt-north-south/",
+      "outcome_class": "scope_revision",
+      "outcome_rationale": "JICA documents a depot-land constraint and route revision; financing and cooperation objectives are not treated as completed extension or household benefits.",
+      "sections": [
+        {
+          "heading": "Keep the operating section and the extension distinct",
+          "paragraphs": [
+            "The Embassy of Japan's March 24, 2019 inauguration account establishes the opening of Jakarta's first north–south MRT section. Later JICA records concern additional phases and metropolitan planning. These documents belong to a connected programme, but they do not all describe the same asset at the same stage.",
+            "This distinction prevents a common reporting error: using an established line's opening as evidence that a later extension is already operating. Readers need the section, decision and date attached to each claim. A programme can include a functioning service, construction work and planning activity simultaneously. A single status label for the whole programme can obscure those differences."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-opening",
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "The loan has an exact boundary",
+          "paragraphs": [
+            "JICA's Phase 2 (II) record identifies a March 2023 loan of ¥87.9 billion. This is a specific financing agreement, not the total cost of every Jakarta MRT project. Its north–south scope must not be mixed with financing for the separate East–West project, even though both contribute to metropolitan transport.",
+            "The record distinguishes the approximately six-kilometre Bundaran HI–Kota Phase 2A section from the approximately five-kilometre Kota–Ancol Barat Phase 2B section outside this financing scope. These boundaries matter when discussing delivery or cost. A reader cannot infer completion, a whole-network price or a unit-cost comparison by treating one loan as if it purchased the entire future system."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "Depot land changed the route story",
+          "paragraphs": [
+            "The JICA account describes difficulty securing depot land at Kampung Bandan and the resulting route revision. This is a concrete constraint, not an inference from missing documents. A metro needs more than passenger-facing track and stations: it also needs the facilities that support operation. Land arrangements can therefore affect the sequence and geometry of delivery.",
+            "The revision should be understood at that level. It does not establish that the entire programme failed, nor does it prove that every consequence of the change has been resolved. A useful follow-up would identify the adopted scope, the land and construction milestones reached and the implications for access. The reason for a revision and the success of implementing it are separate questions."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "The network is larger than the rail infrastructure",
+          "paragraphs": [
+            "JICA's September 2026 announcement concerns a 36-month technical-cooperation effort, following an August agreement, on metropolitan transport planning and feeder connections. Those are objectives for institutional work, not a report that integrated services have already been delivered. The publication date and agreement event should remain distinct.",
+            "The effort is relevant because a rail line's usefulness depends on how people reach it and continue from it. A passenger may need a feeder service, a safe walking route and an understandable interchange. Improving one component without coordinating the others can leave a trip inconvenient. This is a general service-system interpretation, not a measured claim about the outcome of the new cooperation.",
+            "Coordination also requires a responsible institution for problems that cross organizational boundaries. A passenger experiences a missed connection as one failed journey, even when each operator can point to a different contract or timetable."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-planning"
+          ]
+        },
+        {
+          "heading": "Housing benefits require another evidence step",
+          "paragraphs": [
+            "A transport improvement can alter access to jobs and services, but it does not automatically create affordable homes near stations. Land use, household income, development decisions and ongoing costs remain relevant. A housing claim should therefore identify which households and locations benefit, rather than assuming that the presence of rail resolves the affordability question.",
+            "The inspected sources do not provide a matched household-outcome study for the extension. This case does not invent rent savings, displacement counts or property-value effects. It instead makes the reporting need explicit: connect actual service changes to household access and costs with the correct geography and time period. That would be stronger evidence than a general statement that metro investment makes a city more liveable."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-planning",
+            "218-housing-need"
+          ]
+        },
+        {
+          "heading": "The public-value account follows responsibilities",
+          "paragraphs": [
+            "The case's practical lesson is that land, finance, construction and network planning are interdependent but separately accountable. A financing agreement supports delivery; it does not establish an operating result. A route revision responds to a constraint; it does not by itself settle every consequence. A cooperation programme defines work to do; it is not the completed benefit.",
+            "A stronger future record would connect those stages with dated milestones and repeated service evidence. It would keep the north–south project's identity exact and report the particular section under discussion. The present outcome is a documented scope revision within a continuing programme, alongside an existing operating section and a later planning effort. That layered account is more useful than either a universal success claim or a failure label based on complexity alone."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-loan",
+            "218-housing-jakarta-planning"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A specific loan is not the cost or completion of the whole network.",
+        "Land for operating facilities can change an extension's route and sequence."
+      ],
+      "limits": "No East–West financing is imported; no later-phase completion, household benefit or whole-project cost is inferred.",
+      "next_evidence": "Dated extension delivery and land milestones, followed by repeated service and household-access evidence.",
+      "related_slugs": [
+        "218-homes-cities-and-daily-life"
+      ]
+    },
+    {
+      "id": "218-housing-flows-stocks-and-stages",
+      "slug": "218-housing-flows-stocks-and-stages",
+      "kind": "comparison",
+      "title": "Starts, completions and construction stock are not three versions of the same number",
+      "summary": "The Canadian metropolitan feature measures activity and unfinished stock. It does not follow a matched set of buildings from start to finish.",
+      "sections": [
+        {
+          "heading": "Flows count events during a period",
+          "paragraphs": [
+            "Starts and completions describe activity over a time interval. Summing monthly observations can produce a complete-year flow when the definitions and coverage remain consistent. The edition's feature uses that approach for 2023–2025 and separately retains matched January–October totals for 2025 and 2026. It does not fill the missing months with a forecast.",
+            "A flow answers how much entered or reached a stage during the period. It does not identify the entire history of each project. A large completion total can include buildings started in earlier years, while current starts may finish later. The categories are connected in reality but are not a matched cohort in this aggregate table."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        },
+        {
+          "heading": "A stock counts what remains at a point in time",
+          "paragraphs": [
+            "Units under construction describe a period-end stock. The feature uses December for complete years and October for the matched partial-year view. Adding the twelve monthly stocks would repeatedly count units still being built. That sum would not measure annual output or the number of distinct homes that entered construction.",
+            "A rising stock can have several explanations. More starts may be entering, fewer projects may be completing, or the mix and timing of projects may be changing. The stock alone does not identify the cause. It is a useful signal for investigation, but a claim about delay or productivity requires more evidence than the direction of the aggregate count."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        },
+        {
+          "heading": "A ratio can be numerically correct and conceptually wrong",
+          "paragraphs": [
+            "Dividing current-year completions by current-year starts produces a number, but it does not measure the share of those starts completed. The numerator and denominator can refer to different buildings. This is why completions exceeding starts is not an impossible result and should not be called a conversion rate above one hundred percent.",
+            "A construction-time estimate would require linked project or unit histories, with definitions for start, completion and any interruptions. The aggregate series can motivate that investigation but cannot replace it. A clear chart should therefore resist the temptation to turn available columns into an impressive-looking indicator whose meaning the source does not support."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        },
+        {
+          "heading": "Stages are broader than construction statistics",
+          "paragraphs": [
+            "A housing delivery chain also includes planning, financing, utility connections, occupation and ongoing management. These stages are not all measured by the starts-and-completions table. An enacted planning change may create an opportunity without a start, and a completion may precede evidence about household costs or lived access.",
+            "Auckland's planning proposal and railway opening illustrate why stage labels matter outside the Canadian feature. One concerns possible development rules and modeled capacity; the other concerns a transport asset entering service. Neither can be substituted for an observed housing completion. The comparison is about evidence types, not a numerical comparison between Canadian construction and New Zealand rail."
+          ],
+          "source_ids": [
+            "218-housing-auckland-planning",
+            "218-housing-auckland-opening"
+          ]
+        },
+        {
+          "heading": "The comparison must keep geography and time aligned",
+          "paragraphs": [
+            "A census metropolitan area is not the same as its central municipality. A regional count should not be assigned entirely to one municipal policy without further analysis. Likewise, a ten-month total should be compared with the same ten months, not silently treated as a complete year. These boundaries determine what the chart actually says.",
+            "The most useful reading is modest but powerful: identify where activity and unfinished stock changed, then ask which additional evidence could explain the pattern. Project histories can address timing; policy records can address decisions; household surveys can address lived outcomes. The construction feature contributes one important layer rather than pretending to be the whole housing system."
+          ],
+          "source_ids": [
+            "218-housing-monthly",
+            "218-housing-households"
+          ]
+        },
+        {
+          "heading": "Use the right measure for the next action",
+          "paragraphs": [
+            "A delivery manager concerned about unfinished projects needs a different investigation from a household seeking an affordable home. Preserving flows, stock and stages separately makes those investigations easier to target. It avoids a false choice between dismissing construction statistics and asking them to answer questions they were never designed to measure.",
+            "A good public explanation should make that distinction visible before presenting a ratio, so readers do not carry an incorrect interpretation into a later policy or investment discussion."
+          ],
+          "source_ids": [
+            "218-housing-monthly",
+            "218-housing-need"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Sum flows; use the appropriate period-end observation for stock.",
+        "Do not label completions divided by starts as a cohort conversion rate."
+      ],
+      "limits": "No matched construction duration, delay cause or policy effect is estimated.",
+      "next_evidence": "Linked project histories and appropriately scoped household outcomes.",
+      "related_slugs": [
+        "218-homes-cities-and-daily-life"
+      ]
+    },
+    {
+      "id": "218-district-first-and-network-retrofit",
+      "slug": "218-district-first-and-network-retrofit",
+      "kind": "comparison",
+      "title": "Building a district and retrofitting a network are different coordination problems",
+      "summary": "Seestadt, Auckland and Jakarta suggest useful questions about sequence and responsibility, not a universal winner.",
+      "sections": [
+        {
+          "heading": "The starting conditions differ",
+          "paragraphs": [
+            "A district-development approach can coordinate homes, shared space and mobility choices within a defined place. A metropolitan network retrofit works through an already occupied city, with established buildings, businesses and travel patterns. Seestadt, Auckland City Rail Link and Jakarta's north–south MRT therefore provide different kinds of evidence rather than interchangeable examples of one project model.",
+            "The difference affects both opportunity and burden. Early coordination can align some district decisions before occupation. A network retrofit can improve connections for existing communities but must manage construction within ongoing urban life. Neither starting condition guarantees success. The useful comparison asks which constraints each model can address and which remain outside its control."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-groups",
+            "218-housing-auckland-cost",
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "Sequence determines what can be promised",
+          "paragraphs": [
+            "A district may coordinate local facilities with housing delivery, but residents still depend on services beyond its boundary. A rail project can enter operation before surrounding development changes. Auckland's opening and subsequent planning consultation demonstrate that transport delivery and development rules have separate timelines. The second cannot be marked complete because the first occurred.",
+            "Jakarta adds another sequencing issue: land for operating facilities affected the extension's route. This is a reminder that passenger-facing infrastructure depends on less visible supporting assets. A schedule that discusses only station construction can omit the conditions needed to run the service. The comparison should follow the complete delivery chain rather than the most visible components."
+          ],
+          "source_ids": [
+            "218-housing-auckland-opening",
+            "218-housing-auckland-planning",
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "The beneficiary is not always the person bearing the burden",
+          "paragraphs": [
+            "Construction can inconvenience people who may not receive the same share of eventual benefit. Auckland's official account acknowledges prolonged disruption. A district can also raise questions about who can obtain the housing offered and who remains outside it. The evidence needed to assess these distributions is more specific than a total project cost or a satisfaction headline.",
+            "This edition does not invent displacement or compensation figures. It identifies the questions a serious comparison should investigate: who was affected, over what period, what mitigation existed and which benefits were actually observed. A project can deliver a valuable asset and still leave legitimate concerns about how its burdens were shared."
+          ],
+          "source_ids": [
+            "218-housing-auckland-cost",
+            "218-housing-seestadt-report"
+          ]
+        },
+        {
+          "heading": "Compare outcomes at the same level",
+          "paragraphs": [
+            "Seestadt's developer-reported resident and mobility observations concern a lived district. Auckland's early boarding figures concern an entire rail network. Jakarta's later cooperation announcement describes planned institutional work. Ranking these numbers as if they were comparable outcomes would erase their different units, populations and stages.",
+            "A more useful comparison is qualitative and explicit. Which organization reports the result? Is it a plan, an operating observation or a household experience? What period and boundary does it cover? These questions allow each case to contribute evidence without manufacturing a shared score. A missing comparable measure is a limit to acknowledge, not a reason to normalize unrelated quantities."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-report",
+            "218-housing-auckland-trips",
+            "218-housing-jakarta-planning"
+          ]
+        },
+        {
+          "heading": "Maintenance connects the models",
+          "paragraphs": [
+            "Both models eventually depend on routine operation. Shared spaces need management, transport services need dependable connections and households need an effective route for resolving problems. A project organization may change after construction, but the resident's dependence continues. The handoff from delivery to operation is therefore a central governance question.",
+            "The transferable lesson is not to copy a district layout or a rail alignment without context. It is to make the chain of responsibilities visible: who delivers, who operates, who pays and who can respond when the system fails. That chain can support different physical forms, but it cannot be replaced by a launch announcement."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-groups",
+            "218-housing-jakarta-planning"
+          ]
+        },
+        {
+          "heading": "A fair conclusion stays conditional",
+          "paragraphs": [
+            "District-first coordination may be useful where land and institutional arrangements permit it. Network investment may be essential where the city is already built. The choice depends on the problem being solved, not on a universal hierarchy of urban models. Evidence of daily usefulness, access and continuing cost should test the result in either case.",
+            "The comparison is strongest when it helps identify the next decision and its owner, rather than offering a ranking that hides the practical differences between the places."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-report",
+            "218-housing-auckland-opening"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Different starting conditions create different coordination and disruption risks.",
+        "Compare like stages and outcomes; do not rank unlike statistics."
+      ],
+      "limits": "No universal urban model, causal affordability effect or cross-project cost ranking is established.",
+      "next_evidence": "Comparable household-access outcomes and long-run operating accounts.",
+      "related_slugs": [
+        "218-seestadt-place-and-household-outcomes",
+        "218-auckland-rail-opening-and-city-delivery",
+        "218-jakarta-land-scope-and-connected-service"
+      ]
+    },
+    {
+      "id": "218-can-completions-exceed-starts",
+      "slug": "218-can-completions-exceed-starts",
+      "kind": "answer",
+      "title": "Can housing completions exceed starts in the same year?",
+      "summary": "Yes. The two totals need not describe the same buildings.",
+      "sections": [
+        {
+          "heading": "The bounded answer",
+          "paragraphs": [
+            "A completion in one year can belong to a building that started earlier. Current-year starts can remain under construction at year end. The two annual totals therefore describe activity at different stages, not a matched group entering and leaving construction during the same interval.",
+            "This is why dividing completions by starts does not produce a valid cohort conversion rate. A result above one hundred percent is not impossible; it means the ratio has been given an inappropriate interpretation. The aggregate data also cannot reveal how long each building took to complete.",
+            "To study construction time, a researcher would need linked project or unit histories with consistent start and completion definitions. The metropolitan series is still useful: it can show changes in activity and period-end unfinished stock that deserve investigation. The next step is to obtain the evidence suited to the question, rather than forcing a timing story out of two unrelated annual totals. Neither a high ratio nor a low ratio alone establishes efficiency, delay or a policy's effect."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Yes. The two totals need not describe the same buildings."
+      ],
+      "limits": "No causal housing outcome or unobserved annual value is inferred.",
+      "next_evidence": "Evidence matched to the period, geography and household or delivery question.",
+      "related_slugs": [
+        "218-homes-cities-and-daily-life"
+      ]
+    },
+    {
+      "id": "218-do-housing-counts-measure-affordability",
+      "slug": "218-do-housing-counts-measure-affordability",
+      "kind": "answer",
+      "title": "Do more completed homes prove that housing became affordable?",
+      "summary": "No. Construction and household affordability need connected but separate evidence.",
+      "sections": [
+        {
+          "heading": "The bounded answer",
+          "paragraphs": [
+            "Completions show a construction milestone. They do not directly reveal the rent or purchase price faced by a household, its income, the home's suitability or the availability of an acceptable alternative. A completion can be important progress without proving that every household's constraint has eased.",
+            "CMHC's core-housing-need measure combines a housing-standard shortfall with a test of whether an acceptable local alternative can be obtained below its defined income threshold. It is not simply another name for every household spending at least 30% of income on shelter. The definitions matter when comparing claims.",
+            "A stronger affordability account would connect the housing available to the households concerned, with appropriate geography and observation dates. It would consider tenure and ongoing costs rather than relying only on a citywide total. This does not mean supply is irrelevant. It means the size and distribution of the household benefit must be demonstrated rather than assumed from construction activity alone. Construction statistics and household surveys answer complementary questions."
+          ],
+          "source_ids": [
+            "218-housing-need",
+            "218-housing-households",
+            "218-housing-monthly"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No. Construction and household affordability need connected but separate evidence."
+      ],
+      "limits": "No causal housing outcome or unobserved annual value is inferred.",
+      "next_evidence": "Evidence matched to the period, geography and household or delivery question.",
+      "related_slugs": [
+        "218-homes-cities-and-daily-life"
+      ]
+    },
+    {
+      "id": "218-do-new-stations-create-homes",
+      "slug": "218-do-new-stations-create-homes",
+      "kind": "answer",
+      "title": "Does opening a station mean nearby homes will follow?",
+      "summary": "It creates an opportunity, not a completed development outcome.",
+      "sections": [
+        {
+          "heading": "The bounded answer",
+          "paragraphs": [
+            "A transport opening changes the infrastructure available. Housing delivery still depends on land use rules, landowner decisions, financing, utilities and construction. The timing and mix of development can differ from the transport project's schedule. A station is therefore not a housing completion receipt.",
+            "Auckland illustrates the distinction. City Rail Link opened in September 2026, while a separate city-centre planning proposal entered consultation. Modeled theoretical or feasible floor area in that proposal is not a count of built dwellings, and consultation does not by itself enact the proposed rules.",
+            "The useful follow-up is to track the stages separately: what rules were adopted, which projects were approved, what entered construction and what was occupied. Household outcomes then require another layer of evidence about cost and access. A better transport connection may be valuable even before new homes appear, but that value should be described through actual service and journey evidence. Keeping these outcomes separate makes both the transport and housing accounts more credible."
+          ],
+          "source_ids": [
+            "218-housing-auckland-opening",
+            "218-housing-auckland-planning"
+          ]
+        }
+      ],
+      "takeaways": [
+        "It creates an opportunity, not a completed development outcome."
+      ],
+      "limits": "No causal housing outcome or unobserved annual value is inferred.",
+      "next_evidence": "Evidence matched to the period, geography and household or delivery question.",
+      "related_slugs": [
+        "218-homes-cities-and-daily-life"
+      ]
+    },
+    {
+      "id": "218-compare-partial-year-housing",
+      "slug": "218-compare-partial-year-housing",
+      "kind": "answer",
+      "title": "How should a partial housing year be compared with a full year?",
+      "summary": "Use matched periods for observed comparisons and label any forecast separately.",
+      "sections": [
+        {
+          "heading": "The bounded answer",
+          "paragraphs": [
+            "January–October contains ten months, not twelve. Comparing that total directly with a previous full year can create an apparent decline simply because two months are missing. The Phase 218 feature therefore retains complete 2023–2025 years and a separate January–October comparison for 2025 and 2026.",
+            "For starts and completions, the feature sums the observations in the stated period. For units under construction, it uses the period-end stock: October for the partial-year comparison and December for a full-year view. It does not sum monthly stocks or fill missing future months with invented activity.",
+            "An annualized estimate could be produced under an explicit model, but it would not be the observed annual total. Seasonality and project timing would need consideration. The simpler and more defensible reader question is what changed over the same observed months. The period label is part of the result, alongside geography and units, because it tells the reader exactly what is being compared and what remains unobserved."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Use matched periods for observed comparisons and label any forecast separately."
+      ],
+      "limits": "No causal housing outcome or unobserved annual value is inferred.",
+      "next_evidence": "Evidence matched to the period, geography and household or delivery question.",
+      "related_slugs": [
+        "218-homes-cities-and-daily-life"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "218-homes-cities-and-daily-life-fr-ca",
+      "slug": "218-homes-cities-and-daily-life-fr-ca",
+      "kind": "translation",
+      "title": "Un bâtiment achevé marque le début d’une ville fonctionnelle",
+      "summary": "La construction compte, mais le quotidien dépend de ce que les ménages peuvent payer, atteindre et entretenir. Les preuves doivent relier les étapes aux services et aux résultats vécus sans tout réduire à un chiffre.",
+      "sections": [
+        {
+          "heading": "Commencer par le ménage, puis suivre la chaîne de livraison",
+          "paragraphs": [
+            "Un ménage a besoin de plus qu’un logement apparaissant dans une statistique de construction. Il lui faut un lieu convenable et abordable, un trajet fiable vers le travail et les services, et un bâtiment qui demeure utilisable. Ces besoins relient le logement au transport, aux réseaux, au financement et à l’entretien. Ils expliquent aussi pourquoi un aménagement impressionnant peut laisser des contraintes quotidiennes importantes sans solution.",
+            "Il ne s’agit pas de rejeter les dénombrements. Les mises en chantier et les achèvements sont essentiels pour suivre la livraison. Il faut plutôt relier chaque mesure à la question qu’elle peut éclairer. Une mise en chantier décrit une entrée en construction; un achèvement, un jalon ultérieur. Aucun ne mesure automatiquement l’occupation, les coûts du ménage ou l’accès à une école. Un bon compte rendu montre les liens sans confondre ces étapes avec des preuves interchangeables de réussite."
+          ],
+          "source_ids": [
+            "218-housing-monthly",
+            "218-housing-need"
+          ]
+        },
+        {
+          "heading": "Lire les flux et le stock, pas un entonnoir de conversion",
+          "paragraphs": [
+            "La fonction canadienne de cette édition distingue les mises en chantier et les achèvements durant une période des logements encore en construction à sa fin. Les premiers sont des flux; les seconds constituent un stock. Additionner douze stocks mensuels recompterait les logements encore en chantier. Diviser les achèvements annuels par les mises en chantier de la même année ne révèle pas la part de ces dernières qui ont été terminées, puisque les groupes peuvent différer.",
+            "Les totaux reproduits pour la RMR de Toronto en 2025 illustrent le problème : 26,087 mises en chantier et 36,063 achèvements. Un nombre supérieur d’achèvements n’est pas une erreur mathématique. Des bâtiments commencés auparavant peuvent se terminer pendant que moins de nouveaux projets démarrent. Ces chiffres ne donnent ni la durée de construction d’une cohorte appariée ni la cause du mouvement. Il faut pour cela des historiques de projets ou d’autres preuves."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        },
+        {
+          "heading": "Respecter le calendrier et la géographie",
+          "paragraphs": [
+            "La fonction conserve les années complètes 2023–2025 et compare séparément janvier à octobre en 2025 et en 2026. Dix mois d’activité ne devraient pas être placés à côté d’une année complète comme si les périodes étaient équivalentes. Une projection des mois manquants serait une estimation distincte avec des hypothèses, pas un résultat annuel observé. La limite de l’année partielle fait donc partie du constat, et non d’une note à dissimuler.",
+            "L’unité géographique est la région métropolitaine de recensement, pas la municipalité qui porte le même nom. Le marché métropolitain peut traverser des frontières administratives alors que les responsabilités d’urbanisme et d’infrastructure restent divisées. On ne devrait pas attribuer tout le dénombrement à une seule décision municipale. Les données offrent une vue régionale cohérente; l’évaluation d’une politique locale exige le territoire, les dates et le scénario de comparaison appropriés."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        },
+        {
+          "heading": "L’abordabilité exige ses propres preuves",
+          "paragraphs": [
+            "Les dénombrements ne disent pas si un ménage précis peut obtenir un logement adéquat, convenable et abordable. La définition des besoins impérieux en matière de logement de la SCHL combine une insuffisance par rapport à une norme avec un test d’abordabilité d’une solution locale acceptable. Elle ne compte pas simplement tous les ménages dont les frais de logement atteignent le seuil de revenu familier. Cette distinction évite de remplacer une mesure définie par un raccourci séduisant.",
+            "L’Enquête canadienne sur le logement de 2024 fournit des observations sur les ménages selon une population et un calendrier différents de ceux de la fonction de construction. Elles peuvent éclairer le récit, mais juxtaposer deux séries ne prouve pas une causalité. Une explication convaincante des résultats pour les ménages considérerait le mode d’occupation, le revenu, l’emplacement et l’offre réellement accessible. Elle ne supposerait pas que chaque achèvement rejoint les ménages les plus contraints."
+          ],
+          "source_ids": [
+            "218-housing-need",
+            "218-housing-households"
+          ]
+        },
+        {
+          "heading": "Demander quel ménage peut accéder à la nouvelle offre",
+          "paragraphs": [
+            "Le nombre de logements ne décrit pas leur attribution. Un logement peut être offert en propriété, en location ou selon un autre mode, avec un accès dépendant du revenu, de l’épargne, des règles et du moment. Un ménage peut apprécier l’emplacement sans pouvoir obtenir le logement. Un autre peut supporter le paiement, mais trouver la taille ou l’accessibilité inadéquate. Ces contraintes diffèrent et ne devraient pas être fusionnées dans la simple affirmation qu’un logement a été livré.",
+            "Pour un programme public, il faut donc distinguer les bénéficiaires visés des utilisateurs réels. L’évaluation peut demander si les ménages admissibles ont obtenu des logements convenables, si les coûts continus sont restés supportables et si l’emplacement a amélioré l’accès aux besoins quotidiens. Cela exige davantage que des totaux de construction et une période précise : une formule initialement abordable peut changer, tandis qu’un bénéfice progressif ne doit pas être déclaré absent uniquement parce qu’il n’est pas immédiat."
+          ],
+          "source_ids": [
+            "218-housing-need",
+            "218-housing-households"
+          ]
+        },
+        {
+          "heading": "L’accès est un service, pas un cercle autour d’une station",
+          "paragraphs": [
+            "Une station peut rendre davantage de destinations accessibles, mais le service utile dépend des chemins piétons, des tarifs, de la fréquence, des correspondances et de l’accessibilité. La distance cartographique n’est qu’une partie du trajet. Un résident proche peut rencontrer une traversée dangereuse ou une correspondance peu pratique. À l’inverse, un service de rabattement fiable peut bien relier un quartier plus éloigné.",
+            "L’ouverture du City Rail Link d’Auckland constitue un jalon concret de transport. La proposition d’urbanisme distincte pour le centre-ville concerne ce que les règles pourraient permettre. Ce sont des décisions liées, pas un même résultat. Un chemin de fer ne construit pas lui-même des logements, et une capacité modélisée n’est pas une livraison. La question de valeur publique est de savoir comment le service, l’aménagement et l’accès des ménages évoluent ensemble après l’ouverture."
+          ],
+          "source_ids": [
+            "218-housing-auckland-opening",
+            "218-housing-auckland-planning"
+          ]
+        },
+        {
+          "heading": "Comparer un nouveau quartier à la transformation d’un réseau",
+          "paragraphs": [
+            "Seestadt offre une perspective de développement de quartier : logements, espaces partagés et mobilité peuvent être organisés comme les parties d’un même lieu. Auckland et Jakarta illustrent l’investissement dans des réseaux métropolitains desservant une ville déjà construite. Les possibilités et contraintes diffèrent. Un quartier planifié peut coordonner certaines décisions tôt; un réseau transformé doit composer avec des bâtiments, commerces et déplacements existants.",
+            "Aucun modèle ne gagne automatiquement. Un quartier dépend encore de liaisons extérieures, et un réseau amélioré peut nécessiter des changements d’accès local pour être pleinement utile. Une comparaison équitable demande quelles responsabilités peuvent être coordonnées, qui subit les perturbations et comment les bénéfices sont mesurés. Elle ne classe pas des projets différents selon un seul coût vedette ou une photographie de station."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-groups",
+            "218-housing-auckland-cost",
+            "218-housing-jakarta-planning"
+          ]
+        },
+        {
+          "heading": "Le foncier et la séquence sont des contraintes opérationnelles",
+          "paragraphs": [
+            "L’extension nord–sud de Jakarta montre pourquoi le foncier appartient au récit d’infrastructure. Le compte rendu de la JICA décrit une révision du tracé liée aux difficultés d’obtenir le terrain d’un dépôt, dans un périmètre de financement défini. Une ligne sur une carte initiale ne garantit donc pas la séquence finale. L’accès au terrain, la construction et l’exploitation doivent devenir compatibles.",
+            "La leçon n’est pas que tout tracé modifié constitue un échec. Une révision peut répondre pratiquement à une contrainte réelle. Les preuves devraient préciser ce qui a changé, pourquoi l’institution dit l’avoir changé et ce qui reste dans le périmètre. Il faut aussi savoir quelles communautés et liaisons sont touchées. Ces conséquences doivent être étudiées plutôt que déduites du maintien du nom initial du projet."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "L’argent possède un périmètre et un payeur",
+          "paragraphs": [
+            "Le coût total rapporté d’un projet, un prêt, une subvention et le paiement mensuel d’un ménage sont des objets financiers différents. Un prêt finance des dépenses; il ne représente pas nécessairement tout le budget. Une allocation publique d’investissement ne décrit pas l’entretien futur. Un loyer ou une hypothèque n’inclut pas tous les coûts pour rejoindre le travail ou les services essentiels.",
+            "FTFN conserve donc séparément le montant néo-zélandais rapporté et le prêt japonais destiné à une phase précise de Jakarta. Convertir les devises ne rendrait pas les périmètres comparables. Un bilan utile précise ce qui est inclus, la base de prix lorsqu’elle existe, qui paie et ce qui reste. Lorsque ces détails manquent, le résultat honnête est un montant délimité, pas un coût par logement inventé ni un rendement universel."
+          ],
+          "source_ids": [
+            "218-housing-auckland-cost",
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "La superficie potentielle n’est pas un calendrier de livraison",
+          "paragraphs": [
+            "Un modèle d’urbanisme peut estimer ce que les règles permettent théoriquement et ce qui serait commercialement réalisable selon ses hypothèses. Aucun résultat n’est un engagement de construction. Les propriétaires doivent décider, le financement doit être réuni, les réseaux disponibles et les bâtiments achevés. La proposition d’Auckland est utile parce qu’elle montre une étape d’urbanisme distincte après un grand investissement de transport, au lieu de faire de l’ouverture ferroviaire la fin du récit urbain.",
+            "Il faut examiner les hypothèses de toute estimation de capacité et éviter de convertir directement la superficie en logements promis. Les usages, tailles et échéanciers peuvent varier. Un suivi pertinent comparerait les règles adoptées, les demandes réelles, la construction et l’occupation dans le temps. Cette séquence permet d’évaluer la proposition sans déclarer son potentiel réalisé à la publication ni inutile parce que la livraison prend plus longtemps qu’une annonce."
+          ],
+          "source_ids": [
+            "218-housing-auckland-planning"
+          ]
+        },
+        {
+          "heading": "Les perturbations de construction font partie du bilan",
+          "paragraphs": [
+            "Un bénéfice futur peut coexister avec un fardeau actuel. Le discours ministériel annonçant la date d’ouverture à Auckland reconnaît les perturbations d’une longue construction. Il ne chiffre pas chaque perte commerciale, mais inscrit le fardeau dans le compte rendu officiel. L’évaluation devrait conserver à la fois l’actif livré et les personnes qui ont vécu sa réalisation.",
+            "Le défi analytique est d’éviter qu’un côté annule l’autre. Une ouverture ne prouve pas que toute perturbation a été équitablement gérée; une perturbation ne prouve pas l’absence de valeur du service terminé. Les prochaines preuves devraient relier les bénéfices opérationnels réels à un bilan documenté des mesures d’atténuation et des effets restants. Un récit équilibré reconnaît un résultat mixte sans imposer un verdict entièrement célébratoire ou négatif."
+          ],
+          "source_ids": [
+            "218-housing-auckland-cost",
+            "218-housing-auckland-opening"
+          ]
+        },
+        {
+          "heading": "L’expérience des résidents exige une attribution précise",
+          "paragraphs": [
+            "Le promoteur de Seestadt rapporte une forte satisfaction et une part importante des déplacements à pied, à vélo et en transport collectif. Ce sont des observations pertinentes sur un lieu habité, pas simplement un plan architectural. Elles doivent rester attribuées à l’institution, avec les années d’enquête et de mobilité distinctes de la publication.",
+            "Ces observations ne prouvent pas à elles seules l’effet causal d’un élément de conception ni un bénéfice égal pour tous. Une évaluation plus forte examinerait l’échantillon, les changements temporels et l’expérience de différents résidents. Elle demanderait aussi qui pouvait accéder aux logements et qui ne le pouvait pas. Une expérience positive rapportée est utile; préserver ses limites la rend plus crédible, et non moins précieuse."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-report"
+          ]
+        },
+        {
+          "heading": "L’entretien transforme la promesse en routine",
+          "paragraphs": [
+            "Après l’ouverture, bâtiments et réseaux exigent réparation, personnel, énergie et décisions continues. L’expérience d’un ménage peut se dégrader même si le jalon initial reste vrai. Une ville fonctionnelle a donc besoin d’institutions capables d’entretenir les systèmes partagés. La responsabilité devrait rester identifiable après l’inauguration et l’arrivée des premiers occupants.",
+            "Cette édition ne déduit pas la qualité de l’entretien d’une annonce. Elle en fait la prochaine étape du reportage : qui exploite l’actif, quel service est attendu, comment les défaillances sont gérées et comment les coûts sont financés. Ces questions importent particulièrement lorsque plusieurs organisations partagent un trajet ou une infrastructure de soutien. Le résident vit un seul service même si de nombreux contrats répartissent la responsabilité."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-planning",
+            "218-housing-seestadt-groups"
+          ]
+        },
+        {
+          "heading": "Choisir un ensemble de preuves adapté à la décision",
+          "paragraphs": [
+            "Une décision de logement utile exige rarement toutes les statistiques disponibles. Elle exige les preuves correspondant à son étape. L’urbaniste peut devoir savoir ce qui peut légalement être construit et raccordé. L’équipe de livraison a besoin des contraintes de chantier. Le résident doit comprendre coût, adéquation et accès. L’évaluateur public doit savoir si le résultat annoncé s’est produit.",
+            "Le meilleur compte rendu relie ces perspectives sans prétendre que l’une remplace les autres. Les données de construction peuvent révéler un changement à étudier. Un projet nommé peut expliquer une contrainte précise. Les observations sur les ménages peuvent montrer si le quotidien est devenu plus simple ou plus sûr. Ensemble, elles soutiennent de meilleures questions et des choix responsables. Séparément, chacune reste une preuve délimitée, et cette limite contribue à son utilité."
+          ],
+          "source_ids": [
+            "218-housing-monthly",
+            "218-housing-need",
+            "218-housing-households"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Flux, stock de fin de période et résultats des ménages répondent à des questions différentes.",
+        "L’accès et la livraison exigent des services coordonnés, pas seulement la proximité.",
+        "Séparer coûts de projet, financement et fardeaux des ménages."
+      ],
+      "limits": "Aucun effet causal sur l’abordabilité, délai de construction apparié ou classement de coûts n’est inféré. La reproduction des données demeure distincte de leur admission et de l’autorisation de publication.",
+      "next_evidence": "Des dossiers de projets appariés, des résultats pour les ménages et des preuves opérationnelles relieraient mieux les étapes.",
+      "related_slugs": [],
+      "language": "fr-CA",
+      "translation_of": "218-homes-cities-and-daily-life",
+      "review_status": "AI translated and checked; independent native-language review pending"
+    },
+    {
+      "id": "218-homes-cities-and-daily-life-es-419",
+      "slug": "218-homes-cities-and-daily-life-es-419",
+      "kind": "translation",
+      "title": "Un edificio terminado es el comienzo de una ciudad que funciona",
+      "summary": "La construcción importa, pero la vida diaria depende de lo que los hogares pueden pagar, alcanzar y mantener. La evidencia conecta etapas con servicios y resultados vividos sin reducirlos a una sola cifra.",
+      "sections": [
+        {
+          "heading": "Empezar por el hogar y seguir la cadena de entrega",
+          "paragraphs": [
+            "Un hogar necesita más que una unidad en un conteo de construcción. Necesita un lugar adecuado que pueda pagar, una ruta confiable al trabajo y los servicios, y un edificio que siga siendo utilizable. Esas necesidades conectan vivienda, transporte, servicios urbanos, financiamiento y mantenimiento. También explican por qué un desarrollo impresionante puede dejar sin resolver restricciones cotidianas importantes.",
+            "No es un argumento contra contar la construcción. Los inicios y las terminaciones son evidencia esencial de entrega. Se trata de conectar cada cifra con la pregunta que puede responder. Un inicio describe actividad que entra a construcción; una terminación, un hito posterior. Ninguno registra automáticamente ocupación, costos del hogar o acceso a una escuela. Un buen relato muestra cómo se relacionan las etapas sin tratarlas como pruebas intercambiables de éxito."
+          ],
+          "source_ids": [
+            "218-housing-monthly",
+            "218-housing-need"
+          ]
+        },
+        {
+          "heading": "Leer flujos y existencias, no un embudo de conversión",
+          "paragraphs": [
+            "La función canadiense separa inicios y terminaciones durante un período de las unidades en construcción al finalizarlo. Los primeros son flujos; las últimas son existencias. Sumar doce observaciones mensuales de existencias contaría repetidamente unidades que siguen en obra. Dividir terminaciones anuales por inicios del mismo año no identifica qué proporción de esos inicios terminó, porque los grupos pueden contener proyectos distintos.",
+            "Los totales reproducidos del área metropolitana censal de Toronto en 2025 ilustran el problema: 26,087 inicios y 36,063 terminaciones. Que haya más terminaciones no es un fallo matemático. Pueden terminar edificios iniciados antes mientras comienzan menos proyectos nuevos. Las cifras no revelan el tiempo de construcción de una cohorte vinculada ni por qué ocurrió el patrón. Eso requiere historiales de proyectos u otra evidencia."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        },
+        {
+          "heading": "Respetar el calendario y la geografía",
+          "paragraphs": [
+            "La función conserva años completos de 2023–2025 y una comparación enero–octubre de 2025 y 2026. Diez meses no deben colocarse junto a un año completo como si fueran períodos equivalentes. Proyectar los meses faltantes sería una estimación separada con supuestos, no un resultado anual observado. El límite del año parcial forma parte del hallazgo, no es una nota que deba ocultarse.",
+            "La unidad geográfica es el área metropolitana censal, no el municipio con el mismo nombre. Un mercado metropolitano puede cruzar límites administrativos mientras las responsabilidades urbanísticas y de infraestructura permanecen divididas. No debe atribuirse todo el conteo a una decisión municipal. Los datos ofrecen una visión regional consistente; evaluar una política local requiere la jurisdicción, las fechas y el escenario de comparación apropiados."
+          ],
+          "source_ids": [
+            "218-housing-monthly"
+          ]
+        },
+        {
+          "heading": "La asequibilidad necesita su propia evidencia",
+          "paragraphs": [
+            "Los conteos no muestran si un hogar puede obtener una vivienda adecuada, apropiada y asequible. La definición de necesidad básica de vivienda de CMHC combina una deficiencia respecto de un estándar con una prueba de si existe una alternativa local aceptable y asequible. No equivale simplemente a contar a todos los hogares cuyo gasto alcanza el conocido umbral de ingreso. La distinción evita sustituir una medida definida por un atajo atractivo.",
+            "La Encuesta Canadiense de Vivienda de 2024 aporta evidencia de hogares con población y calendario distintos de la función de construcción. Puede informar el relato, pero colocar dos series juntas no demuestra causalidad. Una explicación convincente consideraría tenencia, ingreso, ubicación y vivienda realmente disponible. No supondría que cada terminación adicional llega a los hogares con la mayor restricción."
+          ],
+          "source_ids": [
+            "218-housing-need",
+            "218-housing-households"
+          ]
+        },
+        {
+          "heading": "Preguntar qué hogar puede acceder a la nueva oferta",
+          "paragraphs": [
+            "Un conteo no describe la asignación. Una vivienda puede ofrecerse en propiedad, alquiler u otra modalidad, con acceso dependiente del ingreso, ahorro, requisitos y momento. Un hogar puede apreciar la ubicación sin poder obtener la unidad. Otro puede pagarla pero encontrar inadecuados el tamaño o la accesibilidad. Son restricciones distintas y no deben reducirse a una afirmación de que se entregó vivienda.",
+            "Un programa público debe distinguir beneficiarios previstos y usuarios reales. La evaluación puede preguntar si los hogares elegibles obtuvieron vivienda adecuada, si los costos continuos siguieron siendo manejables y si mejoró el acceso a necesidades diarias. Eso exige más que totales de construcción y un período claro: una modalidad inicialmente asequible puede cambiar, mientras un beneficio gradual no debe declararse ausente solo por no ser inmediato."
+          ],
+          "source_ids": [
+            "218-housing-need",
+            "218-housing-households"
+          ]
+        },
+        {
+          "heading": "El acceso es un servicio, no un círculo alrededor de una estación",
+          "paragraphs": [
+            "Una estación puede acercar más destinos, pero el servicio útil depende de rutas peatonales, tarifas, frecuencia, conexiones y accesibilidad. La distancia en un mapa es solo parte del viaje. Un residente cercano puede enfrentar un cruce inseguro o una conexión inconveniente. Por el contrario, un alimentador confiable puede conectar bien un barrio más distante.",
+            "La apertura de City Rail Link en Auckland ofrece un hito concreto de transporte. La propuesta urbanística separada para el centro aborda lo que podrían permitir las reglas. Son decisiones conectadas, no el mismo resultado. Un ferrocarril no construye viviendas por sí mismo y la capacidad modelada no es vivienda terminada. La pregunta de valor público es cómo evolucionan juntos servicio, desarrollo y acceso después de abrir la infraestructura."
+          ],
+          "source_ids": [
+            "218-housing-auckland-opening",
+            "218-housing-auckland-planning"
+          ]
+        },
+        {
+          "heading": "Comparar un distrito nuevo con la transformación de una red",
+          "paragraphs": [
+            "Seestadt ofrece una perspectiva de desarrollo distrital: vivienda, espacios compartidos y movilidad pueden organizarse como partes de un lugar. Auckland y Jakarta ilustran inversiones metropolitanas en ciudades existentes. Sus oportunidades y restricciones difieren. Un distrito planificado puede coordinar decisiones temprano; una transformación de red debe trabajar entre edificios, comercios y patrones de viaje establecidos.",
+            "Ningún modelo gana automáticamente. Un distrito depende de conexiones externas y una red mejorada puede necesitar cambios de acceso local para ser útil. Comparar justamente exige preguntar qué responsabilidades pueden coordinarse, quién sufre interrupciones y cómo se miden beneficios. No significa clasificar proyectos distintos con un costo destacado o una fotografía de una estación nueva."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-groups",
+            "218-housing-auckland-cost",
+            "218-housing-jakarta-planning"
+          ]
+        },
+        {
+          "heading": "El suelo y la secuencia son restricciones operativas",
+          "paragraphs": [
+            "La extensión norte–sur de Jakarta muestra por qué el suelo pertenece al relato de infraestructura. JICA describe una revisión de ruta asociada con dificultades para obtener terreno para un depósito, dentro de un alcance financiero definido. Una línea en un mapa inicial no garantiza la secuencia final. El acceso al suelo, la construcción y la operación deben hacerse compatibles.",
+            "La lección no es que todo cambio de alineación sea un fracaso. Una revisión puede responder de manera práctica a una restricción real. La evidencia debe mostrar qué cambió, por qué dice la institución que cambió y qué sigue dentro del alcance. También importa qué comunidades y conexiones resultan afectadas. Esas consecuencias deben investigarse, no suponerse porque el proyecto conserva su nombre."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "El dinero tiene alcance y pagador",
+          "paragraphs": [
+            "El costo total reportado, un préstamo, un subsidio y el pago mensual de un hogar son objetos financieros distintos. Un préstamo financia gastos; no necesariamente representa todo el presupuesto. Una asignación pública de capital no muestra la obligación futura de mantenimiento. El alquiler o la hipoteca no incluye todos los costos de llegar al trabajo o a servicios esenciales.",
+            "FTFN mantiene separado el monto neozelandés reportado del préstamo japonés para una fase específica de Jakarta. Convertir monedas no haría comparables sus alcances. Una cuenta útil identifica qué incluye, la base de precios cuando existe, quién paga y qué queda pendiente. Si faltan detalles, el resultado honesto es un monto acotado, no un costo por vivienda inventado ni un rendimiento universal."
+          ],
+          "source_ids": [
+            "218-housing-auckland-cost",
+            "218-housing-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "La superficie potencial no es un calendario de entrega",
+          "paragraphs": [
+            "Un modelo urbanístico puede estimar lo permitido teóricamente y lo comercialmente viable bajo sus supuestos. Ninguna cantidad es un compromiso de construcción. Los propietarios todavía deciden, se necesita financiamiento, deben existir servicios y los edificios deben terminarse. La propuesta de Auckland es útil porque muestra una etapa urbanística separada después de una gran inversión, en lugar de tratar la apertura ferroviaria como el final del desarrollo urbano.",
+            "Los lectores deben examinar los supuestos de cualquier estimación y evitar convertir superficie directamente en viviendas prometidas. La mezcla final puede incluir usos, tamaños y tiempos diferentes. Un seguimiento significativo compararía reglas adoptadas, solicitudes reales, construcción y ocupación. Esa secuencia permite evaluar la propuesta sin declarar realizado su potencial al publicarse ni inútil porque entregar toma más tiempo que anunciar."
+          ],
+          "source_ids": [
+            "218-housing-auckland-planning"
+          ]
+        },
+        {
+          "heading": "La perturbación de construcción pertenece al balance",
+          "paragraphs": [
+            "Un beneficio futuro puede coexistir con una carga presente. El discurso ministerial sobre la apertura de Auckland reconoce la perturbación de una construcción prolongada. No cuantifica cada pérdida comercial, pero incorpora la carga al relato oficial. La evaluación debe conservar tanto el activo entregado como las personas que vivieron su realización.",
+            "El desafío es no cancelar un lado con el otro. Abrir no prueba que toda perturbación se gestionara justamente; una perturbación no prueba que el servicio terminado carezca de valor. La siguiente evidencia debe conectar beneficios operativos reales con mitigación documentada e impactos restantes. Un relato equilibrado puede reconocer un resultado mixto sin imponer un veredicto totalmente celebratorio o despectivo."
+          ],
+          "source_ids": [
+            "218-housing-auckland-cost",
+            "218-housing-auckland-opening"
+          ]
+        },
+        {
+          "heading": "La experiencia de residentes exige atribución cuidadosa",
+          "paragraphs": [
+            "El desarrollador de Seestadt reporta alta satisfacción y una proporción importante de viajes a pie, en bicicleta y en transporte público. Son observaciones pertinentes de un lugar habitado, no solo un plano arquitectónico. Deben seguir atribuidas a la institución, distinguiendo los años de encuesta y movilidad de la fecha de publicación.",
+            "Esas observaciones no establecen por sí solas el efecto causal de un diseño ni beneficios iguales para todos. Una evaluación más fuerte examinaría muestra, evolución y experiencia de distintos residentes. También preguntaría quién podía acceder a la vivienda y quién no. Una experiencia positiva reportada es útil; conservar sus límites la hace más creíble, no menos valiosa."
+          ],
+          "source_ids": [
+            "218-housing-seestadt-report"
+          ]
+        },
+        {
+          "heading": "El mantenimiento convierte una promesa en rutina",
+          "paragraphs": [
+            "Después de abrir, edificios y redes necesitan reparación, personal, energía y decisiones continuas. La experiencia de un hogar puede deteriorarse aunque el hito original siga siendo verdadero. Una ciudad funcional necesita instituciones capaces de mantener sistemas compartidos. La responsabilidad debe seguir identificable después de la inauguración y de la llegada de los primeros habitantes.",
+            "Esta edición no infiere mantenimiento a partir de un anuncio. Lo trata como la siguiente agenda de investigación: quién opera, qué servicio se espera, cómo se atienden fallas y cómo se financian costos. Estas preguntas importan especialmente cuando varias organizaciones comparten un viaje o la infraestructura de apoyo de un edificio. El residente experimenta un servicio aunque muchos contratos dividan la responsabilidad."
+          ],
+          "source_ids": [
+            "218-housing-jakarta-planning",
+            "218-housing-seestadt-groups"
+          ]
+        },
+        {
+          "heading": "Elegir evidencia del tamaño de la decisión",
+          "paragraphs": [
+            "Una decisión útil rara vez necesita todas las estadísticas a la vez. Necesita la evidencia correspondiente a su etapa. Un planificador puede requerir saber qué se puede construir y conectar legalmente. Un equipo de entrega necesita conocer restricciones. Un residente necesita entender costo, adecuación y acceso. Un evaluador público debe saber si ocurrió el resultado afirmado.",
+            "El mejor relato conecta esas perspectivas sin pretender que una sustituya a las demás. Los datos pueden revelar cambios que investigar. Un proyecto identificado puede explicar una restricción concreta. La evidencia de hogares puede mostrar si la vida diaria se volvió más sencilla o segura. Juntas permiten mejores preguntas y decisiones responsables. Separadamente siguen siendo evidencia acotada, y ese límite forma parte de su utilidad."
+          ],
+          "source_ids": [
+            "218-housing-monthly",
+            "218-housing-need",
+            "218-housing-households"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Flujos, existencias al cierre y resultados de hogares responden preguntas distintas.",
+        "Acceso y entrega requieren servicios coordinados, no solo cercanía.",
+        "Separar costos de proyecto, financiamiento y cargas de hogares."
+      ],
+      "limits": "No se infiere efecto causal sobre asequibilidad, duración de cohortes ni clasificación de costos. Reproducir datos es distinto de admitirlos y autorizar su publicación.",
+      "next_evidence": "Historiales vinculados, resultados de hogares y evidencia operativa conectarían mejor las etapas.",
+      "related_slugs": [],
+      "language": "es-419",
+      "translation_of": "218-homes-cities-and-daily-life",
+      "review_status": "AI translated and checked; independent native-language review pending"
+    }
+  ]
+}

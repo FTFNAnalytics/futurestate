@@ -7,6 +7,7 @@ import editions from '../data/phase-202-accessible-multilingual-low-bandwidth-ed
 import report from '../data/phase-203-state-of-future-systems-2026.json' with {type:'json'};
 import {translatedReaders} from './translated-readers.mjs';
 import {practiceCatalog} from './phase217.mjs';
+import {publicValueCatalog} from './phase218-public.mjs';
 import montanaDossiers from '../data/montana-project-dossiers.json' with {type:'json'};
 import localityDossiers from '../data/locality-dossiers.json' with {type:'json'};
 import {nevadaDossiers} from './nevada-named-dossiers.mjs';
@@ -59,6 +60,7 @@ const visit=value=>{
 };
 [monographs,editions,report].forEach(visit);
 export const readerCatalog=[
+  ...publicValueCatalog,
   ...practiceCatalog,
   ...canonicalPlaceReadings.records.map(r=>({id:r.record_id,title:r.title,summary:r.answer,kind:r.kind,route:r.route,date:canonicalPlaceReadings.review_date,status:canonicalPlaceReadings.review_state,identity_names:[r.record_id,r.canonical_id,r.scope,...r.aliases]})),
   ...canonicalRegionalReadings.records.map(r=>({id:r.record_id,title:r.title,summary:r.answer,kind:r.kind,route:r.route,date:canonicalRegionalReadings.review_date,status:canonicalRegionalReadings.review_state,identity_names:[r.record_id,r.canonical_id,r.scope,...r.aliases]})),

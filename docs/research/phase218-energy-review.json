@@ -1,0 +1,650 @@
+{
+  "id": "218-ENERGY-INDUSTRY-EDITORIAL-REVIEW",
+  "reviewed_at_utc": "2026-11-30T04:47:32Z",
+  "reviewed_date": "2026-11-29",
+  "review_timezone": "America/Cambridge_Bay",
+  "review_policy": "OWNER-AUTHORIZED-AI-REVIEW-2026-09-25",
+  "reviewer": "Codex energy and industry content agent",
+  "independent_human_review": false,
+  "measured_series_admission": false,
+  "publication_authorization": false,
+  "scope": "Substantive AI editorial and translation review of the 36 locally drafted power, compute and materials pieces. This receipt is not a whole-site release, deployment, human linguistic certification or new governed evidence-cycle decision.",
+  "hash_method": "Lowercase SHA-256 of UTF-8 JSON.stringify(article); source_digest is SHA-256 of UTF-8 JSON.stringify(edition.sources). Property order is preserved from the saved JSON.",
+  "checks_actual": [
+    "Browsed the 35 cited primary URLs during the November 29 local research session, using official agency, regulator, issuer and project-owner records; publication, event and inspection dates are kept distinct.",
+    "Read the English articles and compared complete French and Spanish flagship translations with their source articles for claims, conditionals, negation, quantities, chronology and scope.",
+    "Mechanically parsed all three editions and verified 10 English pieces and 2 translations per edition, unique IDs, local source references and related slugs.",
+    "Mechanically verified all article word floors and all six translations' section counts, paragraph counts, source-ID sequences and takeaway counts.",
+    "Verified the six exact Atlas routes against the existing Phase 119, Europe, Nevada and North Sea data registries; Site C, Cambridge compute and HYBRIT remain narrative-only with canonical_route null.",
+    "Rechecked the BC Hydro financial-report body for the December 31, 2025 C$16 billion forecast and all-six-units statement, and EIA's grid body for transmission/distribution and balancing context.",
+    "Corrected a French risk-scope rendering, spacing defects in compute metadata, an unestablished HYBRIT exact publication date, and materials translation kind values.",
+    "Ran git diff --check scoped to the three edition files with exit 0; no build or release acceptance is claimed."
+  ],
+  "known_limits": [
+    "Owner sources are identified as owner accounts; only the specified regulatory and audit records carry those institutional roles.",
+    "The Hornsdale operations source is a published extract, not a newly extracted interval dataset. LBNL data-centre evidence is the publication abstract/record; no workbook was admitted.",
+    "The SCC July motion is a party filing. Its account of the June order is not a direct inspection of that order or a later ruling on the motion.",
+    "HYBRIT's later court disposition, industrial investment decision and routine demonstration production were not established. This is a bounded account, not an assertion of their nonexistence.",
+    "USGS 2026 Mineral Commodity Summaries PDF requests were inaccessible and are not cited as inspected; the accessible official resource/reserve infographic was used instead.",
+    "No source receipts, qualification packets, historical baselines or Phase 60/61/67 operating decisions were changed.",
+    "App integration, rendered-page QA, all-site regression, release and deployment checks remain the parent task's responsibility."
+  ],
+  "unresolved_editorial_blockers": [],
+  "coverage": {
+    "pieces": 36,
+    "english": 30,
+    "translations": 6,
+    "flagships": 3,
+    "cases": 9,
+    "comparisons": 6,
+    "answers": 12,
+    "primary_sources": 35,
+    "exact_atlas_case_bindings": 6,
+    "non_us_cases": 6,
+    "canadian_cases": 2,
+    "case_regions": [
+      "North America",
+      "Europe",
+      "Oceania"
+    ]
+  },
+  "editions": [
+    {
+      "edition": "power",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "sources": [
+        {
+          "id": "218-power-eia-capacity",
+          "url": "https://www.eia.gov/tools/faqs/faq.php?id=101&t=3",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-eia-grid",
+          "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-queues",
+          "url": "https://emp.lbl.gov/queues/",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-hornsdale-report",
+          "url": "https://arena.gov.au/knowledge-bank/neoen-hornsdale-power-reserve-expansion-hprx-operations-report-h12023/",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-hornsdale-aer",
+          "url": "https://www.aer.gov.au/publications/reports/compliance/aer-v-hornsdale-power-reserve-pty-ltd-2022-fca-738",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-hinkley-accounts",
+          "url": "https://www.edf.fr/sites/groupe/files/2026-02/annual-results-2025-consolidated-financial-statements.pdf",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-hinkley-onr",
+          "url": "https://www.onr.org.uk/our-work/what-we-regulate/new-reactors/construction/hinkley-point-c",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-hinkley-update",
+          "url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-sitec-service",
+          "url": "https://www.bchydro.com/news/press_centre/news_releases/2025/site-c-full-operation.html",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-sitec-budget",
+          "url": "https://news.gov.bc.ca/releases/2021PREM0014-000342",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-power-sitec-finance",
+          "url": "https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/corporate/accountability-reports/financial-reports/quarterly-reports/bchydro-f26-q3-report.pdf",
+          "inspected_date": "2026-11-29"
+        }
+      ],
+      "english_words": 6617,
+      "translation_words": 3839
+    },
+    {
+      "edition": "compute",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "sources": [
+        {
+          "id": "218-compute-iea",
+          "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-lbnl",
+          "url": "https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-ireland",
+          "url": "https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-singapore",
+          "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-limits-on-singapore-s-total-data-centre-capacity/",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-tsmc-filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-tsmc-campus",
+          "url": "https://www.tsmc.com/static/abouttsmcaz/index.htm",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-golden-facts",
+          "url": "https://www.scc.virginia.gov/media/sccvirginiagov-home/about-the-scc/fact-sheets/fact-sheet-golden-mars-project.pdf",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-golden-motion",
+          "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8d%24p01%21.PDF",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-gs5",
+          "url": "https://www.scc.virginia.gov/about-the-scc/newsreleases/release/scc-issues-order-on-dev-biennial-review-2025/scc-rules-in-dev-biennial-review-case.html",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-cohere-investment",
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2025/03/government-of-canada-finalizes-investment-to-support-canadian-born-ai-leader-cohere.html",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-compute-cohere-assessment",
+          "url": "https://ised-isde.canada.ca/site/ised/en/strategic-response-fund-cohere-compute-expansion-project-public-statement",
+          "inspected_date": "2026-11-29"
+        }
+      ],
+      "english_words": 6482,
+      "translation_words": 3509
+    },
+    {
+      "edition": "materials",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "sources": [
+        {
+          "id": "218-materials-usgs",
+          "url": "https://www.usgs.gov/media/images/maybe-mineable-terms-describe-mineral-resources-and-reserves",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-epa",
+          "url": "https://www.epa.gov/smm/sustainable-materials-management-basics",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-thacker-sec",
+          "url": "https://www.sec.gov/Archives/edgar/data/1966983/000119312526456875/lac-ex99_1.htm",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-thacker-blm",
+          "url": "https://www.blm.gov/press-release/humboldt-river-field-office-issues-record-decision-thacker-pass-lithium-mine",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-thacker-ndep",
+          "url": "https://ndep.nv.gov/land/thacker-pass-project",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-northern-first",
+          "url": "https://totalenergies.com/newsroom/norway-first-co2-storage-northern-lights/?lang=eng",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-northern-government",
+          "url": "https://www.regjeringen.no/no/aktuelt/northern-lights-anleggene-ferdigstilt-og-i-driftsfase/id3131194/",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-hybrit-research",
+          "url": "https://www.hybritdevelopment.se/en/fossil-free-steel-production-ready-for-industrialisation/",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-hybrit-audit",
+          "url": "https://www.riksrevisionen.se/en/audits/audit-reports/2025/lkabs-transition---planning-for-a-new-value-chain.html",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-hybrit-storage",
+          "url": "https://www.hybritdevelopment.se/en/hybrit-large-scale-storage-of-fossil-free-hydrogen-gas-successfully-proven/",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-hybrit-extension",
+          "url": "https://www.hybritdevelopment.se/en/vattenfall-decision-on-extended-operation-of-hybrits-pilot-facility-for-fossil-free-hydrogen-storage-in-lulea/",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-lkab-permit",
+          "url": "https://lkab.com/en/press/lkab-granted-environmental-permit-for-operations-in-gallivare/",
+          "inspected_date": "2026-11-29"
+        },
+        {
+          "id": "218-materials-lkab-quarter",
+          "url": "https://attachment.news.eu.nasdaq.com/a75e2c31f3b0c6700507d6d0d168b1826",
+          "inspected_date": "2026-11-29"
+        }
+      ],
+      "english_words": 6566,
+      "translation_words": 3940
+    }
+  ],
+  "records": [
+    {
+      "id": "218-power-dependable-electricity",
+      "sha256": "7b7a0928fb99d702b3a1c6c8f40a400bdb008b1cc466e21c7d3af33a221d73e2",
+      "word_count": 1864,
+      "kind": "analysis",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Service-first analysis keeps capacity, energy, network delivery and cost allocation separate. The 10 MW / 20 MWh / two-hour example is explicitly illustrative; Hinkley's 2030 expectation and 2015-sterling cost basis remain forecasts, and Site C commissioning is not presented as household-affordability evidence.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-hornsdale-services",
+      "sha256": "5dff67f9cbced6161e9286a5c532c54f2501ef5dc47be9e3d7b56fabea928fb3",
+      "word_count": 803,
+      "kind": "case",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The AER's dated 2019 breach and 2022 penalty are distinguished from the later H1 2023 technical extract. Headroom is explained without inventing a new reliability series or asserting current noncompliance.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-hinkley-delivery",
+      "sha256": "1b7c84162711c605a44d43caf3a9f54894cd737cf936a59f5b419765425d1612",
+      "word_count": 806,
+      "kind": "case",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The exact Somerset project is retained; approximately £35 billion preserves its 2015-sterling basis, 2030 is an owner expectation, and ONR construction permissions are not treated as generation or price acceptance.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-sitec-operation",
+      "sha256": "e4ecd157f82c92e740bea3346f6d7378038df8d0dc11ed751e0153a508a2a8d6",
+      "word_count": 808,
+      "kind": "case",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Sixth-unit commissioning in August 2025 is recognized while remaining closeout work, the 2021 C$16 billion revision and the December 2025 financial checkpoint retain different dates and scopes. No exact Atlas identity is invented.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-duration-response",
+      "sha256": "b6ede21651c7a25ecc8bc8f528a5dec672d2ec3bbc0496331e51e79031d2b810",
+      "word_count": 774,
+      "kind": "comparison",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Response speed, available margin, endurance and recovery are compared as service dimensions, not a universal technology ranking. Illustrative storage arithmetic is not passed off as operating data.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-build-or-operate",
+      "sha256": "4a18d44ed3d65f4a409e234e73a781a42623421b06e001b68ba6351de8859757",
+      "word_count": 732,
+      "kind": "comparison",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Construction and commissioning stages are compared without equating forecast output with available electricity or comparing incompatible currencies and price years as a cost ranking.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-capacity-energy",
+      "sha256": "6903b430b618713dad81d0b1b30ed7a4a571d75673ba336deda1ab8d34cd4266",
+      "word_count": 198,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Megawatts, megawatt-hours and net generation are distinguished; the two-hour arithmetic example is clearly hypothetical and does not assert real asset capability.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-queue",
+      "sha256": "ed5a37cc356f411fc00948678d9948b8e90afdbb24f22b5899a97112c43603cc",
+      "word_count": 207,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The queue is explained as proposed connections, not assured future generation. Withdrawals are not generalized into technology failure or assigned invented completion probabilities.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-cheap-generator",
+      "sha256": "adb2426981876bca724aede46ba61716cc7630a2998d2f2f201b2be28dbb292d",
+      "word_count": 220,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The answer explains cost-boundary and risk-allocation requirements without fabricating tariffs, savings or investment recommendations.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-commissioned",
+      "sha256": "1efd53a88869e0d07fb436efd70c50d6d29efa94284a10b4321409ee5bc15724",
+      "word_count": 205,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Unit commissioning and project closeout remain distinct; the answer retains both real delivery and unproven future outcomes.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-power-dependable-electricity-fr",
+      "sha256": "7785ebfe34683def8e7c48c18ce5b9a1a7d6f9a8f3213a46e0eab2988dfc50c7",
+      "word_count": 1967,
+      "kind": "translation",
+      "language": "fr-CA",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Both full translations retain nine sections, eighteen paragraphs, section-level citation identities and three takeaways. Manual comparison preserved the 10 MW / 20 MWh two-hour illustration, Hinkley's £35 billion in 2015 sterling and 2030 forecast, Site C dates/C$16 billion, and all negations separating milestones from unmeasured outcomes.",
+      "review_type": "AI semantic translation review"
+    },
+    {
+      "id": "218-power-dependable-electricity-es",
+      "sha256": "95e75b1ccd1d58e78f211a51baaf818a824c37a50df70c05e8ec23b04f2adb6e",
+      "word_count": 1872,
+      "kind": "translation",
+      "language": "es-419",
+      "source_digest": "5e9ef52a76128db395b6086564774b4abc3e8c2739408b3de6c5951750c843a9",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Both full translations retain nine sections, eighteen paragraphs, section-level citation identities and three takeaways. Manual comparison preserved the 10 MW / 20 MWh two-hour illustration, Hinkley's £35 billion in 2015 sterling and 2030 forecast, Site C dates/C$16 billion, and all negations separating milestones from unmeasured outcomes.",
+      "review_type": "AI semantic translation review"
+    },
+    {
+      "id": "218-compute-place-and-service",
+      "sha256": "13ef10466d32ece8daee38d52c29196af9253d76784e3456eef5d6bcb7c57a8a",
+      "word_count": 1812,
+      "kind": "analysis",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The analysis follows useful work through manufacturing, utilities and access; it separates local from national constraints and treats policy summaries, commissioning and benefits as distinct evidence.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-tsmc-campus-stages",
+      "sha256": "ecbb1d36f58409ccd6cf8fe915410eea86cd4697e9a599ae81ade7271dff15b3",
+      "word_count": 796,
+      "kind": "case",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The first fab's end-2024 high-volume production is separated from later fabs and prospective reclamation. Public funding conditions and campus plans do not advance Phase 60/61 water or project admissions.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-virginia-obligations",
+      "sha256": "79002a8e55a6e523b1e6971fc88f5797b1e4c4069e5480c63ac4c9dad0eec1e9",
+      "word_count": 781,
+      "kind": "case",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The July county motion is explicitly a party filing reporting a June order, not the court's response to the motion. GS-5's January 2027 effective date remains prospective; the named project is not substituted by a separate policy watch.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-canadian-access",
+      "sha256": "46cf70ba71026d08dccd88b770b3f46f95a8d8ff08db546a9c5f0be9ee9a8cff",
+      "word_count": 786,
+      "kind": "case",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Cohere's anchor tenancy and CoreWeave's Cambridge builder/operator roles are preserved. The up-to-C$240 million contribution toward a C$725 million project is not conflated with later funding or full data-centre cost; access and commissioning remain unverified.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-policy-comparison",
+      "sha256": "0d069d8ac4623d327f61311eba26443db8caa0e1c6dd97702d179edf5a839d55",
+      "word_count": 749,
+      "kind": "comparison",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Irish and Singaporean instruments are compared at policy-design level with no inference of completed implementation, named-applicant compliance or a country performance ranking.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-efficiency-growth",
+      "sha256": "20856b777d248c6149f9d7361e172b0b2770b544a8c11f20c6810db83060e256",
+      "word_count": 740,
+      "kind": "comparison",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Ratios, absolute resource requirements and useful workload are kept separate. Water and organizational boundaries are explanatory, not a quantified dataset or causal offset claim.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-building-service",
+      "sha256": "1cb67f90925dfe56ed4606f95d3d7b6750c0ffcdb62b5bc921543602b5ba9ea1",
+      "word_count": 199,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Physical completion is not equated with accepted utilities, installed computing, software readiness or usable access. The answer creates no new operational acceptance.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-sovereign",
+      "sha256": "ca0e57cc36ec8300c2e9cf6dcb6466f1cacdd7a4815268ee01e7941ffabb4e28",
+      "word_count": 207,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Sovereignty is unpacked into control and access questions rather than asserted as a legal certification or denied because of operator ownership.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-water-ratio",
+      "sha256": "d9540e964a342911f3206ae613f474154bbf6e39a0078b7de149e0169814fd8c",
+      "word_count": 204,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The ratio-versus-total example is illustrative and preserves withdrawal/consumption and direct/indirect distinctions without ranking facilities.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-who-pays",
+      "sha256": "57fd11ac0b6072690d8d0beb2844db218e3a7d1e271c5924357c0935ee780e1f",
+      "word_count": 208,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "GS-5 is used to explain partial risk allocation; the future effective date is preserved and no household-rate attribution or customer payment is invented.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-compute-place-and-service-fr",
+      "sha256": "a512ed9107f1bd281888a3f1403add05bbd1ac7f134cb3ff033622fc66c8ed49",
+      "word_count": 1808,
+      "kind": "translation",
+      "language": "fr-CA",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Both full translations retain nine sections, eighteen paragraphs, matching section citations and four takeaways. Manual comparison preserved first-fab/later-fab distinctions, tenant/operator roles, conditional public benefits and separate policy/project obligations; the French facility-risk wording was corrected so it no longer narrows risk to real estate.",
+      "review_type": "AI semantic translation review"
+    },
+    {
+      "id": "218-compute-place-and-service-es",
+      "sha256": "df3b55f3f826fba3bb94ccd013d4d76fd74492db1782e23912c9a4616c909897",
+      "word_count": 1701,
+      "kind": "translation",
+      "language": "es-419",
+      "source_digest": "c2cef3fe276af25b52fd8e7a0d134a3d6c0cc7ea91d4ed18041f2857fe223ec0",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Both full translations retain nine sections, eighteen paragraphs, matching section citations and four takeaways. Manual comparison preserved first-fab/later-fab distinctions, tenant/operator roles, conditional public benefits and separate policy/project obligations; the French facility-risk wording was corrected so it no longer narrows risk to real estate.",
+      "review_type": "AI semantic translation review"
+    },
+    {
+      "id": "218-materials-useful-supply",
+      "sha256": "73510582b6f8b8887a0efa281faac3e2525f775c8e13076ce6efa9c6dd76d024",
+      "word_count": 1878,
+      "kind": "analysis",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The analysis separates geological evidence, constructed capacity, qualified output and wider outcomes. Thacker's revised cost and forecasts, HYBRIT's pilot/permit/appeal chronology, and Northern Lights' distinct milestones retain their scope.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-thacker-revision",
+      "sha256": "2561a50da1c711df3fa2268af55c20f82d5f79631975bf633d84e54f69d6278f",
+      "word_count": 793,
+      "kind": "case",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The November 2026 US$3.83 billion estimate and prior US$2.93 billion estimate are compared within the same stated Phase 1 scope. Late-2027 mechanical completion and 2028 ramp-up remain forecasts; permit descriptions are not a compliance audit.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-northern-service",
+      "sha256": "043dd90eb4cf86b9f0904f1ce504cf374343946984cc9e8c4a97ddaf8e44dec8",
+      "word_count": 794,
+      "kind": "case",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Owner-reported initial storage and the government's October 1 contractual completion are recognized without treating booked capacity as throughput or first injection as net avoided emissions.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-hybrit-scale",
+      "sha256": "086f51efb87b49c14f9bd24a41fd24eb0437741bbb2196a6c332cbfdd16d5ed7",
+      "word_count": 791,
+      "kind": "case",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The Luleå pilot and Gällivare demonstration remain separate. Research has stated Scope 1/2 boundaries; the 2025 audit, June 2026 permit and August appeal context are reconciled without inventing a final investment decision or operating series.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-primary-recovery",
+      "sha256": "474cdfcb8f1e489910220f167784f66c251641dc955c2718b0f13a0289cd8030",
+      "word_count": 762,
+      "kind": "comparison",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The comparison follows feedstock timing, usable output and lifecycle boundaries, avoiding unsupported universal claims that mining or recycling is cheaper or environmentally superior.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-process-storage",
+      "sha256": "fb11d95a14f2bb53c59d95713975f1fc7588c5830653c6784873f7d97cc87ec3",
+      "word_count": 781,
+      "kind": "comparison",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Process substitution and capture/storage are compared as different interventions. No unlike-project numerical lifecycle or economic ranking is inferred.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-resource-reserve",
+      "sha256": "fc6de10781141eb0227c0ed87fcd1e13167b29dd4b3f203a9e34c3df58f6662e",
+      "word_count": 185,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The answer distinguishes geological confidence and economic recoverability from current deliveries, without classifying a named reserve outside its reporting framework.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-qualified-output",
+      "sha256": "343c5e572fbaac5f7c87b64b9b9998eee86b92f8840939cc380c5df518d8c1cf",
+      "word_count": 187,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Design capacity, produced material, customer qualification and repeated delivery are separated; no trial is scaled into an invented annual production rate.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-recycling-metrics",
+      "sha256": "5a1587ef7edda1830d58973f5d0736c25f524527a7bdc175dc401b3970ea22b6",
+      "word_count": 197,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The answer distinguishes input content, collection and usable recovery while requiring denominators; it makes no certification claim for a manufacturer.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-injection-emissions",
+      "sha256": "73cf719270883166e7b3495326b7f234a4bdd075fe0f1700ec97d097360867b5",
+      "word_count": 198,
+      "kind": "answer",
+      "language": "en",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "The initial-storage milestone is recognized without converting it into a recurring rate, containment record or complete avoided-emissions calculation.",
+      "review_type": "AI substantive editorial review"
+    },
+    {
+      "id": "218-materials-useful-supply-fr",
+      "sha256": "038bede612be4b45119dada4ccfb89e6813a6e6055e1a58f830ce4e545ae7ee2",
+      "word_count": 2011,
+      "kind": "translation",
+      "language": "fr-CA",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Both full translations retain nine sections, eighteen paragraphs, matching section citations and three takeaways. Manual comparison preserved US$3.83 versus US$2.93 billion, 2027/2028 forecasts, 2025 audit versus 2026 permit/appeal chronology, the 2031 pilot permission and October 1 completion boundary. French decimal commas and milliard, and Spanish mil millones, retain the English quantities.",
+      "review_type": "AI semantic translation review"
+    },
+    {
+      "id": "218-materials-useful-supply-es",
+      "sha256": "527980adcda76479f121a9ab8f494156389ff027e539e1430ff3532bcb47d379",
+      "word_count": 1929,
+      "kind": "translation",
+      "language": "es-419",
+      "source_digest": "fd3cd0fc3efee14449ca1f79491f20b41e3c3212fa6a0b1268be8281024039cf",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Both full translations retain nine sections, eighteen paragraphs, matching section citations and three takeaways. Manual comparison preserved US$3.83 versus US$2.93 billion, 2027/2028 forecasts, 2025 audit versus 2026 permit/appeal chronology, the 2031 pilot permission and October 1 completion boundary. French decimal commas and milliard, and Spanish mil millones, retain the English quantities.",
+      "review_type": "AI semantic translation review"
+    }
+  ]
+}

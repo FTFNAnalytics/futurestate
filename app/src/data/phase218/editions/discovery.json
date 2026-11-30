@@ -1,0 +1,962 @@
+{
+  "id": "218-discovery",
+  "slug": "discovery",
+  "title": "Discovery to Useful Capability",
+  "question": "What has to happen between a promising result and something people can safely use?",
+  "summary": "Follow predictions, evaluations, regulation and delivery without treating a scientific milestone as a finished public service.",
+  "topics": [
+    "AI for Science",
+    "Discovery Technologies",
+    "Agriculture and Bioeconomy",
+    "Policy and Standards"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "218-discovery-aria-report",
+      "title": "Assessing Risks and Impacts of AI: ARIA Pilot Evaluation Report",
+      "url": "https://www.nist.gov/publications/assessing-risks-and-impacts-ai-aria-pilot-evaluation-report",
+      "publisher": "National Institute of Standards and Technology",
+      "published_date": "2025-11-13",
+      "inspected_date": "2026-11-29",
+      "scope": "Published pilot design: five organizations, seven applications and evaluation across model, red-team and field levels.",
+      "limitations": "A bounded evaluation pilot, not general certification of participating systems."
+    },
+    {
+      "id": "218-discovery-aria-program",
+      "title": "Assessing Risks and Impacts of AI program",
+      "url": "https://ai-challenges.nist.gov/aria",
+      "publisher": "National Institute of Standards and Technology",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Program purposes and historical pilot timetable.",
+      "limitations": "Older future-tense timetable is not evidence that the subsequently reported pilot remains unfinished."
+    },
+    {
+      "id": "218-discovery-risk-framework",
+      "title": "AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "publisher": "National Institute of Standards and Technology",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Voluntary risk-management framework and supporting resources.",
+      "limitations": "A framework does not establish compliance or field performance for a named product."
+    },
+    {
+      "id": "218-discovery-directive",
+      "title": "Directive 94-08: assessment criteria for determining environmental safety of plants with novel traits",
+      "url": "https://inspection.canada.ca/en/plant-health/plant-varieties/novel-traits/applicants/directive-94-08",
+      "publisher": "Canadian Food Inspection Agency",
+      "published_date": "2026-05-20",
+      "inspected_date": "2026-11-29",
+      "scope": "Revised criteria, environmental release authorization and post-release monitoring requirements.",
+      "limitations": "A regulatory framework, not an authorization for a particular plant or an observed harvest result."
+    },
+    {
+      "id": "218-discovery-interpretation",
+      "title": "Directive 2009-09: plants with novel traits regulated under Part V of the Seeds Regulations",
+      "url": "https://inspection.canada.ca/en/plant-health/plant-varieties/novel-traits/applicants/directive-2009-09",
+      "publisher": "Canadian Food Inspection Agency",
+      "published_date": "2026-05-20",
+      "inspected_date": "2026-11-29",
+      "scope": "Interpretive guidance on the scope of plants-with-novel-traits regulation.",
+      "limitations": "Guidance does not itself change the regulations or confer a crop-specific authorization."
+    },
+    {
+      "id": "218-discovery-plants",
+      "title": "Plants with novel traits",
+      "url": "https://inspection.canada.ca/en/plant-health/plant-varieties/novel-traits",
+      "publisher": "Canadian Food Inspection Agency",
+      "published_date": "2026-05-20",
+      "inspected_date": "2026-11-29",
+      "scope": "Official routes to environmental decisions, submissions, stewardship and related assessments.",
+      "limitations": "Portal availability is not proof of any particular favorable assessment."
+    },
+    {
+      "id": "218-discovery-casgevy-2026",
+      "title": "FDA approves first gene therapy for young children with sickle cell disease",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease",
+      "publisher": "US Food and Drug Administration",
+      "published_date": "2026-07-01",
+      "inspected_date": "2026-11-29",
+      "scope": "Supplemental approval expands Casgevy indications to eligible patients aged two years and older.",
+      "limitations": "Authorization does not establish availability for every eligible person or outcomes for every treated patient."
+    },
+    {
+      "id": "218-discovery-casgevy-label",
+      "title": "Casgevy prescribing information, July 2026 revision",
+      "url": "https://www.fda.gov/media/174615/download?attachment=",
+      "publisher": "US Food and Drug Administration",
+      "published_date": "2026-07-01",
+      "inspected_date": "2026-11-29",
+      "scope": "Current indications, patient-specific cell product, conditioning and labeled risks.",
+      "limitations": "Clinical label; this edition explains the delivery system and is not individual treatment advice."
+    },
+    {
+      "id": "218-discovery-access-model",
+      "title": "Cell and Gene Therapy Access Model",
+      "url": "https://www.cms.gov/priorities/innovation/innovation-models/cgt",
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "State and manufacturer participation, outcomes-based agreements and implementation support.",
+      "limitations": "The current early evaluation concerns negotiation and implementation, not a mature clinical-outcome comparison."
+    },
+    {
+      "id": "218-discovery-alphafold-confidence",
+      "title": "pLDDT: understanding local confidence",
+      "url": "https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/plddt-understanding-local-confidence/",
+      "publisher": "EMBL-EBI",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Meaning and limits of the local confidence score in predicted protein structures.",
+      "limitations": "Prediction confidence is not direct experimental observation or therapeutic validation."
+    },
+    {
+      "id": "218-discovery-nif-energy",
+      "title": "Energy security: inertial fusion energy",
+      "url": "https://lmf.llnl.gov/science/energy-security",
+      "publisher": "Lawrence Livermore National Laboratory",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Distinction between energy at the target and the broader system needed for energy production.",
+      "limitations": "Research milestones do not establish a commercial generating plant."
+    },
+    {
+      "id": "218-discovery-nif-history",
+      "title": "National Ignition Facility, fiscal year 2022 annual report",
+      "url": "https://annual.llnl.gov/fy-2022/national-ignition-facility-2022",
+      "publisher": "Lawrence Livermore National Laboratory",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Historical experimental sequence, including unsuccessful repeat attempts and the December 2022 ignition result.",
+      "limitations": "A historical account, not a current recurring production rate."
+    }
+  ],
+  "articles": [
+    {
+      "id": "218-discovery-useful-capability",
+      "slug": "when-a-discovery-becomes-a-useful-capability",
+      "kind": "analysis",
+      "title": "When a discovery becomes a useful capability",
+      "summary": "A prediction, a successful experiment, a regulatory decision and a dependable service answer different questions. The difficult work is connecting them without pretending that one automatically supplies the others.",
+      "sections": [
+        {
+          "heading": "Begin with the job, not the breakthrough",
+          "paragraphs": [
+            "A discovery is valuable because it changes what someone can understand or do. Yet the word breakthrough often hides the identity of that someone. A researcher choosing an experiment, a regulator assessing environmental release, a clinician considering a therapy and a family arranging care have different decisions to make. A result can be decisive for the first person and insufficient for the last. Our analytical starting point is therefore a named task, a setting and an intended user, not a ranking of exciting technologies.",
+            "Specify the alternative as well. A new tool might replace a slow measurement, guide which measurements to perform, or open a task that was previously impractical. Those are different contributions. The useful comparison includes the existing workflow, its cost, its errors and the consequences of waiting. Without that baseline, a faster calculation can sound like faster treatment even when the calculation was never the main delay. Progress becomes more legible when the account names the bottleneck that actually moved. A useful description also identifies who does not benefit yet. Someone excluded by language, location or the design of the task may experience no improvement even when the average result is favorable. That is a reason to sharpen the claim, not to conceal the achievement."
+          ],
+          "source_ids": [
+            "218-discovery-aria-program"
+          ]
+        },
+        {
+          "heading": "A prediction is a proposal about the world",
+          "paragraphs": [
+            "EMBL-EBI explains that AlphaFold's pLDDT expresses local confidence in a predicted protein structure. That is useful information about a model's output, not a direct observation of biological behavior. A confident prediction can help prioritize an experiment; it does not by itself demonstrate that a medicine works. This distinction is not a criticism of prediction. It identifies the particular service prediction provides and prevents confidence in one task from being silently transferred to another.",
+            "Consider a hypothetical research team with time to test only a few candidates. Better predictions could help it choose which candidates deserve laboratory attention. The eventual value depends on whether that selection improves results against a credible alternative, including the candidates the system misses. Counting generated structures would describe activity, while counting useful experiments enabled would address a different outcome. The two measures can coexist, provided their names and denominators stay visible."
+          ],
+          "source_ids": [
+            "218-discovery-alphafold-confidence"
+          ]
+        },
+        {
+          "heading": "Experiments have boundaries too",
+          "paragraphs": [
+            "LLNL's historical account of ignition is a reminder that an experiment has a defined energy boundary. Energy delivered to a fusion target is not the same quantity as electricity consumed by the entire facility. Its energy-security discussion also distinguishes a research achievement from the systems required for energy production. A result can therefore be scientifically important without being evidence of a working power station. Changing the boundary changes the question, not the quality of the original experiment.",
+            "The same reasoning applies beyond fusion. Ask what entered the experiment, what came out, what equipment was excluded from the reported ratio and which conditions were unusually controlled. Then ask what repetition would require: replacement parts, preparation time, staff, materials and tolerable failures. These questions help describe the next engineering task. They should not be used to retroactively deny an observed result or to invent a commercialization timetable that the experiment did not test. A boundary diagram can be helpful, but plain language is often enough: say which equipment, time period and inputs are included. The reader should not need specialist knowledge to discover that two apparently comparable figures count different things."
+          ],
+          "source_ids": [
+            "218-discovery-nif-energy"
+          ]
+        },
+        {
+          "heading": "Evaluation must resemble the intended use",
+          "paragraphs": [
+            "NIST's published ARIA pilot combined model testing, red teaming and field evaluation. Its value here is the separation of levels: a system can behave differently when people interact with an application than when a model is tested in isolation. The pilot is an example of evaluation design, not a universal safety certificate. The appropriate question is what the selected tasks and participants can reveal, and what remains outside that design.",
+            "In a hypothetical public-information assistant, a correct isolated answer might still be presented at the wrong time, misunderstood by a user or surrounded by misleading confidence. Evaluating the complete interaction requires attention to interface, language, context and recovery from mistakes. It also requires a way to record harms that a simple accuracy score misses. No single metric must carry every concern. A transparent collection of measures can be more informative than one impressive score whose trade-offs are hidden. It is also worth asking what happens after the user acts on an answer. An evaluation that ends at the screen may be unable to observe consequences outside it. That limit should be explicit before the result is described as evidence about an entire service."
+          ],
+          "source_ids": [
+            "218-discovery-aria-report"
+          ]
+        },
+        {
+          "heading": "Authorization has a precise object",
+          "paragraphs": [
+            "Canada's May 2026 revision of Directive 94-08 sets criteria for environmental assessment of plants with novel traits. It is a framework, not permission for an unnamed crop. The distinction between a rule and an individual decision is essential: publishing clearer assessment criteria may improve how applicants prepare evidence without demonstrating that any resulting plant is environmentally acceptable. Food, feed and environmental questions also need to retain their own scopes.",
+            "The same discipline applies when the decision concerns a therapy rather than a plant. Identify the product, jurisdiction, eligible population, indication and date. An authorization can be a substantial achievement while remaining narrower than a headline suggests. Readers should not have to infer whether an account describes a general policy, a submission, an approval or routine provision. Naming the object lets subsequent evidence change the account without rewriting what an earlier decision actually meant."
+          ],
+          "source_ids": [
+            "218-discovery-directive"
+          ]
+        },
+        {
+          "heading": "Manufacturing is part of the capability",
+          "paragraphs": [
+            "A promising design does not automatically become a reproducible product. In our analytical model, production adds another set of questions: whether the output is consistent, whether changes are controlled, whether supplies are traceable and whether quality failures are detected before use. A laboratory can sometimes devote exceptional attention to one sample. A dependable service must describe how acceptable results are maintained across ordinary variation without assuming that every unit receives exceptional treatment.",
+            "Casgevy makes the connection unusually visible because the FDA label describes a patient-specific cell product and a care pathway involving collection and conditioning. The approved product is not simply a digital instruction that can be copied without a delivery chain. This does not imply that another manufacturing approach would be preferable. It shows why evidence about a scientific mechanism must be accompanied by evidence about the actual product and the organizations responsible for each handoff."
+          ],
+          "source_ids": [
+            "218-discovery-casgevy-label"
+          ]
+        },
+        {
+          "heading": "Access is a separate outcome",
+          "paragraphs": [
+            "The CMS Cell and Gene Therapy Access Model addresses payment and implementation through agreements involving states and manufacturers. Its existence illustrates that regulatory permission and practical access are different questions. An authorized therapy can still require coordinated financing, specialist capacity, travel and follow-up. A model designed to address those barriers is itself an intervention whose implementation and eventual outcomes need observation; its announcement is not proof that every barrier has disappeared.",
+            "For a person trying to use a new capability, the relevant cost can include lost work, childcare, language support and uncertainty about scheduling. These are analytical categories to investigate, not measured burdens assigned here to every patient. The reporting task is to find out which costs are covered, which remain and who experiences them. A price alone cannot describe access, just as a list of participating organizations cannot establish that an individual successfully completed care. Access can improve unevenly. A shorter waiting period in one center does not establish a shorter waiting period everywhere, and a financing agreement cannot create trained staff instantly. Reporting the geography and period of an improvement helps keep an encouraging local result from becoming an unsupported universal claim."
+          ],
+          "source_ids": [
+            "218-discovery-access-model"
+          ]
+        },
+        {
+          "heading": "Repetition changes the evidence",
+          "paragraphs": [
+            "One successful demonstration can establish possibility under specified conditions. A series can begin to reveal consistency, failure patterns and how performance changes when circumstances vary. These are complementary forms of evidence. Repetition should preserve comparable definitions rather than collect unlike successes under one label. A useful account would identify the number of attempts, the denominator of eligible observations, the period and the treatment of incomplete or unsuccessful runs.",
+            "Failure also deserves an accurate place in the record. LLNL's historical account includes attempts that did not reproduce an earlier fusion yield. That history does not erase later achievement, and later achievement does not make the earlier attempts disappear. More generally, a changed protocol may be a response to learning rather than evidence of deception. What matters is whether the change is documented well enough to understand which comparisons remain meaningful and which should stop."
+          ],
+          "source_ids": [
+            "218-discovery-nif-history"
+          ]
+        },
+        {
+          "heading": "Keep the system observable after introduction",
+          "paragraphs": [
+            "Introducing a capability creates a new evidence problem: the environment may change, users may adapt and the product may be updated. A result measured for one version cannot automatically establish the behavior of another. NIST's voluntary AI Risk Management Framework offers a risk-management structure rather than a guarantee for a named system. Our practical reading is that evaluation should connect to ongoing responsibilities, not end with a celebratory launch document.",
+            "Responsibility becomes concrete when someone can answer who receives a problem report, who decides whether to pause use, who communicates a correction and who checks whether the correction helped. Monitoring should be proportionate to the consequences of error and should avoid collecting unnecessary personal information. An impressive dashboard is not enough if nobody is empowered to act on it. The public-facing account should explain the response process in terms that an affected person can understand."
+          ],
+          "source_ids": [
+            "218-discovery-risk-framework"
+          ]
+        },
+        {
+          "heading": "Describe progress without collapsing the chain",
+          "paragraphs": [
+            "A useful progress statement contains both an achievement and its boundary. It might say that an assessment framework was revised, an evaluation pilot was completed, an indication was expanded or a repeated operating series was measured. These statements are more informative than a single ladder from research to success because different parts of a system can advance at different times. Payment arrangements might improve while manufacturing remains constrained; evidence quality might improve without changing a product's authorization.",
+            "Readers can then ask a focused next question instead of choosing between enthusiasm and dismissal. What result would make the next decision easier? Who is responsible for producing it? Which uncertainty matters most to the intended user? This edition treats useful capability as an assembled relationship among evidence, product, organization and access. The ambition is not to slow discovery. It is to make its benefits understandable enough that people can judge when, where and for whom they are becoming real. This also makes correction easier. When a new result contradicts an earlier expectation, the account can identify the particular assumption that changed. It need not choose between preserving an outdated success story and declaring the entire field a failure. Specific claims support specific revisions."
+          ],
+          "source_ids": [
+            "218-discovery-risk-framework"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Name the intended user and the task before interpreting a milestone.",
+        "Prediction, evaluation, authorization, production and access require different evidence.",
+        "Keep failures, changing versions and the cost of using a capability visible."
+      ],
+      "limits": "This is a comparative analytical framework, not a clinical recommendation, crop authorization or certification of an AI system. Examples retain their separate jurisdictions and evidence boundaries.",
+      "next_evidence": "Seek comparable repeated results, product-specific decisions and documented access outcomes rather than another generic announcement of progress.",
+      "related_slugs": [
+        "nist-aria-evaluating-the-human-interaction",
+        "cfia-plant-rules-are-not-crop-approvals",
+        "casgevy-approval-to-delivery"
+      ]
+    },
+    {
+      "takeaways": [
+        "A completed evaluation pilot is not product certification.",
+        "Test the application and human interaction as well as the underlying model."
+      ],
+      "related_slugs": [
+        "when-a-discovery-becomes-a-useful-capability"
+      ],
+      "id": "218-discovery-aria",
+      "slug": "nist-aria-evaluating-the-human-interaction",
+      "kind": "case",
+      "title": "NIST ARIA: evaluating the interaction, not just the model",
+      "summary": "A US evaluation pilot offers a concrete way to examine AI applications at several levels. Completing that pilot is a methodological achievement, not a blanket certification of the applications it studied.",
+      "country": "United States",
+      "region": "North America",
+      "canonical_route": "/reference/delivery-cases/ai-for-science/nist-aria-assurance/",
+      "outcome_class": "bounded_pilot",
+      "outcome_rationale": "A published pilot evaluation supports the existence of the method and its bounded exercise; it does not establish universal safety or independent certification of deployments.",
+      "sections": [
+        {
+          "heading": "What the named case actually is",
+          "paragraphs": [
+            "The exact case is NIST's Assessing Risks and Impacts of AI pilot, not a generic claim that the US government has approved AI. The November 2025 report describes five organizations and seven applications across three scenarios. Those boundaries matter because a pilot can test whether an evaluation approach is workable without representing every application, user or risk. Its publication is a real output that can be inspected, discussed and improved.",
+            "This edition connects the case to an existing delivery-case record rather than inventing an Atlas project. The distinction helps readers navigate by identity: a measurement program has participants, tasks and outputs, but it is not a transport asset or an operating utility. Our interpretation focuses on what a reader can learn from the design and what additional evidence would be needed before using a similar approach in another setting."
+          ],
+          "source_ids": [
+            "218-discovery-aria-report"
+          ]
+        },
+        {
+          "heading": "Why several evaluation levels are useful",
+          "paragraphs": [
+            "The program describes evaluation extending beyond isolated model behavior into red teaming and field interactions. Think of a hypothetical assistant that gives technically correct information but makes its limitations difficult to notice. A model-only test may miss the interface problem. Conversely, a confusing interface should not automatically be attributed to the underlying model. Separating levels creates a better chance of locating a problem where a responsible organization can actually change it.",
+            "This is an analytical explanation of the design, not a claim about a particular failure discovered in ARIA. The same logic suggests that an evaluation plan should document which component was tested, what surrounding instructions were present and what participants were trying to achieve. Otherwise, two results with identical numerical scores may refer to substantially different systems. A useful test report lets a reader reconstruct those differences without requiring access to every private interaction."
+          ],
+          "source_ids": [
+            "218-discovery-aria-program"
+          ]
+        },
+        {
+          "heading": "What a pilot cannot settle",
+          "paragraphs": [
+            "Participation is not accreditation. Nor does a completed evaluation mean that every deployment context was represented. A public-service chatbot used by a multilingual population, for example, would raise questions about language coverage, accessibility and escalation that might differ from the pilot's selected scenarios. These are proposed questions for adaptation, not assertions that the pilot attempted and failed to cover those settings.",
+            "Scale introduces another issue. A small exercise can reveal the existence of a failure mode but may not estimate how frequently it occurs across a large and changing user population. Frequency estimates need suitable sampling and uncertainty statements. A dramatic example is useful for understanding a mechanism; it is not automatically a prevalence measure. Public communication should preserve both forms of evidence rather than forcing one to impersonate the other."
+          ],
+          "source_ids": [
+            "218-discovery-aria-program"
+          ]
+        },
+        {
+          "heading": "The organizational work behind a useful score",
+          "paragraphs": [
+            "An evaluator needs a rule for interpreting observations and a process for resolving ambiguous cases. An operating organization needs something further: a route from the result to a decision. Our proposed application would identify who can change the system, which problems trigger additional testing and which require a pause. That turns an evaluation from a report on a shelf into a controlled improvement process.",
+            "NIST's AI Risk Management Framework is voluntary and provides a broader structure for managing risks. It does not certify the applications discussed here. The relationship is therefore practical rather than magical: a bounded evaluation can inform an organization's risk-management work, but the organization still has to make and document decisions. Outsourcing a test does not outsource responsibility for the consequences of using the system."
+          ],
+          "source_ids": [
+            "218-discovery-risk-framework"
+          ]
+        },
+        {
+          "heading": "The next useful evidence",
+          "paragraphs": [
+            "For this case, the next useful evidence would show whether the evaluation approach remains informative when applied to different tasks and whether its measures can be interpreted consistently by different teams. Changes in application versions should be recorded rather than silently mixed into one performance series. Clear descriptions of recruitment, task assignment and uncertainty would help readers distinguish a more mature method from simply a larger collection of observations.",
+            "The lived-experience question is equally important: can an affected user recognize a problem and obtain a meaningful response? That question cannot be answered solely by describing an evaluator's internal process. A future implementation could publish an accessible correction route and explain what happens after a complaint. This edition does not claim that such a route was tested in every ARIA application. It identifies the missing connection that a public-facing use would need to demonstrate."
+          ],
+          "source_ids": [
+            "218-discovery-aria-report",
+            "218-discovery-risk-framework"
+          ]
+        }
+      ],
+      "limits": "The case reports a bounded NIST pilot and interprets its relevance. It does not claim that all participating applications were safe, representative or independently admitted for deployment.",
+      "next_evidence": "Look for comparable application-level evaluations, explicit uncertainty and documented links between findings and corrective action."
+    },
+    {
+      "takeaways": [
+        "A regulatory framework and a named plant authorization are different records.",
+        "Monitoring plans need later observations before they can establish outcomes."
+      ],
+      "related_slugs": [
+        "when-a-discovery-becomes-a-useful-capability"
+      ],
+      "id": "218-discovery-cfia",
+      "slug": "cfia-plant-rules-are-not-crop-approvals",
+      "kind": "case",
+      "title": "Canada's plant-trait rules: clearer assessment is not a crop approval",
+      "summary": "The May 2026 CFIA guidance updates the assessment framework for plants with novel traits. Its public value is a clearer decision process; the framework itself does not establish a crop's environmental performance or a farmer's outcome.",
+      "country": "Canada",
+      "region": "North America",
+      "canonical_route": "/reference/delivery-cases/agriculture-and-bioeconomy/cfia-2026-plant-novel-trait-assessment-authorization-boundary/",
+      "outcome_class": "framework_updated_not_product_admission",
+      "outcome_rationale": "Revised official guidance is a documented policy output. No named plant approval, yield benefit or completed environmental outcome is inferred.",
+      "sections": [
+        {
+          "heading": "The exact regulatory object",
+          "paragraphs": [
+            "CFIA's Directive 94-08 was revised on May 20, 2026. It describes assessment criteria for the environmental safety of plants with novel traits and the need for authorization before their environmental release. The exact case is this framework revision. It is not a favorable decision about an unnamed seed, a declaration that a technique is harmless or evidence that a particular variety is already being used successfully.",
+            "The distinction matters to readers because policy changes and product decisions often share the same vocabulary of innovation. A clearer application process can be valuable even before any new product reaches a field. Its immediate contribution is to specify what questions must be answered and how evidence should be organized. A later product account should link to the actual decision for that product rather than borrow legitimacy from the existence of the framework."
+          ],
+          "source_ids": [
+            "218-discovery-directive"
+          ]
+        },
+        {
+          "heading": "Separate scope from a favorable finding",
+          "paragraphs": [
+            "Directive 2009-09 explains which plants fall within the relevant regulatory scope. It is interpretive guidance, not itself an amendment of the underlying Seeds Regulations. Deciding that a plant falls within an assessment process is different from deciding that the evidence supports authorization. One identifies the route; the other concerns the result of traveling that route with a particular submission.",
+            "An everyday analogy is a building application. Knowing which review process applies to a project does not tell a resident whether the project has passed that review. The analogy does not imply that plant assessment and building regulation use the same tests. It simply clarifies why a public record should give each stage a distinct name. Readers should be able to tell whether an account concerns interpretation, submission, assessment or a final decision."
+          ],
+          "source_ids": [
+            "218-discovery-interpretation"
+          ]
+        },
+        {
+          "heading": "The field is more than a laboratory result",
+          "paragraphs": [
+            "A field application introduces conditions that a controlled result may not fully represent. Our analytical questions include the receiving environment, the relevant trait, management practices and the possibility that effects vary with local conditions. These are reasons to seek the product-specific assessment rather than assign a universal outcome to a breeding method. They are not findings of harm or safety for a named plant.",
+            "CFIA's plants-with-novel-traits portal provides routes to decisions, submissions and stewardship resources. That is useful public infrastructure because it makes distinct documents discoverable. The portal's existence, however, cannot supply the contents of a missing decision. A careful reader should preserve the title, date and scope of the individual document actually inspected. If a record cannot be retrieved, the honest conclusion is a retrieval limit, not that an authorization does not exist."
+          ],
+          "source_ids": [
+            "218-discovery-plants"
+          ]
+        },
+        {
+          "heading": "Monitoring is a design question",
+          "paragraphs": [
+            "Directive 94-08 includes post-release monitoring within the application framework. The meaningful distinction is between a plan and the observations later produced under it. A plan identifies how unexpected effects may be noticed; an observation series can begin to show what actually happened. Neither should be described as the other, and a plan should not be counted as completed environmental surveillance.",
+            "For a hypothetical authorized crop, useful reporting would explain which indicators are followed, which conditions trigger investigation and who is responsible for responding. It would also explain the limits of observation: the places covered, the period and missing information. This is our proposed way to read a monitoring record, not a statement that a particular Canadian crop has met these conditions. Naming the expected evidence makes the next stage of reporting more concrete."
+          ],
+          "source_ids": [
+            "218-discovery-directive"
+          ]
+        },
+        {
+          "heading": "Farmers and the public need different outcomes",
+          "paragraphs": [
+            "A farmer may ask whether a variety suits a particular growing system, what management it requires and whether the economic result is favorable. A neighboring community may ask about environmental effects. An environmental authorization does not automatically settle either the farm business case or every other assessment category. Combining those questions into one claim of approval would make the record easier to read but less accurate.",
+            "The next useful content would therefore pair a named regulatory decision with evidence appropriate to the proposed use, including the conditions attached to authorization and any documented monitoring. It should distinguish food and feed questions from environmental release rather than assuming one decision covers all. This case remains a documented improvement to the assessment framework, with product outcomes deliberately left open. That is a substantive result without pretending it is the end of the discovery-to-use chain."
+          ],
+          "source_ids": [
+            "218-discovery-directive",
+            "218-discovery-plants"
+          ]
+        }
+      ],
+      "limits": "This explanatory case is not legal advice, a product-specific authorization or a claim about the safety or productivity of any unnamed plant.",
+      "next_evidence": "Inspect an exact plant decision, its conditions and any subsequent monitoring before making a product-level outcome claim."
+    },
+    {
+      "takeaways": [
+        "The July 2026 FDA decision supersedes older age-scope descriptions.",
+        "Authorization, payment arrangements and actual access need separate measures."
+      ],
+      "related_slugs": [
+        "when-a-discovery-becomes-a-useful-capability"
+      ],
+      "id": "218-discovery-casgevy",
+      "slug": "casgevy-approval-to-delivery",
+      "kind": "case",
+      "title": "Casgevy: an expanded approval still needs a complete delivery system",
+      "summary": "The FDA's July 2026 age expansion is a real regulatory milestone. Whether an eligible person can receive care depends on a separate chain of clinical capacity, manufacturing, payment and follow-up.",
+      "country": "United States",
+      "region": "North America",
+      "canonical_route": null,
+      "outcome_class": "authorized_access_still_to_measure",
+      "outcome_rationale": "The current FDA decision is documented; individual access and mature outcomes of the CMS payment model are not inferred from authorization.",
+      "sections": [
+        {
+          "heading": "Start with the current decision",
+          "paragraphs": [
+            "On July 1, 2026, the FDA expanded Casgevy's indications to eligible patients aged two years and older with sickle cell disease with recurrent vaso-occlusive crises or transfusion-dependent beta-thalassemia. Earlier accounts limited to ages twelve and older describe the prior authorization, not the current label. The update changes the eligible population; it does not mean every person in that population has received treatment.",
+            "That separation is particularly important in a fast-moving field. A reader can correctly remember an earlier milestone and still need a newer decision to understand the present scope. This case preserves the date of the regulatory change instead of treating the date of our inspection as the date of approval. It also avoids using an expanded indication as evidence of a particular hospital's capacity or an individual patient's suitability."
+          ],
+          "source_ids": [
+            "218-discovery-casgevy-2026"
+          ]
+        },
+        {
+          "heading": "The product includes a delivery chain",
+          "paragraphs": [
+            "The FDA label describes an autologous, patient-specific cell product and a care pathway involving cell collection and conditioning. It also sets out significant risks. This edition does not provide treatment instructions or recommend the therapy to an individual. The systems lesson is that the product cannot be understood as a standalone vial divorced from the clinical and manufacturing steps that make its use possible.",
+            "In an analytical map of that chain, each handoff needs a responsible organization and a way to preserve identity, quality and timing. A disruption at one step can affect the entire pathway even if the underlying scientific mechanism remains sound. The relevant operational questions concern coordination and capacity, not merely whether a facility appears on a list. Answering them requires current, provider-specific evidence that the regulatory decision alone does not contain."
+          ],
+          "source_ids": [
+            "218-discovery-casgevy-label"
+          ]
+        },
+        {
+          "heading": "Payment is another intervention",
+          "paragraphs": [
+            "The CMS Cell and Gene Therapy Access Model uses agreements with participating states and manufacturers to address access and payment, including outcomes-based arrangements. Its early evaluation concerns negotiation and implementation. That is different from a mature assessment of clinical outcomes or a demonstration that all eligible Medicaid beneficiaries can obtain care.",
+            "An outcomes-based agreement is best understood here as a mechanism for linking some financial consequences to specified results. Its usefulness depends on definitions, data collection and how incomplete follow-up is handled. This is an analytical explanation, not a claim about the confidential terms of a particular agreement. Public reporting should distinguish the number of agreements signed from the number of people who begin care, complete the pathway and remain observable over time."
+          ],
+          "source_ids": [
+            "218-discovery-access-model"
+          ]
+        },
+        {
+          "heading": "Access is experienced over time",
+          "paragraphs": [
+            "For a hypothetical family, the practical question is not only whether a treatment is authorized or reimbursable. It is also whether appointments can be coordinated, how far travel requires them to go, what time away from ordinary responsibilities is involved and who helps when plans change. Those are questions to investigate, not measured burdens assigned by this case to every family. The answer may differ across locations and personal circumstances.",
+            "A useful access study would make the pathway visible without exposing private information. It could distinguish people referred, assessed, found eligible, scheduled and treated, and explain why people leave the pathway. These categories would help identify whether the main obstacle is clinical suitability, capacity, financing or something else. A single total of treated patients cannot, by itself, explain the experience of people who never reached treatment."
+          ],
+          "source_ids": [
+            "218-discovery-access-model"
+          ]
+        },
+        {
+          "heading": "What would count as useful follow-through",
+          "paragraphs": [
+            "The next evidence should connect the authorization to actual delivery while preserving clinical uncertainty and privacy. Comparable reporting periods, clear denominators and transparent follow-up rules would make it easier to interpret progress. A payment program's administrative success and a patient's health outcome should remain separate measures even when both are important. Neither deserves to disappear into a generic claim that implementation is complete.",
+            "This case therefore records an expanded regulatory scope and a developing access mechanism, not a universal outcome. The ambition is to explain how a scientific advance becomes usable without implying that every barrier is solved at approval. Readers considering personal medical decisions should rely on qualified clinicians and current official information. For public understanding, the most revealing next document is likely to describe what happens along the care pathway, not simply repeat the approval announcement."
+          ],
+          "source_ids": [
+            "218-discovery-casgevy-label",
+            "218-discovery-access-model"
+          ]
+        }
+      ],
+      "limits": "This is health-system reporting, not medical advice. It does not estimate individual benefit, recommend treatment or claim mature results from the CMS access model.",
+      "next_evidence": "Seek appropriately privacy-protected pathway and follow-up evidence, with current eligibility definitions and clearly stated denominators."
+    },
+    {
+      "id": "218-discovery-prediction-experiment",
+      "slug": "prediction-and-experiment-complementary-evidence",
+      "kind": "comparison",
+      "title": "Prediction and experiment: complementary evidence, different questions",
+      "summary": "A confident model output and a successful physical experiment can both accelerate discovery. They should be compared by the decisions they improve, not forced into a single measure of scientific maturity.",
+      "sections": [
+        {
+          "heading": "What each approach contributes",
+          "paragraphs": [
+            "A prediction proposes an answer using a model. An experiment obtains observations through a particular arrangement of equipment, materials and procedures. Both involve assumptions, and both can be useful before they answer every practical question. The analytical distinction is about how a claim connects to the world, not a hierarchy in which prediction is always weak and experimentation automatically settles everything.",
+            "EMBL-EBI's explanation of AlphaFold confidence and LLNL's account of fusion energy boundaries offer concrete examples. Confidence in a predicted structure concerns a particular output; energy gain at a target concerns a particular experimental boundary. Neither statement, by itself, establishes a successful medicine or a commercial power plant. The right next question depends on the intended application."
+          ],
+          "source_ids": [
+            "218-discovery-alphafold-confidence",
+            "218-discovery-nif-energy"
+          ]
+        },
+        {
+          "heading": "Compare the decision, not the spectacle",
+          "paragraphs": [
+            "For a hypothetical research group, a prediction may be valuable because it helps decide which expensive experiment to attempt. A physical experiment may be valuable because it rules out an attractive hypothesis. In either case, a useful assessment asks whether the result changes a consequential decision and how reliably it does so. Counting attractive outputs or dramatic demonstrations may miss that practical contribution.",
+            "The cost comparison should include the entire workflow being changed. A cheap calculation can still require expensive validation. An expensive experiment can produce information that prevents many unproductive attempts. These are possibilities to test, not universal economic claims. A fair account would identify staff time, equipment, preparation, failed attempts and the value of information that arrives earlier."
+          ],
+          "source_ids": [
+            "218-discovery-alphafold-confidence",
+            "218-discovery-nif-energy"
+          ]
+        },
+        {
+          "heading": "Different kinds of repetition",
+          "paragraphs": [
+            "A model can be run many times without generating independent evidence about the world. Repeated outputs may reflect the same assumptions or training limitations. Conversely, repeating a physical experiment under nearly identical conditions may establish consistency while leaving a different environment unexplored. The number of runs matters, but so does the kind of variation those runs actually test.",
+            "A stronger reporting design separates reproducibility from generalization. Can another team obtain a comparable result using the stated method? Does the result remain useful when the setting changes? These questions require different exercises. Reporting them separately helps avoid the misleading impression that one large count proves both. It also makes unsuccessful attempts informative rather than treating them as embarrassing interruptions."
+          ],
+          "source_ids": [
+            "218-discovery-nif-history"
+          ]
+        },
+        {
+          "heading": "How to use the approaches together",
+          "paragraphs": [
+            "Our proposed workflow begins with a decision and identifies the uncertainty that blocks it. Prediction can help choose informative tests. Experimental results can challenge the prediction, reveal missing variables or suggest a better model. The cycle is productive when disagreements are preserved and investigated, not removed from the dataset to make the story look cleaner.",
+            "The strongest public account would show which uncertainty narrowed and which remains. It would explain when the model changed, whether new observations were withheld for testing and whether the next experiment addresses a genuinely different question. This is a framework for interpreting progress, not a claim that the cited programs follow one identical procedure. Their purposes and physical constraints remain distinct. A reader should also know when a comparison is unfair. If one method is judged on carefully selected examples and another on all attempted tasks, the apparent difference may reflect the selection process. Matching the task set is part of the evidence, not a cosmetic detail."
+          ],
+          "source_ids": [
+            "218-discovery-alphafold-confidence",
+            "218-discovery-nif-history"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match evidence to the decision it can support.",
+        "A repeated calculation is not automatically an independent observation.",
+        "Include validation and failed attempts in workflow comparisons."
+      ],
+      "limits": "AlphaFold and fusion are examples of evidence boundaries, not directly competing technologies. No common cost, performance or commercialization ranking is inferred.",
+      "next_evidence": "Look for transparent links between predictions, independent observations and decisions, including results that did not match expectations.",
+      "related_slugs": [
+        "when-a-discovery-becomes-a-useful-capability",
+        "nist-aria-evaluating-the-human-interaction"
+      ]
+    },
+    {
+      "id": "218-discovery-authorization-access",
+      "slug": "authorization-and-access-two-different-achievements",
+      "kind": "comparison",
+      "title": "Authorization and access are two different achievements",
+      "summary": "A regulator can permit a precisely defined use while the organizations needed to deliver it are still building capacity. Comparing plant assessment and cell therapy makes the boundary visible without treating their rules as interchangeable.",
+      "sections": [
+        {
+          "heading": "Permission answers a bounded question",
+          "paragraphs": [
+            "A named authorization concerns a product or activity within a particular jurisdiction and scope. It does not mean that every possible use is acceptable or that everyone who might benefit can obtain it. Canada’s plant-assessment framework and the US Casgevy decision illustrate different regulatory objects: one is a set of assessment criteria, the other a product-specific approval. They are not equivalent stages.",
+            "That distinction prevents a common reporting mistake. A policy document should not be used as a substitute for a missing product decision, and a product decision should not be used as a substitute for evidence of delivery. A clear account names the document and its function before discussing its implications. This is especially important when several agencies or assessment categories are involved."
+          ],
+          "source_ids": [
+            "218-discovery-directive",
+            "218-discovery-casgevy-2026"
+          ]
+        },
+        {
+          "heading": "Access requires an assembled service",
+          "paragraphs": [
+            "In a hypothetical agricultural application, practical use could depend on suitable seed supply, agronomic support and fit with local conditions. In a hypothetical specialist-care pathway, it could depend on referral, provider capacity, payment and follow-up. These examples describe questions to investigate; they do not establish that the same barriers exist in every setting or that the remedies would be interchangeable.",
+            "The key comparison is organizational. A regulator is not necessarily the organization that manufactures, distributes, schedules, pays for or supports a product. Responsibilities can be divided across institutions with different incentives and information. A public-facing account becomes more useful when it identifies these handoffs. Otherwise, an unexplained delay may be blamed on the wrong actor or mistaken for a reversal of the underlying authorization."
+          ],
+          "source_ids": [
+            "218-discovery-directive",
+            "218-discovery-access-model"
+          ]
+        },
+        {
+          "heading": "Measure the pathway, not just its endpoint",
+          "paragraphs": [
+            "An access measure needs a denominator. The number of people treated or users served says little about those who were eligible but could not begin. A useful study would explain how eligibility is defined, which stages people reach and how missing observations are handled. Different pathways may require different measures, so a common headline count should not erase their substantive differences.",
+            "Time is also part of access. An authorization may remain unchanged while waiting periods, geographic coverage or support arrangements improve. Conversely, a larger eligible population may create a new implementation challenge even when the product itself is unchanged. These are analytical possibilities, not measured results for the cases here. They show why authorization dates and operating observations belong in separate fields."
+          ],
+          "source_ids": [
+            "218-discovery-access-model"
+          ]
+        },
+        {
+          "heading": "The responsible next claim",
+          "paragraphs": [
+            "The CMS access model is an example of an intervention directed at payment and implementation, rather than a replacement for FDA review. Its existence invites evaluation of the access mechanism on its own terms. A successful agreement-negotiation process would be an administrative outcome; a later improvement in equitable delivery would require a different body of evidence.",
+            "For readers, the practical rule is to preserve both achievements when both are supported. Say that a use was authorized, then describe what is known about actual access. If delivery evidence is unavailable, state the limit rather than assuming failure or success. The resulting account may be less dramatic than a declaration that a technology has arrived, but it tells people more about what they can reasonably expect."
+          ],
+          "source_ids": [
+            "218-discovery-access-model"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A framework is not a product decision, and a product decision is not an access outcome.",
+        "Track who owns each delivery handoff.",
+        "Keep dates of authorization separate from dates of service observations."
+      ],
+      "limits": "The examples involve different laws and products. This comparison is explanatory, not legal or clinical advice, and it does not claim identical regulatory tests.",
+      "next_evidence": "Seek named decisions and independently interpretable delivery measures, including eligible users who do not reach the final stage.",
+      "related_slugs": [
+        "cfia-plant-rules-are-not-crop-approvals",
+        "casgevy-approval-to-delivery"
+      ]
+    },
+    {
+      "id": "218-discovery-answer-confidence",
+      "slug": "discovery-answer-confidence",
+      "kind": "answer",
+      "title": "Does high model confidence mean a result is confirmed?",
+      "summary": "High confidence describes a model's assessment of its output under a particular method. It is not automatically direct observation of the world. EMBL-EBI's explanation of AlphaFold confidence is useful precisely because it states what the score concerns: local confidence in a predicted structure. A later biological or clinical question needs evidence suited to that question.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "A practical reading is to ask what the score was designed to predict and how it was evaluated. Then ask whether the intended use matches that setting. A high score may be useful for prioritizing work without being enough to justify a high-consequence decision. The missing evidence is not necessarily another confidence score; it may be an independent measurement or a study of the complete workflow.",
+            "Do not turn uncertainty into a binary choice between worthless and proven. A prediction can be informative, appropriately bounded and still awaiting confirmation for a particular application."
+          ],
+          "source_ids": [
+            "218-discovery-alphafold-confidence"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match the claim to the evidence and the intended use."
+      ],
+      "limits": "General explanation; not a product-specific certification or individual recommendation.",
+      "next_evidence": "Inspect the exact decision, test or operating record relevant to the next question.",
+      "related_slugs": [
+        "when-a-discovery-becomes-a-useful-capability"
+      ]
+    },
+    {
+      "id": "218-discovery-answer-approval",
+      "slug": "discovery-answer-approval",
+      "kind": "answer",
+      "title": "Does approval mean a new capability is widely available?",
+      "summary": "No. Approval is a decision about a defined use; availability depends on a delivery system. The FDA's Casgevy expansion changes the authorized population, while manufacturing, clinical capacity and payment remain separate practical questions. The approval should be recorded as an achievement without using it as a count of people treated.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "For any capability, ask who supplies it, where it can be used, which conditions apply and what support the user needs. Then look for observations of the actual pathway. A list of participating organizations may describe potential coverage, but it does not necessarily show waiting times, successful completion or the experience of people who never enter the service.",
+            "This distinction is not a reason to discount regulation. It is a reason to add the evidence that explains how the regulatory decision becomes usable. For individual medical choices, current clinical advice remains essential."
+          ],
+          "source_ids": [
+            "218-discovery-casgevy-2026"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match the claim to the evidence and the intended use."
+      ],
+      "limits": "General explanation; not a product-specific certification or individual recommendation.",
+      "next_evidence": "Inspect the exact decision, test or operating record relevant to the next question.",
+      "related_slugs": [
+        "when-a-discovery-becomes-a-useful-capability"
+      ]
+    },
+    {
+      "id": "218-discovery-answer-certification",
+      "slug": "discovery-answer-certification",
+      "kind": "answer",
+      "title": "Does taking part in an evaluation pilot certify an AI system?",
+      "summary": "No. Participation and completion establish that an evaluation activity occurred within its stated scope. They do not automatically confer a general safety certificate. NIST ARIA is a bounded evaluation program whose tasks and methods should be read directly, rather than treated as a label that answers every deployment question.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "A useful follow-up asks which version was tested, which tasks were included, who participated and how findings were interpreted. A system used in a different language, interface or institutional setting may raise additional questions. That does not make the pilot irrelevant; it identifies what can and cannot be transferred from it.",
+            "An organization adopting a system still needs a decision process, a response to failures and a way to notice important changes. Independent evaluation can inform those responsibilities, but the word evaluated should never quietly become an unsupported claim that responsibility has been discharged."
+          ],
+          "source_ids": [
+            "218-discovery-aria-program"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match the claim to the evidence and the intended use."
+      ],
+      "limits": "General explanation; not a product-specific certification or individual recommendation.",
+      "next_evidence": "Inspect the exact decision, test or operating record relevant to the next question.",
+      "related_slugs": [
+        "when-a-discovery-becomes-a-useful-capability"
+      ]
+    },
+    {
+      "id": "218-discovery-answer-repeatability",
+      "slug": "discovery-answer-repeatability",
+      "kind": "answer",
+      "title": "When does a first success become a dependable capability?",
+      "summary": "There is no universal number of successful attempts that settles this question. A first result can establish possibility under specified conditions. Dependability requires evidence about repetition, variation and the consequences of failure in the intended setting. The appropriate standard differs between a research tool, a public service and a high-consequence product.",
+      "sections": [
+        {
+          "heading": "The practical distinction",
+          "paragraphs": [
+            "Ask for the denominator: how many attempts were made, how many were comparable and what happened to incomplete or unsuccessful attempts? Then examine whether the system can be supplied, maintained and operated without exceptional conditions that cannot be repeated. These questions concern the assembled capability, not only the central scientific mechanism.",
+            "A useful progress statement names both what has been demonstrated and the next uncertainty. It might report repeated laboratory performance while leaving field reliability open. That is more accurate than either calling the first success a finished service or dismissing it because the whole delivery chain is not yet complete."
+          ],
+          "source_ids": [
+            "218-discovery-nif-history"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match the claim to the evidence and the intended use."
+      ],
+      "limits": "General explanation; not a product-specific certification or individual recommendation.",
+      "next_evidence": "Inspect the exact decision, test or operating record relevant to the next question.",
+      "related_slugs": [
+        "when-a-discovery-becomes-a-useful-capability"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "218-discovery-useful-capability-fr-ca",
+      "slug": "quand-une-decouverte-devient-une-capacite-utile",
+      "kind": "translation",
+      "title": "Quand une découverte devient une capacité utile",
+      "summary": "Une prédiction, une expérience réussie, une décision réglementaire et un service fiable répondent à des questions différentes. Le travail difficile consiste à les relier sans prétendre que l’une fournit automatiquement les autres.",
+      "sections": [
+        {
+          "heading": "Commencer par le travail à accomplir, pas par la percée",
+          "paragraphs": [
+            "Une découverte est précieuse parce qu’elle change ce qu’une personne peut comprendre ou faire. Pourtant, le mot percée cache souvent l’identité de cette personne. Un chercheur qui choisit une expérience, un organisme qui évalue une dissémination dans l’environnement, un clinicien qui envisage un traitement et une famille qui organise des soins prennent des décisions différentes. Un résultat peut être décisif pour le premier et insuffisant pour la dernière. Notre point de départ analytique est donc une tâche, un contexte et un utilisateur désignés, plutôt qu’un classement des technologies enthousiasmantes.",
+            "Il faut aussi préciser la solution de rechange. Un nouvel outil peut remplacer une mesure lente, orienter le choix des mesures ou rendre possible une tâche auparavant impraticable. Ce sont des contributions différentes. La comparaison utile comprend le processus existant, son coût, ses erreurs et les conséquences de l’attente. Sans cette référence, un calcul plus rapide peut sembler annoncer un traitement plus rapide, même lorsque le calcul n’était pas le principal obstacle. Le progrès devient plus lisible quand on nomme le goulot d’étranglement réellement déplacé. Une description utile précise aussi qui n’en profite pas encore. Une personne exclue par la langue, le lieu ou la conception de la tâche peut ne constater aucune amélioration même si le résultat moyen est favorable. Il faut alors préciser l’affirmation, pas cacher l’accomplissement."
+          ],
+          "source_ids": [
+            "218-discovery-aria-program"
+          ]
+        },
+        {
+          "heading": "Une prédiction propose une interprétation du monde",
+          "paragraphs": [
+            "EMBL-EBI explique que le score pLDDT d’AlphaFold exprime la confiance locale dans une structure de protéine prédite. C’est une information utile sur la sortie d’un modèle, pas une observation directe du comportement biologique. Une prédiction jugée fiable peut aider à prioriser une expérience; elle ne démontre pas à elle seule l’efficacité d’un médicament. Cette distinction n’est pas une critique de la prédiction. Elle définit son service particulier et évite de transférer silencieusement la confiance d’une tâche à une autre.",
+            "Imaginons une équipe qui n’a le temps de tester que quelques candidats. De meilleures prédictions pourraient l’aider à choisir ceux qui méritent une expérimentation. La valeur finale dépend de l’amélioration des résultats par rapport à une solution de rechange crédible, y compris les candidats manqués par le système. Compter les structures générées décrit une activité; compter les expériences utiles rendues possibles vise un autre résultat. Les deux mesures peuvent coexister si leurs noms et leurs dénominateurs restent visibles."
+          ],
+          "source_ids": [
+            "218-discovery-alphafold-confidence"
+          ]
+        },
+        {
+          "heading": "Les expériences ont aussi des limites de périmètre",
+          "paragraphs": [
+            "Le récit historique de l’ignition publié par LLNL rappelle qu’une expérience possède un périmètre énergétique défini. L’énergie livrée à une cible de fusion n’est pas la même quantité que l’électricité consommée par l’ensemble de l’installation. Sa présentation de la sécurité énergétique distingue aussi un résultat de recherche des systèmes nécessaires à la production d’énergie. Un résultat peut donc être scientifiquement important sans prouver l’existence d’une centrale fonctionnelle. Changer de périmètre change la question, pas la qualité de l’expérience initiale.",
+            "Le même raisonnement vaut ailleurs. Demandez ce qui entre dans l’expérience, ce qui en sort, quel équipement est exclu du ratio publié et quelles conditions sont particulièrement contrôlées. Demandez ensuite ce que la répétition exigerait : pièces, temps de préparation, personnel, matériaux et échecs tolérables. Ces questions décrivent le prochain travail d’ingénierie. Elles ne doivent ni nier rétroactivement un résultat observé ni inventer un calendrier commercial que l’expérience n’a pas testé. Un schéma de périmètre peut aider, mais des mots simples suffisent souvent : précisez l’équipement, la période et les intrants inclus. Le lecteur ne devrait pas avoir besoin d’une expertise pour découvrir que deux chiffres apparemment comparables comptent des choses différentes."
+          ],
+          "source_ids": [
+            "218-discovery-nif-energy"
+          ]
+        },
+        {
+          "heading": "L’évaluation doit ressembler à l’usage prévu",
+          "paragraphs": [
+            "Le projet pilote ARIA publié par le NIST réunissait des essais de modèles, des exercices adversariaux et une évaluation sur le terrain. Son intérêt ici est la séparation des niveaux : un système peut se comporter différemment lorsque des personnes interagissent avec une application et lorsqu’un modèle est testé isolément. Ce pilote illustre une conception d’évaluation, pas un certificat universel de sécurité. Il faut demander ce que les tâches et participants choisis permettent de révéler et ce qui reste hors de ce cadre.",
+            "Dans un assistant hypothétique d’information publique, une réponse isolée correcte pourrait être présentée au mauvais moment, mal comprise ou entourée d’une assurance trompeuse. Évaluer l’interaction complète exige d’examiner l’interface, la langue, le contexte et la récupération après une erreur. Il faut aussi consigner les préjudices qu’un simple taux d’exactitude manque. Une seule mesure n’a pas à porter toutes les préoccupations. Un ensemble transparent peut être plus instructif qu’un score impressionnant aux arbitrages cachés. Il faut également demander ce qui se passe lorsque l’utilisateur agit. Une évaluation qui s’arrête à l’écran peut ne pas observer les conséquences à l’extérieur. Cette limite doit être explicite avant de présenter le résultat comme une preuve concernant un service entier."
+          ],
+          "source_ids": [
+            "218-discovery-aria-report"
+          ]
+        },
+        {
+          "heading": "L’autorisation porte sur un objet précis",
+          "paragraphs": [
+            "La révision canadienne de mai 2026 de la Directive 94-08 fixe des critères d’évaluation environnementale des végétaux à caractères nouveaux. C’est un cadre, pas une permission pour une culture non désignée. Distinguer une règle d’une décision individuelle est essentiel : des critères plus clairs peuvent aider les demandeurs à préparer les preuves sans démontrer qu’une plante résultante est acceptable pour l’environnement. Les questions touchant les aliments, les aliments du bétail et l’environnement doivent également conserver leur propre portée.",
+            "La même discipline s’applique à une thérapie plutôt qu’à une plante. Identifiez le produit, le territoire, la population admissible, l’indication et la date. Une autorisation peut être une réussite importante tout en étant plus étroite qu’un titre le suggère. Le lecteur ne devrait pas devoir deviner si le texte décrit une politique générale, une demande, une approbation ou une prestation courante. Nommer l’objet permet aux preuves ultérieures de modifier le récit sans réécrire le sens de la décision antérieure."
+          ],
+          "source_ids": [
+            "218-discovery-directive"
+          ]
+        },
+        {
+          "heading": "La fabrication fait partie de la capacité",
+          "paragraphs": [
+            "Une conception prometteuse ne devient pas automatiquement un produit reproductible. Dans notre modèle analytique, la production ajoute des questions : les résultats sont-ils constants, les changements contrôlés, les fournitures traçables et les défauts détectés avant utilisation? Un laboratoire peut parfois consacrer une attention exceptionnelle à un échantillon. Un service fiable doit expliquer comment maintenir des résultats acceptables malgré les variations ordinaires, sans présumer que chaque unité bénéficie de ce traitement exceptionnel.",
+            "Casgevy rend ce lien particulièrement visible, car l’étiquetage de la FDA décrit un produit cellulaire propre au patient et un parcours de soins comprenant le prélèvement et le conditionnement. Le produit approuvé n’est pas une simple instruction numérique copiable sans chaîne de prestation. Cela n’implique pas qu’une autre méthode de fabrication serait préférable. Cela montre pourquoi les preuves sur un mécanisme scientifique doivent être accompagnées de preuves sur le produit réel et les organismes responsables de chaque transfert."
+          ],
+          "source_ids": [
+            "218-discovery-casgevy-label"
+          ]
+        },
+        {
+          "heading": "L’accès est un résultat distinct",
+          "paragraphs": [
+            "Le modèle d’accès aux thérapies cellulaires et géniques de CMS aborde le paiement et la mise en œuvre au moyen d’ententes avec les États et les fabricants. Son existence illustre la différence entre permission réglementaire et accès pratique. Une thérapie autorisée peut toujours nécessiter financement coordonné, capacité spécialisée, déplacements et suivi. Un modèle destiné à réduire ces obstacles est lui-même une intervention dont la mise en œuvre et les résultats doivent être observés; son annonce ne prouve pas leur disparition.",
+            "Pour une personne qui cherche à utiliser une nouvelle capacité, le coût pratique peut comprendre le travail manqué, la garde des enfants, l’aide linguistique et l’incertitude du calendrier. Ce sont des catégories analytiques à examiner, pas des fardeaux mesurés attribués ici à chaque patient. Il faut déterminer quels coûts sont couverts, lesquels restent et qui les supporte. Un prix ne décrit pas à lui seul l’accès, tout comme une liste d’organismes participants ne prouve pas qu’une personne a terminé ses soins. L’accès peut s’améliorer inégalement. Une attente plus courte dans un centre ne prouve pas une réduction partout, et une entente financière ne crée pas instantanément du personnel formé. Préciser le lieu et la période empêche de transformer un résultat local encourageant en affirmation universelle non étayée."
+          ],
+          "source_ids": [
+            "218-discovery-access-model"
+          ]
+        },
+        {
+          "heading": "La répétition change la preuve",
+          "paragraphs": [
+            "Une démonstration réussie peut établir une possibilité dans des conditions précises. Une série peut commencer à révéler la constance, les modes d’échec et l’évolution du rendement quand les circonstances varient. Ces preuves sont complémentaires. La répétition doit préserver des définitions comparables plutôt que rassembler des réussites différentes sous une même étiquette. Un récit utile précise les tentatives, le dénominateur des observations admissibles, la période et le traitement des essais incomplets ou infructueux.",
+            "L’échec mérite aussi une place exacte. Le récit historique de LLNL comprend des tentatives n’ayant pas reproduit un rendement de fusion antérieur. Cette histoire n’efface pas les accomplissements ultérieurs, et ceux-ci ne font pas disparaître les tentatives précédentes. Plus généralement, un protocole modifié peut refléter un apprentissage plutôt qu’une tromperie. L’important est de documenter suffisamment le changement pour comprendre quelles comparaisons restent pertinentes et lesquelles doivent cesser."
+          ],
+          "source_ids": [
+            "218-discovery-nif-history"
+          ]
+        },
+        {
+          "heading": "Garder le système observable après son introduction",
+          "paragraphs": [
+            "L’introduction d’une capacité crée un nouveau problème de preuve : l’environnement peut changer, les utilisateurs s’adapter et le produit être mis à jour. Un résultat pour une version ne démontre pas automatiquement le comportement d’une autre. Le cadre volontaire de gestion des risques de l’IA du NIST propose une structure de gestion plutôt qu’une garantie pour un système désigné. Notre lecture pratique est que l’évaluation doit rejoindre des responsabilités continues, pas se terminer avec un document de lancement célébratoire.",
+            "La responsabilité devient concrète quand on peut dire qui reçoit un signalement, qui décide d’interrompre l’usage, qui communique une correction et qui vérifie son utilité. Le suivi doit être proportionné aux conséquences des erreurs et éviter les renseignements personnels inutiles. Un tableau de bord impressionnant ne suffit pas si personne n’est habilité à agir. Le récit public devrait expliquer la réponse dans des termes compréhensibles pour une personne touchée."
+          ],
+          "source_ids": [
+            "218-discovery-risk-framework"
+          ]
+        },
+        {
+          "heading": "Décrire le progrès sans écraser la chaîne",
+          "paragraphs": [
+            "Une déclaration utile contient un accomplissement et sa limite. Elle peut indiquer qu’un cadre d’évaluation a été révisé, qu’un pilote a été terminé, qu’une indication a été élargie ou qu’une série d’exploitation a été mesurée. Ces déclarations sont plus instructives qu’une seule échelle allant de la recherche au succès : différentes parties du système progressent à des moments différents. Le paiement peut s’améliorer alors que la fabrication reste contrainte; la qualité des preuves peut progresser sans changer l’autorisation.",
+            "Le lecteur peut alors poser une prochaine question ciblée plutôt que choisir entre enthousiasme et rejet. Quel résultat faciliterait la prochaine décision? Qui doit le produire? Quelle incertitude importe le plus à l’utilisateur? Cette édition considère la capacité utile comme une relation assemblée entre preuves, produit, organisation et accès. L’ambition n’est pas de ralentir la découverte, mais de rendre ses bénéfices assez compréhensibles pour juger quand, où et pour qui ils deviennent réels. Cela facilite aussi la correction. Si un nouveau résultat contredit une attente, le récit peut identifier l’hypothèse modifiée. Il n’a pas à choisir entre conserver un succès périmé et déclarer tout le domaine en échec. Des affirmations précises permettent des révisions précises."
+          ],
+          "source_ids": [
+            "218-discovery-risk-framework"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Nommez l’utilisateur prévu et la tâche avant d’interpréter un jalon.",
+        "Prédiction, évaluation, autorisation, production et accès exigent des preuves différentes.",
+        "Gardez visibles les échecs, les versions et le coût d’utilisation d’une capacité."
+      ],
+      "limits": "Il s’agit d’un cadre analytique comparatif, pas d’une recommandation clinique, d’une autorisation de culture ou d’une certification d’IA. Les exemples conservent leurs territoires et leurs limites de preuve.",
+      "next_evidence": "Recherchez des résultats répétés comparables, des décisions propres aux produits et des résultats d’accès documentés plutôt qu’une nouvelle annonce générale de progrès.",
+      "related_slugs": [
+        "nist-aria-evaluating-the-human-interaction",
+        "cfia-plant-rules-are-not-crop-approvals",
+        "casgevy-approval-to-delivery"
+      ],
+      "language": "fr-CA",
+      "translation_of": "218-discovery-useful-capability"
+    },
+    {
+      "id": "218-discovery-useful-capability-es-419",
+      "slug": "cuando-un-descubrimiento-se-vuelve-capacidad-util",
+      "kind": "translation",
+      "title": "Cuando un descubrimiento se vuelve una capacidad útil",
+      "summary": "Una predicción, un experimento exitoso, una decisión regulatoria y un servicio confiable responden preguntas distintas. El trabajo difícil es conectarlos sin fingir que uno proporciona automáticamente los demás.",
+      "sections": [
+        {
+          "heading": "Empezar por la tarea, no por el gran avance",
+          "paragraphs": [
+            "Un descubrimiento es valioso porque cambia lo que alguien puede comprender o hacer. Sin embargo, la expresión gran avance suele ocultar quién es esa persona. Un investigador que elige un experimento, una autoridad que evalúa una liberación ambiental, un médico que considera una terapia y una familia que organiza la atención toman decisiones diferentes. Un resultado puede ser decisivo para el primero e insuficiente para la última. Nuestro punto de partida analítico es, por tanto, una tarea, un contexto y un usuario identificados, no una clasificación de tecnologías emocionantes.",
+            "También hay que precisar la alternativa. Una herramienta puede reemplazar una medición lenta, orientar qué mediciones realizar o permitir una tarea antes impracticable. Son contribuciones distintas. La comparación útil incluye el proceso existente, su costo, sus errores y las consecuencias de esperar. Sin esa referencia, un cálculo más rápido puede parecer un tratamiento más rápido aunque el cálculo nunca fuera la principal demora. El progreso resulta más claro cuando se identifica el cuello de botella que realmente cambió. También conviene indicar quién todavía no se beneficia. Alguien excluido por el idioma, la ubicación o el diseño de la tarea puede no experimentar mejoras aunque el promedio sea favorable. Eso exige precisar la afirmación, no ocultar el logro."
+          ],
+          "source_ids": [
+            "218-discovery-aria-program"
+          ]
+        },
+        {
+          "heading": "Una predicción propone algo sobre el mundo",
+          "paragraphs": [
+            "EMBL-EBI explica que pLDDT de AlphaFold expresa confianza local en una estructura de proteína predicha. Es información útil sobre la salida de un modelo, no una observación directa del comportamiento biológico. Una predicción de alta confianza puede ayudar a priorizar un experimento; por sí sola no demuestra que un medicamento funcione. Esta distinción no critica la predicción. Identifica el servicio específico que presta e impide trasladar silenciosamente la confianza de una tarea a otra.",
+            "Pensemos en un equipo que solo tiene tiempo para probar unos pocos candidatos. Mejores predicciones podrían ayudarlo a escoger cuáles merecen atención de laboratorio. El valor final depende de mejorar los resultados frente a una alternativa creíble, incluidos los candidatos que el sistema pasa por alto. Contar estructuras generadas describiría actividad; contar experimentos útiles posibilitados abordaría otro resultado. Ambas medidas pueden coexistir si sus nombres y denominadores siguen visibles."
+          ],
+          "source_ids": [
+            "218-discovery-alphafold-confidence"
+          ]
+        },
+        {
+          "heading": "Los experimentos también tienen límites",
+          "paragraphs": [
+            "El relato histórico de LLNL sobre la ignición recuerda que un experimento tiene un límite energético definido. La energía entregada a un blanco de fusión no equivale a la electricidad consumida por toda la instalación. Su explicación de seguridad energética también distingue un logro de investigación de los sistemas necesarios para producir energía. Un resultado puede ser científicamente importante sin demostrar una central eléctrica funcional. Cambiar el límite cambia la pregunta, no la calidad del experimento original.",
+            "El mismo razonamiento sirve fuera de la fusión. Pregunte qué entró en el experimento, qué salió, qué equipos quedaron fuera de la relación publicada y qué condiciones estuvieron especialmente controladas. Luego pregunte qué exigiría repetirlo: repuestos, preparación, personal, materiales y fallas tolerables. Estas preguntas describen la siguiente tarea de ingeniería. No deben negar retrospectivamente un resultado observado ni inventar un calendario comercial que el experimento no probó. Un diagrama puede ayudar, pero muchas veces bastan palabras claras: indique equipos, período e insumos incluidos. El lector no debería necesitar conocimientos especializados para descubrir que dos cifras aparentemente comparables cuentan cosas distintas."
+          ],
+          "source_ids": [
+            "218-discovery-nif-energy"
+          ]
+        },
+        {
+          "heading": "La evaluación debe parecerse al uso previsto",
+          "paragraphs": [
+            "El piloto ARIA publicado por NIST combinó pruebas de modelos, ejercicios adversariales y evaluación de campo. Su valor aquí es separar niveles: un sistema puede comportarse de forma distinta cuando las personas interactúan con una aplicación que cuando se prueba un modelo aislado. El piloto ejemplifica un diseño de evaluación, no un certificado universal de seguridad. La pregunta correcta es qué pueden revelar las tareas y participantes seleccionados y qué queda fuera del diseño.",
+            "En un asistente hipotético de información pública, una respuesta aislada correcta podría aparecer en un momento inadecuado, ser malinterpretada o estar rodeada de confianza engañosa. Evaluar la interacción completa exige observar interfaz, idioma, contexto y recuperación tras errores. También requiere registrar daños que una simple medida de exactitud no capta. Ninguna métrica tiene que cargar con todas las preocupaciones. Un conjunto transparente puede informar más que un gran puntaje con compensaciones ocultas. También importa qué sucede cuando el usuario actúa. Una evaluación que termina en la pantalla quizá no observe consecuencias externas. Ese límite debe explicitarse antes de presentar el resultado como prueba de un servicio completo."
+          ],
+          "source_ids": [
+            "218-discovery-aria-report"
+          ]
+        },
+        {
+          "heading": "La autorización tiene un objeto preciso",
+          "paragraphs": [
+            "La revisión canadiense de mayo de 2026 de la Directiva 94-08 establece criterios de evaluación ambiental de plantas con características nuevas. Es un marco, no permiso para un cultivo sin identificar. Distinguir una regla de una decisión individual es esencial: publicar criterios más claros puede mejorar la preparación de pruebas sin demostrar que una planta resultante sea ambientalmente aceptable. Las preguntas sobre alimentos, alimento animal y ambiente también deben conservar sus alcances propios.",
+            "La misma disciplina se aplica a una terapia en lugar de una planta. Identifique producto, jurisdicción, población elegible, indicación y fecha. Una autorización puede ser un logro importante y seguir siendo más limitada de lo que sugiere un titular. El lector no debería tener que deducir si el texto describe una política general, una solicitud, una aprobación o una prestación habitual. Nombrar el objeto permite actualizar el relato con pruebas posteriores sin reescribir lo que significó la decisión anterior."
+          ],
+          "source_ids": [
+            "218-discovery-directive"
+          ]
+        },
+        {
+          "heading": "La fabricación forma parte de la capacidad",
+          "paragraphs": [
+            "Un diseño prometedor no se convierte automáticamente en un producto reproducible. En nuestro modelo analítico, la producción agrega preguntas: si los resultados son consistentes, los cambios están controlados, los suministros son trazables y las fallas de calidad se detectan antes del uso. Un laboratorio a veces dedica atención excepcional a una muestra. Un servicio confiable debe explicar cómo mantiene resultados aceptables frente a variaciones ordinarias sin suponer que cada unidad recibe un trato excepcional.",
+            "Casgevy muestra este vínculo con especial claridad porque la información de FDA describe un producto celular específico del paciente y un recorrido de atención que incluye recolección y acondicionamiento. El producto aprobado no es una simple instrucción digital copiable sin una cadena de prestación. Esto no significa que otro método de fabricación sería preferible. Muestra por qué las pruebas sobre un mecanismo científico deben acompañarse de pruebas sobre el producto real y las organizaciones responsables de cada transferencia."
+          ],
+          "source_ids": [
+            "218-discovery-casgevy-label"
+          ]
+        },
+        {
+          "heading": "El acceso es un resultado distinto",
+          "paragraphs": [
+            "El Modelo de Acceso a Terapias Celulares y Génicas de CMS aborda pago e implementación mediante acuerdos con estados y fabricantes. Su existencia ilustra que el permiso regulatorio y el acceso práctico son preguntas distintas. Una terapia autorizada puede seguir necesitando financiamiento coordinado, capacidad especializada, viajes y seguimiento. Un modelo para reducir esas barreras es otra intervención cuya implementación y resultados deben observarse; anunciarlo no demuestra que las barreras desaparecieron.",
+            "Para quien intenta utilizar una nueva capacidad, el costo práctico puede incluir trabajo perdido, cuidado infantil, apoyo lingüístico e incertidumbre de horarios. Son categorías analíticas para investigar, no cargas medidas que aquí se atribuyan a todos los pacientes. Hay que averiguar qué costos están cubiertos, cuáles quedan y quién los enfrenta. Un precio no describe por sí solo el acceso, ni una lista de organizaciones demuestra que una persona completó la atención. El acceso puede mejorar de forma desigual. Una espera menor en un centro no demuestra esperas menores en todas partes, y un acuerdo financiero no crea personal capacitado instantáneamente. Indicar lugar y período evita convertir un resultado local alentador en una afirmación universal sin respaldo."
+          ],
+          "source_ids": [
+            "218-discovery-access-model"
+          ]
+        },
+        {
+          "heading": "La repetición cambia las pruebas",
+          "paragraphs": [
+            "Una demostración exitosa puede establecer una posibilidad bajo condiciones específicas. Una serie puede empezar a revelar consistencia, patrones de falla y cambios de desempeño al variar las circunstancias. Son pruebas complementarias. La repetición debe conservar definiciones comparables, no reunir éxitos diferentes bajo una etiqueta. Un relato útil identifica intentos, denominador de observaciones elegibles, período y tratamiento de ensayos incompletos o fallidos.",
+            "El fracaso también merece un lugar exacto. El relato histórico de LLNL incluye intentos que no reprodujeron un rendimiento de fusión anterior. Esa historia no borra logros posteriores, ni estos hacen desaparecer los intentos previos. En general, cambiar un protocolo puede reflejar aprendizaje y no engaño. Importa documentar el cambio suficientemente para comprender qué comparaciones siguen siendo válidas y cuáles deben terminar."
+          ],
+          "source_ids": [
+            "218-discovery-nif-history"
+          ]
+        },
+        {
+          "heading": "Mantener observable el sistema después de introducirlo",
+          "paragraphs": [
+            "Introducir una capacidad crea otro problema de evidencia: el entorno puede cambiar, los usuarios adaptarse y el producto actualizarse. Un resultado medido para una versión no establece automáticamente el comportamiento de otra. El Marco de Gestión de Riesgos de IA voluntario de NIST ofrece una estructura de gestión, no una garantía para un sistema identificado. Nuestra lectura práctica es que evaluar debe vincularse con responsabilidades continuas, no terminar en un documento de lanzamiento celebratorio.",
+            "La responsabilidad se vuelve concreta cuando alguien puede decir quién recibe un reporte, quién decide pausar el uso, quién comunica una corrección y quién comprueba si ayudó. El monitoreo debe ser proporcional a las consecuencias del error y evitar datos personales innecesarios. Un tablero impresionante no basta si nadie tiene autoridad para actuar. La información pública debería explicar la respuesta con palabras comprensibles para una persona afectada."
+          ],
+          "source_ids": [
+            "218-discovery-risk-framework"
+          ]
+        },
+        {
+          "heading": "Describir el progreso sin comprimir toda la cadena",
+          "paragraphs": [
+            "Una declaración útil de progreso contiene un logro y su límite. Puede decir que se revisó un marco, se completó un piloto, se amplió una indicación o se midió una serie operativa. Estas declaraciones informan más que una única escalera de investigación a éxito, porque las partes del sistema pueden avanzar en momentos distintos. Los pagos pueden mejorar mientras la fabricación sigue limitada; la calidad de las pruebas puede avanzar sin cambiar una autorización.",
+            "Así, el lector puede formular una próxima pregunta concreta en lugar de elegir entre entusiasmo y rechazo. ¿Qué resultado facilitaría la próxima decisión? ¿Quién debe producirlo? ¿Qué incertidumbre importa más al usuario? Esta edición entiende la capacidad útil como una relación ensamblada entre pruebas, producto, organización y acceso. No busca frenar el descubrimiento, sino explicar sus beneficios para juzgar cuándo, dónde y para quién se vuelven reales. Esto también facilita corregir. Si un resultado nuevo contradice una expectativa, el relato puede identificar el supuesto modificado. No necesita elegir entre conservar una historia de éxito obsoleta y declarar fracasado todo el campo. Afirmaciones precisas permiten revisiones precisas."
+          ],
+          "source_ids": [
+            "218-discovery-risk-framework"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Identifique usuario y tarea antes de interpretar un hito.",
+        "Predicción, evaluación, autorización, producción y acceso requieren pruebas diferentes.",
+        "Mantenga visibles las fallas, las versiones y el costo de utilizar una capacidad."
+      ],
+      "limits": "Este es un marco analítico comparativo, no una recomendación clínica, autorización de cultivo o certificación de IA. Los ejemplos conservan sus jurisdicciones y límites de evidencia.",
+      "next_evidence": "Busque resultados repetidos comparables, decisiones específicas de productos y resultados de acceso documentados, no otro anuncio genérico de progreso.",
+      "related_slugs": [
+        "nist-aria-evaluating-the-human-interaction",
+        "cfia-plant-rules-are-not-crop-approvals",
+        "casgevy-approval-to-delivery"
+      ],
+      "language": "es-419",
+      "translation_of": "218-discovery-useful-capability"
+    }
+  ]
+}

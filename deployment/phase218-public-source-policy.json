@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "scope": "Public source packaging only; no new website deployment or data-use authority",
+  "base_commit": "b4971a2a576e619c16613070ee0ddf6989dcaae0",
+  "private_source_commit": "59b51c13",
+  "live_candidate_digest": "36644cbe1696ebf28bbe88b15ecfd213105b25b141db63415637706d56304163",
+  "live_validation_receipt": "204-FULL-LOCAL-VALIDATION-2026-11-30-12aa268fc70d",
+  "terms_url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/cmhc-licence-agreement-use-of-data",
+  "private_paths": [
+    "app/scripts/assert-phase218.mjs",
+    "app/scripts/assert-phase218-prototypes.mjs",
+    "app/src/data/phase218/articles.json",
+    "app/src/data/phase218/housing-data.json",
+    "app/src/data/phase218/features/housing-current.json",
+    "docs/research/phase218-data-second-review.json",
+    "docs/research/phase218-housing-source-audit.md",
+    "docs/research/phase218-inputs/34100134-eng.zip",
+    "docs/research/phase218-inputs/34100134.csv",
+    "docs/research/phase218-inputs/34100134_MetaData.csv",
+    "docs/research/phase218-inputs/34100154-eng.zip",
+    "docs/research/phase218-inputs/cmhc-september-2026.xlsx"
+  ],
+  "boundary": "Exclude raw and derived housing observations, numerical review tables and observation-bearing test fixtures from public Git objects. Preserve the approved editorial readings, attribution, extraction code and source metadata. The full local snapshot remains intact. This packaging policy is not a legal opinion.",
+  "public_clone_requires_private_inputs": true,
+  "automatic_download_or_terms_acceptance": false
+}

@@ -6,6 +6,7 @@ import {join} from 'node:path';
 import {translatedReaders,validateTranslatedReader,translationsForEnglish,translationHistoricalContractRoute,translationContractNavigation} from '../src/lib/translated-readers.mjs';
 import {readerCatalog,searchReaders} from '../src/lib/reader-catalog.mjs';
 import {practiceCatalog} from '../src/lib/phase217.mjs';
+import {publicValueCatalog} from '../src/lib/phase218-public.mjs';
 import {readerSourceReviewContexts} from '../src/lib/reader-presentation.mjs';
 import {currentEvidenceLedger} from '../src/lib/current-evidence.mjs';
 import {prepareReviewedReadings} from './lib/integrate-reviewed-readings.mjs';
@@ -23,10 +24,12 @@ assert.equal(hash(JSON.stringify(translatedReaders.slice(0,18))),'84c81de372e145
 assert.deepEqual(translatedReaders.slice(18),await prepareReviewedReadings(root),'The November cohort must reproduce its reviewed manuscripts, pinned inputs and explicit project context');
 assert.equal(new Set(readerCatalog.map(r=>r.id)).size,readerCatalog.length);
 const practiceIds=new Set(practiceCatalog.map(r=>r.id));
+const publicValueIds=new Set(publicValueCatalog.map(r=>r.id));
 for(const query of ['French','fr-CA','Français canadien','Spanish','es-419','Español de América Latina']){
-  assert.equal(searchReaders(readerCatalog.filter(r=>!practiceIds.has(r.id)),query,'Translation').length,17,`Retained language search: ${query}`);
+  assert.equal(searchReaders(readerCatalog.filter(r=>!practiceIds.has(r.id)&&!publicValueIds.has(r.id)),query,'Translation').length,17,`Retained language search: ${query}`);
   assert.equal(searchReaders(practiceCatalog,query,'Translation').length,4,`New language search: ${query}`);
-  assert.equal(searchReaders(readerCatalog,query,'Translation').length,21,`Combined language search: ${query}`);
+  assert.equal(searchReaders(publicValueCatalog,query,'Translation').length,10,`Phase 218 language search: ${query}`);
+  assert.equal(searchReaders(readerCatalog,query,'Translation').length,31,`Combined language search: ${query}`);
 }
 for(const r of translatedReaders){
  const english=readers.records.find(e=>e.record_id===r.source_record_id),contract=contracts.find(c=>c.edition_contract_id===r.record_id);

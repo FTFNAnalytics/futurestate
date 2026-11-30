@@ -1,0 +1,984 @@
+{
+  "id": "218-WATER-FOOD",
+  "slug": "water-food",
+  "title": "Water Food and Adaptation",
+  "question": "Which intervention reduces a specific local constraint without moving the burden elsewhere?",
+  "summary": "Water security and food resilience depend on a complete service chain, the season, the receiving user and the obligations left after construction.",
+  "topics": [
+    "Water",
+    "Agriculture and Bioeconomy",
+    "Climate",
+    "Policy and Standards"
+  ],
+  "source_cutoff": "2026-11-29",
+  "sources": [
+    {
+      "id": "218-water-aquastat",
+      "title": "AQUASTAT methodology",
+      "url": "https://www.fao.org/aquastat/en/overview/methodology/",
+      "publisher": "FAO",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "National reporting, metadata and validation processes.",
+      "limitations": "National data do not establish a named plant or farm outcome."
+    },
+    {
+      "id": "218-water-water-safety",
+      "title": "Water safety planning",
+      "url": "https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/water-safety-and-quality/water-safety-planning",
+      "publisher": "World Health Organization",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Catchment-to-consumer risk management and independent surveillance.",
+      "limitations": "General guidance, not a compliance determination for the cases."
+    },
+    {
+      "id": "218-water-tuas-water",
+      "title": "Tuas Water Reclamation Plant",
+      "url": "https://www.pub.gov.sg/Professionals/Requirements/Used-Water/DTSS/Tuas-Water-Reclamation-Plant",
+      "publisher": "PUB",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Separate domestic and industrial treatment modules; page updated March 3, 2026.",
+      "limitations": "2027 operation and integrated energy benefits remain prospective."
+    },
+    {
+      "id": "218-water-tuas-waste",
+      "title": "Integrated Waste Management Facility",
+      "url": "https://www.nea.gov.sg/our-services/waste-management/waste-management-infrastructure/integrated-waste-management-facility",
+      "publisher": "National Environment Agency Singapore",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Waste streams, co-location and phased completion.",
+      "limitations": "Overall design throughput is not initial-phase accepted operation."
+    },
+    {
+      "id": "218-water-tuas-tunnels",
+      "title": "PUB completes DTSS Phase 2 tunnelling",
+      "url": "https://www.pub.gov.sg/Resources/News-Room/PressReleases/2023/08/PUB-completes-tunneling-works-for-second-phase-of-Deep-Tunnel-Sewerage-System",
+      "publisher": "PUB",
+      "published_date": "2023-08-21",
+      "inspected_date": "2026-11-29",
+      "scope": "Excavation milestone and network investment context.",
+      "limitations": "The approximately SGD 10 billion account concerns DTSS, not solely Tuas Nexus; old completion forecasts are historical."
+    },
+    {
+      "id": "218-water-food-recovery",
+      "title": "Food Waste Management Strategies",
+      "url": "https://www.nea.gov.sg/our-services/waste-management/3r-programmes-and-resources/food-waste-management/food-waste-management-strategies",
+      "publisher": "National Environment Agency Singapore",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Prevention hierarchy, source separation and Ulu Pandan pilot; updated May 29, 2026.",
+      "limitations": "Pilot feasibility is not measured Tuas performance."
+    },
+    {
+      "id": "218-water-atacama-visit",
+      "title": "MOP officials visit Atacama desalination plant",
+      "url": "https://concesiones.mop.gob.cl/autoridades-del-mop-conocen-experiencia-de-planta-desalinizadora-de-atacama/",
+      "publisher": "Chile Ministry of Public Works",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Named operating facility and first-stage versus expandable output.",
+      "limitations": "Page displays April 3 without an unambiguous year; Coquimbo figures on the same page are a different project."
+    },
+    {
+      "id": "218-water-atacama-design",
+      "title": "Atacama project leaflet",
+      "url": "https://inima.com/wp-content/uploads/2023/05/Leaflet-atacama_proyecto_ES.pdf",
+      "publisher": "GS Inima",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Contract award, treatment train and phase-specific design.",
+      "limitations": "Contractor account, not independent cost, coastal-impact or recurring-output audit."
+    },
+    {
+      "id": "218-water-atacama-coast",
+      "title": "UC research visit on coastal impacts",
+      "url": "https://www.ing.uc.cl/hidraulica-y-ambiental/2025/08/01/investigadores-uc-visitan-planta-desaladora-en-atacama-para-analizar-impactos-en-el-borde-costero/",
+      "publisher": "Pontificia Universidad Católica de Chile",
+      "published_date": "2025-08-01",
+      "inspected_date": "2026-11-29",
+      "scope": "Research team describes site visit and conversations with coastal users.",
+      "limitations": "Research activity does not supply a completed impact finding or new FTFN interview."
+    },
+    {
+      "id": "218-water-cape-august",
+      "title": "Cape Town prepares for a more uncertain water future",
+      "url": "https://www.capetown.gov.za/media-and-news/cape-town-s-water-supply-remains-stable-but-city-prepares-for-a-more-uncertain-future/",
+      "publisher": "City of Cape Town",
+      "published_date": "2026-08-19",
+      "inspected_date": "2026-11-29",
+      "scope": "Diverse supply programme, implementation constraints and demand management.",
+      "limitations": "Future capacity and delivery dates are projections; August conditions are not November conditions."
+    },
+    {
+      "id": "218-water-cape-november",
+      "title": "Cape Town announces Level 1 summer restrictions",
+      "url": "https://www.capetown.gov.za/media-and-news/capetonians-called-to-use-10-less-water-under-level-1-restrictions-this-summer/",
+      "publisher": "City of Cape Town",
+      "published_date": "2026-11-16",
+      "inspected_date": "2026-11-29",
+      "scope": "Restrictions announced for December 1, 2026; dated demand account.",
+      "limitations": "Not yet effective on November 29; not a measured effect of restrictions."
+    },
+    {
+      "id": "218-water-food-loss",
+      "title": "Technical platform on food loss and waste",
+      "url": "https://www.fao.org/platform-food-loss-waste/en/",
+      "publisher": "FAO",
+      "published_date": null,
+      "inspected_date": "2026-11-29",
+      "scope": "Measurement and prevention resources across supply chains.",
+      "limitations": "Portal scope, not a new quantified saving or farm trial."
+    }
+  ],
+  "articles": [
+    {
+      "id": "218-water-service-before-volume",
+      "slug": "218-water-service-before-volume",
+      "kind": "analysis",
+      "title": "Water security begins with the service, not the volume",
+      "summary": "A useful water intervention matches quality, timing, place and responsibility. The strongest plan combines physical supply with maintenance, food-system needs and the ability of people to use the service.",
+      "sections": [
+        {
+          "heading": "Start with the service people need",
+          "paragraphs": [
+            "A water project becomes useful when the intended user can depend on the required quantity and quality at the time it matters. A household needs safe water through an ordinary week; a food processor needs a specified input during production; a grower needs water in a crop-sensitive period. The same annual volume can serve these purposes very differently. FTFN therefore begins with a service question rather than a technology ranking. Specify the user, season, location and acceptable interruption before deciding whether a reservoir, reuse plant, irrigation change or desalination facility is the appropriate response.",
+            "WHO’s water-safety approach follows risks from catchment to consumer. That principle makes the receiving system visible: treatment is one link, alongside conveyance, storage, distribution and surveillance. Our interpretation is that an expansion should be judged at both ends. What extra capability entered the network, and what changed for the person depending on it? A large new asset can be important even before every outcome is known. But the public should not have to infer household reliability from a construction photograph or infer safe drinking water from the mere presence of a pipe."
+          ],
+          "source_ids": [
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Read the water balance before choosing a machine",
+          "paragraphs": [
+            "Water accounts are easy to misread because a stock, a flow and a capacity can share familiar units. Storage is water held at a particular time. Withdrawal is water taken over a period. A treatment rating describes a designed rate under specified conditions. Adding a reservoir’s volume to a plant’s daily rating produces no meaningful supply total. Even figures with the same unit may use different boundaries: water entering a works is not necessarily water delivered at the customer meter. The first analytical task is to draw those boundaries and preserve the dates attached to each.",
+            "AQUASTAT organizes national water and agriculture reporting with definitions and metadata. It is a useful starting point for asking which variables exist, not permission to assign a national trend to one farm. An honest local account can be sparse. Keep an observation in its actual year; distinguish a reported estimate from a measurement; leave a missing period missing. A smooth chart built from incompatible records may be easier to read and harder to trust. A practical alternative is a short table that explains precisely what changed and what the records cannot compare."
+          ],
+          "source_ids": [
+            "218-water-aquastat"
+          ]
+        },
+        {
+          "heading": "Match water quality to its destination",
+          "paragraphs": [
+            "Quality is part of the product, not an optional label applied after production. Water suitable for an industrial process may need different treatment from water intended for drinking, and the distribution arrangements may differ as well. PUB’s Tuas design keeps domestic and high-strength industrial used water in separate streams. That named example illustrates a wider engineering question: which contaminants, receiving uses and failure consequences determine the treatment train? It does not support treating all reclaimed water as interchangeable or assuming that every reuse scheme has the same energy requirement.",
+            "For a proposed system, ask how quality is checked during normal operation and what happens when a result falls outside the required range. Can the affected stream be isolated? Is there storage or an alternate source? Who informs users? These questions connect laboratory results to service management. They also change the economics. A low production cost is less informative if it excludes the equipment, staffing and reserve arrangements needed to deliver the specified service. Quality assurance should be priced and governed as part of the system, not described as an external obstacle to scaling."
+          ],
+          "source_ids": [
+            "218-water-tuas-water",
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Treat integration as an operating obligation",
+          "paragraphs": [
+            "Tuas Nexus brings used-water and solid-waste infrastructure together, with energy and material recovery as planned benefits. Co-location can create useful exchanges, but it also creates interfaces that must work: a receiving unit needs a suitable feedstock, at an acceptable rate, when it is available to process it. The relevant question is not simply whether two plants are nearby. It is whether their specifications, maintenance schedules and fallback arrangements fit together. A combined diagram should show both the desired flows and the route taken when one component stops.",
+            "Food-waste recovery makes this especially concrete. NEA describes a co-digestion pilot at Ulu Pandan and plans to apply the process at Tuas. The pilot is evidence of a bounded demonstration, not Tuas’s operating balance. FTFN would test the larger system using accepted feedstock, rejected contamination, useful energy exported and resources consumed over the same period. Collection and separation work belong in that account. If kitchens or households must change routines, the implementation plan needs instructions and support. Otherwise the apparent technological efficiency can depend on unpaid or uncounted work upstream."
+          ],
+          "source_ids": [
+            "218-water-tuas-waste",
+            "218-water-food-recovery"
+          ]
+        },
+        {
+          "heading": "Separate drought response from long-term expansion",
+          "paragraphs": [
+            "Cape Town’s November 16, 2026 announcement schedules Level 1 restrictions for December 1. This is a dated demand-management decision, not evidence that the restrictions have already reduced use. Its August programme account described both additional sources and implementation constraints. Together the records show why a city can pursue new supply while asking residents to conserve. The near-term problem is managing the water available through the coming season; the long-term problem is changing the supply portfolio and its exposure to uncertain conditions. Those decisions use different clocks.",
+            "The important comparison is not conservation versus construction as a permanent ideological choice. It is which combination can meet the defined service under a particular shortfall. A temporary reduction in discretionary use may buy time but cannot repair every network deficiency. A new plant may diversify supply but arrive too late for the current summer. Publish the response period, trigger and exit condition for each measure. When conditions improve, retain the record of the decision and its rationale rather than erasing it or presenting the earlier warning as proof that a crisis occurred."
+          ],
+          "source_ids": [
+            "218-water-cape-november",
+            "218-water-cape-august"
+          ]
+        },
+        {
+          "heading": "Bring food production into the same account",
+          "paragraphs": [
+            "Food resilience adds another set of receiving conditions. More irrigation water does not automatically mean more saleable food, just as more harvested crop does not automatically mean more food consumed. Storage, transport, quality requirements and market access can determine what reaches a buyer. FAO’s food-loss platform treats measurement and reduction across the chain as related tasks. FTFN’s practical implication is to follow one product through a defined sequence and identify where the binding constraint sits before assigning the solution to production alone.",
+            "Consider a hypothetical grower whose harvest deteriorates while waiting for collection. Extra water may not address that bottleneck; scheduling, handling or storage could be more relevant. Conversely, a logistics improvement cannot replace water during a crop-sensitive dry spell. This example is not a finding about one of the named places. It explains why a project account should state the loss it intends to prevent, the comparison period and the product-quality criterion. A successful intervention may reduce risk or variability rather than maximize annual tonnage. The measure should reflect the actual objective."
+          ],
+          "source_ids": [
+            "218-water-food-loss"
+          ]
+        },
+        {
+          "heading": "Make the cost boundary visible",
+          "paragraphs": [
+            "Water investments have construction costs, operating costs and consequences for other users. Report them separately before attempting a single cost-per-volume figure. A capital amount may exclude transmission, land or financing; an energy figure may cover the treatment process but not pumping to a distant receiving area. A tariff is the amount a customer is charged under a financing and policy arrangement, not necessarily the full economic cost. Subsidy can change who pays without changing how many resources the system uses.",
+            "Atacama’s contractor account describes public financing of the first stage, while Chile’s public-works visit distinguishes the operating first-stage scale from expansion potential. These records are useful precisely because their boundaries differ. They do not justify borrowing the cost of a separate Coquimbo project mentioned on the same ministry page. FTFN would build a cost comparison only after matching scope, currency, price basis, service quality and period. Until then, explain the funding arrangement and the missing comparison rather than turning nearby figures into a deceptively precise league table."
+          ],
+          "source_ids": [
+            "218-water-atacama-design",
+            "218-water-atacama-visit"
+          ]
+        },
+        {
+          "heading": "Ask who can act on the adaptation advice",
+          "paragraphs": [
+            "An adaptation measure is usable only if the intended participant can act on it. A recommendation to reduce water use assumes some control over use; advice to repair a leak assumes a responsible party can reach it and finance the repair. A farmer may understand a proposed irrigation change but face different tenure, credit or maintenance constraints from the demonstration site. These are questions to investigate, not reasons to presume a group is unwilling to adapt. Ask who owns the decision and which practical barrier prevents it.",
+            "Community evidence should also travel with its origin. The UC team’s Atacama visit included conversations about coastal effects with local users, including artisanal fishers. That establishes a research activity, not a published finding that the plant caused a particular harm or no harm. FTFN’s next question would be how those concerns are tested and addressed. Consultation, grievance handling and environmental monitoring have different functions. An account of a meeting should say what was discussed and what response followed; it should not stand in for a completed impact evaluation."
+          ],
+          "source_ids": [
+            "218-water-atacama-coast"
+          ]
+        },
+        {
+          "heading": "Compare portfolios under difficult conditions",
+          "paragraphs": [
+            "A useful portfolio comparison asks how options behave when conditions become difficult. Desalination, reuse, demand management and catchment measures address different parts of the problem and may share dependencies. Two nominally independent sources can both depend on the same electricity supply or transmission corridor. An option that works well in an average year may have a different value during a prolonged shortfall. Rather than rank technologies universally, define several explicit stress conditions and test whether the service can still be provided.",
+            "The tests should also consider maintenance and timing. A treatment unit may need a planned outage; a new source may depend on permits and connections; an existing network may need repairs before additional production reaches users. These are not arguments against investment. They are the specification of the investment needed. Show which commitments are reversible and which create long-lived obligations. Where uncertainty is material, a staged decision can preserve options: begin with the information, repairs or modular capacity justified now, and state the evidence that would trigger a larger commitment."
+          ],
+          "source_ids": [
+            "218-water-cape-august",
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Define success that can survive the next season",
+          "paragraphs": [
+            "Success needs an observation window long enough to address the claim. Completing a tunnel is a construction achievement. Delivering compliant water through a season is a service achievement. Reducing losses across repeated harvests is an agricultural outcome. None cancels the value of the others, but each requires its own evidence. FTFN’s preferred account preserves this sequence so that readers can see genuine progress without mistaking an earlier milestone for the final benefit. For Tuas, excavation history and future integrated operation therefore remain separate statements.",
+            "The most useful next report is often smaller than a grand impact claim: an exact period of delivered volumes, a quality record, a disclosed interruption, a maintenance action or a well-defined household survey. Link that record to the user and the original objective. If the result is mixed, explain what improved and what remains constrained. Water, food and adaptation become public value through this repeated discipline of delivery and adjustment. The ambition is not to make every uncertainty disappear, but to keep decisions accountable to the service people actually need."
+          ],
+          "source_ids": [
+            "218-water-tuas-tunnels",
+            "218-water-aquastat"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Define the user, season, quality and interruption tolerance before selecting infrastructure.",
+        "Keep design capacity, delivered volumes and household outcomes separate.",
+        "Include upstream work, coastal effects and long-term maintenance in the decision."
+      ],
+      "limits": "This is a source-linked interpretation of selected systems, not a universal technology ranking or a newly admitted operating series.",
+      "next_evidence": "Follow exact delivered-water, quality, maintenance and user records through a defined season before claiming an outcome.",
+      "related_slugs": [
+        "218-water-tuas-nexus",
+        "218-water-atacama",
+        "218-water-cape-town"
+      ]
+    },
+    {
+      "id": "218-water-tuas-nexus",
+      "slug": "218-water-tuas-nexus",
+      "kind": "case",
+      "title": "Tuas Nexus: the interface between water, waste and energy",
+      "summary": "Singapore’s integrated facility is a case in coordinating several service chains. Its design promises useful exchanges, while its public milestones still distinguish tunnel construction, treatment readiness and future integrated operation.",
+      "sections": [
+        {
+          "heading": "Two receiving systems, one site",
+          "paragraphs": [
+            "Tuas Nexus is the co-location of PUB’s Tuas Water Reclamation Plant and NEA’s Integrated Waste Management Facility. The water plant’s published design assigns separate domestic and industrial streams to modules rated at 650,000 and 150,000 cubic metres per day. PUB’s page, updated March 3, 2026, anticipates operation in 2027. Those figures describe planned treatment, not an observed year of service. Keeping the streams separate is central to understanding what the project is intended to do.",
+            "For a reader, the useful starting diagram is not a circular arrow labelled sustainability. It is a sequence of actual receiving requirements. Used water reaches treatment; different streams follow different processes; recoverable materials or energy must meet the specifications of their next user. An exchange is valuable only when both sides can rely on it. FTFN’s interpretation is that the interface, including fallback arrangements, is as important as the performance of each individual machine."
+          ],
+          "source_ids": [
+            "218-water-tuas-water"
+          ]
+        },
+        {
+          "heading": "Excavation and commissioning are different milestones",
+          "paragraphs": [
+            "PUB announced completion of DTSS Phase 2 tunnelling on August 21, 2023. The announcement describes a 98-kilometre network including deep tunnels and link sewers, alongside the future treatment plant. Its roughly SGD 10 billion investment account concerns the wider DTSS, not solely Tuas Nexus. The announcement’s historical plant schedule should not override the later water-plant page. The actual accomplishment was substantial underground construction; whole-system operation requires a different record.",
+            "That distinction matters to cost as well as chronology. Assigning the total network investment to one treatment site would distort a comparison with another plant. Conversely, comparing plant-only costs while ignoring conveyance could understate what a city needs to provide the service. A credible budget explanation should show which assets the amount buys, the price basis, and whether later operating and renewal costs sit elsewhere. No cost per treated cubic metre is calculated from this announcement."
+          ],
+          "source_ids": [
+            "218-water-tuas-tunnels"
+          ]
+        },
+        {
+          "heading": "A staged facility cannot inherit its ultimate capacity",
+          "paragraphs": [
+            "NEA’s facility description lists several waste streams and says the first phase is expected to be progressively completed from 2027 onward. Its overall design includes incinerable waste, household recyclables, segregated food waste and dewatered sludge. The full design is not a claim that every stream has been accepted into recurring operation. The staged language should remain visible when readers encounter a single large throughput number.",
+            "FTFN would evaluate each commissioned part by its receiving obligation, not by a percentage of the ultimate scheme. Has the required unit passed acceptance? Are its control systems and upstream suppliers ready? Can it operate safely while another part is unavailable? These questions give a staged opening a meaningful account of its own. They also avoid describing partial delivery as either complete success or complete failure, when neither label explains what users can actually receive."
+          ],
+          "source_ids": [
+            "218-water-tuas-waste"
+          ]
+        },
+        {
+          "heading": "Food separation is part of the infrastructure",
+          "paragraphs": [
+            "NEA reports a demonstration of food-waste and sludge co-digestion at Ulu Pandan and identifies Tuas as the intended larger application. That is a useful lineage from pilot to proposed integration. It does not establish Tuas’s actual gas output, contaminant rejection, collection reliability or net energy balance. A later operating account would need those quantities within one consistent boundary.",
+            "The less visible infrastructure includes the collection route, container handling, instructions at the kitchen and the procedure for rejecting unsuitable loads. If a treatment process depends on clean feedstock, separation quality is an operational input rather than a voluntary extra. A useful service contract would specify what material is accepted, who checks it, and what happens when deliveries vary. Otherwise a promising conversion process can be judged against a feedstock it never reliably receives."
+          ],
+          "source_ids": [
+            "218-water-food-recovery"
+          ]
+        },
+        {
+          "heading": "What an energy claim must include",
+          "paragraphs": [
+            "PUB presents energy self-sufficiency as an intended feature of the integrated development. To test that claim, FTFN would require a period, a boundary and a complete energy account. Gross generation is different from usable energy after internal consumption. A period of favourable operation is different from performance during maintenance. Purchased backup energy and exported energy should remain visible rather than disappear inside a net headline.",
+            "The strongest next evidence is therefore an acceptance and operating package connecting the two agencies’ responsibilities. It would disclose service interruptions, maintenance, accepted waste and used-water flows, useful recovered output and any external inputs. Until such records support the integrated claim, Tuas is best understood as an important delivery programme with distinct completed and prospective components. That reading recognizes real construction progress without granting a future benefit the status of an observed result."
+          ],
+          "source_ids": [
+            "218-water-tuas-water",
+            "218-water-tuas-waste"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A completed conveyance milestone is not integrated plant commissioning.",
+        "Full-design throughput must not be transferred to a first operating phase."
+      ],
+      "limits": "No new operating series, whole-system energy acceptance or project-only cost estimate is admitted.",
+      "next_evidence": "Dated unit acceptance and a matched operating balance across PUB and NEA, with maintenance and backup inputs disclosed.",
+      "related_slugs": [
+        "218-water-service-before-volume"
+      ],
+      "country": "Singapore",
+      "region": "Asia",
+      "canonical_route": "/atlas/projects/tuas-nexus/",
+      "outcome_class": "staged_delivery",
+      "outcome_rationale": "Completed tunnel excavation coexists with treatment and integration forecasts; no failure is inferred."
+    },
+    {
+      "id": "218-water-atacama",
+      "slug": "218-water-atacama",
+      "kind": "case",
+      "title": "Atacama desalination: a new source still needs a complete service account",
+      "summary": "The Atacama drinking-water plant illustrates the difference between producing water, expanding a system and demonstrating its effects on users and the coast. Its receiving municipalities and coastal setting belong in the same story.",
+      "sections": [
+        {
+          "heading": "Keep the project identity narrow",
+          "paragraphs": [
+            "The plant in Caldera serves the Atacama drinking-water system; it is not the separate proposed Coquimbo facility discussed on the same Ministry of Public Works page. The ministry’s visit account describes production of up to 450 litres per second and potential expansion to 1,200. Its page displays April 3 without an unambiguous year, so this reading does not invent a precise publication date. The values identify different scopes, not two observations of annual production.",
+            "That identity discipline prevents an especially consequential error: assigning a neighbouring project’s budget, tender date or planned beneficiaries to an operating facility. Public infrastructure pages often explain one visit through the context of another programme. Readers need a clear separation of the named asset, the wider service area and the next proposal. A comparison can then examine their relationships without merging their costs or treating political interest in replication as a decision that replication has already occurred."
+          ],
+          "source_ids": [
+            "218-water-atacama-visit"
+          ]
+        },
+        {
+          "heading": "The treatment train and its receiving users",
+          "paragraphs": [
+            "GS Inima’s project leaflet records a 2017 contract award and execution beginning in January 2018. It describes reverse osmosis followed by steps that prepare the water for distribution, and a marine discharge for the concentrated stream. This is a contractor’s account of design and delivery. Its statements about efficiency and environmental benefits should retain that attribution rather than become an independent operating assessment.",
+            "The process explains why a desalination project is more than a membrane installation. Seawater has to reach the works, treatment inputs and power must be available, product water must meet the receiving specification, and the remaining stream needs an authorized outlet. These are distinct interfaces with different failure consequences. A reliable account asks how each interface is monitored and maintained. It also distinguishes the quantity leaving the plant from the quantity arriving at a household after storage and distribution."
+          ],
+          "source_ids": [
+            "218-water-atacama-design"
+          ]
+        },
+        {
+          "heading": "Public financing does not remove the operating bill",
+          "paragraphs": [
+            "The contractor describes the first stage as publicly financed through ECONSSA Chile. This supports an account of who supplied that stage’s capital; it does not by itself measure the eventual household tariff or the public subsidy per unit. No separate Coquimbo budget is used here. The relevant financial question is how construction, operation, renewal and distribution are paid over the life of the Atacama service.",
+            "FTFN would look for a consistent cost boundary before evaluating affordability. A tariff can be moderated by public funding, but equipment still needs replacement and operators still need resources. A comparison should distinguish a grant from debt, a capital commitment from expenditure, and an operating charge from total system cost. It should also explain whether the payer and beneficiary are the same population. These are analytical questions for the financing record, not allegations that the published arrangement has failed."
+          ],
+          "source_ids": [
+            "218-water-atacama-design",
+            "218-water-atacama-visit"
+          ]
+        },
+        {
+          "heading": "The coast is a receiving environment too",
+          "paragraphs": [
+            "In August 2025, a Pontificia Universidad Católica de Chile research team described visiting the Atacama plant to examine coastal issues and hear local perspectives, including those of artisanal fishers. The report identifies a research and dialogue activity. It does not supply a completed impact estimate, demonstrate a particular ecological harm or establish that concerns have been resolved.",
+            "This is nevertheless an important part of the project’s public-value question. A water service can benefit inland users while concentrating infrastructure and monitoring obligations on the coast. The right assessment does not presume those effects cancel each other numerically. It asks what the coastal baseline is, which indicators are monitored, who can inspect the results and what response follows an exceedance or complaint. Participation should help specify the questions; measurement and accountable decisions are needed to answer them."
+          ],
+          "source_ids": [
+            "218-water-atacama-coast"
+          ]
+        },
+        {
+          "heading": "What would make the next account stronger",
+          "paragraphs": [
+            "A strong operating dossier would connect plant production and quality to the receiving network over the same period. It would distinguish planned maintenance from unexpected interruption and identify how backup arrangements protected service. An expansion account would separately show the new authorized scope, financing, construction and acceptance. Potential capacity should not silently become current capacity merely because the site was designed to accommodate it.",
+            "The result may be mixed: a genuine additional source can coexist with distribution constraints, uncertain costs or unresolved coastal questions. That is not a reason to erase the supply achievement. It is a reason to report the service chain honestly. Atacama’s most transferable lesson is therefore a method of description: keep the operating stage, future design, financial arrangement and environmental responsibilities separate, then show the evidence connecting them. Readers can assess useful progress without being offered an unsupported guarantee."
+          ],
+          "source_ids": [
+            "218-water-atacama-visit",
+            "218-water-water-safety",
+            "218-water-atacama-coast"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Atacama and Coquimbo are different projects even when one page discusses both.",
+        "A publicly financed plant still requires a long-term operating and coastal-monitoring account."
+      ],
+      "limits": "No recurring delivered-volume, tariff-effect or ecological-impact series is calculated; contractor claims remain attributed.",
+      "next_evidence": "Matched production, quality, interruption and distribution records, together with the completed coastal research and applicable monitoring results.",
+      "related_slugs": [
+        "218-water-service-before-volume"
+      ],
+      "country": "Chile",
+      "region": "South America",
+      "canonical_route": "/atlas/projects/atacama-drinking-water-desalination/",
+      "outcome_class": "operating_with_unresolved_impact_questions",
+      "outcome_rationale": "Official operating account exists; coastal research and expanded-capacity outcomes remain separate, not documented failure."
+    },
+    {
+      "id": "218-water-cape-town",
+      "slug": "218-water-cape-town",
+      "kind": "case",
+      "title": "Cape Town: managing the next summer while changing the water portfolio",
+      "summary": "Cape Town’s 2026 record combines a longer-term supply programme with a dated decision to restrain near-term demand. The important story is how those different clocks interact, not a claim that one announcement settles water security.",
+      "sections": [
+        {
+          "heading": "The November decision has a future effective date",
+          "paragraphs": [
+            "On November 16, 2026, the City scheduled Level 1 restrictions for December 1 and sought a 10 percent reduction. It reported 951 million litres per day of use against an 860 million target. These figures belong to that announcement, not a November 29 measurement or an observed restriction effect.",
+            "The distinction between announcement and effect is essential to evaluating policy. A planned response may be justified by risk before a severe shortage occurs. It cannot yet be credited with savings, and a later absence of crisis would not alone prove that the response was unnecessary. To assess the measure, one needs observed consumption, relevant conditions and a suitable comparison. A clear chronology preserves the decision without pretending its eventual causal effect is already known."
+          ],
+          "source_ids": [
+            "218-water-cape-november"
+          ]
+        },
+        {
+          "heading": "A diverse portfolio has diverse constraints",
+          "paragraphs": [
+            "The City’s August 19 account describes groundwater, surface-water augmentation, reuse, desalination and catchment work in its New Water Programme. It also identifies practical constraints: cable theft affecting one scheme, procurement and financing delays for another, and site-planning uncertainty for desalination. These are documented implementation issues, not a claim that every programme component failed.",
+            "FTFN reads this as a reason to evaluate diversity by actual dependencies. Several sources may look different on a planning diagram yet share power, conveyance or contracting requirements. A portfolio needs to explain not only its intended production but also which parts can support each other during an interruption. The presence of multiple technologies is not itself a resilience measure. Their timing, operating conditions and common points of failure determine what flexibility the city gains."
+          ],
+          "source_ids": [
+            "218-water-cape-august"
+          ]
+        },
+        {
+          "heading": "Demand management has a distributional question",
+          "paragraphs": [
+            "A citywide request to use less water does not imply that every household has the same discretionary use or the same control over leaks. FTFN’s analytical question is which actions different users can reasonably take and how the utility supports them. A household with a faulty shared connection faces a different practical problem from a site choosing an outdoor watering schedule. These are illustrative distinctions, not newly measured findings about Cape Town households.",
+            "A useful assessment would therefore separate customer actions from network actions. Public advice, metering, leak repair, pressure management and asset renewal have different owners. The City’s August account includes several such utility measures. Their success should be reported with appropriate units and periods rather than combined into one untested savings estimate. Where access or affordability matters, the relevant user evidence should be collected directly and ethically, without treating a citywide average as every household’s experience."
+          ],
+          "source_ids": [
+            "218-water-cape-august",
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Long-lived projects need decisions before they deliver water",
+          "paragraphs": [
+            "The same August programme includes future delivery expectations extending beyond the immediate season. These are planning dates, not present production. A future source can be strategically important while providing no water during the current summer. Conversely, repairs or temporary measures can have near-term value without eliminating the need for investment. Judging all interventions on one timetable obscures their different functions.",
+            "The public account should disclose the next decision that can change each schedule: a completed procurement, an agreed site, financing, a permit, construction acceptance or commissioning. It should also explain who holds that decision. FTFN would not interpret a later appointment as an agency promise or infer a delay solely because an expected artifact was not retrieved. The named constraints in the City’s account provide actual evidence of delivery difficulty; that is stronger and more precise than speculation from an empty search result."
+          ],
+          "source_ids": [
+            "218-water-cape-august"
+          ]
+        },
+        {
+          "heading": "What a fair outcome assessment would test",
+          "paragraphs": [
+            "A fair assessment would compare the service that users actually received with the objective of the measures. It would keep reservoir conditions, demand, new production and interruptions distinct. If consumption falls, the account should examine weather, restrictions and other influences rather than assign the whole change to one campaign. If a new source starts, its accepted output and environmental conditions should be evaluated on their own terms.",
+            "Cape Town’s case is therefore best described as mixed delivery under active management. The City has identified a portfolio and specific implementation constraints, while issuing a near-term restriction decision with a clear start date. This reading does not declare the programme successful or unsuccessful overall. It gives readers a testable next step: follow the restrictions after they take effect and follow each supply component through its actual acceptance and operation, without allowing either record to stand in for the other."
+          ],
+          "source_ids": [
+            "218-water-cape-november",
+            "218-water-aquastat"
+          ]
+        }
+      ],
+      "takeaways": [
+        "November 16 announcement and December 1 effective date are different events.",
+        "A diverse technology list is not proof of independent or dependable supply."
+      ],
+      "limits": "No new restriction-effect estimate, household survey or accepted capacity series is claimed.",
+      "next_evidence": "Post-effective-date demand and service records plus component-specific procurement, acceptance and operating updates.",
+      "related_slugs": [
+        "218-water-service-before-volume"
+      ],
+      "country": "South Africa",
+      "region": "Africa",
+      "canonical_route": "/atlas/places/cape-town-municipality/",
+      "outcome_class": "mixed_delayed_components",
+      "outcome_rationale": "City explicitly identifies financing/procurement delays, theft effects and siting uncertainty, while separately announcing demand measures."
+    },
+    {
+      "id": "218-water-reuse-desalination",
+      "slug": "218-water-reuse-desalination",
+      "kind": "comparison",
+      "title": "Reuse and desalination answer different supply questions",
+      "summary": "Both can add a useful water source, but their inputs, treatment requirements, receiving environments and integration costs differ. Compare the complete service before comparing a price per cubic metre.",
+      "sections": [
+        {
+          "heading": "Begin with the raw-water boundary",
+          "paragraphs": [
+            "Desalination starts with saline water; reuse starts with a previously used stream whose characteristics depend on its origin. That simple distinction changes the questions an evaluator must ask. Which treatment stages are required, how variable is the incoming water, and what specification must the output meet? The Atacama contractor describes a seawater treatment train; PUB describes separate domestic and industrial streams at Tuas. Neither description makes all projects in its category comparable.",
+            "FTFN’s proposed comparison would define the receiving user first, then work backward. If the intended product is different, a lower treatment cost may reflect a different service rather than greater efficiency. A drinking-water system, an industrial process supply and a discharge-compliance system should not be placed in one league table without explaining their different obligations. Where they serve different needs, the honest comparison is of roles and dependencies, not a winner."
+          ],
+          "source_ids": [
+            "218-water-atacama-design",
+            "218-water-tuas-water"
+          ]
+        },
+        {
+          "heading": "Compare the whole route, not just the works",
+          "paragraphs": [
+            "A facility’s energy use may exclude transport to the customer. Its capital budget may exclude land, pipes, storage or network upgrades. These omissions can reverse the impression given by a plant-only figure. The same applies to maintenance: replacement membranes, cleaning, monitoring and reserve arrangements belong to the service. This is a specification for evaluating costs, not a new cost estimate for either named facility.",
+            "The receiving environment also differs. A desalination scheme must account for its intake and concentrate discharge; a reuse scheme must account for its source stream and the destination of product water and residuals. The UC Atacama research activity highlights the importance of coastal questions without supplying a final impact result. A comparison should disclose the environmental account for each option rather than treat a shorter infrastructure diagram as proof of a smaller footprint."
+          ],
+          "source_ids": [
+            "218-water-atacama-coast",
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Ask how each option behaves during a shortfall",
+          "paragraphs": [
+            "An additional source can reduce dependence on one hydrological condition while increasing dependence on electricity, treatment inputs or a common delivery route. Therefore resilience is not identical to annual output. A useful stress test would specify the duration of a supply interruption, the condition of backup systems and the quality that can still be delivered. The options may complement one another; the comparison need not force them to be substitutes.",
+            "Cape Town’s programme account is a reminder that the portfolio also has a calendar. A source awaiting procurement or site resolution cannot cover an immediate shortage simply because it appears in a future-capacity total. Reuse and desalination should each be credited only with the service supported by their current delivery stage. Their future value remains a planning question with explicit assumptions, not an operating observation."
+          ],
+          "source_ids": [
+            "218-water-cape-august"
+          ]
+        },
+        {
+          "heading": "What a decision-ready comparison would contain",
+          "paragraphs": [
+            "For each option, publish the exact scope, reference period, product quality, dependable delivered volume, energy boundary, costs and responsible institutions. Distinguish observed performance from a design guarantee and from a forecast. If the underlying records are not compatible, retain a qualitative comparison and say which further evidence would make a calculation meaningful. That is more useful than a precise ratio built from unrelated denominators.",
+            "The resulting decision may be to combine a smaller new source with network repair and demand management, or to stage an expansion after more evidence. Those are possibilities, not recommendations for the named cities. The transferable lesson is that the choice concerns a service portfolio under local conditions. Technology names are useful descriptions of components; they cannot substitute for the operating, financial and environmental account needed to choose among them."
+          ],
+          "source_ids": [
+            "218-water-aquastat",
+            "218-water-water-safety"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Compare equal service definitions before calculating unit costs.",
+        "Treat resilience, environmental effects and delivery time as separate dimensions."
+      ],
+      "limits": "No cost ranking or universal preferred technology is established.",
+      "next_evidence": "Obtain compatible delivered-volume and whole-service cost records for a defined pair of alternatives.",
+      "related_slugs": [
+        "218-water-atacama",
+        "218-water-tuas-nexus"
+      ]
+    },
+    {
+      "id": "218-water-prevention-recovery",
+      "slug": "218-water-prevention-recovery",
+      "kind": "comparison",
+      "title": "Preventing food loss and recovering waste create different benefits",
+      "summary": "A recovery plant can make useful material or energy from a residual stream. Preventing avoidable loss changes the amount of food that needs to enter that stream. Their objectives should be kept separate before they are combined.",
+      "sections": [
+        {
+          "heading": "Follow the product to the point of loss",
+          "paragraphs": [
+            "FAO’s platform distinguishes measurement and reduction across the food chain. The practical question is where a particular product ceases to fulfil its intended food use. Loss during handling, unsold stock and household discards may involve different decisions. A single total does not identify the intervention. FTFN would start with one product, one stage and a declared quality criterion rather than claim that every tonne of material represents the same avoidable loss.",
+            "A hypothetical cold-storage improvement illustrates the distinction. It may keep a product saleable for longer, but its value depends on handling, demand and the energy needed to operate it. A collection programme for unavoidable residues addresses a different object. Both may be useful, yet adding their claimed benefits without tracing the same material risks double counting. The account should show what was prevented, what remained and where that residual went."
+          ],
+          "source_ids": [
+            "218-water-food-loss"
+          ]
+        },
+        {
+          "heading": "Recovery needs a suitable incoming stream",
+          "paragraphs": [
+            "NEA places prevention first in its food-waste strategy and separately describes recovery routes. Its Ulu Pandan pilot concerned co-digestion of food waste and used-water sludge; the later Tuas application remains a different operating scope. The pilot establishes a demonstration of one process, not a general reason to produce more waste or an accepted energy result for a larger facility.",
+            "Collection quality is a physical input. Contamination, variable composition and timing can affect whether a load is usable. The cost of bins, separation, transport, rejected material and cleaning should therefore accompany the conversion equipment. If an operator reports output per tonne accepted, the account should not hide the tonnes rejected before that denominator. Likewise, counting material collected as material successfully recovered can exaggerate the result. These are measurement boundaries, not claims that a particular programme misreported them."
+          ],
+          "source_ids": [
+            "218-water-food-recovery"
+          ]
+        },
+        {
+          "heading": "The incentives may pull in different directions",
+          "paragraphs": [
+            "An institution can be rewarded for supplying a recovery facility while also being asked to reduce avoidable waste. Those goals need compatible contracts. A fixed obligation to deliver material could create pressure to maintain a stream that prevention is intended to shrink. This is a design risk to examine, not a finding about Tuas’s contracts. A good arrangement can recognize unavoidable residuals and adapt as prevention improves.",
+            "The same reasoning applies to household participation. A complicated separation system can fail to fit daily routines even when the treatment technology works. Clear instructions, suitable containers and dependable collection are part of the service. Evaluation should distinguish a process problem from a participation barrier and a genuine lack of suitable feedstock. Otherwise a disappointing result may be attributed to the wrong part of the chain and lead to an ineffective response."
+          ],
+          "source_ids": [
+            "218-water-tuas-waste",
+            "218-water-food-recovery"
+          ]
+        },
+        {
+          "heading": "Use more than one success measure",
+          "paragraphs": [
+            "Prevention should be evaluated against a relevant food-use or loss baseline, with quality and destination preserved. Recovery should be evaluated against accepted inputs, useful outputs and the resources consumed. Neither result automatically establishes improved nutrition, lower household costs or lower environmental impacts. Those claims need their own receiving users, boundaries and observations.",
+            "The strongest combined account tracks a material balance without confusing its purposes. Show how much avoidable loss fell, how much residual material remained, which portion was accepted for treatment and what useful product resulted. Keep energy and food units separate. This allows a prevention programme and a recovery facility to contribute to the same strategy without claiming the same benefit twice. It also makes adjustment possible when food practices or available feedstock change over time."
+          ],
+          "source_ids": [
+            "218-water-food-loss",
+            "218-water-aquastat"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Prevention and recovery should not claim the same avoided loss twice.",
+        "Collection, contamination and residual handling belong inside recovery accounting."
+      ],
+      "limits": "No quantified food-loss, nutrition or Tuas energy outcome is admitted.",
+      "next_evidence": "Follow a defined product and residual stream through prevention, collection and accepted recovery over the same period.",
+      "related_slugs": [
+        "218-water-tuas-nexus",
+        "218-water-service-before-volume"
+      ]
+    },
+    {
+      "id": "218-water-capacity-delivery",
+      "slug": "218-water-capacity-delivery",
+      "kind": "answer",
+      "title": "Does a plant’s rated capacity tell me how much water people receive?",
+      "summary": "No. A rating describes a specified production capability, not the water delivered to every user.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "The Atacama ministry account distinguishes an operating first-stage scale from expansion potential. Neither figure is an annual delivered-volume record. To describe service, ask how much compliant water left the works during a defined period, how much reached the receiving network and what interruptions occurred. Storage, distribution and other sources can change the relationship between plant output and the customer’s experience.",
+            "A capacity figure remains useful for understanding design and planning. It should simply retain its role. Do not multiply a maximum rate by every hour of a year and call the result observed production unless the source actually establishes that operation. A household reliability claim also needs more than an aggregate volume: quality, timing and access matter. The right next evidence is a matched service record, not a larger number drawn from a future expansion phase."
+          ],
+          "source_ids": [
+            "218-water-atacama-visit",
+            "218-water-water-safety"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Capacity and delivered service answer different questions."
+      ],
+      "limits": "No utilization rate is inferred from the design rating.",
+      "next_evidence": "Use dated production and receiving-network records with explicit quality and interruption boundaries.",
+      "related_slugs": [
+        "218-water-atacama"
+      ]
+    },
+    {
+      "id": "218-water-missing-observations",
+      "slug": "218-water-missing-observations",
+      "kind": "answer",
+      "title": "Can missing water observations be treated as zero?",
+      "summary": "No. A missing observation says the selected record does not supply a value for that period.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "AQUASTAT’s methodology emphasizes definitions, metadata and validation. Before comparing periods, identify the variable, geographic scope, observation year and whether the value is reported or estimated. A blank year is not proof that no water was withdrawn, no irrigation occurred or a programme stopped. Filling it with zero creates an event the evidence does not establish.",
+            "Interpolation can be useful in a separately labelled model, but it must not be presented as an observation. For reader-facing reporting, a short irregular series can be more honest than a smooth line. Show the actual points and explain any revision that changes their comparability. If one source’s country total is used beside another source’s local measure, do not quietly join them into one trend. The first task is to reconcile identity and definition; only then is a calculation meaningful."
+          ],
+          "source_ids": [
+            "218-water-aquastat"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Missingness belongs in the data, not in an invented zero."
+      ],
+      "limits": "This answer does not validate a particular AQUASTAT extract.",
+      "next_evidence": "Inspect the exact release, flags and observation metadata before charting.",
+      "related_slugs": [
+        "218-water-service-before-volume"
+      ]
+    },
+    {
+      "id": "218-water-restrictions-timing",
+      "slug": "218-water-restrictions-timing",
+      "kind": "answer",
+      "title": "Does announcing a water restriction prove that demand has fallen?",
+      "summary": "No. Announcement, effective date, compliance and observed change are different events.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "Cape Town announced its 2026 summer Level 1 restrictions on November 16 for a December 1 start. On the November 29 inspection date, that schedule was still prospective. The announcement supports a statement about the decision and its intended timing, not a statement about savings already caused by the restrictions.",
+            "After implementation, a demand comparison still needs care. Weather, population, economic activity, leakage and other measures may affect consumption. An observed decline can be worth reporting without assigning its entire cause to one policy. Preserve the original decision date, the actual measurement period and the comparison basis. If a measure is later changed, retain that history rather than rewrite the original announcement as if it had always contained the new outcome. Clear chronology lets readers distinguish prudent risk management from an untested claim of success."
+          ],
+          "source_ids": [
+            "218-water-cape-november",
+            "218-water-aquastat"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A future effective date cannot supply a past outcome."
+      ],
+      "limits": "No causal savings estimate is offered.",
+      "next_evidence": "Check post-effective-date consumption and the relevant comparison conditions.",
+      "related_slugs": [
+        "218-water-cape-town"
+      ]
+    },
+    {
+      "id": "218-water-pilot-scale",
+      "slug": "218-water-pilot-scale",
+      "kind": "answer",
+      "title": "Does a successful recovery pilot prove that a larger plant will work the same way?",
+      "summary": "It supports the bounded process tested, while a larger operation adds its own delivery requirements.",
+      "sections": [
+        {
+          "heading": "Answer",
+          "paragraphs": [
+            "NEA’s Ulu Pandan account describes a co-digestion demonstration and identifies Tuas as the intended larger application. The larger system must still obtain suitable material, integrate equipment, manage maintenance and deliver useful output within its own boundary. Pilot feasibility is not a substitute for commissioning or a recurring operating balance.",
+            "A useful scale-up report states which conditions are preserved and which change. Feedstock composition, collection distance, staffing, control systems and backup arrangements can all matter. It should also distinguish an engineering expectation from a measured result. This does not diminish the pilot: identifying a workable process is a genuine contribution. It simply prevents that contribution from carrying claims about throughput, costs or reliability that were not tested. The next milestone should be specified precisely enough that a reader can tell when it has actually been met."
+          ],
+          "source_ids": [
+            "218-water-food-recovery",
+            "218-water-tuas-waste"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Scaling a process also means delivering its inputs and interfaces."
+      ],
+      "limits": "No Tuas operating acceptance follows from the Ulu Pandan pilot.",
+      "next_evidence": "Seek unit acceptance and a complete matched input/output record for the larger system.",
+      "related_slugs": [
+        "218-water-tuas-nexus"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "218-water-service-before-volume-fr-ca",
+      "slug": "218-water-service-before-volume-fr-ca",
+      "kind": "translation",
+      "title": "La sécurité hydrique commence par le service, pas par le volume",
+      "summary": "Une intervention utile dans l’eau harmonise qualité, moment, lieu et responsabilité. Le meilleur plan associe l’approvisionnement physique à l’entretien, aux besoins alimentaires et à la capacité des gens d’utiliser le service.",
+      "sections": [
+        {
+          "heading": "Commencer par le service dont les gens ont besoin",
+          "paragraphs": [
+            "Un projet d’eau devient utile lorsque son utilisateur peut compter sur la quantité et la qualité requises au moment voulu. Un ménage a besoin d’eau salubre pendant une semaine ordinaire; un transformateur alimentaire, d’un intrant précis durant la production; un producteur agricole, d’eau pendant une période critique pour sa culture. Un même volume annuel peut répondre très différemment à ces besoins. FTFN commence donc par une question de service plutôt que par un classement technologique. Il faut préciser l’utilisateur, la saison, le lieu et l’interruption acceptable avant de choisir un réservoir, une usine de réutilisation, une modification de l’irrigation ou une installation de dessalement.",
+            "L’approche de l’OMS en matière de sécurité de l’eau suit les risques du bassin versant au consommateur. Elle rend visible le système récepteur: le traitement n’est qu’un maillon, avec le transport, le stockage, la distribution et la surveillance. Selon notre interprétation, une expansion doit être évaluée aux deux extrémités. Quelle capacité supplémentaire est entrée dans le réseau, et qu’est-ce qui a changé pour la personne qui en dépend? Un nouvel ouvrage important peut être utile avant que tous ses effets soient connus. Mais le public ne devrait pas déduire la fiabilité du service domestique d’une photo de chantier, ni la salubrité de l’eau de la seule présence d’un tuyau."
+          ],
+          "source_ids": [
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Lire le bilan hydrique avant de choisir une machine",
+          "paragraphs": [
+            "Les bilans hydriques sont faciles à mal interpréter, car un stock, un flux et une capacité peuvent utiliser des unités familières. Le stockage correspond à l’eau présente à un moment donné. Le prélèvement correspond à l’eau retirée pendant une période. La capacité nominale de traitement décrit un débit prévu dans des conditions précises. Additionner le volume d’un réservoir au débit quotidien d’une usine ne donne aucun total d’approvisionnement pertinent. Même des chiffres dans la même unité peuvent couvrir des périmètres différents: l’eau entrant dans une installation n’est pas nécessairement celle livrée au compteur. Le premier travail analytique consiste à définir ces périmètres et à conserver leurs dates.",
+            "AQUASTAT organise les données nationales sur l’eau et l’agriculture à l’aide de définitions et de métadonnées. C’est un point de départ utile pour savoir quelles variables existent, et non une autorisation d’attribuer une tendance nationale à une ferme. Un bilan local honnête peut être incomplet. Il faut conserver chaque observation dans son année réelle, distinguer une estimation déclarée d’une mesure et laisser absente une période manquante. Un graphique lisse issu de données incompatibles peut être plus facile à lire et moins digne de confiance. Un tableau bref expliquant exactement ce qui a changé et ce qui n’est pas comparable constitue une solution pratique."
+          ],
+          "source_ids": [
+            "218-water-aquastat"
+          ]
+        },
+        {
+          "heading": "Adapter la qualité de l’eau à sa destination",
+          "paragraphs": [
+            "La qualité fait partie du produit; ce n’est pas une étiquette facultative ajoutée après la production. L’eau destinée à un procédé industriel peut exiger un traitement différent de l’eau potable, et sa distribution peut également différer. Le concept de Tuas présenté par PUB sépare les eaux usées domestiques des eaux industrielles fortement chargées. Cet exemple pose une question d’ingénierie plus générale: quels contaminants, usages récepteurs et effets d’une défaillance déterminent la chaîne de traitement? Il ne permet pas de considérer toutes les eaux recyclées comme interchangeables ni de supposer que tous les projets de réutilisation ont les mêmes besoins énergétiques.",
+            "Pour un système proposé, il faut demander comment la qualité est vérifiée en exploitation normale et ce qui se passe lorsqu’un résultat sort de la plage requise. Peut-on isoler le flux concerné? Existe-t-il un stockage ou une autre source? Qui informe les utilisateurs? Ces questions relient les résultats de laboratoire à la gestion du service. Elles changent aussi l’analyse économique. Un faible coût de production est moins révélateur s’il exclut l’équipement, le personnel et les réserves nécessaires au service prévu. L’assurance de la qualité doit être financée et gouvernée comme une composante du système, non présentée comme un obstacle extérieur à son expansion."
+          ],
+          "source_ids": [
+            "218-water-tuas-water",
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Faire de l’intégration une obligation d’exploitation",
+          "paragraphs": [
+            "Tuas Nexus réunit des infrastructures d’eaux usées et de déchets solides, avec des bénéfices prévus de récupération d’énergie et de matières. La proximité peut créer des échanges utiles, mais aussi des interfaces à faire fonctionner: une unité réceptrice a besoin d’un intrant approprié, à un débit acceptable, lorsqu’elle est disponible. La question pertinente n’est pas simplement de savoir si deux usines sont voisines. Leurs spécifications, leurs calendriers d’entretien et leurs solutions de repli sont-ils compatibles? Un schéma intégré devrait montrer les flux recherchés et le chemin suivi lorsqu’un composant s’arrête.",
+            "La récupération des déchets alimentaires rend ce problème concret. La NEA décrit un projet pilote de codigestion à Ulu Pandan et prévoit d’appliquer le procédé à Tuas. Ce pilote démontre une expérience délimitée, pas le bilan d’exploitation de Tuas. FTFN évaluerait le système élargi à partir des intrants acceptés, des matières contaminées rejetées, de l’énergie utile exportée et des ressources consommées pendant la même période. La collecte et le tri font partie du bilan. Si les cuisines ou les ménages doivent changer leurs habitudes, le plan de mise en œuvre doit prévoir des consignes et du soutien. Sinon, l’efficacité technologique apparente peut dépendre d’un travail en amont non rémunéré ou non comptabilisé."
+          ],
+          "source_ids": [
+            "218-water-tuas-waste",
+            "218-water-food-recovery"
+          ]
+        },
+        {
+          "heading": "Distinguer la réponse à la sécheresse de l’expansion à long terme",
+          "paragraphs": [
+            "L’annonce du Cap du 16 novembre 2026 prévoit des restrictions de niveau 1 à partir du 1er décembre. Il s’agit d’une décision datée de gestion de la demande, pas de la preuve que les restrictions ont déjà réduit la consommation. Le bilan du programme publié en août présentait de nouvelles sources et des contraintes de réalisation. Ensemble, ces documents expliquent pourquoi une ville peut développer son approvisionnement tout en demandant aux résidents d’économiser l’eau. À court terme, il faut gérer l’eau disponible pendant la saison qui vient; à long terme, il faut modifier le portefeuille d’approvisionnement et son exposition à l’incertitude. Ces décisions suivent des calendriers différents.",
+            "La comparaison importante n’oppose pas l’économie d’eau à la construction comme choix idéologique permanent. Elle cherche la combinaison capable d’assurer le service défini face à un manque précis. Une réduction temporaire des usages discrétionnaires peut donner du temps sans corriger toutes les déficiences du réseau. Une nouvelle usine peut diversifier l’offre, mais arriver trop tard pour l’été en cours. Chaque mesure devrait avoir une période de réponse, un déclencheur et une condition de sortie publiés. Lorsque la situation s’améliore, il faut conserver la décision et sa justification, plutôt que les effacer ou présenter l’avertissement antérieur comme preuve qu’une crise a eu lieu."
+          ],
+          "source_ids": [
+            "218-water-cape-november",
+            "218-water-cape-august"
+          ]
+        },
+        {
+          "heading": "Inclure la production alimentaire dans le même bilan",
+          "paragraphs": [
+            "La résilience alimentaire ajoute d’autres conditions de réception. Plus d’eau d’irrigation ne signifie pas automatiquement davantage d’aliments vendables, tout comme une récolte plus importante ne signifie pas automatiquement davantage d’aliments consommés. Le stockage, le transport, les exigences de qualité et l’accès au marché peuvent déterminer ce qui atteint l’acheteur. La plateforme de la FAO sur les pertes alimentaires associe la mesure et la réduction des pertes tout au long de la chaîne. Pour FTFN, il faut donc suivre un produit dans une séquence définie et repérer la contrainte principale avant d’attribuer toute la solution à la production.",
+            "Prenons le cas hypothétique d’un producteur dont la récolte se détériore en attendant la collecte. Davantage d’eau pourrait ne pas résoudre ce problème; l’horaire, la manutention ou le stockage pourraient être plus pertinents. À l’inverse, une amélioration logistique ne remplace pas l’eau pendant une période sèche critique pour la culture. Cet exemple ne décrit pas un résultat observé dans les lieux nommés. Il explique pourquoi le bilan d’un projet doit préciser la perte à éviter, la période de comparaison et le critère de qualité du produit. Une intervention réussie peut réduire le risque ou la variabilité plutôt que maximiser le tonnage annuel. La mesure doit correspondre au véritable objectif."
+          ],
+          "source_ids": [
+            "218-water-food-loss"
+          ]
+        },
+        {
+          "heading": "Rendre visible le périmètre des coûts",
+          "paragraphs": [
+            "Les investissements dans l’eau comportent des coûts de construction, des coûts d’exploitation et des conséquences pour d’autres utilisateurs. Il faut les présenter séparément avant de calculer un coût unique par volume. Une dépense en immobilisations peut exclure le transport, le terrain ou le financement; une consommation énergétique peut couvrir le traitement, mais pas le pompage vers une zone éloignée. Le tarif est la somme facturée au client dans un cadre financier et politique, pas nécessairement le coût économique complet. Une subvention peut modifier la répartition des paiements sans modifier les ressources consommées.",
+            "Le document du constructeur d’Atacama décrit le financement public de la première phase, tandis que la visite du ministère chilien des Travaux publics distingue l’échelle de cette phase en exploitation du potentiel d’expansion. Ces documents sont utiles précisément parce que leurs périmètres diffèrent. Ils ne justifient pas d’emprunter le coût d’un autre projet, celui de Coquimbo, mentionné sur la même page ministérielle. FTFN ne comparerait les coûts qu’après avoir harmonisé le périmètre, la monnaie, la base de prix, la qualité du service et la période. D’ici là, mieux vaut expliquer le financement et la comparaison manquante que transformer des chiffres voisins en classement trompeusement précis."
+          ],
+          "source_ids": [
+            "218-water-atacama-design",
+            "218-water-atacama-visit"
+          ]
+        },
+        {
+          "heading": "Demander qui peut mettre les conseils d’adaptation en pratique",
+          "paragraphs": [
+            "Une mesure d’adaptation n’est utilisable que si son destinataire peut agir. Recommander de réduire la consommation suppose un certain contrôle sur celle-ci; conseiller de réparer une fuite suppose qu’un responsable puisse y accéder et financer la réparation. Un agriculteur peut comprendre un changement proposé d’irrigation tout en faisant face à des contraintes foncières, de crédit ou d’entretien différentes de celles du site de démonstration. Ce sont des questions à étudier, non des raisons de présumer un refus d’adaptation. Qui détient le pouvoir de décision, et quel obstacle pratique empêche d’agir?",
+            "Les observations communautaires doivent également conserver leur origine. La visite de l’équipe de l’UC à Atacama comprenait des échanges sur les effets côtiers avec des usagers locaux, notamment des pêcheurs artisanaux. Cela établit une activité de recherche, pas un résultat publié concluant à un dommage particulier ou à son absence. FTFN demanderait ensuite comment ces préoccupations sont évaluées et traitées. La consultation, la gestion des plaintes et la surveillance environnementale remplissent des fonctions différentes. Le compte rendu d’une réunion devrait préciser les sujets discutés et la réponse apportée, sans remplacer une évaluation d’impact achevée."
+          ],
+          "source_ids": [
+            "218-water-atacama-coast"
+          ]
+        },
+        {
+          "heading": "Comparer les portefeuilles dans des conditions difficiles",
+          "paragraphs": [
+            "Comparer utilement des portefeuilles exige d’examiner le comportement des options lorsque les conditions deviennent difficiles. Le dessalement, la réutilisation, la gestion de la demande et les interventions dans le bassin versant traitent différents aspects du problème et peuvent partager des dépendances. Deux sources apparemment indépendantes peuvent dépendre de la même alimentation électrique ou du même corridor de transport. Une option performante pendant une année moyenne peut avoir une autre valeur pendant un manque prolongé. Plutôt que de classer universellement les technologies, définissons plusieurs conditions de stress explicites et vérifions si le service reste possible.",
+            "Ces tests devraient aussi considérer l’entretien et les délais. Une unité de traitement peut nécessiter un arrêt planifié; une nouvelle source peut dépendre d’autorisations et de raccordements; un réseau existant peut devoir être réparé avant de livrer une production accrue. Ce ne sont pas des arguments contre l’investissement, mais sa spécification. Il faut montrer quels engagements sont réversibles et lesquels créent des obligations durables. Lorsque l’incertitude est importante, une décision progressive peut préserver des options: commencer par les connaissances, les réparations ou la capacité modulaire justifiées aujourd’hui, puis préciser les éléments qui déclencheraient un engagement plus important."
+          ],
+          "source_ids": [
+            "218-water-cape-august",
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Définir un succès qui résiste à la saison suivante",
+          "paragraphs": [
+            "Le succès exige une période d’observation adaptée à l’affirmation. Achever un tunnel est une réussite de construction. Livrer une eau conforme pendant une saison est une réussite de service. Réduire les pertes sur plusieurs récoltes est un résultat agricole. Aucun n’annule la valeur des autres, mais chacun nécessite ses propres preuves. FTFN privilégie un récit qui conserve cette séquence pour rendre les progrès réels visibles sans confondre une étape précoce avec le bénéfice final. Pour Tuas, l’historique d’excavation et l’exploitation intégrée future restent donc des affirmations distinctes.",
+            "Le prochain compte rendu le plus utile est souvent plus modeste qu’une grande affirmation d’impact: des volumes livrés sur une période précise, un relevé de qualité, une interruption déclarée, une intervention d’entretien ou une enquête auprès des ménages bien définie. Relions ce document à l’utilisateur et à l’objectif initial. Si le résultat est mitigé, expliquons ce qui s’est amélioré et ce qui reste contraint. L’eau, l’alimentation et l’adaptation produisent de la valeur publique grâce à cette discipline répétée de prestation et d’ajustement. L’ambition n’est pas d’effacer toute incertitude, mais de rendre les décisions responsables du service dont les gens ont réellement besoin."
+          ],
+          "source_ids": [
+            "218-water-tuas-tunnels",
+            "218-water-aquastat"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Définir l’utilisateur, la saison, la qualité et la tolérance aux interruptions avant de choisir les infrastructures.",
+        "Distinguer capacité prévue, volumes livrés et résultats pour les ménages.",
+        "Inclure le travail en amont, les effets côtiers et l’entretien à long terme dans la décision."
+      ],
+      "limits": "Cette interprétation s’appuie sur des sources concernant certains systèmes; elle ne constitue ni un classement universel ni une nouvelle série d’exploitation admise.",
+      "next_evidence": "Suivre des données précises de livraison, de qualité, d’entretien et d’usage pendant une saison définie avant de conclure à un résultat.",
+      "related_slugs": [
+        "218-water-tuas-nexus",
+        "218-water-atacama",
+        "218-water-cape-town"
+      ],
+      "language": "fr-CA",
+      "translation_of": "218-water-service-before-volume"
+    },
+    {
+      "id": "218-water-service-before-volume-es-419",
+      "slug": "218-water-service-before-volume-es-419",
+      "kind": "translation",
+      "title": "La seguridad hídrica empieza por el servicio, no por el volumen",
+      "summary": "Una intervención hídrica útil alinea calidad, momento, lugar y responsabilidad. El mejor plan combina suministro físico, mantenimiento, necesidades alimentarias y capacidad de las personas para utilizar el servicio.",
+      "sections": [
+        {
+          "heading": "Empezar por el servicio que las personas necesitan",
+          "paragraphs": [
+            "Un proyecto de agua se vuelve útil cuando el usuario previsto puede contar con la cantidad y calidad necesarias en el momento oportuno. Un hogar necesita agua segura durante una semana normal; un procesador de alimentos, un insumo especificado durante la producción; un agricultor, agua en una etapa sensible del cultivo. El mismo volumen anual puede servir de maneras muy distintas. Por eso FTFN comienza con una pregunta sobre el servicio, no con una clasificación tecnológica. Hay que definir usuario, temporada, lugar e interrupción aceptable antes de elegir un embalse, una planta de reúso, un cambio de riego o una desaladora.",
+            "El enfoque de seguridad del agua de la OMS sigue los riesgos desde la cuenca hasta el consumidor. Ese principio hace visible el sistema receptor: el tratamiento es un eslabón junto con conducción, almacenamiento, distribución y vigilancia. Nuestra interpretación es que una ampliación debe evaluarse en ambos extremos. ¿Qué capacidad adicional entró a la red y qué cambió para quien depende de ella? Una gran obra nueva puede ser importante antes de conocerse todos sus efectos. Pero el público no debería deducir la confiabilidad doméstica de una fotografía de construcción ni la seguridad del agua de la mera presencia de una tubería."
+          ],
+          "source_ids": [
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Leer el balance hídrico antes de elegir una máquina",
+          "paragraphs": [
+            "Las cuentas del agua se prestan a confusión porque una existencia, un flujo y una capacidad pueden usar unidades familiares. El almacenamiento es agua retenida en un momento determinado. La extracción es agua retirada durante un período. La capacidad de tratamiento describe una tasa de diseño bajo condiciones específicas. Sumar el volumen de un embalse a la capacidad diaria de una planta no produce un total de suministro significativo. Incluso cifras con la misma unidad pueden tener límites distintos: el agua que entra a una instalación no es necesariamente la que llega al medidor del cliente. La primera tarea analítica es dibujar esos límites y conservar las fechas de cada cifra.",
+            "AQUASTAT organiza información nacional sobre agua y agricultura mediante definiciones y metadatos. Es un punto de partida para preguntar qué variables existen, no un permiso para atribuir una tendencia nacional a una finca. Un balance local honesto puede ser incompleto. Hay que mantener cada observación en su año real, distinguir una estimación declarada de una medición y dejar vacío un período faltante. Una gráfica continua construida con registros incompatibles puede ser más fácil de leer y menos confiable. Una alternativa práctica es una tabla breve que explique exactamente qué cambió y qué no permiten comparar los registros."
+          ],
+          "source_ids": [
+            "218-water-aquastat"
+          ]
+        },
+        {
+          "heading": "Ajustar la calidad del agua a su destino",
+          "paragraphs": [
+            "La calidad forma parte del producto; no es una etiqueta opcional aplicada después de producirlo. El agua para un proceso industrial puede necesitar un tratamiento distinto del agua potable, y también pueden diferir las redes de distribución. El diseño de Tuas presentado por PUB separa las aguas usadas domésticas de las industriales de alta carga. Este ejemplo plantea una pregunta de ingeniería más amplia: ¿qué contaminantes, usos receptores y consecuencias de falla determinan la cadena de tratamiento? No permite considerar intercambiable toda el agua recuperada ni suponer que todos los sistemas de reúso necesitan la misma energía.",
+            "Ante un sistema propuesto, hay que preguntar cómo se verifica la calidad durante la operación normal y qué sucede si un resultado queda fuera del rango requerido. ¿Puede aislarse el flujo afectado? ¿Hay almacenamiento o una fuente alternativa? ¿Quién informa a los usuarios? Estas preguntas conectan el laboratorio con la gestión del servicio y cambian la economía del proyecto. Un bajo costo de producción dice menos si excluye equipos, personal y reservas necesarios para entregar el servicio especificado. El aseguramiento de la calidad debe financiarse y gobernarse como parte del sistema, no describirse como un obstáculo externo a su expansión."
+          ],
+          "source_ids": [
+            "218-water-tuas-water",
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Tratar la integración como una obligación operativa",
+          "paragraphs": [
+            "Tuas Nexus reúne infraestructura de aguas usadas y residuos sólidos, con recuperación prevista de energía y materiales. La cercanía puede generar intercambios útiles, pero también interfaces que deben funcionar: una unidad receptora necesita insumos adecuados, a un ritmo aceptable, cuando está disponible para procesarlos. La pregunta relevante no es solo si dos plantas están próximas. Es si coinciden sus especificaciones, calendarios de mantenimiento y alternativas de respaldo. Un diagrama conjunto debe mostrar tanto los flujos deseados como la ruta que se utiliza cuando un componente se detiene.",
+            "La recuperación de residuos alimentarios lo vuelve concreto. La NEA describe un piloto de codigestión en Ulu Pandan y prevé aplicar el proceso en Tuas. El piloto demuestra una experiencia delimitada, no el balance operativo de Tuas. FTFN evaluaría el sistema ampliado con los insumos aceptados, la contaminación rechazada, la energía útil exportada y los recursos consumidos durante un mismo período. La recolección y separación deben incluirse. Si cocinas u hogares necesitan cambiar rutinas, el plan debe aportar instrucciones y apoyo. De lo contrario, la aparente eficiencia tecnológica puede depender de trabajo previo no remunerado o no contabilizado."
+          ],
+          "source_ids": [
+            "218-water-tuas-waste",
+            "218-water-food-recovery"
+          ]
+        },
+        {
+          "heading": "Separar la respuesta a la sequía de la expansión a largo plazo",
+          "paragraphs": [
+            "El anuncio de Ciudad del Cabo del 16 de noviembre de 2026 programa restricciones de nivel 1 a partir del 1 de diciembre. Es una decisión fechada sobre gestión de demanda, no prueba de que las restricciones ya hayan reducido el consumo. El informe del programa publicado en agosto describía nuevas fuentes y limitaciones de implementación. Juntos muestran por qué una ciudad puede desarrollar suministro adicional mientras pide ahorrar agua. El problema inmediato es administrar el agua disponible durante la próxima temporada; el de largo plazo es modificar la cartera de suministro y su exposición a condiciones inciertas. Ambas decisiones siguen relojes distintos.",
+            "La comparación importante no enfrenta ahorro y construcción como una elección ideológica permanente. Pregunta qué combinación puede prestar el servicio definido ante una escasez específica. Reducir temporalmente usos discrecionales puede ganar tiempo sin reparar todas las deficiencias de la red. Una planta nueva puede diversificar el suministro y, aun así, llegar tarde para el verano actual. Hay que publicar el período de respuesta, el desencadenante y la condición de salida de cada medida. Cuando mejoren las condiciones, debe conservarse la decisión y su fundamento, sin borrarlos ni presentar la advertencia anterior como prueba de que hubo una crisis."
+          ],
+          "source_ids": [
+            "218-water-cape-november",
+            "218-water-cape-august"
+          ]
+        },
+        {
+          "heading": "Incluir la producción de alimentos en la misma cuenta",
+          "paragraphs": [
+            "La resiliencia alimentaria añade otras condiciones de recepción. Más agua de riego no significa automáticamente más alimentos vendibles, así como más cosecha no significa automáticamente más alimentos consumidos. Almacenamiento, transporte, requisitos de calidad y acceso a mercados pueden determinar qué llega al comprador. La plataforma de la FAO sobre pérdidas de alimentos vincula medición y reducción a lo largo de la cadena. Para FTFN, la implicación práctica es seguir un producto por una secuencia definida e identificar la restricción principal antes de asignar toda la solución a la producción.",
+            "Pensemos en un agricultor hipotético cuya cosecha se deteriora mientras espera la recolección. Más agua podría no resolver ese cuello de botella; quizá importen más los horarios, la manipulación o el almacenamiento. A la inversa, una mejora logística no reemplaza agua durante una etapa seca sensible para el cultivo. Este ejemplo no es un hallazgo sobre uno de los lugares nombrados. Explica por qué un proyecto debe identificar la pérdida que busca evitar, el período de comparación y el criterio de calidad del producto. Una intervención exitosa puede reducir riesgo o variabilidad en vez de maximizar toneladas anuales. La medida debe reflejar el objetivo real."
+          ],
+          "source_ids": [
+            "218-water-food-loss"
+          ]
+        },
+        {
+          "heading": "Hacer visible el alcance de los costos",
+          "paragraphs": [
+            "Las inversiones en agua tienen costos de construcción, costos operativos y consecuencias para otros usuarios. Conviene presentarlos por separado antes de calcular un único costo por volumen. Una cifra de capital puede excluir conducción, terreno o financiamiento; una cifra energética puede cubrir el tratamiento, pero no el bombeo hasta una zona distante. La tarifa es lo que paga el cliente bajo un acuerdo financiero y de política pública, no necesariamente el costo económico completo. Un subsidio puede cambiar quién paga sin cambiar cuántos recursos consume el sistema.",
+            "El documento del contratista de Atacama describe financiamiento público para la primera etapa, mientras la visita del Ministerio de Obras Públicas chileno distingue la escala inicial operativa del potencial de ampliación. Estos registros son útiles precisamente porque sus alcances difieren. No justifican tomar prestado el costo de otro proyecto, Coquimbo, mencionado en la misma página ministerial. FTFN compararía costos solo después de alinear alcance, moneda, base de precios, calidad de servicio y período. Mientras tanto, debe explicarse el esquema de financiamiento y la comparación faltante, en lugar de convertir cifras cercanas en una clasificación engañosamente precisa."
+          ],
+          "source_ids": [
+            "218-water-atacama-design",
+            "218-water-atacama-visit"
+          ]
+        },
+        {
+          "heading": "Preguntar quién puede aplicar las recomendaciones de adaptación",
+          "paragraphs": [
+            "Una medida de adaptación solo es utilizable si su destinatario puede actuar. Recomendar menor consumo supone cierto control sobre el uso; aconsejar reparar una fuga supone que alguien responsable puede acceder a ella y pagar la reparación. Un agricultor puede entender un cambio de riego propuesto, pero enfrentar condiciones de tenencia, crédito o mantenimiento distintas de las del sitio demostrativo. Son preguntas de investigación, no motivos para suponer que un grupo se niega a adaptarse. Hay que preguntar quién decide y qué barrera práctica impide actuar.",
+            "La evidencia comunitaria también debe conservar su origen. La visita del equipo de la UC a Atacama incluyó conversaciones sobre efectos costeros con usuarios locales, entre ellos pescadores artesanales. Eso acredita una actividad de investigación, no un resultado publicado que confirme un daño específico o su ausencia. La siguiente pregunta de FTFN sería cómo se evalúan y atienden esas inquietudes. Consulta, gestión de reclamos y monitoreo ambiental tienen funciones distintas. El relato de una reunión debería precisar qué se discutió y qué respuesta hubo; no sustituye una evaluación de impacto terminada."
+          ],
+          "source_ids": [
+            "218-water-atacama-coast"
+          ]
+        },
+        {
+          "heading": "Comparar carteras en condiciones difíciles",
+          "paragraphs": [
+            "Una comparación útil de carteras pregunta cómo se comportan las opciones cuando las condiciones empeoran. Desalación, reúso, gestión de demanda e intervenciones en cuencas abordan partes diferentes del problema y pueden compartir dependencias. Dos fuentes aparentemente independientes pueden depender de la misma electricidad o del mismo corredor de conducción. Una opción que funciona bien en un año promedio puede tener otro valor durante una escasez prolongada. En vez de ordenar universalmente las tecnologías, hay que definir varias condiciones de estrés explícitas y comprobar si aún puede prestarse el servicio.",
+            "Las pruebas también deben considerar mantenimiento y plazos. Una unidad de tratamiento puede necesitar una parada programada; una fuente nueva puede depender de permisos y conexiones; una red existente puede necesitar reparación antes de que la producción adicional alcance a los usuarios. No son argumentos contra invertir, sino la especificación de la inversión necesaria. Hay que mostrar qué compromisos son reversibles y cuáles crean obligaciones duraderas. Cuando la incertidumbre es importante, decidir por etapas puede conservar opciones: comenzar con información, reparaciones o capacidad modular justificadas hoy y precisar qué evidencia activaría un compromiso mayor."
+          ],
+          "source_ids": [
+            "218-water-cape-august",
+            "218-water-water-safety"
+          ]
+        },
+        {
+          "heading": "Definir un éxito que resista la siguiente temporada",
+          "paragraphs": [
+            "El éxito necesita una ventana de observación suficientemente larga para la afirmación. Terminar un túnel es un logro constructivo. Entregar agua conforme durante una temporada es un logro de servicio. Reducir pérdidas en cosechas sucesivas es un resultado agrícola. Ninguno anula el valor de los otros, pero cada uno requiere evidencia propia. FTFN prefiere conservar esa secuencia para que el lector vea progreso real sin confundir un hito temprano con el beneficio final. En Tuas, la historia de excavación y la futura operación integrada siguen siendo afirmaciones separadas.",
+            "El siguiente informe más útil suele ser más pequeño que una gran afirmación de impacto: volúmenes entregados en un período exacto, un registro de calidad, una interrupción declarada, una acción de mantenimiento o una encuesta doméstica bien definida. Hay que vincular ese registro con el usuario y el objetivo original. Si el resultado es mixto, explicar qué mejoró y qué sigue limitado. Agua, alimentos y adaptación se convierten en valor público mediante esta disciplina reiterada de prestar y ajustar. La ambición no es eliminar toda incertidumbre, sino mantener las decisiones responsables ante el servicio que las personas realmente necesitan."
+          ],
+          "source_ids": [
+            "218-water-tuas-tunnels",
+            "218-water-aquastat"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Definir usuario, temporada, calidad y tolerancia a interrupciones antes de elegir infraestructura.",
+        "Separar capacidad de diseño, volúmenes entregados y resultados domésticos.",
+        "Incluir trabajo previo, efectos costeros y mantenimiento a largo plazo en la decisión."
+      ],
+      "limits": "Esta es una interpretación basada en fuentes de sistemas seleccionados, no una clasificación tecnológica universal ni una nueva serie operativa admitida.",
+      "next_evidence": "Seguir registros precisos de entrega, calidad, mantenimiento y usuarios durante una temporada definida antes de afirmar un resultado.",
+      "related_slugs": [
+        "218-water-tuas-nexus",
+        "218-water-atacama",
+        "218-water-cape-town"
+      ],
+      "language": "es-419",
+      "translation_of": "218-water-service-before-volume"
+    }
+  ]
+}

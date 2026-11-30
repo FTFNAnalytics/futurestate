@@ -1,0 +1,1377 @@
+{
+  "id": "218-FRONTIER-HOUSING-AI-REVIEW",
+  "reviewed_at": "2026-11-30T04:53:55Z",
+  "reviewed_local_date": "2026-11-29",
+  "timezone": "America/Edmonton",
+  "review_basis": "OWNER-AUTHORIZED-AI-REVIEW-2026-09-25; bounded editorial/translation asset review requested by the root integration agent.",
+  "reviewer": "AI author-editor; not independent subject-matter, data or native-language review",
+  "disposition": "accepted_with_stated_limits",
+  "scope": "48 editorial deliverables in automation, space, trust and housing. Local content review only; not production acceptance, dataset admission, commit, publication or deployment.",
+  "hash_method": "sha256 is SHA-256 of UTF-8 JSON.stringify(article). source_digest is SHA-256 of UTF-8 JSON.stringify(used source objects in first citation-occurrence order).",
+  "inspected_source_provenance": "Frontier primary-source inspection occurred on November 29 local date. Housing official-source research was handed off by the root agent from its real November 29 inspections; this review does not misrepresent that handoff as a new browser inspection.",
+  "actual_checks": [
+    "Read substantive English content and all eight full translations; compared claims, negations, prospective status, attribution and denominators.",
+    "Parsed all four saved JSON files; required 10 English pieces and two translations per edition; checked 45 source entries and cited source resolution.",
+    "Checked saved body-only word ranges: analysis 1800–2500, case 700–1200, comparison 600–1000, answer 150–300, translation at least 1200.",
+    "Checked unique article IDs, case geography/outcome fields, exact section and paragraph counts, citation identity/order and per-section numeric token multisets for every translation.",
+    "Verified housing's three exact canonical routes in existing named-dossier registries; frontier exact matches remain Waymo California and GSA adoption, without forcing narrative cases into unrelated identities.",
+    "Ran git diff --check for the four edition paths; passed. This does not check untracked content semantics or complete the repository release checks."
+  ],
+  "corrections_during_review": [
+    "Replaced earlier broad text-count reporting with body-only paragraph counts; expanded undersized automation/space analyses, cases, comparisons and answers substantively and added matching flagship translation paragraphs.",
+    "Normalized housing topic names to the existing seventeen-topic taxonomy.",
+    "Kept all known current corrections: November Waymo recall, RIKEN incident chronology, CMHC-specific housing provenance, calibrated-data boundary and prospective satellite schedules.",
+    "Preserved full translation quantity/citation/paragraph parity; space-section numeric order differs linguistically but quantities and associated meanings are unchanged."
+  ],
+  "remaining_limits": [
+    "Independent human/native-language review is pending and has not been fabricated.",
+    "Housing data is reproduced, not admitted; CMHC reuse/distribution approval remains separate.",
+    "No quantitative Galileo performance series, satellite observation series, robot safety rate or quantum advantage result is admitted.",
+    "Narrative-only cases retain null canonical routes. Exact identity shortfalls remain visible rather than weakening matches.",
+    "Full integration, build, release checks and any owner publication decision remain the root agent's separate work."
+  ],
+  "records": [
+    {
+      "id": "218-automation-service-and-work",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "analysis",
+      "sha256": "a8c694110d268c572998288d85e06cae2b065e5401407a24a87cbb8778a19342",
+      "source_digest": "56be00152272b36984cba7e37a8d7c373bd7567959326d97af707a11aea8d1a3",
+      "source_ids": [
+        "218-auto-levels",
+        "218-auto-punggol-plan",
+        "218-auto-permits",
+        "218-auto-recall",
+        "218-auto-changi",
+        "218-auto-robots",
+        "218-auto-reporting",
+        "218-auto-punggol-open",
+        "218-auto-work",
+        "218-auto-singapore",
+        "218-auto-recall-report",
+        "218-auto-changi-work"
+      ],
+      "body_words": 1822,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed the complete service argument and both translations: automation of movement is not completion of booking, assistance, recovery or maintenance. The November recall remains unresolved; proposed evaluation thresholds are explicitly proposals, not observed results.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-waymo-changing-operating-boundary",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "case",
+      "sha256": "0ac9d73afefeb298abc63796c8e44a1b7d8c29e17268089bea94d44dbf9fb378",
+      "source_digest": "5a2be405d98ce2fd0a5deac817132d20594db974a9704b4cf6b0921c8e021da7",
+      "source_ids": [
+        "218-auto-permits",
+        "218-auto-recall",
+        "218-auto-recall-report",
+        "218-auto-reporting"
+      ],
+      "body_words": 710,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Checked exact California service identity and retained CPUC authority alongside the later NHTSA 26E086 records. Interim freeway restrictions are neither universal cessation nor a completed remedy; no crash rate or profitability estimate is inferred.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-punggol-service-before-autonomy",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "case",
+      "sha256": "546001cb1239a70dfad6b0341308763128c8f9bafa2d3e955ef90a686c438bf5",
+      "source_digest": "7f72d56dd2b21d4dc54d5ef436040fed18e016499c86beaea0e573f59e7a619d",
+      "source_ids": [
+        "218-auto-punggol-plan",
+        "218-auto-punggol-open",
+        "218-auto-singapore",
+        "218-auto-levels",
+        "218-auto-work"
+      ],
+      "body_words": 725,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Retains fixed-route and staged-deployment scope. April public opening is separate from prospective paid-service terms and unverified time savings; original staffing design is not promoted to an independently inspected current tariff or employment outcome.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-changi-airside-work-redesign",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "case",
+      "sha256": "447e3aba234bbf475269634c16e8da2aa11ef49fdde02975bd8fb558cee436dd",
+      "source_digest": "ae2ddc38118bfdaaa07e34fe5670a59b908682931d1ca178940d050d749dc8c4",
+      "source_ids": [
+        "218-auto-changi",
+        "218-auto-changi-work",
+        "218-auto-robots",
+        "218-auto-work",
+        "218-auto-singapore"
+      ],
+      "body_words": 718,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Keeps the live two-tractor Terminal 1–Terminal 4 task and remote supervision separate from planned expansion. Integration examples are labelled analysis, not observed failures. Official indexed-text retrieval limitations remain in source metadata.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-fixed-routes-and-open-service-areas",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "comparison",
+      "sha256": "e7657ef286ebe61733b4ee9b742faac1155c38a3264c88d8d2671bf66c305d24",
+      "source_digest": "ba37b878b66ba492c0fc4b85a8c7b4357c8def2767fa522616417c9b1081aee5",
+      "source_ids": [
+        "218-auto-punggol-plan",
+        "218-auto-permits",
+        "218-auto-recall",
+        "218-auto-punggol-open",
+        "218-auto-reporting",
+        "218-auto-work",
+        "218-auto-levels"
+      ],
+      "body_words": 600,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Compares the service promise, domain, support and alternative journey rather than forcing a safety or cost ranking across incompatible reporting systems. Added explicit complementary-versus-replacement service implications.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-driverless-vehicles-and-automated-workplaces",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "comparison",
+      "sha256": "2f637df26ffb087c880fed73d20eaa98b16328df2184f17e4260320b37e5efa9",
+      "source_digest": "709d50012dbb471f31be325e792a35782abf5ff4f26de27e4434eb45e4165396",
+      "source_ids": [
+        "218-auto-levels",
+        "218-auto-robots",
+        "218-auto-changi",
+        "218-auto-punggol-plan",
+        "218-auto-reporting",
+        "218-auto-singapore",
+        "218-auto-work",
+        "218-auto-permits"
+      ],
+      "body_words": 613,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Separates passenger and baggage users, handovers and task denominators. Does not transfer airside results to roads or infer labour outcomes from technical capability.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-does-driverless-mean-no-workers",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "answer",
+      "sha256": "7850f3493aebd48c8f183d3b79fb3f2c2adda8e061c16eaea4f9562afac8a891",
+      "source_digest": "9b601cec6ba9f2d3c908290c62e9e7dc68f162a077b821a2f5c6a0d2724961d2",
+      "source_ids": [
+        "218-auto-changi",
+        "218-auto-punggol-plan",
+        "218-auto-work"
+      ],
+      "body_words": 166,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Directly answers the question while retaining support tasks, staffing periods and worker outcomes; no universal headcount reduction asserted.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-why-autonomous-miles-not-safety-rate",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "answer",
+      "sha256": "25ff4eace6d8c57666c591be972a9b0d4ab5c3c95cb45517ab7edb1eafd672d2",
+      "source_digest": "5733fa2f7d86e4ab40f61e7d82493faf3d2774855fec72fb291580794a339bd2",
+      "source_ids": [
+        "218-auto-reporting",
+        "218-auto-recall"
+      ],
+      "body_words": 161,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Preserves exposure/event distinction, severity and configuration scope. Affected recall population is not a crash count; no comparative rate is manufactured.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-who-helps-when-shuttle-stops",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "answer",
+      "sha256": "bb3a40738d33a55bb202193c823817083f4edc97f46eb0755752f5a5388e1a63",
+      "source_digest": "3b9852d5eae0847706465555ab4a2b19d524fe092a3ebb2ad09107ed46b39a63",
+      "source_ids": [
+        "218-auto-punggol-plan",
+        "218-auto-levels"
+      ],
+      "body_words": 151,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Support requirements are evaluative questions, with Punggol's published design identified as such. A technical safe stop is not equated to a completed accessible journey.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-can-ai-exposure-predict-job-losses",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "answer",
+      "sha256": "c8bcea9f9eee1ead591a35a9f6fa7fa763f62dd14f12fbe62dc51dc98bb30fc0",
+      "source_digest": "1515e73fc3f7fa204081016a33df520787dad51d4180783de82025ee2678e6a6",
+      "source_ids": [
+        "218-auto-work"
+      ],
+      "body_words": 160,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "ILO exposure is not an employment forecast and is not numerically transferred from generative AI to vehicles. Capability, adoption and actual worker outcomes remain separate.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-automation-service-and-work-fr-ca",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "translation",
+      "sha256": "832c84b4b6bacfaae002a4ed8387cf911d23a67275ee75f262d48ec0c0578df5",
+      "source_digest": "56be00152272b36984cba7e37a8d7c373bd7567959326d97af707a11aea8d1a3",
+      "source_ids": [
+        "218-auto-levels",
+        "218-auto-punggol-plan",
+        "218-auto-permits",
+        "218-auto-recall",
+        "218-auto-changi",
+        "218-auto-robots",
+        "218-auto-reporting",
+        "218-auto-punggol-open",
+        "218-auto-work",
+        "218-auto-singapore",
+        "218-auto-recall-report",
+        "218-auto-changi-work"
+      ],
+      "body_words": 2047,
+      "translation_checks": {
+        "section_and_paragraph_counts": true,
+        "citation_identity_order": true,
+        "numeric_tokens_per_section": true
+      },
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Complete French-Canadian flagship reviewed against English. Preserves all section/paragraph counts and citation arrays; numeric tokens checked per section. Negations, conditional/planned states, issuer attribution, scope and uncertainty were read for semantic fidelity. Reviewed the complete service argument and both translations: automation of movement is not completion of booking, assistance, recovery or maintenance. The November recall remains unresolved; proposed evaluation thresholds are explicitly proposals, not observed results.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-automation-service-and-work-es-419",
+      "edition": "automation",
+      "path": "app/src/data/phase218/editions/automation.json",
+      "kind": "translation",
+      "sha256": "498866a6cf9d414a04c43c50d8d3ea4c0379899f03f275aaebbc4e20dda6d805",
+      "source_digest": "56be00152272b36984cba7e37a8d7c373bd7567959326d97af707a11aea8d1a3",
+      "source_ids": [
+        "218-auto-levels",
+        "218-auto-punggol-plan",
+        "218-auto-permits",
+        "218-auto-recall",
+        "218-auto-changi",
+        "218-auto-robots",
+        "218-auto-reporting",
+        "218-auto-punggol-open",
+        "218-auto-work",
+        "218-auto-singapore",
+        "218-auto-recall-report",
+        "218-auto-changi-work"
+      ],
+      "body_words": 1928,
+      "translation_checks": {
+        "section_and_paragraph_counts": true,
+        "citation_identity_order": true,
+        "numeric_tokens_per_section": true
+      },
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Complete Latin-American Spanish flagship reviewed against English. Preserves all section/paragraph counts and citation arrays; numeric tokens checked per section. Negations, conditional/planned states, issuer attribution, scope and uncertainty were read for semantic fidelity. Reviewed the complete service argument and both translations: automation of movement is not completion of booking, assistance, recovery or maintenance. The November recall remains unresolved; proposed evaluation thresholds are explicitly proposals, not observed results.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-space-service-on-earth",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "analysis",
+      "sha256": "936e7b5430abe5dc04e1565a5976b8be51143dc520a139b55422041f765545dd",
+      "source_digest": "bfa2b2c8655d9548a1d65a1aa109a4e1b2b11ebcc09eb4f9f260350ff41da41d",
+      "source_ids": [
+        "218-space-rcm",
+        "218-space-galileo-definition",
+        "218-space-galileo-reports",
+        "218-space-calibration",
+        "218-space-sentinel",
+        "218-space-renewal",
+        "218-space-access",
+        "218-space-plan",
+        "218-space-environment",
+        "218-space-reconfiguration"
+      ],
+      "body_words": 1817,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed capability-to-service-to-user chain and complete translations. Contract, launch, calibration, service performance and user outcome retain separate meanings; hypothetical application tests are labelled.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-radarsat-continuity-public-service",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "case",
+      "sha256": "940e5001abda14721c27c132ff555bdf777ef022a9408cde76ab39c3d33260a9",
+      "source_digest": "3b8b0b95d566f957a1349c922b620823143cc21b7540e6bdf70f917438fc32c1",
+      "source_ids": [
+        "218-space-rcm",
+        "218-space-plan",
+        "218-space-renewal",
+        "218-space-calibration"
+      ],
+      "body_words": 713,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "RCM's existing operation is distinct from the CAD 688 million future build-test-launch contract and early-2030s target. No lifetime cost, cost per image or accepted new capacity is inferred.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-galileo-service-not-satellite-count",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "case",
+      "sha256": "2940f0e3af7a14dcc7790f5397e84936714e824b174b2a217302e7e06e2feeab",
+      "source_digest": "bf8ade256d82edbd2c729fc5f4e53e0f9222ed1cf26489a4359bd39bf68359f9",
+      "source_ids": [
+        "218-space-galileo-definition",
+        "218-space-galileo-reports"
+      ],
+      "body_words": 705,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Keeps exact service definitions, assumptions and receiver/environment boundary. The performance-report library is not described as a reproduced series or proof that every quarterly metric passed.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-sentinel-one-continuity-and-calibration",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "case",
+      "sha256": "ed5a5dfe71da24c0440af2c186b0cfd5cd71327057daee9f2376d80035b52bde",
+      "source_digest": "34442fc7be9948a6d097710987bf237761349a23fadd78c08f6321e2d5369eb8",
+      "source_ids": [
+        "218-space-sentinel",
+        "218-space-calibration",
+        "218-space-reconfiguration",
+        "218-space-access"
+      ],
+      "body_words": 701,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Preserves Sentinel-1B's documented interruption, Sentinel-1C launch and May 19 calibrated-product boundary, and prospective May 2026 reconfiguration notice. No gap filling or automatic schedule completion.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-radar-images-and-navigation-signals",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "comparison",
+      "sha256": "54765aa92d5f3315f3b87a27a93886e741ab5e710140962d857ccbac1dcf3ea6",
+      "source_digest": "2d50d21b4819faa7ce6baf4f5ac2f2ff68b19774df6b651c5513fc8cced360a1",
+      "source_ids": [
+        "218-space-rcm",
+        "218-space-galileo-definition",
+        "218-space-galileo-reports",
+        "218-space-calibration",
+        "218-space-access",
+        "218-space-plan"
+      ],
+      "body_words": 608,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Separates observation and navigation products, clocks and uncertainty. Examples are hypothetical requirements, not mission outcome claims or a common performance ranking.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-new-satellite-and-service-continuity",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "comparison",
+      "sha256": "fcbcdc532c60147542cfaae5083bdf8d22811bf6562ad8880852aeb4485f05bc",
+      "source_digest": "8b6cf359aff3af318b9b7872dd49ab5585c562db3fe4e341e550b63ad62a1c70",
+      "source_ids": [
+        "218-space-renewal",
+        "218-space-sentinel",
+        "218-space-calibration",
+        "218-space-plan",
+        "218-space-reconfiguration",
+        "218-space-access",
+        "218-space-rcm",
+        "218-space-galileo-reports"
+      ],
+      "body_words": 610,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Compares obligation sequences rather than incompatible project prices. Actual hardware milestones remain distinct from user-level continuity and complete transition acceptance.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-does-more-satellites-mean-better-service",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "answer",
+      "sha256": "db4e23a05a9d88ce09348aa7183a6d92a549d144ba9664fa65a8796e753f64ac",
+      "source_digest": "833ad52e7f53bf2f6fae4269a58e9f22132fa240c899307a8190bf4f5c8cedc7",
+      "source_ids": [
+        "218-space-rcm",
+        "218-space-galileo-definition"
+      ],
+      "body_words": 153,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Answers at the service-chain level; planned spacecraft are not operating capacity and replacement can preserve rather than expand capability.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-why-launch-is-not-calibrated-data",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "answer",
+      "sha256": "e609614f23d1325dd16152908629c776b2d60d792e432b7e847664fd10a81024",
+      "source_digest": "0c1a851c3b910553c95561f9c9dfaff025a36279fd3c410770eddc88a85fd332",
+      "source_ids": [
+        "218-space-calibration",
+        "218-space-sentinel"
+      ],
+      "body_words": 151,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Keeps early-data quality limits and all milestones distinct without declaring early images universally useless.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-is-open-satellite-data-free-to-use",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "answer",
+      "sha256": "6e92434f46d2eae057382b717ae2662eb084c0341a16e45b6a0400e498896d6d",
+      "source_digest": "a26aabea2796ee0db081358ccc9a9595d91d134b637c71e6da45803740343b51",
+      "source_ids": [
+        "218-space-access"
+      ],
+      "body_words": 150,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Distinguishes Sentinel data from portal material and the costs of computing, expertise and maintenance. No licence acceptance or raw-data redistribution is performed.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-revisit-and-latency-difference",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "answer",
+      "sha256": "f3de3af9beff257e2a25c1d2c5c0375df8fb81ad0eae591d83ca539639d4b7a2",
+      "source_digest": "05cbc2ad3bf3a69424c69402ad0926642dbc85b2c5219321fa42882c6e515486",
+      "source_ids": [
+        "218-space-rcm"
+      ],
+      "body_words": 155,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Separates acquisition opportunity, delivery delay and age at use. No general mission capability is converted to a guaranteed local schedule.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-space-service-on-earth-fr-ca",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "translation",
+      "sha256": "13bde80ddec318043fa61b0cd1a3592cd10dee6f83bcf04eb5306314f4acb089",
+      "source_digest": "bfa2b2c8655d9548a1d65a1aa109a4e1b2b11ebcc09eb4f9f260350ff41da41d",
+      "source_ids": [
+        "218-space-rcm",
+        "218-space-galileo-definition",
+        "218-space-galileo-reports",
+        "218-space-calibration",
+        "218-space-sentinel",
+        "218-space-renewal",
+        "218-space-access",
+        "218-space-plan",
+        "218-space-environment",
+        "218-space-reconfiguration"
+      ],
+      "body_words": 1877,
+      "translation_checks": {
+        "section_and_paragraph_counts": true,
+        "citation_identity_order": true,
+        "numeric_tokens_per_section": true
+      },
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Complete French-Canadian flagship reviewed against English. Preserves all section/paragraph counts and citation arrays; numeric tokens checked per section. Negations, conditional/planned states, issuer attribution, scope and uncertainty were read for semantic fidelity. Reviewed capability-to-service-to-user chain and complete translations. Contract, launch, calibration, service performance and user outcome retain separate meanings; hypothetical application tests are labelled.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-space-service-on-earth-es-419",
+      "edition": "space",
+      "path": "app/src/data/phase218/editions/space.json",
+      "kind": "translation",
+      "sha256": "63243403778197313aa4c94fe3a0293c9b818b7047ace0e1e4b5e47e1a205a1f",
+      "source_digest": "bfa2b2c8655d9548a1d65a1aa109a4e1b2b11ebcc09eb4f9f260350ff41da41d",
+      "source_ids": [
+        "218-space-rcm",
+        "218-space-galileo-definition",
+        "218-space-galileo-reports",
+        "218-space-calibration",
+        "218-space-sentinel",
+        "218-space-renewal",
+        "218-space-access",
+        "218-space-plan",
+        "218-space-environment",
+        "218-space-reconfiguration"
+      ],
+      "body_words": 1754,
+      "translation_checks": {
+        "section_and_paragraph_counts": true,
+        "citation_identity_order": true,
+        "numeric_tokens_per_section": true
+      },
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Complete Latin-American Spanish flagship reviewed against English. Preserves all section/paragraph counts and citation arrays; numeric tokens checked per section. Negations, conditional/planned states, issuer attribution, scope and uncertainty were read for semantic fidelity. Reviewed capability-to-service-to-user chain and complete translations. Contract, launch, calibration, service performance and user outcome retain separate meanings; hypothetical application tests are labelled.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-quantum-capability-and-digital-trust",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "analysis",
+      "sha256": "81d8ac289f119946e4b9a82253c669970031751b1f522e1960d91f50b10b8108",
+      "source_digest": "8d08e0bd869b9a4f0073e5c8a329c251ef3fc599ae904e91faea0d619946d8e5",
+      "source_ids": [
+        "218-trust-standards",
+        "218-trust-nist-project",
+        "218-trust-ibm-workflow",
+        "218-trust-riken-platform",
+        "218-trust-gsa-current",
+        "218-trust-gsa-guide",
+        "218-trust-canada",
+        "218-trust-vendors",
+        "218-trust-riken-incident",
+        "218-trust-riken-update"
+      ],
+      "body_words": 1808,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed workload evaluation and security-transition strands independently. Standards, purchases and system acceptance are not collapsed; RIKEN operational incident is not attributed to quantum computing.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-gsa-procurement-is-not-migration",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "case",
+      "sha256": "c6c7b1be17b2f1b6474aa04fbe5c68d492773f553d4df238c4b641a4f55ce992",
+      "source_digest": "40d53b5c64fd4fa7d211ff9df9bce68196072a047e3a7ccb3b456b4ca1762dbf",
+      "source_ids": [
+        "218-trust-gsa-guide",
+        "218-trust-gsa-current",
+        "218-trust-vendors",
+        "218-trust-standards"
+      ],
+      "body_words": 723,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Exact existing GSA Atlas identity retained. Buyer guidance and current acquisition mechanism support a framework, not a migrated-agency count or named-system acceptance.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-canada-pqc-roadmap-and-acceptance",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "case",
+      "sha256": "723220f89eaff2187a23902cb69d1d5fa50062cf3869ca83e21c7a056f49c75d",
+      "source_digest": "4fc29a3c33915869106b07ab4371c2d0b0398f8e7e857d8a5b4865dab8e69b0a",
+      "source_ids": [
+        "218-trust-canada",
+        "218-trust-vendors",
+        "218-trust-gsa-guide"
+      ],
+      "body_words": 763,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Planning/reporting and 2031/2035 milestones preserve non-classified Government of Canada scope. A passed deadline does not prove department compliance or failure; product support is not actual mitigation.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-riken-hybrid-research-and-service-risk",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "case",
+      "sha256": "030cc28c3a0a0e95a8eaeb02fda53d0170c459faf42b4e62664ab0177b30ab0f",
+      "source_digest": "2b17a02954756b4fed71c99954452271e2486e254504e6cf29891c76323ac907",
+      "source_ids": [
+        "218-trust-riken-platform",
+        "218-trust-ibm-workflow",
+        "218-trust-riken-incident",
+        "218-trust-riken-update",
+        "218-trust-nist-project"
+      ],
+      "body_words": 742,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Vendor-reported quantum-classical workflow is separated from independent advantage and complete economic evidence. November 17/20 English notices support the distinct suspension/investigation account, not a quantum cause or inferred resumption.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-quantum-benchmark-and-operating-service",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "comparison",
+      "sha256": "9e7a7e69664828d97d1bb815b0974e1aa455ca11b31a22a5f56124225c56f36b",
+      "source_digest": "0a1c680a6df3cae1fb57c625631c20bbf9a08abf640b3fcb2956625e9a81af94",
+      "source_ids": [
+        "218-trust-ibm-workflow",
+        "218-trust-riken-update",
+        "218-trust-riken-platform"
+      ],
+      "body_words": 615,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Performance reproduction and operational continuity use separate boundaries. The later incident does not invalidate the earlier experiment; no full cost or loss estimate is invented.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-standard-procurement-accepted-migration",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "comparison",
+      "sha256": "f6c6c465a367e74e8ad46d74f61d85ec3bd97577864178df540875fea9fe4569",
+      "source_digest": "91af6c66a921e228d83d3386c211285680c8d9b06ab528edea431352c097054b",
+      "source_ids": [
+        "218-trust-standards",
+        "218-trust-nist-project",
+        "218-trust-gsa-guide",
+        "218-trust-gsa-current",
+        "218-trust-canada",
+        "218-trust-vendors"
+      ],
+      "body_words": 607,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Compares standards, acquisition and acceptance as institutional stages, not US–Canada rankings. Sensitive internal acceptance evidence is distinguished from a public summary.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-does-pqc-need-quantum-computer",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "answer",
+      "sha256": "f012c7c1d1c8c79e3b7f9f14717e43f8f20876198c1411112fe7efdda2ae7689",
+      "source_digest": "1c1b6a3ba164177f56d198a77b9c71ee121f78cd474e00620cc0a83f1e10b5ac",
+      "source_ids": [
+        "218-trust-nist-project",
+        "218-trust-standards"
+      ],
+      "body_words": 165,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Correctly distinguishes cryptography used in ordinary digital systems from quantum computing hardware research; no migration certification.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-do-more-qubits-prove-advantage",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "answer",
+      "sha256": "30dfa83766dde38015b14ce3054313e98048a4ebd2a826333a6b21f82145d5de",
+      "source_digest": "cf2469e7be21c2c387d95467ba797be7f42f033eee5c778a8226ff4ec0cfb686",
+      "source_ids": [
+        "218-trust-ibm-workflow",
+        "218-trust-riken-platform"
+      ],
+      "body_words": 162,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Hardware count is not a complete workload comparison. Classical resources, output quality and buyer versus research acceptance conditions remain explicit.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-does-pqc-product-complete-migration",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "answer",
+      "sha256": "077270c475448d7ed33cd1fc122f84c316d725933615f6beca849e287bb5da74",
+      "source_digest": "83fcb1b90f025c49d656dc56ed0fc13195ad936aa361d43f287b9cb96b89db8a",
+      "source_ids": [
+        "218-trust-gsa-current",
+        "218-trust-canada"
+      ],
+      "body_words": 166,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Separates supported capability, enabled configuration, dependency coverage and bounded service acceptance.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-why-inventory-before-purchase",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "answer",
+      "sha256": "7c666c638d4c9576ac51d9bff14c0d5f7b5c859fe4f9050ea026a56eb16fd348",
+      "source_digest": "eab824f34597dc08be52b0d3349a9a14d51e916fc47df73d1432c4959749e4e4",
+      "source_ids": [
+        "218-trust-vendors",
+        "218-trust-gsa-guide"
+      ],
+      "body_words": 173,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Explains actionable ownership/dependencies without demanding impossible certainty before any purchase; discovery and implementation purchases retain different outcomes.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-quantum-capability-and-digital-trust-fr-ca",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "translation",
+      "sha256": "2b7a28e6f9abc5211bbec033e1ae59a617212554876e71bd1988e3635535d080",
+      "source_digest": "8d08e0bd869b9a4f0073e5c8a329c251ef3fc599ae904e91faea0d619946d8e5",
+      "source_ids": [
+        "218-trust-standards",
+        "218-trust-nist-project",
+        "218-trust-ibm-workflow",
+        "218-trust-riken-platform",
+        "218-trust-gsa-current",
+        "218-trust-gsa-guide",
+        "218-trust-canada",
+        "218-trust-vendors",
+        "218-trust-riken-incident",
+        "218-trust-riken-update"
+      ],
+      "body_words": 1906,
+      "translation_checks": {
+        "section_and_paragraph_counts": true,
+        "citation_identity_order": true,
+        "numeric_tokens_per_section": true
+      },
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Complete French-Canadian flagship reviewed against English. Preserves all section/paragraph counts and citation arrays; numeric tokens checked per section. Negations, conditional/planned states, issuer attribution, scope and uncertainty were read for semantic fidelity. Reviewed workload evaluation and security-transition strands independently. Standards, purchases and system acceptance are not collapsed; RIKEN operational incident is not attributed to quantum computing.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-quantum-capability-and-digital-trust-es-419",
+      "edition": "trust",
+      "path": "app/src/data/phase218/editions/trust.json",
+      "kind": "translation",
+      "sha256": "53ab4c78c6086bc07aadd4278a67a5bcc106c1004d400b65ffb49a5cd66367a2",
+      "source_digest": "8d08e0bd869b9a4f0073e5c8a329c251ef3fc599ae904e91faea0d619946d8e5",
+      "source_ids": [
+        "218-trust-standards",
+        "218-trust-nist-project",
+        "218-trust-ibm-workflow",
+        "218-trust-riken-platform",
+        "218-trust-gsa-current",
+        "218-trust-gsa-guide",
+        "218-trust-canada",
+        "218-trust-vendors",
+        "218-trust-riken-incident",
+        "218-trust-riken-update"
+      ],
+      "body_words": 1777,
+      "translation_checks": {
+        "section_and_paragraph_counts": true,
+        "citation_identity_order": true,
+        "numeric_tokens_per_section": true
+      },
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Complete Latin-American Spanish flagship reviewed against English. Preserves all section/paragraph counts and citation arrays; numeric tokens checked per section. Negations, conditional/planned states, issuer attribution, scope and uncertainty were read for semantic fidelity. Reviewed workload evaluation and security-transition strands independently. Standards, purchases and system acceptance are not collapsed; RIKEN operational incident is not attributed to quantum computing.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-homes-cities-and-daily-life",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "analysis",
+      "sha256": "9253708bee9cd65c99c478cfebfea06d6a9dc9b2f7c5a285740bd17feb68dd5f",
+      "source_digest": "6e3ba58f8806f6a5d5f00a8329cd56a6687793b4a0a7930ece6d1099eef88746",
+      "source_ids": [
+        "218-housing-monthly",
+        "218-housing-need",
+        "218-housing-households",
+        "218-housing-auckland-opening",
+        "218-housing-auckland-planning",
+        "218-housing-seestadt-groups",
+        "218-housing-auckland-cost",
+        "218-housing-jakarta-planning",
+        "218-housing-jakarta-loan",
+        "218-housing-seestadt-report"
+      ],
+      "body_words": 1830,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Reviewed construction-to-household chain and complete translations. Toronto 2025 figures match the root-reproduced feature; flows/stocks, CMA/municipality, matched partial years, affordability and planning capacity remain distinct. Dataset admission remains separate.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-seestadt-place-and-household-outcomes",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "case",
+      "sha256": "bccbc8251b5f5b0b1fc2cb0e6c4432be6547f02f8cb548f5dfd5d250c9a52029",
+      "source_digest": "7720cbaed412394b1e797295746abbda86f4c05861c7326ef69b48ba6a5f374e",
+      "source_ids": [
+        "218-housing-seestadt-groups",
+        "218-housing-seestadt-report",
+        "218-housing-need",
+        "218-housing-seestadt-downloads"
+      ],
+      "body_words": 726,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Exact Seestadt identity retained. Developer-reported 2024 satisfaction and 2025 mobility observations are attributed and not treated as independent causal or equal-benefit findings; current download version is distinguished.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-auckland-rail-opening-and-city-delivery",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "case",
+      "sha256": "99f1a821ed62422f9b97095abb54ec85131e697220933cf0ef4e58cad667e6f1",
+      "source_digest": "21fe5534b240220d276f6f6bc2dfc0206fbb9ab0afcd227ae9c3ab6665ffe043",
+      "source_ids": [
+        "218-housing-auckland-opening",
+        "218-housing-auckland-cost",
+        "218-housing-auckland-trips",
+        "218-housing-auckland-planning"
+      ],
+      "body_words": 708,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Exact CRL identity retained. September opening, network boardings, reported NZ$5.5 billion amount and planning consultation retain different scopes. Construction disruption is acknowledged without invented losses or housing benefits.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-jakarta-land-scope-and-connected-service",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "case",
+      "sha256": "77debcd3f27ddeda83bde2fc6c634deca6fb48864e31b1a9dcfe5944036210c3",
+      "source_digest": "88f850f6c6cd7f47a0308789f3e1f217b325e9c2c0ba7a3e2fa8056a29c98fdf",
+      "source_ids": [
+        "218-housing-jakarta-opening",
+        "218-housing-jakarta-loan",
+        "218-housing-jakarta-planning",
+        "218-housing-need"
+      ],
+      "body_words": 717,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Exact north–south identity retained. March 2023 ¥87.9 billion loan is not whole-project cost; land-driven revision and separate 2A/2B scopes are preserved. No East–West financing or completed cooperation outcomes imported.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-housing-flows-stocks-and-stages",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "comparison",
+      "sha256": "e9f3730e0fc49c0c92dea587adea70ab403b03b3829da01209ba23d8d02f390c",
+      "source_digest": "b9638b6074e7ac4fc3f005b289391202abab3eca69334c0e0acb64e0f2f1b7e0",
+      "source_ids": [
+        "218-housing-monthly",
+        "218-housing-auckland-planning",
+        "218-housing-auckland-opening",
+        "218-housing-households",
+        "218-housing-need"
+      ],
+      "body_words": 613,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Correctly sums flows and uses period-end stock. No aggregate completions/starts conversion rate, duration, policy effect or cross-country numerical comparison.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-district-first-and-network-retrofit",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "comparison",
+      "sha256": "e8f0c9ed460d007d486788365d7b75d8daaec02a3ff357d399fb7a645f46080a",
+      "source_digest": "60124273317b129f81a1620276b2b5d9fdfeb21e173fe4654bd94fc3ced8f6f7",
+      "source_ids": [
+        "218-housing-seestadt-groups",
+        "218-housing-auckland-cost",
+        "218-housing-jakarta-loan",
+        "218-housing-auckland-opening",
+        "218-housing-auckland-planning",
+        "218-housing-seestadt-report",
+        "218-housing-auckland-trips",
+        "218-housing-jakarta-planning"
+      ],
+      "body_words": 616,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Compares starting conditions, sequence, burdens and responsibility rather than ranking unlike satisfaction, boarding and planning measures.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-can-completions-exceed-starts",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "answer",
+      "sha256": "bf6941c2b4bdc3eabdfbf0dffef91d4169a9e1f3e63118015f6fe236cd710064",
+      "source_digest": "49ab9564fc51c7afa72e8c452cded8dade9abdd3ba830774c7bf048965aedf8c",
+      "source_ids": [
+        "218-housing-monthly"
+      ],
+      "body_words": 169,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Directly explains different building cohorts and why ratio above 100% is not a cohort conversion result; no efficiency or policy inference.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-do-housing-counts-measure-affordability",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "answer",
+      "sha256": "877a828c154b5210f5e7cf4532e3838c98c27c7eddfc6c900882a96b7baf02df",
+      "source_digest": "a06caaff50f56a9b69d74b50b0c62057d82ab6591ecec993840fd118829cd887",
+      "source_ids": [
+        "218-housing-need",
+        "218-housing-households",
+        "218-housing-monthly"
+      ],
+      "body_words": 161,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Preserves CMHC's two-part core-housing-need distinction rather than equating it with all households at the shelter-cost threshold.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-do-new-stations-create-homes",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "answer",
+      "sha256": "9cea1fa4a4e46a19baede7bead58cb7d9a61933457695222635add1252d1d957",
+      "source_digest": "94312980a2f180ad8250d385b00c2b2ba39357b283a34adc5a17a1a2a704a920",
+      "source_ids": [
+        "218-housing-auckland-opening",
+        "218-housing-auckland-planning"
+      ],
+      "body_words": 161,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Separates transport opening, consultation, adopted rules, construction and household outcomes; modeled floor area is not built dwellings.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-compare-partial-year-housing",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "answer",
+      "sha256": "b9fae3c99c5c4d6c2dfdb77ce996de4933f5762e528729f7a0171856e0f8d7d1",
+      "source_digest": "49ab9564fc51c7afa72e8c452cded8dade9abdd3ba830774c7bf048965aedf8c",
+      "source_ids": [
+        "218-housing-monthly"
+      ],
+      "body_words": 158,
+      "translation_checks": null,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Uses January–October matched periods and October stocks, retaining full-year and partial-year observations without annualizing.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-homes-cities-and-daily-life-fr-ca",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "translation",
+      "sha256": "b24f3136138c4949267347a3a15ff573fb6e7f596b006efaeed43881fd3f07ca",
+      "source_digest": "6e3ba58f8806f6a5d5f00a8329cd56a6687793b4a0a7930ece6d1099eef88746",
+      "source_ids": [
+        "218-housing-monthly",
+        "218-housing-need",
+        "218-housing-households",
+        "218-housing-auckland-opening",
+        "218-housing-auckland-planning",
+        "218-housing-seestadt-groups",
+        "218-housing-auckland-cost",
+        "218-housing-jakarta-planning",
+        "218-housing-jakarta-loan",
+        "218-housing-seestadt-report"
+      ],
+      "body_words": 1874,
+      "translation_checks": {
+        "section_and_paragraph_counts": true,
+        "citation_identity_order": true,
+        "numeric_tokens_per_section": true
+      },
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Complete French-Canadian flagship reviewed against English. Preserves all section/paragraph counts and citation arrays; numeric tokens checked per section. Negations, conditional/planned states, issuer attribution, scope and uncertainty were read for semantic fidelity. Reviewed construction-to-household chain and complete translations. Toronto 2025 figures match the root-reproduced feature; flows/stocks, CMA/municipality, matched partial years, affordability and planning capacity remain distinct. Dataset admission remains separate.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "id": "218-homes-cities-and-daily-life-es-419",
+      "edition": "housing",
+      "path": "app/src/data/phase218/editions/housing.json",
+      "kind": "translation",
+      "sha256": "056f4be029fb2ea34d0db5d7d93e58d60ec71676ac215856795bdbca11311a1f",
+      "source_digest": "6e3ba58f8806f6a5d5f00a8329cd56a6687793b4a0a7930ece6d1099eef88746",
+      "source_ids": [
+        "218-housing-monthly",
+        "218-housing-need",
+        "218-housing-households",
+        "218-housing-auckland-opening",
+        "218-housing-auckland-planning",
+        "218-housing-seestadt-groups",
+        "218-housing-auckland-cost",
+        "218-housing-jakarta-planning",
+        "218-housing-jakarta-loan",
+        "218-housing-seestadt-report"
+      ],
+      "body_words": 1691,
+      "translation_checks": {
+        "section_and_paragraph_counts": true,
+        "citation_identity_order": true,
+        "numeric_tokens_per_section": true
+      },
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Complete Latin-American Spanish flagship reviewed against English. Preserves all section/paragraph counts and citation arrays; numeric tokens checked per section. Negations, conditional/planned states, issuer attribution, scope and uncertainty were read for semantic fidelity. Reviewed construction-to-household chain and complete translations. Toronto 2025 figures match the root-reproduced feature; flows/stocks, CMA/municipality, matched partial years, affordability and planning capacity remain distinct. Dataset admission remains separate.",
+      "editorial_checks": [
+        "distinct_reader_question_and_substantive_explanation",
+        "material_claim_scope_and_source_attribution",
+        "observation_publication_and_plan_dates",
+        "interpretation_distinguished_from_observed_outcome",
+        "no_new_data_admission_or_independent_review_claim"
+      ],
+      "independent_human_review": false
+    }
+  ]
+}
