@@ -1,0 +1,643 @@
+{
+  "phase": 219,
+  "scope": "Bounded research and editorial drafting for dependable-energy and homes-and-journeys",
+  "inspection_date": "2026-11-30",
+  "timezone": "America/Cambridge_Bay",
+  "review_completed_utc": "2026-11-30T08:30:55Z",
+  "reviewer_type": "AI author self-review; not independent human, subject-matter or native-language review",
+  "status": "Editorial drafts complete with stated limits; parent integration, full validation and release gates remain separate",
+  "deliverables": {
+    "new_english_guides": 2,
+    "new_english_comparisons": 6,
+    "new_english_answers": 12,
+    "new_english_investigations": 4,
+    "substantive_existing_case_revisions": 8,
+    "full_translations": 4,
+    "total": 36,
+    "new_project_identities": 0,
+    "english_words": 24421,
+    "total_words": 34924
+  },
+  "source_inspections": [
+    {
+      "id": "219-energy-eia-capacity",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=101&t=3",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Definitions of power, energy, seasonal capability and net generation.",
+      "limits": "Definitions are not an asset-level operating record."
+    },
+    {
+      "id": "219-energy-eia-grid",
+      "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Generation, transmission, distribution and system operation.",
+      "limits": "General explanation, not a local connection assessment."
+    },
+    {
+      "id": "219-energy-queues",
+      "url": "https://emp.lbl.gov/queues/",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-06",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "End-2025 interconnection snapshot and study/cost-allocation process.",
+      "limits": "Landing page inspected; workbook not reproduced. Entries are proposed projects."
+    },
+    {
+      "id": "219-energy-hornsdale-operation",
+      "url": "https://arena.gov.au/knowledge-bank/neoen-hornsdale-power-reserve-expansion-hprx-operations-report-h12023/",
+      "inspected_date": "2026-11-30",
+      "published_date": "2023-10-25",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Operator extract explains inverter headroom and response settings.",
+      "limits": "Historical reporting interval; not November 2026 availability. Date is page update."
+    },
+    {
+      "id": "219-energy-hornsdale-aer",
+      "url": "https://www.aer.gov.au/publications/reports/compliance/aer-v-hornsdale-power-reserve-pty-ltd-2022-fca-738",
+      "inspected_date": "2026-11-30",
+      "published_date": "2022-06-28",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Regulator summary of a court finding concerning 2019 service offers.",
+      "limits": "Specific historical breach, not continuing incapacity."
+    },
+    {
+      "id": "219-energy-hinkley-target",
+      "url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-02-20",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Issuer's Unit 1 operational target of 2030.",
+      "limits": "A target, not generation, final cost or regulatory permission."
+    },
+    {
+      "id": "219-energy-hinkley-onr",
+      "url": "https://www.onr.org.uk/our-work/what-we-regulate/new-reactors/construction/hinkley-point-c",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Licensee identity and staged construction, installation and commissioning permissioning.",
+      "limits": "Page mixes historical overview wording with dated links; no future permission inferred."
+    },
+    {
+      "id": "219-energy-hinkley-fire",
+      "url": "https://www.onr.org.uk/news/all-news/2026/11/hinkley-point-c-organisations-demonstrate-fire-safety-compliance-to-onr",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-11-16",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Five MEH alliance organisations complied with fire notices; further trials and monitoring continue.",
+      "limits": "Construction fire arrangements, not reactor operating acceptance. Page updated November 19."
+    },
+    {
+      "id": "219-energy-hinkley-nao",
+      "url": "https://www.nao.org.uk/reports/hinkley-point-c/",
+      "inspected_date": "2026-11-30",
+      "published_date": "2017-06-23",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Independent historical assessment of the deal and consumer risk.",
+      "limits": "2017 analysis is not a current cost forecast."
+    },
+    {
+      "id": "219-energy-hinkley-finance",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2017/06/Hinkley-Point-C.pdf",
+      "inspected_date": "2026-11-30",
+      "published_date": "2017-06-23",
+      "method": "Official-source search extract of report paragraphs 1.16–1.17",
+      "observed": "Paragraphs 1.16–1.17 discuss financing costs and risk allocation.",
+      "limits": "Historical counterfactual analysis; no contemporary tariff comparison reproduced."
+    },
+    {
+      "id": "219-energy-sitec-service",
+      "url": "https://www.bchydro.com/news/press_centre/news_releases/2025/site-c-full-operation.html",
+      "inspected_date": "2026-11-30",
+      "published_date": "2025-08-09",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Sixth unit in service, with remaining construction and deficiency work.",
+      "limits": "Owner milestone; not a complete operating-year reliability series or final closeout."
+    },
+    {
+      "id": "219-energy-sitec-budget",
+      "url": "https://news.gov.bc.ca/releases/2021PREM0014-000342",
+      "inspected_date": "2026-11-30",
+      "published_date": "2021-02-26",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Historical decision, oversight changes and revised construction programme.",
+      "limits": "Government rationale is not independent proof of value for money."
+    },
+    {
+      "id": "219-energy-sitec-report",
+      "url": "https://www.sitecproject.com/sites/default/files/SiteC-Semi-Annual-Progress-Report-1-Oct2025-Mar2026_0.pdf",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Executive summary and sections 6.2–6.5 of the exact 103-page owner report: March 31 expenditure, completion forecast, financing and operational transition.",
+      "limits": "Rounded owner-reported project figures are not final outturn, constant-price comparators or November 2026 actuals. Publication date was not established."
+    },
+    {
+      "id": "219-energy-hybrit-storage",
+      "url": "https://www.hybritdevelopment.se/en/hybrit-large-scale-storage-of-fossil-free-hydrogen-gas-successfully-proven/",
+      "inspected_date": "2026-11-30",
+      "published_date": "2025-02-27",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Pilot storage and variable-cost optimisation account.",
+      "limits": "Issuer's pilot findings, not industrial cost or continuous output acceptance."
+    },
+    {
+      "id": "219-energy-hybrit-extension",
+      "url": "https://www.hybritdevelopment.se/en/vattenfall-decision-on-extended-operation-of-hybrits-pilot-facility-for-fossil-free-hydrogen-storage-in-lulea/",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-02-24",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Temporary pilot permit extended until 2031; intermittent campaign context.",
+      "limits": "Not an investment or commissioning decision for the separate industrial demonstration."
+    },
+    {
+      "id": "219-energy-hybrit-audit",
+      "url": "https://www.riksrevisionen.se/en/audits/audit-reports/2025/lkabs-transition---planning-for-a-new-value-chain.html",
+      "inspected_date": "2026-11-30",
+      "published_date": "2025-05-19",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Independent assessment of commercial planning and uncertain electricity/product assumptions.",
+      "limits": "Historical audit, not evidence that a deferred decision remains unchanged today."
+    },
+    {
+      "id": "219-energy-demand",
+      "url": "https://www.energy.gov/cmei/femp/federal-demand-flexibility",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Demand response, time-varying pricing and load management.",
+      "limits": "Federal-site guidance; eligibility and terms require the actual local programme."
+    },
+    {
+      "id": "219-energy-funding",
+      "url": "https://ppp.worldbank.org/insufficient-funds",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Distinguishes finance raised initially from funding revenues.",
+      "limits": "Historical aggregate estimates not used as current measurements."
+    },
+    {
+      "id": "219-homes-need",
+      "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/core-housing-need/identifying-core-housing-need",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Adequacy, suitability and affordability definition, including the second test of available acceptable local housing.",
+      "limits": "Definition is not a construction outcome or a combined housing-and-transport affordability metric."
+    },
+    {
+      "id": "219-homes-seestadt-eva",
+      "url": "https://www.seestadt.at/de/blog/post/19112026-eva-reporting-2026",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-11-19",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Developer's indicator account with observations from 2024 and 2025.",
+      "limits": "Issuer summary; underlying survey sample and independent household-level reproduction not established."
+    },
+    {
+      "id": "219-homes-seestadt-groups",
+      "url": "https://www.seestadt.at/de/leben/wohnen/baugruppen",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Self-organized housing groups and participation in planning and management.",
+      "limits": "Institutional description, not controlled evidence of affordability or equal access."
+    },
+    {
+      "id": "219-homes-auckland-opening",
+      "url": "https://www.beehive.govt.nz/release/crl-opening-puts-auckland-track-future",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-09-11",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Opening announcement with passenger services beginning September 13.",
+      "limits": "Opening does not establish long-run reliability or housing outcomes."
+    },
+    {
+      "id": "219-homes-auckland-trips",
+      "url": "https://www.beehive.govt.nz/release/city-rail-link-one-million-trips-and-counting",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-09-30",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "First two weeks of Auckland rail-network boardings after opening.",
+      "limits": "Network boardings, not unique people, CRL-only ridership or a causal housing result."
+    },
+    {
+      "id": "219-homes-auckland-planning",
+      "url": "https://www.beehive.govt.nz/release/unlocking-auckland-city-centre-after-city-rail-link",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-09-18",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Consultation proposals and modeled development capacity.",
+      "limits": "Proposed rules and modeled capacity are not enacted permission or built dwellings."
+    },
+    {
+      "id": "219-homes-auckland-audit",
+      "url": "https://ao.parliament.nz/2025/city-rail-link-follow-up",
+      "inspected_date": "2026-11-30",
+      "published_date": "2025-06-16",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Independent audit office's recommendations for measurable benefits and accountable reporting.",
+      "limits": "The office explicitly says it did not audit the council response reproduced with the follow-up."
+    },
+    {
+      "id": "219-homes-auckland-governance",
+      "url": "https://www.cityraillink.co.nz/crl-ltd-governance",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Crown/council ownership and project interfaces with Auckland Transport and KiwiRail.",
+      "limits": "Governance description, not a current measured outcome or every operating contract."
+    },
+    {
+      "id": "219-homes-auckland-closeout",
+      "url": "https://www.cityraillink.co.nz/media-centre",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-10-02",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Dated release describes the organization moving into final project closeout after opening.",
+      "limits": "Page contains many dated releases; this account uses the October 2 entry, not all page content."
+    },
+    {
+      "id": "219-homes-jakarta-loan",
+      "url": "https://www.jica.go.jp/oda/project/IP-585/?wovn=en",
+      "inspected_date": "2026-11-30",
+      "published_date": "2023-03",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Exact north–south loan scope, depot-land-driven route change and Phase 2B exclusion.",
+      "limits": "Japanese original inspected; machine-translation warning retained. Loan amount is not total project cost."
+    },
+    {
+      "id": "219-homes-jakarta-integration",
+      "url": "https://www.jica.go.jp/english/information/press/2026/20260831_14.html",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-09-02",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "August 26 agreement for planned 36-month coordination and feeder-interchange work.",
+      "limits": "Agreement objectives are not completed integration or measured household benefits."
+    },
+    {
+      "id": "219-homes-rem-finance",
+      "url": "https://cib-bic.ca/en/projects/enabling-housing-supply/reseau-express-metropolitain-rem/",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Investment/loan scope, main network open and future extensions distinguished.",
+      "limits": "Investment is not total project cost; incremental trip figure is a forecast, not observed use."
+    },
+    {
+      "id": "219-homes-rem-agreements",
+      "url": "https://rem.info/fr/communiques/publication-ententes-gestion-realisation-integration-rem",
+      "inspected_date": "2026-11-30",
+      "published_date": "2018-04-23",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Historical allocation of construction, operating and integration roles and ridership-linked payments.",
+      "limits": "Original agreement description; current numerical contract terms not inferred."
+    },
+    {
+      "id": "219-homes-rem-fares",
+      "url": "https://www.artm.quebec/indexation-grilles-tarifaires-2026-2027/",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-06-26",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "July 1 effective fare/product changes and withdrawal of South Shore REM transitional tickets.",
+      "limits": "Dated fare notice is not household affordability evidence or a complete current itinerary quote."
+    },
+    {
+      "id": "219-homes-rem-zones",
+      "url": "https://www.artm.quebec/grille-tarifaire/",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "All-modes products and geographic zones for Montréal-region journeys.",
+      "limits": "No fare prices reproduced; traveler must use exact current zones, eligibility and product."
+    },
+    {
+      "id": "219-homes-tfl-periods",
+      "url": "https://data.london.gov.uk/dataset/public-transport-journeys-by-type-of-transport-ep8ow",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-11-02",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Metadata warns about unequal reporting periods and mode-specific counting methods.",
+      "limits": "Metadata only in this editorial review; no new observation series reproduced in these readings."
+    },
+    {
+      "id": "219-homes-funding",
+      "url": "https://ppp.worldbank.org/insufficient-funds",
+      "inspected_date": "2026-11-30",
+      "published_date": null,
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Distinguishes initial finance from revenues supporting a service.",
+      "limits": "General framework; no actual contract terms or current global estimates inferred."
+    },
+    {
+      "id": "219-homes-construction",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410015401",
+      "inspected_date": "2026-11-30",
+      "published_date": "2026-11-18",
+      "method": "Official primary-source text retrieval; exact bounded sections or metadata described below",
+      "observed": "Table metadata identifies monthly construction measures and CMA geography; historical correction notice retained.",
+      "limits": "No observations reproduced in these readings. CMHC-specific reuse terms remain applicable to numerical data."
+    }
+  ],
+  "bounded_retrieval_limits": [
+    {
+      "url": "https://www.onr.org.uk/publications/regulatory-reports/site-specific-reports/project-assessment-reports/2026/10/pr-01657",
+      "inspected_date": "2026-11-30",
+      "result": "Text reader returned unsupported DOCX content type.",
+      "disposition": "Not used as evidence of a new installation permission. Dated index link alone was not promoted into a retrieved decision."
+    },
+    {
+      "url": "https://rem.info/en/plan-trip/accessibility",
+      "inspected_date": "2026-11-30",
+      "result": "No usable text record retained for the attempted route.",
+      "disposition": "Not cited. No claimed station or route accessibility inspection."
+    }
+  ],
+  "editorial_boundaries": [
+    "No Phase218 historical article or evidence fixture overwritten.",
+    "All eight revision_of identities, country, region and canonical_route values checked against Phase218.",
+    "No exact project stage, cycle decision, dataset admission, independent review, reader session, social posting or launch inferred.",
+    "CMHC construction series referenced only for measure definitions/metadata; no private raw input or observed numerical table copied into the two edition files.",
+    "Named source-derived facts summarized briefly; extended exposition is original analytical framing and explicitly synthetic examples, not copied source narrative.",
+    "Publication, observation, inspection, issuance and effective dates remain distinct."
+  ],
+  "local_checks": {
+    "status": "passed",
+    "checks": [
+      "JSON parse for both files",
+      "Declared kind counts 16 English and two translations each",
+      "All type-specific word floors using phase217-contract wordCount",
+      "Source IDs resolve within their edition",
+      "All related slugs resolve within the two-edition inventory",
+      "Exact historical case bindings",
+      "Six complete comparison_boundary objects",
+      "No repeated long paragraphs across unrelated English readings",
+      "Translations match all guide sections, paragraph counts and citation arrays"
+    ],
+    "not_performed": [
+      "Whole-site build",
+      "Parent integration/source review",
+      "Hosted checks",
+      "External review or reader testing"
+    ]
+  },
+  "records": [
+    {
+      "id": "219-energy-buying-dependable-service",
+      "sha256": "07d450df20bccd7c713c330a3c0e18d15e4e3d150d8173e927d74984fe3f1c19",
+      "word_count": 2576,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Service specification leads the guide; construction, connection, recurring cost and recovery stay separate. Synthetic calculations are labeled and named records retain their dates."
+    },
+    {
+      "id": "219-energy-storage-and-demand",
+      "sha256": "ebd170eaa849745d063fb046777da1426efeb51287144bdae3ddb87d700a96d9",
+      "word_count": 786,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Compares the same workshop task and deadline; customer-side labor, recharge and fallback are included without claiming a measured saving."
+    },
+    {
+      "id": "219-energy-price-and-service",
+      "sha256": "d78e0c95cbc57a8d7c414509499beea043473d40671f5e803e6ac5992923551d",
+      "word_count": 785,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Separates energy price, delivery profile, customer payment and total resource boundary. Historical financing analysis is not used as a current price forecast."
+    },
+    {
+      "id": "219-energy-build-or-recover",
+      "sha256": "745f841dd5fac3177f5796c19765e0fe4866a3e607aeb12a56010b6e9d22e49b",
+      "word_count": 776,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Separates prevention, restoration and fallback. Synthetic interruptions do not become an asset-specific reliability diagnosis."
+    },
+    {
+      "id": "219-energy-can-demand-shift",
+      "sha256": "4cf8a3d04917b8acdb3c938bc36a834becdc504276fdcb7c676d06e8b115ef2d",
+      "word_count": 300,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Opening answer distinguishes shifting from reducing energy; 6 MWh is a labeled illustrative task and no emissions saving is inferred."
+    },
+    {
+      "id": "219-energy-cost-boundary-question",
+      "sha256": "fb1410dd909d07b1d9583fa80ba701b772ccf5008f00363d657229d86dc0c726",
+      "word_count": 294,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Five-year arithmetic is correct under stated exclusions: 50 + 5×5 = 75 and 60 + 2×5 = 70. No real investment is ranked."
+    },
+    {
+      "id": "219-energy-capacity-question",
+      "sha256": "954bbc60545b2bde81e5e2ca206ad6d543a24d32d3ad1bc08e62c3b6699473af",
+      "word_count": 264,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Power and energy remain distinct; 3 MW × 2 h = 6 MWh is arithmetic rather than design acceptance."
+    },
+    {
+      "id": "219-energy-opening-question",
+      "sha256": "66104934efa054bde5cceb2de6be268480210e20d5d84ed75fd6d813aa08b414",
+      "word_count": 270,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Site C's owner milestone remains distinct from project closeout and an annual operating series."
+    },
+    {
+      "id": "219-energy-availability-question",
+      "sha256": "3b8811e31697c03f581cc8d59681b244ea57b911c8d21d8acca2c944ed56bca1",
+      "word_count": 272,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Synthetic 100-hour, four-hour-loss example gives 96 percent availability while preserving event-pattern differences."
+    },
+    {
+      "id": "219-energy-pilot-question",
+      "sha256": "b0ec92da93b11c4e71a860968531496dfa563156455c53883cb839b814d3062e",
+      "word_count": 258,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Pilot findings, permit and industrial acceptance remain separate; no extrapolated commercial saving."
+    },
+    {
+      "id": "219-energy-who-pays-for-delay",
+      "sha256": "e90a73031bca31c1e695dcd9180425b3dc69494f8e0cdbcda9ad6c7a0ab5ead5",
+      "word_count": 1408,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Distinguishes paid costs from counterfactual loss and written allocation from practical recovery; factory example is hypothetical."
+    },
+    {
+      "id": "219-energy-industrial-buffer",
+      "sha256": "3c6c8028db092407b1120a32147c033d5e050673b09aacb0eb8c1702b2c3f610",
+      "word_count": 1414,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Inventory, transfer rate, replenishment and accepted output are treated as different constraints; no industrial design or qualification claim."
+    },
+    {
+      "id": "219-energy-hornsdale-obligation",
+      "sha256": "53f38df77a560ab0beff1b16f5f572f37ef31e73d35ffac454590bfcfa23dcef",
+      "word_count": 731,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Keeps the 2019 breach and 2023 operating context historical, adding a concrete service-obligation analysis without alleging current failure."
+    },
+    {
+      "id": "219-energy-hinkley-obligations",
+      "sha256": "2d772881c9ac7da8449385deecced912d1aca22db9886f33792778e0c9c9ae68",
+      "word_count": 730,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Adds the exact November16 fire-notice compliance scope and ongoing trials, not reactor acceptance. Schedule and regulatory permissions remain separate."
+    },
+    {
+      "id": "219-energy-sitec-handover",
+      "sha256": "e7cf02dd7909ddc1b69bd2a081ea56874e1890a337d211078f2da1af3d680c63",
+      "word_count": 714,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Rounded March31 owner figures are reconciled as actual plus remaining forecast, not November actuals or final whole-life cost. Handover analysis is additive."
+    },
+    {
+      "id": "219-energy-hybrit-buffer",
+      "sha256": "7b7a1715090b6a8bef3d54170e669f9ad4a0aab416b57f6ffbd8519b4410d899",
+      "word_count": 727,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Preserves the Luleå pilot versus industrial demonstration distinction and adds a production-obligation view without claiming a new investment decision."
+    },
+    {
+      "id": "219-energy-buying-dependable-service-fr",
+      "sha256": "6be6b33260b86a3263fc89d6aea5f6846e799b37393bbda5ef80dee24e12bd5a",
+      "word_count": 2774,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "AI self-review found all ten sections and thirty paragraphs translated with matched citations, arithmetic, dates and qualifications; no human/native-language review claimed."
+    },
+    {
+      "id": "219-energy-buying-dependable-service-es",
+      "sha256": "e4ff37bc965569cf9c857e7a0a7877ad080ee013fe2c0495a1a649278779b6ca",
+      "word_count": 2664,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "AI self-review checked full ten-section translation, numerical examples and distinction between service promise and capacity; no independent language certification."
+    },
+    {
+      "id": "219-homes-complete-household-journey",
+      "sha256": "f834e9dca2b29895cbf3e9b8ec7f276866413b57c454e6cfcf3eea602f3650d4",
+      "word_count": 2531,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Complete household task leads the guide; quality, cash cost, time and access remain separate. Synthetic budget does not redefine official housing need."
+    },
+    {
+      "id": "219-homes-rent-and-travel",
+      "sha256": "01bf5702c36937181bf1b7bf06fa7f4e2d3e6d2f9221a3702f7fbcb2f1ea44ea",
+      "word_count": 776,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Same-household comparison distinguishes avoidable from continuing costs; invented totals 1150 and 1130 are arithmetically correct and not local price observations."
+    },
+    {
+      "id": "219-homes-fast-or-frequent",
+      "sha256": "b514c2b22f1c1a41ad4c922bceb4f7088e43e747baa9e1c8947cf8b9d01ae572",
+      "word_count": 763,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Door-to-door components and return/recovery windows replace a station-to-station ranking; waiting-time assumptions are explicit."
+    },
+    {
+      "id": "219-homes-boardings-and-access",
+      "sha256": "7c8748ba2cab753a17989d2808ae40f763ea7524e5252acf2b8cfa33f984fe6f",
+      "word_count": 741,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Boardings, unique people and access are distinct; opening windows and unequal periods are retained rather than treated as causal evidence."
+    },
+    {
+      "id": "219-homes-affordability-question",
+      "sha256": "049efc931b8ad12e68051d6f56cb435fd3bfba31f4a43fcf6d0853e25d465a07",
+      "word_count": 260,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Rejects the unsupported inference from transit opening to housing affordability while naming the needed household evidence."
+    },
+    {
+      "id": "219-homes-boardings-question",
+      "sha256": "939a65a54d7decf89a62ffd5f88f6554153da18ad6e12d539ad42dbc86e5661e",
+      "word_count": 244,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Preserves network boardings and bounded initial window; does not infer unique people or CRL-only use."
+    },
+    {
+      "id": "219-homes-completion-question",
+      "sha256": "34513fe2ef7d8ddeaac95dedcae297d9e0fdabc0e8c1352d974cf562dee7758c",
+      "word_count": 277,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Separates aggregate monthly flows, period-end stock and linked cohorts; no CMHC numerical observations copied into the reading."
+    },
+    {
+      "id": "219-homes-door-to-door-question",
+      "sha256": "27243066ccefa65f6bb05dde65b6225dadc5afa0d6bc033437151fef0a08cd36",
+      "word_count": 272,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Synthetic transfer example explains schedule dependency without presenting current travel advice."
+    },
+    {
+      "id": "219-homes-loan-question",
+      "sha256": "c75ef984426cd4a0d8c785b1cb7609306248aef98e81aef7ccd6afe57a33a59d",
+      "word_count": 276,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Exact financing object and repayment funding remain separate from total cost, with no unsupported currency comparison."
+    },
+    {
+      "id": "219-homes-survey-question",
+      "sha256": "3a43daea62fce1f55b2b1b0e3ec56aabf1213b800c13d274c7722563c5e4050a",
+      "word_count": 258,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Respondent experience is not treated as causal evidence or the experience of excluded households."
+    },
+    {
+      "id": "219-homes-station-to-household",
+      "sha256": "92c5f52908a4661b65dc6c7dfb7dd34f339725f07d3d44ff39fc3b806147e0fb",
+      "word_count": 1419,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Land, permission, servicing, construction, occupancy and household outcome have distinct evidence requirements; proposed capacity is not built dwellings."
+    },
+    {
+      "id": "219-homes-feeder-responsibility",
+      "sha256": "116f4978bac73e43e4d9566e6b1a3dd5b1927c90f7c3dc2490a2de18dd88a213",
+      "word_count": 1421,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Access, fares, information, funding and recovery are mapped to interfaces. Proposed real reader tests are not represented as completed."
+    },
+    {
+      "id": "219-homes-seestadt-participation",
+      "sha256": "3ce284a88aef0d3a5ac67ae1db3af9d9266fc601fe83d720d1008ec406050679",
+      "word_count": 722,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Adds participation obligations and selection boundaries; developer observations retain 2024/2025 dates and no causal affordability claim."
+    },
+    {
+      "id": "219-homes-auckland-benefits",
+      "sha256": "d16c9123243d461d274918a2c15eb375448dfd9f6b4f702d673fd94e6452f22b",
+      "word_count": 709,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Audit Office recommendations remain separate from its explicitly unaudited council response; project closeout is not completion of wider benefits."
+    },
+    {
+      "id": "219-homes-jakarta-interfaces",
+      "sha256": "577c4b7ad55804d6e53b62c60d9136935e746473e84876b6d8bf9cb75725a45e",
+      "word_count": 726,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Exact north–south loan and Phase2B exclusion preserved; 2026 coordination is planned work, not delivered integration."
+    },
+    {
+      "id": "219-homes-rem-journey-contract",
+      "sha256": "dbbb0fdd70d8c1c83d135871c5d1657c2a6d4a543d8a0b194fd8782a4476d072",
+      "word_count": 721,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "July1 fare-product transition adds a real service dimension without quoting an inapplicable personal fare or relabeling investment as total cost."
+    },
+    {
+      "id": "219-homes-complete-household-journey-fr",
+      "sha256": "c83b595f0a3a888ccf03d88a0f6af53424713a1a5087b1fc71268608c01fb728",
+      "word_count": 2583,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Full ten-section, thirty-paragraph guide translation preserves synthetic budgets, measure boundaries and CMHC/SCHL meaning; AI review only."
+    },
+    {
+      "id": "219-homes-complete-household-journey-es",
+      "sha256": "798381dfbc332d15726c12324cc6963c0ae646cc9720ff21358a5694b24e99d5",
+      "word_count": 2482,
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Full guide translation preserves paragraph/citation alignment. Headway wording corrected to half the interval between services, not half the frequency; AI review only."
+    }
+  ]
+}

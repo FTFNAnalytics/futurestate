@@ -1,0 +1,720 @@
+{
+  "phase": 219,
+  "inspection_date": "2026-11-30",
+  "timezone": "America/Edmonton",
+  "scope": "Bounded research and AI-authored editorial editions for computing-access and materials-water-and-place; no external publication, outreach, dataset acquisition or project-state mutation.",
+  "status": "Assigned editorial package locally validated; parent integration, complete site validation and release decisions remain separate.",
+  "review_type": "AI author self-review, not independent or human editorial review",
+  "editions": [
+    "computing-access",
+    "materials-water-and-place"
+  ],
+  "source_date_rule": "Inspection dates record actual source retrieval on November 30. Publication, modification, observation and future effective dates remain separate. Undated pages retain null publication dates.",
+  "sources": [
+    {
+      "id": "219-c-nist",
+      "title": "The NIST Definition of Cloud Computing",
+      "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+      "publisher": "NIST",
+      "published_date": "2011-09",
+      "inspected_date": "2026-11-30",
+      "scope": "Definition of shared, configurable computing services and their service models.",
+      "limitations": "Conceptual publication, not an assessment of any provider's current service.",
+      "observed_period": "2011 definition",
+      "findings": "The abstract defines configurable shared resources and service models. Used for service vocabulary, not evidence of current provider performance."
+    },
+    {
+      "id": "219-c-iea",
+      "title": "Energy and AI executive summary",
+      "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+      "publisher": "International Energy Agency",
+      "published_date": "2025",
+      "inspected_date": "2026-11-30",
+      "scope": "Geographic concentration and projected electricity-network constraints.",
+      "limitations": "Outlook scenarios are not commissioned-facility measurements.",
+      "observed_period": "2025 report; outlook horizons as stated in report",
+      "findings": "Geographic concentration makes local electricity questions distinct from global annual demand. Outlook is not a meter reading; numerical forecasts are not reproduced."
+    },
+    {
+      "id": "219-c-lbnl",
+      "title": "2024 United States Data Center Energy Usage Report",
+      "url": "https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+      "publisher": "Lawrence Berkeley National Laboratory",
+      "published_date": "2024-12-19",
+      "inspected_date": "2026-11-30",
+      "scope": "Publication abstract distinguishes historical estimates from future scenarios.",
+      "limitations": "Abstract inspected, not a reproduced facility-level dataset.",
+      "observed_period": "Historical estimates from 2014 and scenarios through 2028",
+      "findings": "Publication abstract distinguishes historical estimates and future scenarios. Only publication/abstract scope was used; no facility data was acquired."
+    },
+    {
+      "id": "219-c-tsmc",
+      "title": "TSMC 2025 Form 20-F",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+      "publisher": "TSMC; filed with the US Securities and Exchange Commission",
+      "published_date": "2026-04",
+      "inspected_date": "2026-11-30",
+      "scope": "Item 4 Arizona manufacturing stages and conditional public support.",
+      "limitations": "Issuer disclosure, not independent yield, output or customer-access verification.",
+      "observed_period": "2025 reporting year with subsequent company updates in 2026 filing",
+      "findings": "Item 4 distinguishes the first Arizona fab's reported high-volume production from later construction and investment plans. Funding is conditional on milestones. Filing is an issuer account, not an independent operating audit."
+    },
+    {
+      "id": "219-c-campus",
+      "title": "TSMC Arizona campus overview",
+      "url": "https://www.tsmc.com/static/abouttsmcaz/index.htm",
+      "publisher": "TSMC",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Fab-specific milestones and prospective manufacturing, packaging and reclamation work.",
+      "limitations": "Undated owner overview; future targets remain targets.",
+      "observed_period": "Company campus milestones from 2024 onward",
+      "findings": "Campus page separates first-fab production from later fab schedules, packaging construction and future water-reclamation plans. No future milestone is called completed."
+    },
+    {
+      "id": "219-c-gs5",
+      "title": "SCC creates new class for large-scale energy users",
+      "url": "https://www.scc.virginia.gov/about-the-scc/newsreleases/release/scc-issues-order-on-dev-biennial-review-2025/scc-rules-in-dev-biennial-review-case.html",
+      "publisher": "Virginia State Corporation Commission",
+      "published_date": "2025-11-25",
+      "inspected_date": "2026-11-30",
+      "scope": "GS-5 threshold, January 2027 effective date and minimum contracted-demand payments.",
+      "limitations": "Regulator summary, not an individual contract, bill or construction acceptance.",
+      "observed_period": "November 2025 rate decision summary; effective January 1, 2027",
+      "findings": "Regulator describes a separate large-user class and minimum contracted-demand payments. Effective date remains future at inspection; summary is not an individual bill or service agreement."
+    },
+    {
+      "id": "219-c-routing",
+      "title": "Loudoun County consent motion to suspend final order, PUR-2025-00056",
+      "url": "https://www.scc.virginia.gov/docketsearch/DOCS/8d%24p01%21.PDF",
+      "publisher": "Loudoun County filing with Virginia SCC",
+      "published_date": "2026-07-20",
+      "inspected_date": "2026-11-30",
+      "scope": "Party's procedural account and requested suspension concerning Golden-Mars routing.",
+      "limitations": "Motion, not a ruling granting relief or a complete current docket review.",
+      "observed_period": "July 20, 2026 party motion recounting June 29 order",
+      "findings": "Pages 2–3 describe the county's procedural position and request for suspension. A party request is not a ruling granting it, and no complete subsequent docket review is claimed."
+    },
+    {
+      "id": "219-c-ireland",
+      "title": "New electricity connection policy for data centres",
+      "url": "https://www.cru.ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/",
+      "publisher": "Commission for Regulation of Utilities, Ireland",
+      "published_date": "2025-12-12",
+      "inspected_date": "2026-11-30",
+      "scope": "Connection policy summary distinguishes location, adequacy and additional renewable procurement.",
+      "limitations": "Policy-level summary; implementation and applicant compliance require separate records.",
+      "observed_period": "December 12, 2025 connection-policy decision summary",
+      "findings": "Connection policy addresses location, adequacy and additional renewable procurement. Used to distinguish policy objects, not to certify compliance by any specific applicant."
+    },
+    {
+      "id": "219-c-canada-award",
+      "title": "Canada finalizes investment to support Cohere",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2025/03/government-of-canada-finalizes-investment-to-support-canadian-born-ai-leader-cohere.html",
+      "publisher": "Innovation, Science and Economic Development Canada",
+      "published_date": "2025-03-20",
+      "inspected_date": "2026-11-30",
+      "scope": "Up-to C$240 million contribution toward a C$725 million project and announced access objectives.",
+      "limitations": "Funding commitment and expectations, not expenditure or accepted operation.",
+      "observed_period": "March 20, 2025 funding announcement",
+      "findings": "Government announces support for Cohere compute expansion and policy objectives. An award and objectives do not establish actual allocations or measured public benefits."
+    },
+    {
+      "id": "219-c-canada-lens",
+      "title": "Cohere compute expansion project public statement",
+      "url": "https://ised-isde.canada.ca/site/ised/en/strategic-response-fund-cohere-compute-expansion-project-public-statement",
+      "publisher": "Innovation, Science and Economic Development Canada",
+      "published_date": null,
+      "updated_date": "2026-09-02",
+      "inspected_date": "2026-11-30",
+      "scope": "Assessment describes CoreWeave as facility builder/operator and Cohere as anchor tenant in Cambridge, Ontario.",
+      "limitations": "September 2 is the displayed modification date, not a separately verified publication date. Expected impacts and assessed relationships are not delivered allocations or measured benefits.",
+      "observed_period": "Undated assessment with displayed modification date September 2, 2026",
+      "findings": "Assessment identifies CoreWeave as builder/operator and Cohere as anchor tenant in Cambridge, Ontario, with expected impacts. Modification date is separate from publication and actual operations."
+    },
+    {
+      "id": "219-c-tmu",
+      "title": "Advanced Research Computing at TMU",
+      "url": "https://www.torontomu.ca/research/resources/advanced-research-computing/",
+      "publisher": "Toronto Metropolitan University",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Participating university explains research computing support and allocation routes.",
+      "limitations": "Institutional guidance, not a universal eligibility determination or the Cambridge commercial facility's access policy.",
+      "observed_period": "Undated institutional guidance current at inspection",
+      "findings": "TMU describes research-computing access and support through the national ecosystem. This official participating-institution alternative is not evidence of the commercial Cambridge facility's access terms."
+    },
+    {
+      "id": "219-c-riken-platform",
+      "title": "Quantum computer and supercomputer powers combine",
+      "url": "https://www.riken.jp/en/news_pubs/research_news/rr/20260106_1/index.html",
+      "publisher": "RIKEN",
+      "published_date": "2026-01-06",
+      "inspected_date": "2026-11-30",
+      "scope": "JHPCquantum integration research and roles of classical and quantum equipment.",
+      "limitations": "Institutional research account, not proof of general advantage or service availability.",
+      "observed_period": "January 6, 2026 institutional research account",
+      "findings": "Institution describes the hybrid research platform and integration. This is not independent proof of universal quantum advantage or recurring user-service performance."
+    },
+    {
+      "id": "219-c-ibm",
+      "title": "RIKEN and IBM demonstrate quantum-centric supercomputing",
+      "url": "https://www.ibm.com/quantum/blog/riken-fugaku-qcsc",
+      "publisher": "IBM",
+      "published_date": "2026-02-18",
+      "inspected_date": "2026-11-30",
+      "scope": "Vendor reports a closed-loop quantum-chemistry workflow between Fugaku and Heron.",
+      "limitations": "No independent end-to-end cost or advantage replication established by this blog.",
+      "observed_period": "February 18, 2026 vendor demonstration account",
+      "findings": "Vendor describes a closed-loop Fugaku/Heron chemistry workflow. The account is attributed and does not establish independently reproduced end-to-end cost or advantage for all tasks."
+    },
+    {
+      "id": "219-c-riken-incident",
+      "title": "Fugaku and RIKYU investigation second notice",
+      "url": "https://www.riken.jp/en/news_pubs/news/2026/20261120_1/index.html",
+      "publisher": "RIKEN",
+      "published_date": "2026-11-20",
+      "inspected_date": "2026-11-30",
+      "scope": "Operator reports investigation, credential response and prerequisites for resuming Fugaku.",
+      "limitations": "Dated incident account; no cause attributed to quantum hardware or later recovery inferred.",
+      "observed_period": "November 20, 2026 second incident notice",
+      "findings": "Institution reports investigation, credential response and conditions for safe resumption following network separation/rebuild. No quantum causation, complete outage series or undisclosed security detail is inferred."
+    },
+    {
+      "id": "219-c-hpci",
+      "title": "FY2026 call for full-node-scale Fugaku simulations",
+      "url": "https://www.hpci-office.jp/en/using_hpci/proposal_submission_current/r08_fugaku_full-scale",
+      "publisher": "HPCI operating office",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Application and resource-allocation conditions, including explicit uncertainty about resumption timing.",
+      "limitations": "Call conditions are not completed allocations or a new uptime series.",
+      "observed_period": "FY2026 full-node call as available November 30",
+      "findings": "Official call sets application/resource conditions and explicitly notes uncertainty around Fugaku resumption. A call is not proof of a completed allocation or a new reliability observation."
+    },
+    {
+      "id": "219-m-usgs",
+      "title": "Mineral Commodity Summaries 2026 Data Release",
+      "url": "https://www.usgs.gov/data/mineral-commodity-summaries-2026-data-release",
+      "publisher": "U.S. Geological Survey",
+      "published_date": "2026-09-18",
+      "inspected_date": "2026-11-30",
+      "scope": "Release description distinguishes production, trade, stocks, consumption and import-reliance entities.",
+      "limitations": "Metadata account; no new commodity observation is reproduced by these readings.",
+      "observed_period": "2026 release with observation periods belonging to individual commodity tables",
+      "findings": "Release metadata identifies production, trade, stocks, apparent consumption and import-reliance measures and CC0 reuse. This task did not extract commodity observations; the parent owns the separate mineral data feature."
+    },
+    {
+      "id": "219-m-thacker",
+      "title": "Lithium Americas third-quarter 2026 results",
+      "url": "https://www.sec.gov/Archives/edgar/data/1966983/000119312526456875/lac-ex99_1.htm",
+      "publisher": "Lithium Americas; filed with the US Securities and Exchange Commission",
+      "published_date": "2026-11-12",
+      "inspected_date": "2026-11-30",
+      "scope": "Phase 1 capital estimate and construction/ramp-up outlook, with stated reporting dates.",
+      "limitations": "Issuer estimates and forecasts, not accepted production or customer qualification.",
+      "observed_period": "Third quarter ended September 30, 2026; November 11 estimate and November 12 announcement",
+      "findings": "Issuer distinguishes Phase 1 capital scope, targeted late-2027 mechanical completion and ramp-up through 2028. These are forecasts and estimates, not accepted recurring product or customer qualification."
+    },
+    {
+      "id": "219-m-ndep",
+      "title": "Thacker Pass Lithium Mine permit information",
+      "url": "https://ndep.nv.gov/land/thacker-pass-project",
+      "publisher": "Nevada Division of Environmental Protection",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Agency account of permit types, monitoring, renewal and reclamation assurance.",
+      "limitations": "Landing-page account of stated decisions; not every permit or later compliance report inspected.",
+      "observed_period": "Historical permit decisions and obligations described by current regulator landing page",
+      "findings": "Landing page describes February 2022 water/mine permits, financial assurance and recurring monitoring/renewal requirements. Not every linked instrument was inspected and no full current compliance audit is claimed."
+    },
+    {
+      "id": "219-m-tuas-water",
+      "title": "Tuas Water Reclamation Plant",
+      "url": "https://www.pub.gov.sg/Professionals/Requirements/Used-Water/DTSS/Tuas-Water-Reclamation-Plant",
+      "publisher": "PUB Singapore",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Separate domestic/industrial streams and prospective integrated operation; page updated March 3, 2026.",
+      "limitations": "Design and future-operation account, not accepted whole-system performance.",
+      "observed_period": "Prospective operation from 2027; page modified March 3, 2026",
+      "findings": "PUB distinguishes domestic and industrial used-water streams and modules with future integrated operation. Design capacity and expected operation are not measured accepted whole-system output."
+    },
+    {
+      "id": "219-m-tuas-waste",
+      "title": "Integrated Waste Management Facility",
+      "url": "https://www.nea.gov.sg/our-services/waste-management/waste-management-infrastructure/integrated-waste-management-facility",
+      "publisher": "National Environment Agency Singapore",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Different waste streams, co-location and progressive first-phase completion from 2027.",
+      "limitations": "Design throughput and future phasing are not measured initial-phase output.",
+      "observed_period": "Progressive first-phase completion expected from 2027",
+      "findings": "NEA identifies separate waste streams and prospective co-location/integration. Design throughput and future phasing are not actual initial-phase operating results."
+    },
+    {
+      "id": "219-m-food",
+      "title": "Food Waste Management Strategies",
+      "url": "https://www.nea.gov.sg/our-services/waste-management/3r-programmes-and-resources/food-waste-management/food-waste-management-strategies",
+      "publisher": "National Environment Agency Singapore",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Prevention, redistribution, segregation and recovery as different interventions.",
+      "limitations": "General programme guidance, not a measured Tuas operating balance.",
+      "observed_period": "Undated policy/strategy overview",
+      "findings": "NEA presents prevention/reduction, redistribution, segregation and resource recovery as different actions. It is not a measured Tuas outcome series."
+    },
+    {
+      "id": "219-m-atacama-mop",
+      "title": "MOP officials visit Atacama desalination plant",
+      "url": "https://concesiones.mop.gob.cl/autoridades-del-mop-conocen-experiencia-de-planta-desalinizadora-de-atacama/",
+      "publisher": "Chile Ministry of Public Works",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Named Caldera facility, current-stage production account and distinct expansion scope.",
+      "limitations": "Page displays April 3 without an unambiguous year; Coquimbo is a separate project.",
+      "observed_period": "Facility visit account; page displays April 3 without an unambiguous year",
+      "findings": "Ministry identifies the Caldera/Atacama facility and separates present-stage output, possible expansion and a different Coquimbo project. No publication year is invented."
+    },
+    {
+      "id": "219-m-atacama-design",
+      "title": "Atacama project leaflet",
+      "url": "https://inima.com/wp-content/uploads/2023/05/Leaflet-atacama_proyecto_ES.pdf",
+      "publisher": "GS Inima",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Contractor description of treatment, financing and original EPC/O&M contract scope.",
+      "limitations": "Historical contractor account, not current operator-contract verification or independent impact audit.",
+      "observed_period": "Original 2017 award and January 2018 execution history",
+      "findings": "Three-page leaflet describes treatment and historical EPC/O&M terms, including an original limited operating period. It does not establish the current operator or independently verified current energy intensity."
+    },
+    {
+      "id": "219-m-atacama-uc",
+      "title": "UC researchers visit Atacama desalination plant",
+      "url": "https://www.ing.uc.cl/hidraulica-y-ambiental/2025/08/01/investigadores-uc-visitan-planta-desaladora-en-atacama-para-analizar-impactos-en-el-borde-costero/",
+      "publisher": "Pontificia Universidad Católica de Chile",
+      "published_date": "2025-08-01",
+      "inspected_date": "2026-11-30",
+      "scope": "Research activity and conversations concerning the coastal setting.",
+      "limitations": "Visit report, not a completed ecological-impact estimate or interviews conducted by FTFN.",
+      "observed_period": "August 1, 2025 research visit",
+      "findings": "University describes coastal research activity and engagement with local fishing perspectives. This is not a completed ecological-impact finding, a causal estimate or interviews performed by FTFN."
+    },
+    {
+      "id": "219-m-cape-programme",
+      "title": "Cape Town prepares for an uncertain water future",
+      "url": "https://www.capetown.gov.za/media-and-news/cape-town-s-water-supply-remains-stable-but-city-prepares-for-a-more-uncertain-future/",
+      "publisher": "City of Cape Town",
+      "published_date": "2026-08-19",
+      "inspected_date": "2026-11-30",
+      "scope": "Portfolio, reported operating constraints and future project expectations.",
+      "limitations": "August account, not a November production measurement or proof of later delivery.",
+      "observed_period": "August 19, 2026 city update with future component schedules",
+      "findings": "City describes a portfolio with operational dependencies, procurement/financing and future supply projects. Portfolio announcements are not accepted capacities or delivered household outcomes."
+    },
+    {
+      "id": "219-m-cape-restrictions",
+      "title": "Cape Town announces Level 1 summer restrictions",
+      "url": "https://www.capetown.gov.za/media-and-news/capetonians-called-to-use-10-less-water-under-level-1-restrictions-this-summer/",
+      "publisher": "City of Cape Town",
+      "published_date": "2026-11-16",
+      "inspected_date": "2026-11-30",
+      "scope": "Decision scheduled to take effect December 1, 2026 and dated demand context.",
+      "limitations": "Not yet effective at inspection; no measured restriction effect is claimed.",
+      "observed_period": "November 16 announcement; December 1, 2026 effective date",
+      "findings": "Level 1 restrictions and a demand-reduction objective are announced. On November 30 the effective date remains future; no realized restriction saving is asserted."
+    },
+    {
+      "id": "219-m-who",
+      "title": "Water safety planning",
+      "url": "https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/water-safety-and-quality/water-safety-planning",
+      "publisher": "World Health Organization",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Catchment-to-consumer risk management and independent surveillance.",
+      "limitations": "General guidance, not a safety certification for any named system.",
+      "observed_period": "Undated general water-safety guidance",
+      "findings": "Water-safety planning links catchment-to-consumer risk management and independent surveillance. General guidance is not certification of any named project's water."
+    },
+    {
+      "id": "219-m-fao",
+      "title": "The AQUASTAT methodology",
+      "url": "https://www.fao.org/aquastat/en/overview/methodology/",
+      "publisher": "FAO",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "National reporting, definitions, metadata and validation practices.",
+      "limitations": "Methodology, not a new country export or a named-plant outcome.",
+      "observed_period": "Undated AQUASTAT methodology",
+      "findings": "Methodology describes national reporting, definitions and validation. No AQUASTAT export was acquired or reproduced; the parent uses a separately reviewed Eurostat alternative for the water feature."
+    },
+    {
+      "id": "219-m-epa",
+      "title": "Basic information about water reuse",
+      "url": "https://www.epa.gov/waterreuse/basic-information-about-water-reuse",
+      "publisher": "U.S. Environmental Protection Agency",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Different source waters, end uses and treatment/monitoring requirements.",
+      "limitations": "General US guidance, not jurisdiction-specific advice or a named facility's acceptance.",
+      "observed_period": "Undated general water-reuse explanation",
+      "findings": "Reuse suitability depends on source, intended use, treatment and monitoring. General US agency explanation is not local permit advice or a named-project compliance finding."
+    }
+  ],
+  "failed_retrievals": [
+    {
+      "url": "https://alliancecan.ca/en/services/advanced-research-computing/accessing-resources",
+      "inspected_date": "2026-11-30",
+      "result": "HTTP 403 retrieval failure",
+      "disposition": "No bypass or claim of nonexistence. Used the official TMU participating-institution guidance for bounded access context and HPCI for its separate Japanese resource conditions.",
+      "replacement_source_ids": [
+        "219-c-tmu",
+        "219-c-hpci"
+      ]
+    },
+    {
+      "url": "https://www.usgs.gov/media/images/maybe-mineable-terms-describe-mineral-resources-and-reserves",
+      "inspected_date": "2026-11-30",
+      "result": "Reader returned HTTP 400/timeout",
+      "disposition": "No fresh source content is claimed from this failed URL. Used the inspected official 2026 release metadata and explicit editorial distinctions without pretending to have extracted a table.",
+      "replacement_source_ids": [
+        "219-m-usgs"
+      ]
+    }
+  ],
+  "data_feature_boundary": {
+    "acquired_by_this_task": [],
+    "minerals": "Parent owns the official PDF-table alternative and its acquisition/reconciliation.",
+    "water": "Parent owns the reviewed Eurostat ENV_WAT_ABS Spain 2019–2024 feature: separate freshwater/source categories and missing observations. This task cites FAO methodology only and does not claim an AQUASTAT export was delivered.",
+    "private_cmhc_material_accessed": false
+  },
+  "identity_boundary": {
+    "new_atlas_identities": 0,
+    "project_stage_changes": 0,
+    "revised_existing_case_ids": [
+      "218-compute-tsmc-campus-stages",
+      "218-compute-virginia-obligations",
+      "218-compute-canadian-access",
+      "218-riken-hybrid-research-and-service-risk",
+      "218-materials-thacker-revision",
+      "218-water-tuas-nexus",
+      "218-water-atacama",
+      "218-water-cape-town"
+    ],
+    "canonical_metadata": "Exact country, region and canonical route strings checked against Phase 218; two narrative computing cases retain null canonical routes."
+  },
+  "validation": {
+    "status": "passed_for_owned_editions",
+    "deliverables": 36,
+    "new_english": 24,
+    "revisions": 8,
+    "translations": 4,
+    "sources": 29,
+    "english_words": 23718,
+    "translation_words": 10315,
+    "checks": [
+      "JSON parsing",
+      "16 English and 2 translations per theme",
+      "all per-kind word-count floors from phase219-contract",
+      "unique IDs and slugs",
+      "source bindings and actual inspection dates",
+      "related-reading targets",
+      "comparison boundary fields",
+      "revision source identity and exact canonical metadata",
+      "full guide translation section, paragraph, source and takeaway parity",
+      "no repeated long English paragraphs",
+      "git diff --check for owned paths"
+    ],
+    "limits": "This is not the full six-theme validator, production build, browser QA, independent language review or release acceptance."
+  },
+  "records": [
+    {
+      "id": "219-computing-service-guide",
+      "sha256": "e48e7767b5a04b1011641e814c1d932c8b05855c935d92174b2f804cd868cabd",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted as original service-boundary analysis: separates installed equipment, allocation, accepted work, local electricity obligations, and recovery. Institutional and vendor claims remain attributed; no universal performance or public-benefit finding is made.",
+      "kind": "guide",
+      "word_count": 2531
+    },
+    {
+      "id": "219-computing-owned-rented",
+      "sha256": "84fb660377a2529151864902b0d59a3cc028e0ce39fc0a542cf66b1758785093",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because ownership and rental are compared for a matched task, time window and cost boundary. The essay does not infer a price ranking from hardware ownership or offer an investment recommendation.",
+      "kind": "comparison",
+      "word_count": 787
+    },
+    {
+      "id": "219-computing-reserved-queued",
+      "sha256": "ec63c87d6d96988af7aabc9cdf2c48a64c4ea6cbee879ddde3d52cb08080bfba",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because reserved and queued access are differentiated by eligibility, deadlines, support and scheduling risk. TMU and HPCI describe their own institutional conditions, not guaranteed commercial availability.",
+      "kind": "comparison",
+      "word_count": 771
+    },
+    {
+      "id": "219-computing-efficiency-demand",
+      "sha256": "ba199b34f85ffea3411ba5c3bf291f4bd2c940d3dc27ea44736d3ac6e55d35c1",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because task efficiency, annual electricity and local peak demand are kept in distinct units. The text does not turn a national scenario or a per-task improvement into an observed facility saving.",
+      "kind": "comparison",
+      "word_count": 771
+    },
+    {
+      "id": "219-computing-gpu-hour",
+      "sha256": "051544d677def1806b640083b21f90d6c1d75f74724ac7fde9ad59c9d9e7a79b",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted as a direct answer explaining why billed accelerator time does not establish accepted useful work; no unmeasured device comparison or invented price is included.",
+      "kind": "answer",
+      "word_count": 225
+    },
+    {
+      "id": "219-computing-domestic-access",
+      "sha256": "0e930b9bf692718ab776cab4efe89afbac03042fa1f06484894b2d5ce71847aa",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because domestic location is distinguished from eligibility, allocation, terms and support. Canadian funding and impact assessments are not represented as delivered public access.",
+      "kind": "answer",
+      "word_count": 217
+    },
+    {
+      "id": "219-computing-renewable-connection",
+      "sha256": "209e4774f30b58be43b4cf13bb5e72088791bc5596e861431249018f79ddb923",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because renewable procurement and physical network acceptance answer different questions. The Ireland policy example is not a finding of compliance by a named applicant.",
+      "kind": "answer",
+      "word_count": 220
+    },
+    {
+      "id": "219-computing-uptime-results",
+      "sha256": "327cbdb88e88e63428f0cccfc81d8d0597b17c54e5bd25f26f896cd4d2b2f8ad",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because infrastructure availability is separated from job completion, result validity and restoration. No numerical reliability result is invented.",
+      "kind": "answer",
+      "word_count": 229
+    },
+    {
+      "id": "219-computing-hybrid-advantage",
+      "sha256": "2557ad41e366f7872a4fe453f6a4d81dedcf57a238ea308a5cd77fa733e863d1",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because an institutional/vendor hybrid workflow report is bounded to its demonstrated task and does not establish universal or independently reproduced economic advantage.",
+      "kind": "answer",
+      "word_count": 215
+    },
+    {
+      "id": "219-computing-public-benefit",
+      "sha256": "094e8564a470ff47e3f8357a9a9b15ed1c98534781cbe9bb2087704c53febfb3",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because public-benefit objectives are converted into observable questions without assuming that funding, domestic siting or an anchor tenant proves those benefits.",
+      "kind": "answer",
+      "word_count": 226
+    },
+    {
+      "id": "219-computing-connection-risk",
+      "sha256": "d7edff5bfdcf1b776558030dff137bcc18ce74b91cee240578ba2ab78ae20c76",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted as a cross-system investigation of route, connection and payment obligations. The Golden-Mars motion remains a party filing, GS-5 remains a separate tariff object, and neither establishes project acceptance.",
+      "kind": "investigation",
+      "word_count": 1431
+    },
+    {
+      "id": "219-computing-recovery-chain",
+      "sha256": "8cc285c700b1050c51b564f1323e922adcd9eaea5ca8736e14c158e4b1c43177",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted as a workflow-resilience investigation that distinguishes service restoration from integrity, access and recoverable work. RIKEN's incident is not attributed to quantum technology or treated as a complete outage dataset.",
+      "kind": "investigation",
+      "word_count": 1424
+    },
+    {
+      "id": "219-computing-tsmc-obligations",
+      "sha256": "f716647ac7cd97dbf2d5a4a125d0a07c72c071eb375d1b7c0aa6f6dcd1e8cca4",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted as a substantive revision adding delivery, customer qualification and local-obligation boundaries while preserving the original TSMC case and canonical route. Company reports are not independent yield verification.",
+      "kind": "revision",
+      "word_count": 719
+    },
+    {
+      "id": "219-computing-virginia-responsibility",
+      "sha256": "5d08726eeffdad7f3f25973c31e6fc6d28a0109664f35845456486d61a0eab23",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because the revision adds responsibility under diverging demand and construction schedules while keeping routing, GS-5 and the independent policy watch separate. January 2027 remains a future effective date.",
+      "kind": "revision",
+      "word_count": 710
+    },
+    {
+      "id": "219-computing-canadian-access",
+      "sha256": "ff2d92b852812dc0c5fa378a1a573b469ce2920d50f01bdcccdc49c2547233a6",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because the revision distinguishes the funding award, CoreWeave operator relationship, Cohere tenancy and actual user access. It retains the original Canada narrative identity and null canonical route.",
+      "kind": "revision",
+      "word_count": 702
+    },
+    {
+      "id": "219-computing-riken-service",
+      "sha256": "3fa49319beb0af9e345111eaa868a47e11a8841c69e5ef47be6e4bce1451d034",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because the revised narrative adds current HPCI allocation conditions and the November incident context without creating an uptime series or claiming a new project admission.",
+      "kind": "revision",
+      "word_count": 711
+    },
+    {
+      "id": "219-computing-service-guide-fr",
+      "sha256": "b939d5e48d8f9c90f5113a7a21f8ea1ed5c30c342e2c83b49b49afebc32d8e91",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "AI language self-review accepted with stated limits: the full fr-CA guide retains all 13 sections and 26 paragraph positions, source bindings and takeaways. It preserves conditions on useful work, local electricity, institutional access and incident recovery; no human translation review is claimed.",
+      "kind": "translation",
+      "word_count": 2638
+    },
+    {
+      "id": "219-computing-service-guide-es",
+      "sha256": "36b071c2f32169ad800f8f1203ec46fdc6101f38c39ed39d33c1194d3d65acae",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "AI language self-review accepted with stated limits: the full es-419 guide retains all 13 sections and 26 paragraph positions, source bindings and takeaways. It preserves vendor attribution, cost boundaries and uncertainty rather than upgrading claims; no human translation review is claimed.",
+      "kind": "translation",
+      "word_count": 2516
+    },
+    {
+      "id": "219-material-service-guide",
+      "sha256": "9c6c58d283f43fdc81c66422daa5debf5c58e652c03b014d7b86f5993ff938ea",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted as original whole-service analysis of material and water flows, quality, timing, residuals and responsibility. It distinguishes national statistics from site operations and forecasts from recurring supply.",
+      "kind": "guide",
+      "word_count": 2535
+    },
+    {
+      "id": "219-material-source-repair",
+      "sha256": "46f54da21fc6e4cb803e53d387e9b2bb5a6c772c0c6a193c09204e7083834432",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because source augmentation and network repair are compared for a declared service window and delivery boundary rather than ranked with incompatible capacity or loss statistics.",
+      "kind": "comparison",
+      "word_count": 760
+    },
+    {
+      "id": "219-material-new-recovered",
+      "sha256": "ecce18646cea50b33940f3f3589f13a90960064b34e76ab0dd7bec1a651f55a5",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because virgin and recovered materials are compared by receiving specification, collection, yield and residual treatment. No generic environmental or price winner is asserted.",
+      "kind": "comparison",
+      "word_count": 734
+    },
+    {
+      "id": "219-material-separate-integrated",
+      "sha256": "bf3c3fdb85743ec582f24a3caa2a80bb7b9c8c25b9112873766733368aa9173e",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because integrated and separate facilities are compared by interfaces, common failure and responsibility. Tuas design integration is not represented as an observed net-energy or water result.",
+      "kind": "comparison",
+      "word_count": 715
+    },
+    {
+      "id": "219-material-reuse-percent",
+      "sha256": "e29d99cc08727a72decd003a6eda82b50e6c8c02a1c76848793482c204a725c1",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted as a direct denominator and quality explanation. A reuse percentage is not treated as a health finding, potable-water saving or comparable cross-project performance score.",
+      "kind": "answer",
+      "word_count": 216
+    },
+    {
+      "id": "219-material-production-stock",
+      "sha256": "5bcea1350a99d9d63f5db6eb7c9a31825c0aca4f3b3d4269fe54f5edd23998eb",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because production flows, inventories and resource/reserve concepts remain distinct. USGS release metadata is not falsely represented as an independently acquired commodity table by this research task.",
+      "kind": "answer",
+      "word_count": 214
+    },
+    {
+      "id": "219-material-first-phase",
+      "sha256": "9cf2952923532e060f1fd02712fb4acd4ef088976f70ea1acbc0f0eb66895924",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because a phase label is tied to its own scope and acceptance conditions, not the eventual full facility. Future construction milestones remain forecasts.",
+      "kind": "answer",
+      "word_count": 211
+    },
+    {
+      "id": "219-material-desal-service",
+      "sha256": "1dac4df0fa6e355a64f33a6bc9142169e0a7dffaff4deeeb02fb476d33302718",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because desalination plant output is distinguished from delivered safe water, distribution and residual responsibility. Historical Atacama design information is not a current operating audit.",
+      "kind": "answer",
+      "word_count": 216
+    },
+    {
+      "id": "219-material-restriction-effect",
+      "sha256": "9f0c7bedeba62bd22026472eb3a8ca1b3df0d0b185011dcc1cdab487762a0c5b",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because the November 16 decision, December 1 effective date and later measured effects are separated. At the November 30 inspection no restriction effect can yet be credited.",
+      "kind": "answer",
+      "word_count": 222
+    },
+    {
+      "id": "219-material-coastal-study",
+      "sha256": "c3c475c49387ce0d060a3d6d56527c1f3696217cb2751e9f52997b9e44cd5f60",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because UC's research visit is evidence of an investigation, not a completed ecological conclusion or testimony obtained by FTFN. Observation, interpretation and representation are kept distinct.",
+      "kind": "answer",
+      "word_count": 228
+    },
+    {
+      "id": "219-material-integration-risk",
+      "sha256": "ce0a6004ba8de282e1c89af24838ab2afecb0935e16133725735b98e3d9df915",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted as a substantive investigation of coupled water, waste, electricity and control interfaces. It specifies evidence needed for resilience without inventing a Tuas incident, failure rate or accepted balance.",
+      "kind": "investigation",
+      "word_count": 1430
+    },
+    {
+      "id": "219-material-qualified-input",
+      "sha256": "da594445036d6e551350d05fba21fec04b34885a819d81e1f65b0894edc1ead6",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because customer qualification, repeatable output, physical logistics and contractual readiness are distinct. The Thacker forecast is not converted into delivered lithium supply.",
+      "kind": "investigation",
+      "word_count": 1448
+    },
+    {
+      "id": "219-material-thacker-obligations",
+      "sha256": "0816d419dca088f1aa0c8358bbd339514fb700f7d9932df4e32bb90e75a5c88f",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted as a substantive revision of the original Thacker case: construction cost scope, future ramp-up, material qualification and regulator obligations are separate. The November issuer update is not accepted production.",
+      "kind": "revision",
+      "word_count": 713
+    },
+    {
+      "id": "219-material-tuas-interfaces",
+      "sha256": "acb67b32c03978c086b38bf93f4240a8039fb80e4f71bfdd981c17ebbde261b2",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because the revision adds interface responsibility and phased acceptance while retaining the original Tuas identity and route. The prospective integrated system is not described as already commissioned.",
+      "kind": "revision",
+      "word_count": 725
+    },
+    {
+      "id": "219-material-atacama-responsibility",
+      "sha256": "ec3d68dab7035f59fc667eb1c542e3b6fdd8e8a84f10c51918fa3ab66de9f517",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because the revision distinguishes the named Atacama plant, historical EPC/O&M terms, distribution and coastal research. It does not assign a current operator solely from the original contract or conflate Coquimbo.",
+      "kind": "revision",
+      "word_count": 734
+    },
+    {
+      "id": "219-material-cape-responsibility",
+      "sha256": "6b1aff889b03167bd8aa3165e639ecd5598df75045c8bc425db1929e2f902fdd",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "Accepted because the revision adds user, utility and portfolio responsibilities while preserving the announced restriction's future effective date. No savings estimate, compliance rate or new capacity acceptance is claimed.",
+      "kind": "revision",
+      "word_count": 728
+    },
+    {
+      "id": "219-material-service-guide-fr",
+      "sha256": "002a71ef964a38b35126118aab4ebebdda8369ce3170e0b7ba73c152eba74bb8",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "AI language self-review accepted with stated limits: the full fr-CA guide retains all 14 sections and 28 paragraph positions, source bindings and takeaways. It preserves quality, temporal and residual-flow limits, future-stage wording and the distinction between inspection and observation; no human review is claimed.",
+      "kind": "translation",
+      "word_count": 2665
+    },
+    {
+      "id": "219-material-service-guide-es",
+      "sha256": "86f6b07fc9d389e8351bc9cf856a1cc342fe5faf800382e657156e1fc3bb2441",
+      "disposition": "accepted_with_stated_limits",
+      "rationale": "AI language self-review accepted with stated limits: the full es-419 guide retains all 14 sections and 28 paragraph positions, source bindings and takeaways. It preserves service boundaries, attributable claims and the difference between research activity and demonstrated effects; no human review is claimed.",
+      "kind": "translation",
+      "word_count": 2496
+    }
+  ]
+}

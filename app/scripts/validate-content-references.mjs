@@ -6,6 +6,7 @@ import { collectPrimaryRecords, recordId } from "./lib/v1ref-records.mjs";
 import { readerCatalog } from "../src/lib/reader-catalog.mjs";
 import { practiceArticles } from "../src/lib/phase217.mjs";
 import { publicValueArticles } from "../src/lib/phase218-public.mjs";
+import { operatingArticles } from "../src/lib/phase219.mjs";
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const appRoot = path.resolve(scriptDir, "..");
@@ -491,7 +492,19 @@ for (const [id, record] of publicValueReaderIds) {
   }
 }
 
+const operatingReaderIds = new Map(operatingArticles.map(article => [article.id, {
+  collectionName: "Operating outcomes reader",
+  filePath: path.join(dataRoot, "phase219", "editions", `${article.edition_slug}.json`),
+  data: article,
+}]));
+for (const [id, record] of operatingReaderIds) {
+  const matches = readerCatalog.filter(entry => entry.id === id);
+  if (matches.length !== 1 || matches[0].route !== record.data.route) {
+    errors.push(`${toPosixPath(record.filePath)} contains an unresolved Phase 219 reader route for "${id}".`);
+  }
+}
 const allPublicRecordIds = new Map([
+  ...operatingReaderIds,
   ...publicValueReaderIds,
   ...practiceReaderIds,
   ...currentReaderIds,

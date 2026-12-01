@@ -1,0 +1,38 @@
+{
+  "phase": 219,
+  "recorded_date": "2026-12-01",
+  "timezone": "America/Cambridge_Bay",
+  "candidate_digest": "87cd1a3d620d5f63a38be7769dc614820ee889a4f8d8878d6864534eca806839",
+  "owner_approved_local_cmhc_acknowledgement": true,
+  "owner_requested_supported_alternative_download_test": true,
+  "production_candidate_modified_for_test": false,
+  "original_page_checks": {
+    "four_calculators_keyboard_valid_invalid_zero_cases": "passed",
+    "stale_result_clearing_and_boundary_errors": "passed",
+    "housing_disabled_until_acknowledgement": "passed",
+    "housing_matched_flows_and_october_stocks": "passed",
+    "power_2025_baseline_and_preserved_source_levels": "passed",
+    "weather_2025_selector_and_390px_layout": "passed",
+    "housing_390px_page_overflow": false,
+    "water_estimates_and_missing_years_labeled": "passed",
+    "french_and_spanish_guide_navigation_and_language_tags": "passed",
+    "temporary_viewport_reset": true
+  },
+  "download_test": {
+    "method": "Supported in-app browser UI executes the unchanged production export module in a local test harness. A test-only anchor-click adapter sends the actual generated Blob to a same-origin loopback endpoint, which verifies and saves the exact bytes. A separate HTTP download of that captured file also matches. The adapter is not part of the publication candidate.",
+    "captured_at": "2026-11-30T23:47:49.326Z",
+    "production_html_sha256": "c46bdad95ddf23143b4d281a949a82583b62766cc27f5ed4241a652fc0b1dc8a",
+    "csv_bytes": 7980,
+    "csv_sha256": "e8fb97facd121cd8c6a5275f8b365dbaa8647519a76a4b4f4e3cc326e8b05da6",
+    "rows": 45,
+    "all_columns_attribution_terms_and_bytes_exact": true,
+    "browser_generated_blob_persisted": true,
+    "captured_file_http_download_hash_verified": true,
+    "uninstrumented_native_browser_save_verified": false,
+    "limitation": "The documented browser download-event and downloadMedia APIs stalled without returning a file path. Those attempts are not passes. Native Windows-browser control was unsupported and was not resumed. Acceptance uses the requested alternative production-code browser capture and actual file-byte/HTTP checks, not a claim that the native save API works."
+  },
+  "housing_csv_in_public_git": false,
+  "unrestricted_production_housing_csv_endpoint": false,
+  "independent_human_accessibility_or_language_review_claimed": false,
+  "social_posts_published": 0
+}

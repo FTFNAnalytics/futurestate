@@ -2,6 +2,7 @@ import{readFile,writeFile,readdir}from'node:fs/promises';import{dirname,resolve,
 import {readShelfInputs,expectedShelfMembership} from './lib/read-shelf-inputs.mjs';
 import {practiceRoutes,practiceCounts,practiceDate} from '../src/lib/phase217.mjs';
 import {publicValueRoutes,publicValueCounts,publicValueDate} from '../src/lib/phase218-public.mjs';
+import {operatingRoutes,operatingCounts,operatingDate} from '../src/lib/phase219.mjs';
 import {declaredPublicJsonExports, applyExportInventory} from './lib/public-json-inventory.mjs';
 import {translatedReaders,translationIntegrationDate} from '../src/lib/translated-readers.mjs';
 import {localityDossiers} from '../src/lib/locality-dossiers.mjs';
@@ -51,6 +52,8 @@ const montanaDossiers=JSON.parse(await readFile(join(root,'src/data/montana-proj
 manifest.expected_build.static_pages=10233+Math.ceil(readerCatalog.length/40)+2+shelfPages+input.readerPathways.length+input.updates.length+montanaDossiers.records.length+2+translatedReaders.length+1+namedDossierAdditions.length;
 manifest.expected_build.static_pages += practiceRoutes.length;
 manifest.expected_build.static_pages += publicValueRoutes.length;
+manifest.expected_build.static_pages += operatingRoutes.length;
+manifest.phase_219_editorial_expansion={authored_date:operatingDate,counts:operatingCounts(),root:'/reference/operating-outcomes/',state:'Local candidate; exact-candidate publication and hosted acceptance remain separate',portfolio_identities_added:0,measured_series_admitted:0};
 manifest.phase_218_editorial_expansion={authored_date:publicValueDate,counts:publicValueCounts(),root:'/reference/public-value/',state:'Local candidate; three bounded data features owner-approved; publication remains separate',portfolio_identities_added:0,measured_series_admitted:0};
 manifest.phase_217_editorial_expansion={authored_date:practiceDate,counts:practiceCounts(),root:'/reference/in-practice/',state:'Local candidate; publication is separate',portfolio_identities_added:0,measured_series_admitted:0};
 applyExportInventory(manifest, await declaredPublicJsonExports(root));

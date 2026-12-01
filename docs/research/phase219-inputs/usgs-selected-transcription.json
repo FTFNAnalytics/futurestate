@@ -1,0 +1,15 @@
+{
+  "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+  "source_sha256": "595e6e66674236dea40125a03eb1ea6b347f331c0bcf3411a1e77eba53c0d391",
+  "inspected_date": "2026-11-30",
+  "method": "Double reading of the exact PDF: text extraction and rendered pages 76, 122 and 136 (printed pages 72, 118 and 132), with definitions on following pages. This is a transcription, not the inaccessible ScienceBase CSV. Only USGS statistical rows are selected; commercial price assessments are excluded.",
+  "years": [2021, 2022, 2023, 2024, 2025],
+  "tables": [
+    {"commodity":"Copper","page":72,"pdf_page":76,"series":"mine-production","source_unit":"thousand metric tons, copper content","values":[1230,1230,1130,1050,1000],"flags":["","","","","e"],"multiplier":1000,"note":"Mine, recoverable. 2025 is estimated. Not refinery production, reserves or ore tonnage."},
+    {"commodity":"Copper","page":72,"pdf_page":76,"series":"net-import-reliance","source_unit":"percent of apparent consumption","values":[44,41,42,45,57],"flags":["","","","","e"],"multiplier":1,"note":"Footnote 4: refined imports less refined exports, adjusted for refined copper stocks. Apparent consumption includes primary refined copper and copper from old scrap (footnote 3)."},
+    {"commodity":"Lithium","page":118,"pdf_page":122,"series":"mine-production","source_unit":"metric tons, lithium content","values":[null,null,null,null,null],"flags":["W","W","W","W","W; e"],"multiplier":1,"note":"US production is withheld to protect company information. W is not zero. 2025 column is estimated; no numerical production value is disclosed."},
+    {"commodity":"Lithium","page":118,"pdf_page":122,"series":"net-import-reliance","source_unit":"percent of apparent consumption","values":[25,25,50,50,50],"relations":[">",">",">",">",">"],"flags":["lower bound","lower bound","lower bound","lower bound","lower bound; e"],"multiplier":1,"note":"Published strict lower bounds, not exact percentages. Footnote 3: imports less exports, adjusted for industry stocks. Apparent consumption follows production plus imports less exports and stock changes."},
+    {"commodity":"Nickel","page":132,"pdf_page":136,"series":"mine-production","source_unit":"metric tons, nickel content","values":[18400,17500,16400,7490,10000],"flags":["","","","","e"],"multiplier":1,"note":"Mine output, not refinery production or reserves. 2025 is estimated."},
+    {"commodity":"Nickel","page":132,"pdf_page":136,"series":"net-import-reliance","source_unit":"percent of total apparent consumption","values":[38,43,41,43,41],"flags":["e","e","e","e","e"],"multiplier":1,"note":"The whole row is estimated. Footnotes 5 and 6: imports less exports, adjusted for consumer stocks; includes nickel content of stainless steel and alloy scrap. Excluding scrap, reliance would be nearly 100%. Do not compare this denominator as identical to the copper or lithium measure."}
+  ]
+}

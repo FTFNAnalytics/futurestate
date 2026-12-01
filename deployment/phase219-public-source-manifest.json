@@ -1,0 +1,520 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-11-30T17:29:54.980Z",
+  "base_commit": "f10407505224eef7aea25d59537844395f17c653",
+  "public_root_commit": "b4971a2a576e619c16613070ee0ddf6989dcaae0",
+  "private_history_commits": [
+    "90439653348fbe851a8f4b1d428c0267b4213230",
+    "59b51c130196a521ea8df2c6bb5ce06187c77edf",
+    "c899bf542b37a39c970e2b72e450e2e8822dc7bb"
+  ],
+  "candidate_digest": "87cd1a3d620d5f63a38be7769dc614820ee889a4f8d8878d6864534eca806839",
+  "validation_receipt": "204-FULL-LOCAL-VALIDATION-2026-11-30-fa9ebc7bd825",
+  "scope": "Public source with hash-only private-input inventory; not a standalone complete build.",
+  "public_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 971,
+      "sha256": "981dfdad97aa2884734f6bacf5faaf2cb3dfab463764e1041cf86332eb871393",
+      "git_blob": "db605a931dec67d39d6ebf4c181eaacc1166bb07"
+    },
+    {
+      "path": "app/package.json",
+      "bytes": 30444,
+      "sha256": "00a29c2ccb436a7fa887b0e00957e159506aaec4064b021ef911a36922a331ce",
+      "git_blob": "dc2ba7ca1147795b7b25f296a1cb3c8116864b35"
+    },
+    {
+      "path": "app/scripts/assert-current-editorial.mjs",
+      "bytes": 10916,
+      "sha256": "54b1f067846d59e2c20517d5a80a3095a0971de87fc926b92c6deb274feb4896",
+      "git_blob": "8357460ce3a10613015c9a8cdddd77da35c9edd5"
+    },
+    {
+      "path": "app/scripts/assert-phase219-data.mjs",
+      "bytes": 4301,
+      "sha256": "ebea251dfcb864826eae0b2c9fa7c2bf894d0adb2271855e47256a4ef2aa1f31",
+      "git_blob": "434b3a905d33e54d325042edf69df5039b1b72cb"
+    },
+    {
+      "path": "app/scripts/assert-phase219-tools.mjs",
+      "bytes": 2250,
+      "sha256": "35158aa78fd034179e72f36ea3f4ab879e4c87ee29dab53a47143c636c70fba8",
+      "git_blob": "63571b012b5eb2c542b3ea65d34ea7722ed0cd3a"
+    },
+    {
+      "path": "app/scripts/assert-phase219.mjs",
+      "bytes": 2402,
+      "sha256": "6e37b46489caa5f57b02928b219a2a9c4ebeab297ee9c31f9d3b630e3403f521",
+      "git_blob": "1f6e3ad73be67c036fb562b539f3b0abb5dbeb2c"
+    },
+    {
+      "path": "app/scripts/assert-public-json-inventory.mjs",
+      "bytes": 3751,
+      "sha256": "4c915c9427f634947f2713fe04c91305207dc6a204cc0a7cbd07af73fdb22d8c",
+      "git_blob": "7a86f9ceb8ea80f7f242efc5608442c7a79a709e"
+    },
+    {
+      "path": "app/scripts/assert-translated-readers.mjs",
+      "bytes": 15927,
+      "sha256": "2dcd190e82e8ca568d25cc23f30958e959dbb67baff68e83bd2e25d4863a6db3",
+      "git_blob": "b59f32cee0f99585659b4dc763da5dcf6f9a52d1"
+    },
+    {
+      "path": "app/scripts/lib/v1ref-candidate-digest.mjs",
+      "bytes": 107247,
+      "sha256": "6b3c91ded891c86c503223072a05a90d6ad00007ae12023299ddf61d7a5cdddb",
+      "git_blob": "0b12c9594a02409c90ad9649ab7423e4f81791f1"
+    },
+    {
+      "path": "app/scripts/phase219-data.mjs",
+      "bytes": 14544,
+      "sha256": "bbc9708153e05e0fe350e839557014bec638776d78b18f50c6b0ba3e52465451",
+      "git_blob": "b942705a995c0d2560e90f575a2182d83d17b5d1"
+    },
+    {
+      "path": "app/scripts/phase219-social-drafts.mjs",
+      "bytes": 9587,
+      "sha256": "4a5f02dd61884201cb584e1ef45e9149c4337c0af8d2b55aebdc5b307f269d82",
+      "git_blob": "00d0e4fe45e98049fe61fa9bdd6186bcdad398ac"
+    },
+    {
+      "path": "app/scripts/prepare-current-candidate.mjs",
+      "bytes": 12842,
+      "sha256": "523d3866d89acf8470a222ea5a4235b66d2d9631a97457dcb6d41d69f25ab968",
+      "git_blob": "20391c777db44b836521ccb2067347024d021bb0"
+    },
+    {
+      "path": "app/scripts/record-phase219-review.mjs",
+      "bytes": 2399,
+      "sha256": "74cfdb78ef193ff7d541986098def6277f3d11fecd11aeb6b4a2e5b7c54854bd",
+      "git_blob": "35f9294cb64cdc9d2fd8011fd65933f14aee58ca"
+    },
+    {
+      "path": "app/scripts/validate-content-references.mjs",
+      "bytes": 36136,
+      "sha256": "5b7011948110a08d0d72c2d9e1bb36464cfe9ab9a41cbee2e0a09e4821b8a403",
+      "git_blob": "1a540941ae19c67e930d663640bf7af69a369be4"
+    },
+    {
+      "path": "app/scripts/verify-phase219.mjs",
+      "bytes": 11003,
+      "sha256": "215028c806c3c5d831fe6cb3e2cba6c9af9d085d261460bed3eb8daa6d290944",
+      "git_blob": "234068b3ac100bac63f26f0326fff2276c796f83"
+    },
+    {
+      "path": "app/src/content/updates/2026-11-30-operating-outcomes-collection.json",
+      "bytes": 1496,
+      "sha256": "3d7fdb4f6dcff64e3f03aa891f0eee2231146856f69e92f4b259528235af3f97",
+      "git_blob": "38b4465f26c4b4fbc01cfd027d890b019385378d"
+    },
+    {
+      "path": "app/src/data/phase-204-receipts/204-FULL-LOCAL-VALIDATION-2026-11-30-fa9ebc7bd825.json",
+      "bytes": 7134,
+      "sha256": "8c9792a23723b2498cf4d5fdd739982d9d719d530ed88ed3f9925d2e6bb17e83",
+      "git_blob": "8f4baceb34f1e5e6acdd579c59809a9ba4dae9b8"
+    },
+    {
+      "path": "app/src/data/phase219/editions/advanced-capability.json",
+      "bytes": 161162,
+      "sha256": "8baf454d628f297206c86e7b96f04d90e0e5038aa8c04fa688512d524e2f49e4",
+      "git_blob": "e81157b2252d2e6da6a4c72b444c54133bf2d7c0"
+    },
+    {
+      "path": "app/src/data/phase219/editions/automation-and-work.json",
+      "bytes": 158737,
+      "sha256": "439dfb8810b67148c26a8887db20dac48c34443c748c4091e10af23bc9f5af6b",
+      "git_blob": "0b5cb4f8c6928378cae086fd9276fe898097cf75"
+    },
+    {
+      "path": "app/src/data/phase219/editions/computing-access.json",
+      "bytes": 147674,
+      "sha256": "d8f17cfec8651213b5439ddd6027280375039d95081998ef71939422f279048c",
+      "git_blob": "05447a20c0e7e85c1660a075c1779f166fda95cc"
+    },
+    {
+      "path": "app/src/data/phase219/editions/dependable-energy.json",
+      "bytes": 164630,
+      "sha256": "1d7ece2db0e5ae342e85567d9973f18a85f2eb7c53c900cd84c060fe37d598fb",
+      "git_blob": "1b2cd02d1083159d44b5fd7a0c59ea25e207f9de"
+    },
+    {
+      "path": "app/src/data/phase219/editions/homes-and-journeys.json",
+      "bytes": 160813,
+      "sha256": "ade0472e259c465b6267b92e4b72cb7d9cc8375cb08a43903f7cc6bc2246e9f8",
+      "git_blob": "f9ac7438ba0ccdf42325f2adc0cf84ad9f607a55"
+    },
+    {
+      "path": "app/src/data/phase219/editions/materials-water-and-place.json",
+      "bytes": 148688,
+      "sha256": "2defa1637cd74134c6c3da0cf7560a8df94c8e3cea9b008b60d49a76cf6f61e0",
+      "git_blob": "47bf83471bd6c1935fabd87faa70f6e736c373a5"
+    },
+    {
+      "path": "app/src/data/phase219/editorial-review.json",
+      "bytes": 49598,
+      "sha256": "03e047f6d7894bb40e09e057dd275ee81b2cc798ab585f80e037c9e8041967d2",
+      "git_blob": "aa3995bf6d26d803e6314d6bbc39c027a62c86a5"
+    },
+    {
+      "path": "app/src/data/phase219/features/minerals.json",
+      "bytes": 24694,
+      "sha256": "4951c203ec85d3c3b3877643a23806c12ff5bb402d4c10b56314f7550b5df340",
+      "git_blob": "83af0ad268f14d3441f407b8ffbe711976ce8298"
+    },
+    {
+      "path": "app/src/data/phase219/features/transport.json",
+      "bytes": 30649,
+      "sha256": "e20bca569c4d9904c0357ef295a7f860ffe6cf80d0d68860bb380e27081ef44c",
+      "git_blob": "b09dcbd26b4b7c8865d85d86aae55730ce6219e1"
+    },
+    {
+      "path": "app/src/data/phase219/features/water.json",
+      "bytes": 15036,
+      "sha256": "fb6b2b112ad4ef691009453086166afe51a95497b40e372875dad1b2fce87192",
+      "git_blob": "1cb8e32e306440d76f9fedc10e6a02df380d028d"
+    },
+    {
+      "path": "app/src/data/v1-public-reference-edition.json",
+      "bytes": 1243878,
+      "sha256": "1db0c6a04ce97a3a0f1cf9d5fa4f0b03883117653602b62c0b4199447e49260e",
+      "git_blob": "c7c6b5aa853830315134f4cc211435acd8ebabb0"
+    },
+    {
+      "path": "app/src/lib/phase219-contract.mjs",
+      "bytes": 4365,
+      "sha256": "9b31e75ddf3cd24d9489d1ea87e372986193d8cb8ae14c2dcd826ba695790143",
+      "git_blob": "331b2f6315d9f4a1d178352050420d009884c072"
+    },
+    {
+      "path": "app/src/lib/phase219-data-view.mjs",
+      "bytes": 5314,
+      "sha256": "0b709632f023955d70db2bc7935e6ddb38aa003ab5c24c4e76df524a38e4ac07",
+      "git_blob": "2a65e4aba9aaa50bda0b510911cfe7b01057250a"
+    },
+    {
+      "path": "app/src/lib/phase219-tools.mjs",
+      "bytes": 8198,
+      "sha256": "2ef7901ec248a0766fc55446377a9d55bb4422dc0f9372bb803f91e92192c13e",
+      "git_blob": "af332069f5960634c9a6ffcc92800156629417f2"
+    },
+    {
+      "path": "app/src/lib/phase219.mjs",
+      "bytes": 4090,
+      "sha256": "4b085395618460129630e10cb88fcc6f624987ae2027b67d15ee460a0ad1e7d0",
+      "git_blob": "b4167d101accc441b249888425fc374a412db40d"
+    },
+    {
+      "path": "app/src/lib/reader-catalog.mjs",
+      "bytes": 16065,
+      "sha256": "ce878a072ae335cb5f1468e5db7ec925fff518399011ef5a9fd3501ad042ebf7",
+      "git_blob": "0a949b59b3c09c0c08438dba9b204d8e369ceadf"
+    },
+    {
+      "path": "app/src/pages/data/index.astro",
+      "bytes": 63821,
+      "sha256": "518ac016f628c6a2dc8ac0e3adfe8ed79e2a4cbe1a340dbbeed94038a4cd6b13",
+      "git_blob": "16b698fc0d83a9e8c160930a2f6554e395118933"
+    },
+    {
+      "path": "app/src/pages/data/operating-outcomes.json.ts",
+      "bytes": 196,
+      "sha256": "366024ed964375d26ffbc5d2ffa693508e8ee3baa4501f7ab89dc38be919835a",
+      "git_blob": "feeb4f6d8ac71e106613f249330dd70f8f2ef944"
+    },
+    {
+      "path": "app/src/pages/downloads/operating-outcomes/[id].csv.ts",
+      "bytes": 681,
+      "sha256": "a71167c9a652861bda14748c8f1e25e0510becda8b03a378c4f15b8b8e0130e7",
+      "git_blob": "aca0301c4b09720f8381c9d583a4e0cb8e4346ce"
+    },
+    {
+      "path": "app/src/pages/index.astro",
+      "bytes": 14350,
+      "sha256": "6304f06c2ec6509287bc4fa5d62485eeb8f64a77d6676d24df3146118b2d3d99",
+      "git_blob": "31d8fba321d86cf609c5bf3d0c3e4b09a6c7452a"
+    },
+    {
+      "path": "app/src/pages/reference/index.astro",
+      "bytes": 7848,
+      "sha256": "886be27931766cb51957f1a7d1c1b3f7b9537aa5dc39ab356262b1654d684109",
+      "git_blob": "b3fd4998f1afd55a2ed9fe34477eaade10518d42"
+    },
+    {
+      "path": "app/src/pages/reference/operating-outcomes/[...path].astro",
+      "bytes": 8043,
+      "sha256": "e69c53594668388b31719bfdbb7fe33110954c8ef7a82bece544a795b9a7d24e",
+      "git_blob": "54b7513614fad7b7b2b81764c3e12cac386cc0b5"
+    },
+    {
+      "path": "app/src/pages/reference/operating-outcomes/data/[id].astro",
+      "bytes": 10228,
+      "sha256": "8a61fd56c6db4c40cc2022b7ae6af9e9c7a3d7116204123b8128e8bb17b82d7d",
+      "git_blob": "2bab14bb9903a911340a2e79636a8e41bb83a642"
+    },
+    {
+      "path": "app/src/pages/reference/operating-outcomes/index.astro",
+      "bytes": 3447,
+      "sha256": "4eabebf0c7da336fa4b98d8438f6548d45178eb982d35c5d66c20240df55a4f1",
+      "git_blob": "0c1b7967c25ad066e30287dfd896d881941ead89"
+    },
+    {
+      "path": "app/src/pages/reference/operating-outcomes/tools/[id].astro",
+      "bytes": 6487,
+      "sha256": "8fe1bcb540698352b14ba31a5bdfd87129675af59e57d3a598ef87f653ec95e9",
+      "git_blob": "c64876b724b04dc17faaf1b2a72358966075867c"
+    },
+    {
+      "path": "app/src/pages/reference/public-value/[...path].astro",
+      "bytes": 7830,
+      "sha256": "3a21e40279764b22a965dfe1c87e3d77293f8b671152b4484d49d78421765623",
+      "git_blob": "9aa1cc3815edc878ab36a30924dcb1a2d76a6d77"
+    },
+    {
+      "path": "app/src/pages/sitemap.xml.ts",
+      "bytes": 49673,
+      "sha256": "eaa898fa00bff3d2fa6dba96fdb3cce235bf7ecb97c29ff702fe3f09b8f4e8d7",
+      "git_blob": "15c1e01b21f5c68c6e5c1c91f6965427d3536362"
+    },
+    {
+      "path": "deployment/ftfn-v0.2-build.json",
+      "bytes": 1645352,
+      "sha256": "52606afb1439de04e9c4aebee6eece2b451fb460ff5d0a1448c44c3751c9d1b4",
+      "git_blob": "4c963670fb701a04fcf95743d748e02c1876817d"
+    },
+    {
+      "path": "deployment/phase218-public-source-push-2026-11-30.json",
+      "bytes": 2968,
+      "sha256": "1f8e51eed87ce70315636c6e49f38d2f60492b98b425faefe23c2c65b7c578c2",
+      "git_blob": "a71c13e7e9ba027390ab914d3d8462d9822c0781"
+    },
+    {
+      "path": "deployment/phase219-browser-acceptance-2026-12-01.json",
+      "bytes": 2410,
+      "sha256": "bbb1581723b8563d6ba185689851347292befa18f1d320a2e287ba68d5f82b7e",
+      "git_blob": "2c81be5b7bbf07eeb433414bebb9993b76714dec"
+    },
+    {
+      "path": "deployment/phase219-prelaunch-2026-12-01.json",
+      "bytes": 1772,
+      "sha256": "3bacb175b00b297e6a014d31c338897dfa176d54f3313598e672a17b0fddf89a",
+      "git_blob": "e8f35ffd6779eea01da6fcbab62700292da07689"
+    },
+    {
+      "path": "deployment/phase219-public-source-policy.json",
+      "bytes": 967,
+      "sha256": "664001a651ad35b7d08009a07fdf3afd5b8e69ae2ed09738a0c7214666bbc7c8",
+      "git_blob": "807cdc4d618dee34744ebeb594294e9493883a4d"
+    },
+    {
+      "path": "deployment/phase219-staging-2026-11-30.json",
+      "bytes": 2857,
+      "sha256": "748a5f579e8b969d2d36c020352534b5f4d3cd4edcb70ac24d96051e7365fd08",
+      "git_blob": "2df0b902f72c49a2ba284653eb15e528a2d84779"
+    },
+    {
+      "path": "deployment/scripts/check-phase219-http.mjs",
+      "bytes": 3052,
+      "sha256": "e622bc98ea6ac567799412ef7045ae8d5d6976adc7f669f08638f377808ef8eb",
+      "git_blob": "5c9921de4b8c64d7a3fcf00c3036e31139ecb808"
+    },
+    {
+      "path": "deployment/scripts/check-phase219-public-source.mjs",
+      "bytes": 3295,
+      "sha256": "62e66b21b90dfa775a00f0f52bd477858dc5027548194923a6f4c254d28b8c98",
+      "git_blob": "2e2e35b71abc2e0716cacd53f7b0d1057f119e4c"
+    },
+    {
+      "path": "deployment/scripts/prepare-phase219-public-source.mjs",
+      "bytes": 4645,
+      "sha256": "068b7a7ed015e2f3faf8831078b4bd969ea50809965db69121c8c78020045fa2",
+      "git_blob": "e3a5033b969fb6471f8b562d4ea5238d90b5977b"
+    },
+    {
+      "path": "deployment/scripts/serve-local-candidate.mjs",
+      "bytes": 2035,
+      "sha256": "fc5daf8863f76976fc898e5d8c11bbf9f908124f33b088cd7512e7335c0770b5",
+      "git_blob": "b9589c4c9b88463b8a72678d9d505ff4c2251076"
+    },
+    {
+      "path": "docs/phase-218-github-and-219-handoff-2026-11-30.md",
+      "bytes": 4305,
+      "sha256": "a416484dc08fc47e5012d3ef410108a01ade293b41e2df7da202d18bbf584db0",
+      "git_blob": "a6f6281fc284dc6858337db49d12b786b55254ca"
+    },
+    {
+      "path": "docs/phase-219-external-review-and-reader-plan.md",
+      "bytes": 4802,
+      "sha256": "a6227178154e2dd18aaae9a55ccc49f72938723a95b1f8adebece16a812b4ab2",
+      "git_blob": "431d6f380e176ab8f2ed0dd3512c325ec37ecb2b"
+    },
+    {
+      "path": "docs/phase-219-local-build-2026-11-30.md",
+      "bytes": 8965,
+      "sha256": "2c39b56b1680cef52a9b483f732b7d7658b624f5bdcbcde660e301c3a45e590c",
+      "git_blob": "cd1630c9f8438aed05b35283043b93350d409065"
+    },
+    {
+      "path": "docs/phase-219-public-source-reproduction.md",
+      "bytes": 3307,
+      "sha256": "5e3dca15e766c2c64ff97eebe64d56b0afc79f1c9d7acd51ee7072a229ed2b8c",
+      "git_blob": "b71087fced0a033f08b89e3618f775c470eaaea1"
+    },
+    {
+      "path": "docs/research/phase219-automation-advanced-research.json",
+      "bytes": 38530,
+      "sha256": "a3d8080ad92cf9e16d477c0186b9a0d778814040ca5aaf8f3e80ab95007a254b",
+      "git_blob": "12bda34f8f75824506abc3fb66dde9de8398f047"
+    },
+    {
+      "path": "docs/research/phase219-compute-materials-research.json",
+      "bytes": 45164,
+      "sha256": "babffa42b61a4e153554f373e4e0fad78595be7243bba4cf1f9e3911c177511d",
+      "git_blob": "7b589d50bd7d83cf03bd57d9fb86dbb294f019cf"
+    },
+    {
+      "path": "docs/research/phase219-coordinator-review.json",
+      "bytes": 4575,
+      "sha256": "ef2bf131e1df7b159657367bed0a1c9b00e9cc8c7bdd6cbd6aac9b2266412ce5",
+      "git_blob": "a2e83ed0d61a235616e01d1cae953408c7ac5ded"
+    },
+    {
+      "path": "docs/research/phase219-data-review.json",
+      "bytes": 2681,
+      "sha256": "aad76174d1b05191660a27f095ace35736c3c970d43b38388185d28ed0afa770",
+      "git_blob": "a35a8d342e2c1da03c8602dd06a99895067ba3a2"
+    },
+    {
+      "path": "docs/research/phase219-energy-homes-research.json",
+      "bytes": 35769,
+      "sha256": "f0ddb2f3bf4e859eebc1ceef56f90e69482cf2781e02d402064944e3387c4c9b",
+      "git_blob": "f596920a25501238f0f996cafd5b4df377dbee7c"
+    },
+    {
+      "path": "docs/research/phase219-inputs/eurostat-env-wat-abs-es-2019-2024.json",
+      "bytes": 6498,
+      "sha256": "6f176ccaa09cd97aa8e7c02027d5b5d1e5bd1c9177d39dc3d1815459834174b3",
+      "git_blob": "9d66b0bac51065a5fe5516102bed09c1bb7fa738"
+    },
+    {
+      "path": "docs/research/phase219-inputs/tfl-journeys-type.csv",
+      "bytes": 14879,
+      "sha256": "ad13cd46018dbb30c13c3aedc36bb8a1db327fe2331d4397d98ea62cd63fdfcd",
+      "git_blob": "8957da27fe63393b4001e6806e548934b515aed3"
+    },
+    {
+      "path": "docs/research/phase219-inputs/usgs-selected-transcription.json",
+      "bytes": 2925,
+      "sha256": "5fb33997d1ef03ddfa0b4b3258b3a3bd30773deaa7a2f9d9363e902d5d6c6ffa",
+      "git_blob": "c32a388b55413133b475dafc1a6036516367eab5"
+    },
+    {
+      "path": "docs/research/phase219-water-alternative-review.json",
+      "bytes": 2646,
+      "sha256": "371285ec0b27c5d4acce8dbdb6d5d9e255be16ec132d8d25550a0e584b774f1a",
+      "git_blob": "edae460992609e3cbfab1f287c4b71884ad570ac"
+    },
+    {
+      "path": "docs/session-handoff-v0.2.md",
+      "bytes": 216892,
+      "sha256": "9bd5a4afdd91b273c69ccf968ac826986064a443ff89ead560e183ced2dae6bc",
+      "git_blob": "63455b6d6c510d914037df2d111ac8660b9bcbd1"
+    },
+    {
+      "path": "docs/social/phase219-x-drafts.json",
+      "bytes": 22377,
+      "sha256": "8c1f3f7dba8fc3f2c735ec8392d33758caf88afcad249a2a1857e5336c0043b1",
+      "git_blob": "1186ce6345e445bab495f54fc7d4f9e0f6617e7a"
+    },
+    {
+      "path": "docs/social/phase219-x-rollout.md",
+      "bytes": 9273,
+      "sha256": "869b05c7756b3bd13d08e9e294a55d1a72e67d0fe2bfcf2614d4e3a4ef03fa42",
+      "git_blob": "e06f6b0c2f4a458943d73f5c9bf5e25d37a55262"
+    }
+  ],
+  "private_inputs": [
+    {
+      "path": "app/scripts/assert-phase218.mjs",
+      "bytes": 5623,
+      "sha256": "d51e804cdd5ce86c628ea70300073fe86a8dbcee204153ad7f874698e6129d6e",
+      "git_blob": "0dd7ff7a126c386ff811b8c8eebeee8404312def"
+    },
+    {
+      "path": "app/scripts/assert-phase218-prototypes.mjs",
+      "bytes": 7239,
+      "sha256": "cf3f10d0b365c4f33e0ba5849b414914aeef6bef3b0b26ea8ae0aa53dd4cd17f",
+      "git_blob": "9e8757c4203bb4d8ffc21e74ef7e41e81c998fcd"
+    },
+    {
+      "path": "app/src/data/phase218/articles.json",
+      "bytes": 15960,
+      "sha256": "f94f2ac1c5091b24507dbbc2f043111b3096146aa2bb63f90b6e5a486727a732",
+      "git_blob": "6d190413f35b4cd1920f3d8710cd6efc3717d742"
+    },
+    {
+      "path": "app/src/data/phase218/housing-data.json",
+      "bytes": 12843,
+      "sha256": "1034057ebc6db4142dca2f3b0296aff274b588f0b704034d9f72b303d563ee71",
+      "git_blob": "4cb1d34d3d0cf6cfe26f2f0e0aaa7001fbf42e3d"
+    },
+    {
+      "path": "app/src/data/phase218/features/housing-current.json",
+      "bytes": 187593,
+      "sha256": "e50ea7f3a3b8a2b9d5907379991ae2430ef315bb5cd15570efb158d1aacb89b3",
+      "git_blob": "35e13f295ece32f3923c93df7b7fec18fd8ce040"
+    },
+    {
+      "path": "docs/research/phase218-data-second-review.json",
+      "bytes": 25530,
+      "sha256": "3a8e48ab37fe61fc0cf77dbcffccdf85ba848f8116df2cf06e71fe674f48fb5e",
+      "git_blob": "d03a4519bfbae3e69c9b9e58eea547799cda89fb"
+    },
+    {
+      "path": "docs/research/phase218-housing-source-audit.md",
+      "bytes": 7943,
+      "sha256": "a7b765bc8e93b4c8236bb2cffca919460a24378858fa282d2d85434507729d89",
+      "git_blob": "e3c3f568c4c63f92adf1857ef39e13c6f958c75c"
+    },
+    {
+      "path": "docs/research/phase218-inputs/34100134-eng.zip",
+      "bytes": 407521,
+      "sha256": "b72f17d6d9f419cd5881500e60e9f7399f1a50c06aa88ef3e629705ac2b8b95f",
+      "git_blob": "281df0dbc0e2a4d19e3799bf605de671e5f690fb"
+    },
+    {
+      "path": "docs/research/phase218-inputs/34100134.csv",
+      "bytes": 4870722,
+      "sha256": "d4b2cfdf66b2c7a64977fa74596765788b7a8e651ad29e2cc7c695b9673cb5a6",
+      "git_blob": "7d27a5f9a7926aefd6d717edee02a8d66a5a1152"
+    },
+    {
+      "path": "docs/research/phase218-inputs/34100134_MetaData.csv",
+      "bytes": 4571,
+      "sha256": "68cc606e82dc81a61ac514f611010818572d2af8bd4fe9f4d021a840df2e2443",
+      "git_blob": "10aaa8df8278e47b9a31afa1bc30b95002f613f6"
+    },
+    {
+      "path": "docs/research/phase218-inputs/34100154-eng.zip",
+      "bytes": 4282808,
+      "sha256": "7fbf6a3a9e300491ddc0c769c0bf85b2489520b84a50438a9441ac14ae2b5554",
+      "git_blob": "3a9b05917d047ddbf1c96ad09575427f1903f902"
+    },
+    {
+      "path": "docs/research/phase218-inputs/cmhc-september-2026.xlsx",
+      "bytes": 54808,
+      "sha256": "1ee14b08077b2bd3762ecf13444a966be8144e7e3bac3a1b6f3e4298750f9938",
+      "git_blob": "8f89925efd79551f8fd9cc702ebaff42f862fb0d"
+    },
+    {
+      "path": "docs/research/phase219-inputs/mcs2026.pdf",
+      "bytes": 17646709,
+      "sha256": "595e6e66674236dea40125a03eb1ea6b347f331c0bcf3411a1e77eba53c0d391",
+      "git_blob": "848023933524cdbc41d266a2bd0ed7976bb87f56"
+    }
+  ],
+  "public_push_performed": false,
+  "documentary_refresh_at": "2026-12-01T16:12:59.282Z",
+  "previous_manifest_sha256": "6428f1c467a83b6c3e0aa54f1c99d713e34d460d7803b49d7f67a051332bea4b",
+  "archive_preparation_manifest_sha256": "6428f1c467a83b6c3e0aa54f1c99d713e34d460d7803b49d7f67a051332bea4b"
+}

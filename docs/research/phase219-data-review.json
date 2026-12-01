@@ -1,0 +1,13 @@
+{
+ "phase":219,
+ "review_date":"2026-11-30",
+ "reviewer":"Codex AI data reproduction review",
+ "independent_human_review":false,
+ "scope":"Independent implementation checks and rendered official PDF inspection; not source admission, project performance, a browser-download receipt or publication acceptance.",
+ "transport":{"source_sha256":"ad13cd46018dbb30c13c3aedc36bb8a1db327fe2331d4397d98ea62cd63fdfcd","checked_at":"2026-11-30T08:07:54.664Z","method":"Artifact Tool CSV import independent of the site extractor; source values, selected periods and per-day arithmetic compared.","source_rows":215,"selected_reporting_periods":12,"checks_passed":60,"output_rows":48},
+ "minerals":{"source_sha256":"595e6e66674236dea40125a03eb1ea6b347f331c0bcf3411a1e77eba53c0d391","checked_at":"2026-11-30T08:10:25.007374+00:00","method":"Rendered official PDF pages 76, 122 and 136 inspected; separate Python PDF text extraction compared with six transcribed rows and footnotes.","cells_checked":30,"withheld_cells":5,"lower_bounds":5,"result":"passed"},
+ "water":{"source_sha256":"6f176ccaa09cd97aa8e7c02027d5b5d1e5bd1c9177d39dc3d1815459834174b3","checked_at":"2026-11-30T08:24:42.725284+00:00","method":"Separate Python inverse-position decoding of source JSON-stat cells, unlike the production forward-index selection.","checks_passed":38,"numeric_cells":6,"absent_cells":12,"result":"passed"},
+ "existing_snapshot_upgrades":{"method":"Original Phase218 snapshots and inspection dates preserved. New arithmetic and view classification tested in assert-phase219-data.mjs.","power":"Four own-series baseline choices, eight derived values each; selected-year index must equal 100. Missing, duplicate and zero baselines rejected.","housing":"45 existing observations classified into 18 complete-year flows, 12 matched partial-year flows, nine December stocks and six October stocks. No aggregation into cohorts or unrestricted public housing export.","weather":"24 same-month means from exactly three original modeled inputs each. All inputs retained; no climate normal or trend inferred."},
+ "automated_data_checks":{"command":"node app/scripts/assert-phase219-data.mjs","result":"152 checks passed in the November30 local development run; full candidate/build validation remains separate."},
+ "limits":["Different implementations are not independent human reviewers.","Metadata reuse checks do not prove a live endpoint remains healthy.","Mineral reliance denominators differ; no ranking or sum is calculated.","AQUASTAT bounded-use approval is recorded separately; no acquisition is claimed for it.","The known Phase218 browser download-capture limitation is not resolved by these tests."]
+}

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../components/layout/BaseLayout.astro';
 import Diagram from '../../../components/review/PublicValueDiagram.astro';
+import {operatingRevisionFor} from '../../../lib/phase219.mjs';
 import {publicValueBase as base,publicValueEditions as editions,publicValueArticles as articles,publicValueSources as sources,publicValuePaths as paths,publicValueDatasets as datasets,publicValueArticleBySlug,visuals} from '../../../lib/phase218-public.mjs';
 export function getStaticPaths(){return [...editions.map(e=>({params:{path:e.slug},props:{edition:e,article:null,pathway:null}})),...articles.map(a=>({params:{path:a.route.slice(base.length).replace(/\/$/,'')},props:{article:a,edition:editions.find(e=>e.slug===a.edition_slug)??null,pathway:null}})),...paths.map(p=>({params:{path:`paths/${p.slug}`},props:{pathway:p,article:null,edition:null}}))];}
 const {edition,article,pathway}=Astro.props;
@@ -10,6 +11,7 @@ const title=article?.title??edition?.title??pathway!.title;
 const summary=article?.summary??edition?.summary??pathway!.summary;
 const citations=article?[...new Set(article.sections.flatMap(s=>s.source_ids))].map(id=>sources.get(id)!).filter(Boolean):[];
 const original=article?.translation_of?articles.find(a=>a.id===article.translation_of):null;
+const revision=article?operatingRevisionFor(article.id):null;
 const translations=article?articles.filter(a=>a.translation_of===(article.translation_of??article.id)):[];
 const visual=article?.language==='en'?visuals.find(v=>v.article===article.slug||(article.kind==='analysis'&&v.edition===article.edition_slug)):null;
 const dataFeature=edition?.slug==='housing'?datasets.find(d=>d.id==='housing-current'):edition?.slug==='power'?datasets.find(d=>d.id==='power'):null;
@@ -20,6 +22,7 @@ const dataFeature=edition?.slug==='housing'?datasets.find(d=>d.id==='housing-cur
   <div class="eyebrow" lang="en">{article.kind} · November 29, 2026 · {Math.ceil(article.word_count/220)} minute reading</div><h1>{title}</h1><p class="lede">{summary}</p>
   <p class="muted" lang="en">FTFN analysis · AI-authored and AI-reviewed. No independent human review is claimed. This reading does not promote a project stage or certify operating performance.</p>
   {article.canonical_route&&<p><a href={article.canonical_route}>{labels.canonical}</a></p>}
+  {revision&&<aside lang="en"><h2>A deeper operating account</h2><p><a href={revision.route}>{revision.title}</a></p><p>{revision.what_changed}</p><p>The earlier account below is preserved. This revision retains the same case identity.</p></aside>}
   {(translations.length>0||original)&&<nav aria-label={labels.languages}><p>{original&&<><a href={original.route} hreflang="en">{labels.original}</a> · </>}{translations.map((a,i)=><>{i>0&&' · '}<a href={a.route} lang={a.language} hreflang={a.language} aria-current={a.id===article.id?'page':undefined}>{a.language==='fr-CA'?'Français canadien':'Español latinoamericano'}</a></>)}</p></nav>}
   <nav aria-label={labels.contents}><h2>{labels.contents}</h2><ol>{article.sections.map((s,i)=><li><a href={`#section-${i+1}`}>{s.heading}</a></li>)}</ol></nav>
   <Diagram visual={visual}/>

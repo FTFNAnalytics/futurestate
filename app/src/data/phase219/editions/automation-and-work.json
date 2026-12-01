@@ -1,0 +1,1222 @@
+{
+  "id": "219-AUTOMATION-WORK",
+  "slug": "automation-and-work",
+  "title": "Automation and Work",
+  "question": "When does automation improve a service rather than relocate its work and risk?",
+  "summary": "Follow a passenger journey, a baggage transfer and an information request through normal operation, exceptions and recovery. Compare the complete service and the work that remains.",
+  "topics": [
+    "Automation",
+    "Transportation",
+    "Work and Skills",
+    "Safety and Accountability"
+  ],
+  "source_cutoff": "2026-11-30",
+  "sources": [
+    {
+      "id": "219-auto-nhtsa",
+      "title": "Automated Vehicle Safety",
+      "url": "https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety",
+      "publisher": "NHTSA",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Distinction between driver assistance and automated driving responsibilities.",
+      "limitations": "General safety explanation, not endorsement of a named service."
+    },
+    {
+      "id": "219-auto-reporting",
+      "title": "AV Program Quarterly Reporting",
+      "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting",
+      "publisher": "California Public Utilities Commission",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Passenger, pickup, occupancy, wheelchair-access and stoppage reporting categories.",
+      "limitations": "Reporting rules and index inspected; no submitted operating series reproduced."
+    },
+    {
+      "id": "219-auto-permits",
+      "title": "Autonomous Vehicle Program Permits Issued",
+      "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/autonomous-vehicle-program-permits-issued",
+      "publisher": "California Public Utilities Commission",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Waymo deployment listing, operational-domain links and separate airport authorization.",
+      "limitations": "A permit is not a measured service result or a complete current restriction list."
+    },
+    {
+      "id": "219-auto-recall",
+      "title": "Part 573 Safety Recall Report 26E086",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E086-1357.pdf",
+      "publisher": "Waymo LLC, filed with NHTSA",
+      "published_date": "2026-11-19",
+      "inspected_date": "2026-11-30",
+      "scope": "Closed-freeway-lane risk, November operational constraints and developing final remedy.",
+      "limitations": "Manufacturer report; interim restriction is not a completed final remedy or a comparative safety rate."
+    },
+    {
+      "id": "219-auto-punggol-plan",
+      "title": "New Autonomous Shuttle Services to be Progressively Deployed in Punggol",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/9/news-releases/new-autonomous-shuttle-services-to-be-progressively-deployed-in-.html",
+      "publisher": "Land Transport Authority Singapore",
+      "published_date": "2025-09-20",
+      "inspected_date": "2026-11-30",
+      "scope": "Route design, staged testing, monitoring and onboard safety operators.",
+      "limitations": "Stated deployment design; later stages require their own evidence."
+    },
+    {
+      "id": "219-auto-punggol-open",
+      "title": "Autonomous Shuttle Services in Punggol Open for Public Rides from 1 April 2026",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/3/news-releases/autonomous-shuttle-services-in-punggol-open-for-public-rides-fro.html",
+      "publisher": "Land Transport Authority Singapore",
+      "published_date": "2026-03-04",
+      "inspected_date": "2026-11-30",
+      "scope": "Public opening announcement, introductory free rides and prospective fare/travel-time statements.",
+      "limitations": "The anticipated fare is not verified as the current tariff; feedback from invited rides is not a representative outcome study."
+    },
+    {
+      "id": "219-auto-mot",
+      "title": "Automated and autonomous vehicles",
+      "url": "https://www.mot.gov.sg/what-we-do/automated-autonomous-vehicles/",
+      "publisher": "Singapore Ministry of Transport",
+      "published_date": "2026-10-13",
+      "inspected_date": "2026-11-30",
+      "scope": "Overview confirms public Punggol rides since April and describes phased deployment.",
+      "limitations": "Policy account; intended productivity and employment benefits are not independently measured results."
+    },
+    {
+      "id": "219-auto-changi",
+      "title": "Changi Airport rolls out autonomous tractors in major step towards airside automation",
+      "url": "https://www.changiairport.com/en/corporate/our-media-hub/newsroom/2026/autonomous-tractors.html",
+      "publisher": "Changi Airport Group",
+      "published_date": "2026-01-20",
+      "inspected_date": "2026-11-30",
+      "scope": "Official indexed release describes two tractors, remote supervision and a terminal-to-terminal baggage route.",
+      "limitations": "Direct HTML returned navigation; substantive official indexed text inspected. Operator account, not audited productivity or cost data."
+    },
+    {
+      "id": "219-auto-changi-route",
+      "title": "Inside Changi Airport's driverless tractor deployment",
+      "url": "https://www.changiairport.com/en/corporate/our-media-hub/publications/changi-journeys/2026/inside-changi-airport-driverless-tractor-success.html",
+      "publisher": "Changi Airport Group",
+      "published_date": "2026-02-03",
+      "inspected_date": "2026-11-30",
+      "scope": "Official indexed account distinguishes the existing transfer route from a proposed aircraft-stand route.",
+      "limitations": "Operator narrative and future plan, not confirmation that the new route subsequently entered service."
+    },
+    {
+      "id": "219-auto-osha",
+      "title": "Industrial Robot Systems and Industrial Robot System Safety",
+      "url": "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4",
+      "publisher": "Occupational Safety and Health Administration",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Integration, maintenance, non-routine work and application-specific hazards.",
+      "limitations": "Industrial guidance is not a certification of a road vehicle, airport or AI application."
+    },
+    {
+      "id": "219-auto-ilo",
+      "title": "What AI exposure indicators reveal about jobs",
+      "url": "https://www.ilo.org/resource/news/new-ilo-brief-explains-what-ai-exposure-indicators-reveal-about-jobs",
+      "publisher": "International Labour Organization",
+      "published_date": "2026-04-17",
+      "inspected_date": "2026-11-30",
+      "scope": "Exposure measures describe technical possibilities rather than predicted employment outcomes.",
+      "limitations": "Generative-AI research cannot provide a numerical employment estimate for autonomous vehicles."
+    },
+    {
+      "id": "219-auto-aria",
+      "title": "Assessing Risks and Impacts of AI: ARIA 0.1 Pilot Evaluation Report",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.700-2.pdf",
+      "publisher": "National Institute of Standards and Technology",
+      "published_date": "2025-11",
+      "inspected_date": "2026-11-30",
+      "scope": "Pilot scenarios, model/red-team/field layers, annotation and validity questions.",
+      "limitations": "Bounded methodological pilot, not general approval of participating applications."
+    },
+    {
+      "id": "219-auto-rmf",
+      "title": "AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "publisher": "National Institute of Standards and Technology",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Public framework and supporting evaluation resources.",
+      "limitations": "A voluntary framework is not an application-level acceptance decision."
+    }
+  ],
+  "articles": [
+    {
+      "id": "219-automation-service-guide",
+      "slug": "219-automation-service-guide",
+      "kind": "guide",
+      "title": "Measuring the service after automation",
+      "summary": "Automation succeeds when people receive a useful service with acceptable burdens, not simply when a machine completes a demonstration. The practical comparison includes ordinary work, difficult cases, maintenance, access and recovery.",
+      "sections": [
+        {
+          "heading": "Define the job from the user's end",
+          "paragraphs": [
+            "A passenger wants to reach an appointment, an airline wants a bag on the correct aircraft and a caller wants a correct answer that resolves a problem. These are service outcomes. Steering, towing and generating sentences are component tasks. Automation can improve a component while the complete service becomes slower or harder to use. The first step in evaluating it is therefore to write an ordinary sentence describing what someone needs, under what conditions and by what time. This statement should survive a change of technology. If it only makes sense when a robot is present, it probably describes the demonstration rather than the need.",
+            "Consider a hypothetical passenger who must arrive at a clinic before its registration desk closes. A completed vehicle trip is useful, but it is not the full result. Booking must work, the pickup point must be reachable, the passenger must board, the vehicle must arrive in time and the final path must be usable. If a new service excludes the passenger's mobility aid or requires a smartphone they cannot use, the driving system's performance does not answer their problem. This example is illustrative, not a finding about a featured operator. It shows why service definitions should include the intended users before counting successful machine actions."
+          ],
+          "source_ids": [
+            "219-auto-reporting",
+            "219-auto-nhtsa"
+          ]
+        },
+        {
+          "heading": "Write down the operating envelope",
+          "paragraphs": [
+            "Every service has limits. A conventional bus has routes, hours, loading restrictions and procedures for bad weather. An automated service has limits too, including the conditions in which its technology is intended and permitted to operate. NHTSA's responsibility distinctions help avoid treating assistance as self-driving. CPUC's permit register separately links operational-domain documents. FTFN's inference is that a comparison needs two maps: the authorized envelope and the service actually offered during the observation period. Neither is automatically identical to a marketing map. An expanded permission may precede service, while a temporary restriction can narrow an otherwise authorized operation.",
+            "Keep a dated version of this envelope beside any performance claim. Suppose a hypothetical service removes its hardest routes during a trial. Its completion percentage might improve, even if fewer people can use it. That improvement can be genuine within the smaller scope, but it is not proof that the original service became better. A fair account reports both the conditional result and the number or share of requests outside the revised boundary. This is not an argument against restricting operation when necessary. Restrictions can be prudent. The point is to make the resulting trade-off visible instead of allowing a safer, narrower offering to masquerade as unchanged coverage."
+          ],
+          "source_ids": [
+            "219-auto-nhtsa",
+            "219-auto-permits",
+            "219-auto-recall"
+          ]
+        },
+        {
+          "heading": "Count attempts and exclusions as well as completions",
+          "paragraphs": [
+            "A completion rate needs a denominator. Completed accepted requests answer a different question from completed attempted requests, and neither alone describes people who never tried because the service was inaccessible. CPUC's reporting categories distinguish passenger travel, pickup travel and wheelchair-related requests. They illustrate why a single trip total is inadequate. An evaluator should define each step of the request funnel before comparing periods: attempted, eligible, accepted, started, completed and resolved. Not every system will record all these stages. An honest missing field is preferable to relabeling the available field as the one the reader wanted.",
+            "An illustrative example makes the consequence clear. If a service accepts 80 of 100 requests and completes 76, its accepted-trip completion rate is 95%, while its completion share of all requests is 76%. Both calculations are correct. Their denominators explain different experiences. The rejected requests might be outside the service area, duplicates or unsupported needs; they should not automatically be called failures. Classification makes that distinction inspectable. Record the reasons and retain unknowns. A manager can then ask whether reliability improved, eligibility changed or demand shifted, rather than attributing every movement in the headline percentage to the automation itself."
+          ],
+          "source_ids": [
+            "219-auto-reporting"
+          ]
+        },
+        {
+          "heading": "Make the remaining work visible",
+          "paragraphs": [
+            "Removing a person from one seat does not establish that the service needs no people. Someone may prepare the equipment, clean sensors, help customers, inspect damage, handle unusual events or move an immobilized machine. Changi's operator account explicitly includes remote supervision and last-mile work. Punggol's announced design includes onboard safety operators. These are different arrangements, not steps on a universal ladder that every service must follow. The useful question is which tasks move, who receives them and whether those people have enough time, authority and training to do them safely.",
+            "Build a work map around a completed service rather than around payroll titles. Include routine production, monitoring, customer support, maintenance, supervision and exception recovery. Identify which work is performed by employees, contractors, customers or public responders. Some transfers may be beneficial: a physically demanding repetitive task can disappear while a better-supported technical role grows. Others may make the apparent saving depend on unpaid customer effort or a heavily loaded response team. These are hypotheses to investigate, not automatic consequences of automation. Interviews and time records would test them; a staffing announcement or job-exposure estimate cannot establish the realized change by itself."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-punggol-plan",
+            "219-auto-ilo"
+          ]
+        },
+        {
+          "heading": "Separate exposure, employment and job quality",
+          "paragraphs": [
+            "The ILO cautions that an AI exposure measure is not a prediction of job losses. That distinction matters even outside language-model work. A task can become technically automatable without being economically attractive to automate. An employer can use saved time to expand service, reduce overtime, reassign work or reduce staffing. Those choices have different consequences. FTFN therefore treats technical capability, adoption, staffing and working conditions as separate observations. A discussion of one should not quietly become a numerical forecast for another. Vehicle automation should not inherit a generative-AI occupation score merely because both are called automation.",
+            "Job quality also needs more than an average wage. A new role might offer improved pay while concentrating stressful interventions into a small team. Training may be paid or unpaid, available to existing staff or limited to new recruits. Night shifts, contractor status, scheduling predictability and opportunities to refuse unsafe work matter. A useful case revision asks what changed for actual workers and which records could support an answer. Where those records are unavailable, it can explain the proposed work redesign without asserting that workers benefited or suffered. Uncertainty is particularly important when a public announcement describes aspirations rather than a completed workforce evaluation."
+          ],
+          "source_ids": [
+            "219-auto-ilo",
+            "219-auto-changi-route",
+            "219-auto-osha"
+          ]
+        },
+        {
+          "heading": "Treat exceptions as part of production",
+          "paragraphs": [
+            "An exception is not an interruption to the evaluation; it is part of the service being evaluated. A vehicle may encounter a blocked route, a baggage movement may arrive at an unavailable handover point, and an information application may receive an ambiguous request. The response can involve waiting, requesting help, declining the task or switching to another process. Each response has a different effect on safety and usefulness. OSHA's industrial guidance emphasizes hazards around non-routine work. Its application-specific lesson is relevant, but it does not certify a transport service or prescribe its detailed response procedure.",
+            "A practical exception account records recognition, escalation, response and restoration separately. A machine may recognize a problem promptly but wait a long time for assistance. A help desk may respond quickly without resolving it. Restoration might return the equipment to service while the original customer's need remains unmet. Those distinctions explain why mean response time alone can be misleading. Retain the distribution, especially the longer events, and identify the number still unresolved at the reporting cutoff. An open incident should not disappear because the reporting month ended. Nor should its eventual resolution be backdated to the moment someone first acknowledged it."
+          ],
+          "source_ids": [
+            "219-auto-osha",
+            "219-auto-reporting"
+          ]
+        },
+        {
+          "heading": "Compare the complete cost boundary",
+          "paragraphs": [
+            "A cost comparison should begin by naming the service unit and the payer. Cost per completed baggage transfer differs from cost per vehicle-hour. A fare is a price paid by a passenger, not necessarily the operator's cost. Public subsidy, startup engineering, financing, software support and replacement equipment can sit outside a quoted operating figure. Record currency, price year, period and included costs before drawing conclusions. If a source offers only an equipment purchase price, present it as that. Converting it into an all-in service cost requires additional assumptions, not a more confident adjective.",
+            "For a hypothetical procurement, separate one-time integration costs from recurring staffing, energy, maintenance and software costs. Then identify the expected service volume and the costs of maintaining a fallback. A small pilot can look expensive because fixed costs are spread over few tasks; a large deployment can face new coordination costs that the pilot never encountered. Neither effect proves the technology will or will not scale. Show the sensitivity to volume and exception demand. Where assumptions drive the result, call it a scenario and allow the reader to change them. Do not mix an assumed mature deployment with an observed early service and label the difference measured savings."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-punggol-open",
+            "219-auto-rmf"
+          ]
+        },
+        {
+          "heading": "Evaluate the application people actually encounter",
+          "paragraphs": [
+            "NIST's ARIA pilot studied AI applications through model testing, red teaming and field testing. Its contribution is methodological: different tests expose different aspects of an application. A language model can produce a plausible answer that becomes unsuitable once placed inside a real workflow. A user may interpret a suggestion as an instruction, misunderstand the available choices or fail to notice an important qualification. These interactions require their own evaluation. The pilot is not a blanket approval of its participating applications, and a published framework cannot substitute for the deploying organization's acceptance decision.",
+            "For an ordinary information service, define success in terms of the user's task. Did the person find the correct policy? Could they distinguish an authoritative record from a generated explanation? Was the next step feasible? Was there an accessible route to a human when the application could not resolve the request? A benchmark can inform these questions without answering all of them. Keep software version, instructions, retrieval sources and interface stable enough to explain the test. When one changes, determine which conclusions remain valid. Reusing an old favorable result without checking the changed application is a version-control error as well as an evaluation error."
+          ],
+          "source_ids": [
+            "219-auto-aria",
+            "219-auto-rmf"
+          ]
+        },
+        {
+          "heading": "Use comparisons that can survive disagreement",
+          "paragraphs": [
+            "A credible comparison states what would change its conclusion. Perhaps an automated option is attractive only when demand is predictable, a route is constrained and recovery support is nearby. A manually operated option might be more adaptable under uncertain demand but face different staffing constraints. The comparison should describe these conditions without awarding a universal winner. The same principle applies to AI-supported work: faster drafting may be valuable, but only if checking, correction and accountability are included. A reader should be able to disagree with an assumption and still follow the calculation.",
+            "Choose an explicit comparator: the previous service, an available alternative or a clearly defined counterfactual scenario. A before-and-after comparison can be distorted by a timetable change, new road layout, different users or a seasonal demand shift. Report those changes and avoid causal language unless the design supports it. For example, a lower average wait after deployment does not, by itself, identify the contribution of automation rather than additional vehicles. Useful reporting can still describe the improvement. It simply distinguishes what happened from why it happened, and it explains what additional evidence would separate the competing explanations."
+          ],
+          "source_ids": [
+            "219-auto-aria",
+            "219-auto-reporting",
+            "219-auto-mot"
+          ]
+        },
+        {
+          "heading": "Leave an accountable service record",
+          "paragraphs": [
+            "The final product should be a service record that a reader can inspect: the exact task, users, operating boundary, dates, quantities, costs, exceptions and responsible parties. Keep authorization, operator reports and independent findings in separate fields. Record changes rather than silently replacing older statements. A recall can change the current operating account without erasing the historical permission. A new route can expand service without proving an earlier route's results transferable. This structure makes upkeep possible because the next reviewer knows which proposition needs new evidence.",
+            "For the cases in this edition, the bounded conclusion is that automation is changing how particular tasks are organized. The reviewed records do not provide a common, independently reproduced all-in cost or workforce-outcome series across those services. FTFN does not fill that gap with a ranking. Instead, the case revisions identify the next useful observation: a request-to-resolution record, a complete baggage-transfer account, a distribution of exception work or a repeatable application evaluation. The goal is to make the service easier to judge, including when the evidence supports a narrower or less flattering conclusion than the launch announcement."
+          ],
+          "source_ids": [
+            "219-auto-recall",
+            "219-auto-changi",
+            "219-auto-aria"
+          ]
+        },
+        {
+          "heading": "Design the fallback around a real interruption",
+          "paragraphs": [
+            "A fallback should describe the service someone receives when the preferred process cannot continue. A spare machine is not enough if nobody can dispatch it, reach the affected location or explain the delay. A human help channel is not enough if the staff member lacks authority to resolve the problem. Begin with a plausible interruption and trace the handovers. Who learns about it? Who owns the decision? What does the user do while waiting? Which information must move between teams? These are planning questions, not operating instructions for intervening in a machine or vehicle.",
+            "The fallback has an economic boundary too. Keeping capacity available can cost money even when it is rarely used. That spending should not be counted as waste simply because the normal service succeeds. Conversely, a fallback described in a presentation may not be staffed or available during the hours it is needed. A procurement or evaluation should distinguish a written plan, a tested arrangement and a real recovery record. A tabletop exercise can identify unclear responsibilities, while a controlled test can check selected handovers. Neither should be reported as proof that every possible interruption can be handled."
+          ],
+          "source_ids": [
+            "219-auto-osha",
+            "219-auto-rmf"
+          ]
+        },
+        {
+          "heading": "Make the reporting usable for decisions",
+          "paragraphs": [
+            "A long technical report is not automatically an understandable service account. Put the bounded answer first: what service was observed, over which period and with which important exclusions. Then show the definitions and original records that let a reader inspect it. A useful dashboard might place requests, completions, interruptions and elapsed time beside one another without combining them into an invented score. If the available data cover only a subset of users or routes, make that limitation visible at the same level as the result. Readers should not have to discover it in a footnote after adopting the headline.",
+            "Reporting should also distinguish a missing observation from a zero. No recorded requests can mean no demand, an unavailable reporting channel or an incomplete extraction. A missing intervention record does not prove nobody intervened. These distinctions are especially important in a changing pilot, where definitions may evolve as the operator learns what to record. Retain the earlier definitions and explain any break in comparability. An evaluator can still describe progress across a changing programme, but should not join incompatible periods into a smooth trend. Clear reporting gives future reviewers a starting point instead of leaving them to reconstruct what each number originally meant.",
+            "A review also needs a clear stopping point. If a source cannot support the central comparison, publish the bounded explanation and identify the missing record rather than manufacturing an estimate. That does not mean every unresolved issue prevents all useful reporting. A documented operating arrangement can still teach readers how a service is organized. The distinction is between explaining the arrangement and claiming a result that has not been observed. Keeping that distinction visible lets the next update add real evidence without rewriting history or turning an earlier uncertainty into a supposed prediction."
+          ],
+          "source_ids": [
+            "219-auto-reporting",
+            "219-auto-aria"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Define the user's completed task before choosing a technology metric.",
+        "Keep the operating boundary, denominator and observation period beside every result.",
+        "Count exception handling, remaining work and fallback costs.",
+        "Treat permissions, operator claims and independent outcomes as different evidence."
+      ],
+      "limits": "This is a source-linked analytical framework, not a safety assessment, labor-impact estimate or procurement recommendation. Numerical examples are explicitly hypothetical. The reviewed records do not establish comparable all-in economics for the featured services.",
+      "next_evidence": "Request-to-resolution records, comparable cost boundaries, worker-level evidence collected appropriately and independent evaluations of exact operating versions would support stronger conclusions.",
+      "related_slugs": [
+        "219-auto-trip-denominators",
+        "219-auto-work-transfer",
+        "219-auto-exception-chain"
+      ]
+    },
+    {
+      "id": "219-auto-trip-denominators",
+      "slug": "219-auto-trip-denominators",
+      "kind": "comparison",
+      "title": "Completed trips versus requests resolved",
+      "summary": "A vehicle can complete a trip while a passenger's larger task remains unfinished. Comparing request funnels exposes exclusions and service boundaries that trip totals hide.",
+      "sections": [
+        {
+          "heading": "Choose the question before the rate",
+          "paragraphs": [
+            "Completed trips count movement. Requests resolved count whether a defined need was met. Neither measure is automatically superior: a transport planner may need both. The mistake is to present one as the other. CPUC's reporting categories include passenger travel, pickup travel, occupancy and wheelchair-access requests, which helps show how many distinct events sit behind a trip headline. An evaluator should specify whether a request begins when someone searches, submits a booking or receives acceptance. Different systems record different starting points. A comparison should not quietly use the narrowest denominator for one option and the broadest for another.",
+            "In a hypothetical month, a service receives 100 valid requests, accepts 80 and completes 76. Reporting 95% completion describes accepted requests. Reporting 76% describes all valid requests. Neither says why the other requests were not completed. Some may lie outside the advertised area; some may require an unsupported vehicle; some may be canceled by the user. The accounting should preserve those categories rather than force them into a single failure bucket. Unknown reasons remain unknown. This creates a useful comparison even when the operator cannot observe people who never attempted to book."
+          ],
+          "source_ids": [
+            "219-auto-reporting"
+          ]
+        },
+        {
+          "heading": "Keep the journey boundary stable",
+          "paragraphs": [
+            "An automated taxi trip and a scheduled shuttle connection are not interchangeable products. A taxi-style service might accept an origin and destination within an area. A shuttle might offer a fixed route with defined stops and hours. Comparing their completion rates without those boundaries can reward the easier task. A service operating a narrow route can be useful precisely because the task is constrained. The comparison should describe that design choice, not penalize it for failing to offer a different product. Punggol's public documents identify fixed-route connections; California's permits describe a different authorization structure.",
+            "The passenger's complete journey may also include walking, waiting and transferring. A completed ride that arrives after the connecting service has left can still be a correctly recorded vehicle trip. Whether it resolved the travel need depends on the promised service. Do not invent a connection guarantee where none exists. Instead, report the vehicle result and the journey result separately, with the relevant timetable and observation period. If the complete journey was not measured, say so. A map showing proximity to a station is not a measured transfer-success series."
+          ],
+          "source_ids": [
+            "219-auto-punggol-plan",
+            "219-auto-permits"
+          ]
+        },
+        {
+          "heading": "Report who is outside the denominator",
+          "paragraphs": [
+            "Accessibility changes the interpretation of demand. If a booking process cannot be used with assistive technology, unsuccessful users may never enter the formal request count. If a vehicle cannot accommodate a particular need, acceptance rules may exclude that need before a trip begins. A high completion rate can therefore coexist with limited access. This is not proof of discriminatory conduct by a named operator; it is a measurement issue requiring exact evidence. Report the intended population, supported needs and observed exclusions beside the rate, rather than treating accessibility as a footnote after the headline.",
+            "The best comparison retains several linked measures: requests, acceptance, completion, elapsed time and unresolved needs. It also keeps the number of observations and the length of the period visible. A small pilot's percentage can shift sharply with a few events. A larger service can have a stable average while particular users experience persistent difficulty. Disaggregating appropriately can reveal that difference, but privacy and small samples constrain what should be published. The objective is a fair service account, not an elaborate score that implies greater precision than the data support."
+          ],
+          "source_ids": [
+            "219-auto-reporting",
+            "219-auto-aria"
+          ]
+        },
+        {
+          "heading": "What the comparison can establish",
+          "paragraphs": [
+            "A request funnel can establish where observed demand is lost within a defined service. It cannot alone explain causation, value for money or safety. A change in eligibility, weather, road conditions or customer mix can alter the funnel. Preserve those changes and compare like periods where possible. The conclusion should name the relevant improvement: more accepted requests, fewer interrupted accepted trips or shorter total elapsed time. Those are different achievements. A service that deliberately narrows its boundary for safety can report the narrower result honestly while acknowledging the access it temporarily gives up.",
+            "A useful public table would retain counts beside percentages so readers can see the size of the underlying service. It would label any break in definitions and avoid joining incompatible periods into an apparently continuous improvement."
+          ],
+          "source_ids": [
+            "219-auto-recall",
+            "219-auto-reporting"
+          ]
+        }
+      ],
+      "takeaways": [
+        "State whether the denominator is all valid requests or accepted trips.",
+        "Compare the same journey boundary and supported users.",
+        "Keep exclusions and unknown reasons visible."
+      ],
+      "limits": "Illustrative arithmetic is not an operating result. No cross-operator trip-rate series is reproduced here.",
+      "next_evidence": "Comparable request records with reason codes, scope versions, accessibility fields and elapsed-time distributions.",
+      "related_slugs": [
+        "219-automation-service-guide",
+        "219-auto-punggol-revision"
+      ],
+      "comparison_boundary": {
+        "service": "A valid travel request progressing to a completed, defined journey.",
+        "geography": "Conceptual comparison informed by California reporting and Singapore fixed-route shuttles; no pooled geography.",
+        "period": "No common observed series; hypothetical counts are illustrative and operating periods must be matched.",
+        "cost_scope": "User access and elapsed-time burdens discussed; no monetary cost estimate.",
+        "evidence": "Official reporting categories and dated deployment descriptions, interpreted by FTFN.",
+        "exclusions": "No unique-passenger count, causal travel-time saving, safety ranking or reproduced operating dataset."
+      }
+    },
+    {
+      "id": "219-auto-work-transfer",
+      "slug": "219-auto-work-transfer",
+      "kind": "comparison",
+      "title": "Task removal versus work transferred",
+      "summary": "A task can disappear from one job while support, monitoring and recovery grow elsewhere. A useful labor comparison follows the work rather than counting only people beside the machine.",
+      "sections": [
+        {
+          "heading": "Define the work package",
+          "paragraphs": [
+            "Task removal is a technical statement: a particular action no longer requires the same human input. Work transferred is an organizational statement: responsibility moves to another person, team or institution. Employment change is a third statement about jobs or hours over a period. These can move in different directions. The ILO's warning about exposure measures is useful here because a capability estimate cannot establish adoption or realized job loss. FTFN's comparison therefore starts with the work package required to deliver one complete service, not a prediction about an occupation based on its title.",
+            "For a hypothetical baggage movement, the package might include preparing equipment, loading, transport, unloading, scanning, exception response and maintenance. Automating transport affects one part. The other parts may shrink, remain stable or grow. A new monitoring task can require different skills and scheduling from driving, while a delayed handover can create extra work for another team. These are possibilities to investigate, not observations about Changi's staffing. The operator's account establishes that remote supervision and last-mile work remain relevant. It does not provide the complete time-and-cost study needed to calculate the net labor effect."
+          ],
+          "source_ids": [
+            "219-auto-ilo",
+            "219-auto-changi"
+          ]
+        },
+        {
+          "heading": "Compare paid hours and burdens separately",
+          "paragraphs": [
+            "Paid hours are useful but incomplete. A service can reduce total hours while making the remaining work more demanding or unpredictable. Conversely, it can retain staffing while improving ergonomics, reducing exposure to a hazard or expanding useful service. A fair comparison records task mix, training, scheduling and the distribution of exceptional events alongside hours. Worker accounts are important evidence, but they should be collected with appropriate consent and not treated as a statistically representative sample unless the study supports that claim. No worker interviews were conducted for this edition.",
+            "The accounting boundary also matters. Contractor support, vendor engineering and public emergency response do not disappear because they are outside the operator's payroll. Neither does customer effort. A self-service application may save staff time partly by requiring customers to enter data or resolve ambiguities themselves. That can be convenient for some users and a barrier for others. Identify these transfers without automatically labeling them exploitation or efficiency. The question is whether the resulting arrangement improves the complete service and whether its burdens are visible to the people deciding how it should operate."
+          ],
+          "source_ids": [
+            "219-auto-osha",
+            "219-auto-aria"
+          ]
+        },
+        {
+          "heading": "Separate the transition from mature operation",
+          "paragraphs": [
+            "A pilot often includes engineering and observation work that a later operation might not need at the same intensity. Excluding it can make a launch appear artificially cheap; treating it as permanent can make the technology appear artificially expensive. Report transition work and recurring work separately. The same applies to training and parallel running. A fair evaluation does not assume that all learning costs vanish, because new routes, software versions and equipment replacements may create recurring adaptation needs. It asks which costs were actually one-time and which obligations persist.",
+            "Punggol's announced approach includes onboard safety operators, while Changi's described tractor arrangement includes remote supervision. These are not directly comparable labor ratios. They involve different users, environments and tasks. A ratio such as vehicles per supervisor would still need the supervisor's duties, simultaneous workload, coverage hours and recovery arrangements. Without those details, it can conceal more than it explains. The responsible comparison describes the operating model first and measures the workload within it, instead of assuming that a larger ratio necessarily means better productivity or acceptable safety."
+          ],
+          "source_ids": [
+            "219-auto-punggol-plan",
+            "219-auto-changi-route"
+          ]
+        },
+        {
+          "heading": "The evidence that would settle the question",
+          "paragraphs": [
+            "Useful evidence would connect service volume to time spent across the whole work package, using comparable periods and a clear distinction between routine and exceptional work. It would include changes in staffing, pay, training and conditions without exposing personal information. It would explain what else changed at the same time. An independently reviewed study could then test whether automation contributed to a particular outcome. Until that evidence exists, an honest article can report that work was redesigned and identify the proposed benefits. It should not turn a successful technical demonstration into a measured employment result.",
+            "The observation window should include ordinary and demanding periods where feasible, rather than selecting only the easiest demonstration days. Report which conditions were actually observed and leave unobserved conditions outside the conclusion."
+          ],
+          "source_ids": [
+            "219-auto-ilo",
+            "219-auto-osha"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Technical task removal, employment and job quality are different questions.",
+        "Include contractors, customers and recovery work in the boundary.",
+        "Separate transition costs from recurring obligations."
+      ],
+      "limits": "No workforce survey or labor-time dataset was collected. The comparison is a reporting method, not an estimate of jobs gained or lost.",
+      "next_evidence": "Consistent task-level time records and appropriately collected worker evidence before and after a defined change.",
+      "related_slugs": [
+        "219-automation-service-guide",
+        "219-auto-changi-revision"
+      ],
+      "comparison_boundary": {
+        "service": "The complete work package needed to deliver a task, including support and recovery.",
+        "geography": "Cross-case analytical method; Singapore deployments and international labor guidance are not pooled statistically.",
+        "period": "Transition work and recurring operation are separated; no before-and-after workforce series.",
+        "cost_scope": "Paid work, contracted support and user burdens identified, not monetized.",
+        "evidence": "Operator work descriptions, public safety guidance and ILO limits on exposure indicators.",
+        "exclusions": "No job-loss forecast, staffing ratio recommendation, measured pay improvement or net savings claim."
+      }
+    },
+    {
+      "id": "219-auto-test-versus-service",
+      "slug": "219-auto-test-versus-service",
+      "kind": "comparison",
+      "title": "A test score versus an accepted service",
+      "summary": "A test can demonstrate a capability under controlled conditions. Service acceptance asks whether an exact application, support arrangement and operating boundary are suitable for a real task.",
+      "sections": [
+        {
+          "heading": "Start with the claim the test supports",
+          "paragraphs": [
+            "A test score is evidence about a defined test. It may be highly useful, but its scope depends on the tasks, participants, conditions and scoring rules. Service acceptance adds a decision: an accountable organization decides that a particular implementation may be used for a particular purpose under stated conditions. A test can inform that decision without making it automatically. NIST's ARIA pilot makes this distinction tangible by examining applications through several testing layers. Its publication is a methodological contribution, not a certificate that every tested application is fit for every use.",
+            "The first comparison question is therefore not which score is higher. It is whether the tests measure the same useful task. A model answering isolated prompts and an application helping a person complete a form can share a technical component while presenting different risks. The application includes interface wording, retrieval sources, access rules and escalation paths. A changed component or changed task can alter what the earlier result means. A service account should identify the exact version evaluated and the specific conclusions carried forward, rather than attaching a timeless approval label to a product name."
+          ],
+          "source_ids": [
+            "219-auto-aria",
+            "219-auto-rmf"
+          ]
+        },
+        {
+          "heading": "Compare controlled evidence with field evidence",
+          "paragraphs": [
+            "Controlled testing can isolate a condition and make a failure repeatable. Field testing can reveal how users interpret the system and how it fits into real work. Red teaming can deliberately search for failure modes that normal use might rarely encounter. These approaches complement each other, but their event frequencies cannot simply be pooled. A deliberately difficult test set is not a representative sample of everyday demand. A successful everyday trial does not show that difficult conditions are safe. The evaluator should state which question each layer answers and retain disagreements between them.",
+            "Consider a hypothetical application that summarizes a public policy. In a controlled test it may reproduce key facts correctly. In a user session, people may mistake a summary for the authoritative rule or fail to find an exception. In an adversarial test, misleading input may expose a different weakness. None of these observations cancels the others. Together they suggest changes to the application and further tests. An acceptance record should explain how unresolved issues are handled, including when the task must be refused or escalated. It should not hide the hardest finding inside an overall average."
+          ],
+          "source_ids": [
+            "219-auto-aria"
+          ]
+        },
+        {
+          "heading": "Add operations and accountability",
+          "paragraphs": [
+            "Acceptance also depends on what happens after the test. Who monitors errors? Who can pause the service? What records are retained? How are affected users informed? Which version can be restored if an update fails? These questions are part of operating a service, not decorative governance language. A framework can organize them, but it does not answer them for a particular organization. The owner must connect responsibilities to real people and procedures. This edition does not assess whether any named organization has completed that work.",
+            "The transport analogy is useful if kept narrow. A permit, a vehicle test and a current operating restriction are distinct records. Waymo's November recall report illustrates that an operating boundary can change after permission was granted. It does not establish that a language-model application should follow the same regulatory process. The transferable principle is versioned evidence: a decision remains meaningful only while its assumptions and relevant conditions remain understood. Comparing a current service with an old test result requires a check of what changed, not merely a link to the original favorable document."
+          ],
+          "source_ids": [
+            "219-auto-rmf",
+            "219-auto-recall",
+            "219-auto-permits"
+          ]
+        },
+        {
+          "heading": "Keep acceptance reversible and bounded",
+          "paragraphs": [
+            "A useful acceptance decision names the allowed task, users, limits, support and review triggers. It can be conditional without being meaningless. Conditions should be observable: a particular version, a restricted use, a required escalation or a defined monitoring interval. Vague promises to improve later do not provide the same assurance. An unresolved issue should have an owner and a decision about whether operation can continue. Readers should be able to see the difference between a planned corrective action and a verified correction.",
+            "The comparison therefore ends with two separate statements. The test demonstrated a specified result under specified conditions. The service owner accepted a specified operating use with specified obligations. If either statement lacks evidence, leave it open. This approach avoids both unwarranted confidence and the opposite error of dismissing all testing because it is not universal. A bounded result is useful when its boundary is visible. The next step is to test whether the accepted service continues to satisfy the task as its users, environment and software change."
+          ],
+          "source_ids": [
+            "219-auto-aria",
+            "219-auto-rmf"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A result belongs to its test conditions and version.",
+        "Controlled, adversarial and field tests answer different questions.",
+        "Acceptance adds accountable operating obligations."
+      ],
+      "limits": "This essay does not certify an application or prescribe a legal compliance process.",
+      "next_evidence": "A named application's versioned evaluation and owner acceptance record, including unresolved issues and review triggers.",
+      "related_slugs": [
+        "219-auto-aria-revision",
+        "219-automation-service-guide"
+      ],
+      "comparison_boundary": {
+        "service": "An exact AI application used for a defined user task, compared with its evaluation scope.",
+        "geography": "General evaluation method anchored in the United States NIST pilot; no jurisdictional compliance equivalence.",
+        "period": "Versioned testing and later operation remain separate; no permanent approval inferred.",
+        "cost_scope": "Evaluation, support and change responsibilities discussed without a cost estimate.",
+        "evidence": "NIST evaluation and risk-management resources; transport documents used only for a bounded versioning analogy.",
+        "exclusions": "No certification, universal benchmark ranking or claim that a tested application is accepted for deployment."
+      }
+    },
+    {
+      "id": "219-auto-answer-driverless",
+      "slug": "219-auto-answer-driverless",
+      "kind": "answer",
+      "title": "Does driverless mean no human work?",
+      "summary": "No. It describes the driving arrangement, not the entire workforce required to deliver the service.",
+      "sections": [
+        {
+          "heading": "Follow the complete task",
+          "paragraphs": [
+            "A driverless vehicle may still depend on maintenance, cleaning, customer assistance, remote support, dispatch and recovery. The exact arrangement varies. Changi's public account includes remote supervision, while Punggol's announced shuttle design includes onboard safety operators. Neither description alone establishes total labor hours, cost savings or employment effects. Those require a complete work account for a defined period.",
+            "A useful question is who handles each handover. Who prepares the machine, helps someone board, responds when a route is blocked and confirms the original task was completed? Work can move to a different team or to the user rather than disappear. That transfer may be worthwhile, but it should be visible. Counting only the person beside the machine misses the service around it.",
+            "For a fair comparison, separate routine tasks, exception handling and transition work such as training. Then compare the same service volume and operating conditions. A demonstration without a driver is evidence about a capability; it is not, by itself, a workforce study."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-punggol-plan",
+            "219-auto-ilo"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Count all work needed for the completed service."
+      ],
+      "limits": "No staffing ratio or job-loss estimate is established.",
+      "next_evidence": "Task-level work and staffing records for a defined service period.",
+      "related_slugs": [
+        "219-auto-work-transfer"
+      ]
+    },
+    {
+      "id": "219-auto-answer-availability",
+      "slug": "219-auto-answer-availability",
+      "kind": "answer",
+      "title": "Is high availability the same as few interruptions?",
+      "summary": "No. Availability measures the share of a defined period in service; frequency and recovery describe different aspects of interruption.",
+      "sections": [
+        {
+          "heading": "Keep three questions separate",
+          "paragraphs": [
+            "In an explicitly synthetic example, one ten-minute interruption and ten one-minute interruptions create the same total unavailable time. They do not create the same experience. Repeated short interruptions can disrupt many tasks, while one long interruption may require a different recovery response. A percentage alone conceals that difference.",
+            "Define the service window before calculating availability. A vehicle service that is advertised for part of the day should not use the whole calendar day as its operating denominator without explanation. Planned exclusions, maintenance and partial service also need a stated treatment. CPUC's stoppage-reporting requirements illustrate why event records can matter alongside fleet totals, although this article does not reproduce a submitted series.",
+            "A useful report shows time in service, interruption count, duration distribution and unresolved events. It also explains whether the original user's task was eventually completed. Equipment returning to operation and a passenger reaching a destination are different restoration boundaries. Keep them separate rather than calling both recovery."
+          ],
+          "source_ids": [
+            "219-auto-reporting"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Availability, frequency and recovery are complementary measures."
+      ],
+      "limits": "The example is synthetic, not a measured service result.",
+      "next_evidence": "Timestamped interruption records and an explicit service-window definition.",
+      "related_slugs": [
+        "219-auto-exception-chain"
+      ]
+    },
+    {
+      "id": "219-auto-answer-permit",
+      "slug": "219-auto-answer-permit",
+      "kind": "answer",
+      "title": "Does a permit prove that the service works?",
+      "summary": "A permit establishes a bounded authorization. Operating performance needs separate evidence.",
+      "sections": [
+        {
+          "heading": "Read the permission and the result separately",
+          "paragraphs": [
+            "A permit can identify the holder, authorized activity, conditions and geographic or operational scope. It does not automatically establish how many requests were completed, how long users waited, what the service cost or whether its safety performance improved. CPUC's permit register and quarterly-reporting pages serve different purposes for exactly this reason.",
+            "The current operating boundary may also change after permission is issued. A temporary restriction, maintenance action or recall can alter what is offered without erasing the historical permit. Waymo's November 2026 manufacturer recall report is a concrete example of operational constraints that need to be read alongside authorization. It is not a comparative crash-rate study.",
+            "A reader should therefore ask three separate questions: what was allowed, what was actually offered during the period and what happened when people used it? A complete account links the relevant documents and keeps their dates distinct. An absence of retrieved performance data should be recorded as an evidence gap, not as proof that the service failed or never operated."
+          ],
+          "source_ids": [
+            "219-auto-permits",
+            "219-auto-reporting",
+            "219-auto-recall"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Authorization and measured performance are different evidence."
+      ],
+      "limits": "This is an editorial distinction, not legal advice about any permit.",
+      "next_evidence": "The exact current permission plus comparable operating records.",
+      "related_slugs": [
+        "219-auto-waymo-revision"
+      ]
+    },
+    {
+      "id": "219-auto-answer-cost",
+      "slug": "219-auto-answer-cost",
+      "kind": "answer",
+      "title": "What belongs in cost per automated task?",
+      "summary": "All costs within the declared service boundary, divided by the matching completed-task count—not simply the machine's purchase price.",
+      "sections": [
+        {
+          "heading": "Name the boundary before dividing",
+          "paragraphs": [
+            "A useful cost account distinguishes integration, equipment, financing, software, energy, maintenance, staffing and recovery. It states currency, price year and observation period. Some costs are one-time; others recur or return when the route, software or equipment changes. A fare is a customer price and may not equal the cost of providing the service.",
+            "The denominator must match the spending. Cost per vehicle-hour, accepted request and completed journey answer different questions. If a calculation excludes support staff or fallback equipment, that exclusion should sit beside the result. A pilot's costs should not be compared with an assumed mature deployment without labeling the latter as a scenario.",
+            "The reviewed Changi and Punggol announcements describe operating arrangements and intended benefits, but they do not supply a complete comparable cost series for this purpose. FTFN therefore does not infer a saving. Readers can still use a transparent assumption-based calculation to see which missing inputs matter most, provided those assumptions are not presented as measured project values."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-punggol-open"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Match the cost boundary and task denominator."
+      ],
+      "limits": "No procurement recommendation or measured saving is provided.",
+      "next_evidence": "A complete, period-matched operating account with explicit exclusions.",
+      "related_slugs": [
+        "219-auto-work-transfer"
+      ]
+    },
+    {
+      "id": "219-auto-answer-exposure",
+      "slug": "219-auto-answer-exposure",
+      "kind": "answer",
+      "title": "Does AI exposure predict job losses?",
+      "summary": "No. Exposure describes a potential relationship between capabilities and tasks; adoption and employment require additional evidence.",
+      "sections": [
+        {
+          "heading": "Capability is one step in a longer chain",
+          "paragraphs": [
+            "The ILO explicitly warns against interpreting exposure indicators alone as forecasts of employment outcomes. A task may be technically affected without the change being economical, permitted, desired or implemented. Employers can use new capabilities to expand output, redesign jobs, reduce overtime or change staffing. Those possibilities should not be collapsed into one predicted result.",
+            "A useful local account asks what was actually adopted, which tasks changed and what happened to hours, employment and working conditions. It should distinguish new recruits from existing staff who received training and identify whether support work moved to contractors or customers. No worker survey or employment analysis was performed for this edition.",
+            "This boundary also prevents an inappropriate transfer of statistics. A generative-AI exposure estimate cannot quantify the job effect of an autonomous shuttle or baggage tractor merely because both involve automation. The technologies, tasks and operating institutions differ. Use the exposure measure for the question it was designed to answer, then obtain evidence for the next step."
+          ],
+          "source_ids": [
+            "219-auto-ilo",
+            "219-auto-changi"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Exposure, adoption and employment are separate observations."
+      ],
+      "limits": "No occupation-level forecast is made.",
+      "next_evidence": "Observed adoption and appropriately designed employment and working-condition studies.",
+      "related_slugs": [
+        "219-auto-work-transfer"
+      ]
+    },
+    {
+      "id": "219-auto-answer-aria",
+      "slug": "219-auto-answer-aria",
+      "kind": "answer",
+      "title": "Does an AI evaluation certify an application?",
+      "summary": "Not automatically. An evaluation supports a bounded finding; acceptance for a real use requires an accountable decision and operating conditions.",
+      "sections": [
+        {
+          "heading": "Keep the evaluation's scope attached",
+          "paragraphs": [
+            "NIST's ARIA pilot evaluates applications through different testing layers. Its value is in showing how model behavior, adversarial testing and user interaction can reveal different issues. Publication of the pilot does not mean that every participating application is approved for every purpose. Nor does adopting a risk-management framework establish that a particular service has passed its own tests.",
+            "Ask what version, users, tasks and conditions were evaluated. Then ask which findings apply to the intended deployment and which issues remain unresolved. An interface or data-source change can matter even if the underlying model name stays the same. A favorable historical score is not a permanent property of a product label.",
+            "An acceptance record should identify the permitted task, limits, support, monitoring and triggers for another review. It should make clear who can pause the service and how affected users can obtain help. This is a reporting framework, not a certification of any application mentioned here."
+          ],
+          "source_ids": [
+            "219-auto-aria",
+            "219-auto-rmf"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A bounded test result is not blanket service acceptance."
+      ],
+      "limits": "No application is certified by this article.",
+      "next_evidence": "Versioned test findings connected to a named owner's acceptance decision.",
+      "related_slugs": [
+        "219-auto-test-versus-service",
+        "219-auto-aria-revision"
+      ]
+    },
+    {
+      "id": "219-auto-exception-chain",
+      "slug": "219-auto-exception-chain",
+      "kind": "investigation",
+      "title": "Who takes over when an automated service cannot finish?",
+      "summary": "An interruption crosses organizational boundaries: the machine detects a problem, an operator decides what to do, another team restores service and the user still needs an outcome. Following those handovers reveals obligations that an uptime percentage cannot show.",
+      "sections": [
+        {
+          "heading": "The interruption has more than one clock",
+          "paragraphs": [
+            "Imagine a hypothetical automated shuttle that stops because its planned path is unavailable. The vehicle's safe response, the passenger's delay and the operator's restoration task begin at related but different moments. A vehicle can enter a safe state quickly while its passengers wait much longer for another service. A controller can acknowledge the event without having a practical way to resolve it. A useful investigation therefore follows several clocks rather than asking only how long the machine stopped. This example is not a report of an incident in Punggol or California. It defines the chain that an operating record would need to reveal.",
+            "The first clock runs from the relevant condition to its recognition. The second runs from recognition to a decision. The third covers the arrival or execution of assistance. The fourth ends when the user's original task is resolved, abandoned or transferred. Equipment restoration may occur before or after that fourth point. Combining these clocks into a single average recovery time can conceal the source of delay. Keeping them separate helps identify whether the constraint lies in sensing, communication, authority, available resources or an incomplete handover. It also prevents a quick acknowledgment from being advertised as a quick resolution."
+          ],
+          "source_ids": [
+            "219-auto-reporting",
+            "219-auto-osha"
+          ]
+        },
+        {
+          "heading": "Operational boundaries connect safety to access",
+          "paragraphs": [
+            "A service may respond to a known risk by narrowing where or when it operates. Waymo's November 2026 recall filing describes interim restrictions related to closed freeway lanes while a final remedy was being developed. That is a bounded manufacturer account, not a completed remedy or a cross-operator safety comparison. The reporting implication is important: a restriction changes the service available to users, so subsequent completion and interruption statistics need the revised boundary. A safer narrower operation and a broader more available operation cannot be compared as though the task remained identical.",
+            "This creates a real public-service trade-off without implying that restriction is the wrong decision. A user may face a longer route or lose access during a constrained period. The operator may reduce exposure to a condition it cannot yet handle adequately. A transparent account should preserve both facts. It should not infer that every declined request was dangerous, nor that a declined request has no cost to the person who needed it. The evidence needed is specific: the dated boundary, the reason for the change and the resulting service offered. A permission document alone cannot supply that account."
+          ],
+          "source_ids": [
+            "219-auto-recall",
+            "219-auto-permits"
+          ]
+        },
+        {
+          "heading": "Handover is a capacity problem",
+          "paragraphs": [
+            "An escalation process depends on people and equipment being available at the same time as the problem. A remote team may cover many units during ordinary operation, but simultaneous exceptions can create a queue. The relevant workload is therefore not simply the average number of vehicles per person. It includes the duration and concurrency of interventions, the information required to make a decision and the time before the team can accept another task. No such workload series is reproduced for the featured operators. The question is presented as a reporting requirement, not an assertion that their teams are overloaded.",
+            "Capacity planning also needs to consider correlated events. A route closure, communications problem or sudden environmental change can affect several units together. Assuming independent rare events may understate the support needed in such circumstances. A carefully bounded exercise can explore this dependency without pretending to predict every disruption. The exercise should label its assumed events, available responders and priorities. Its output is a scenario, not measured reliability. If a real event occurs, the organization can compare the scenario with the observed sequence and revise the plan. That learning requires retaining the incident record rather than only its final status."
+          ],
+          "source_ids": [
+            "219-auto-osha",
+            "219-auto-rmf"
+          ]
+        },
+        {
+          "heading": "The user needs a service handover too",
+          "paragraphs": [
+            "Operational support and customer support are different handovers. An engineer may understand why equipment paused while the person using the service only sees an unexplained delay. Information about expected next steps, accessible assistance and alternative arrangements can determine whether the disruption remains manageable. The correct message may be that the completion time is not yet known. Inventing certainty is not a service improvement. The record should distinguish what the organization knew at each stage from what became clear later, especially when a public explanation is written after the incident.",
+            "For an information application, the equivalent handover occurs when a request cannot be safely or accurately resolved. The system may need to explain its limit and send the user to an authoritative source or responsible staff member. Merely displaying a generic disclaimer is different from providing a usable path. ARIA's application-level approach is relevant because it treats user interaction as evidence rather than assuming that technically correct output is enough. The task can still fail when the interface makes the next action unclear. A useful evaluation observes whether people can actually complete the handover."
+          ],
+          "source_ids": [
+            "219-auto-aria",
+            "219-auto-rmf"
+          ]
+        },
+        {
+          "heading": "Costs move across the boundary",
+          "paragraphs": [
+            "When a service stops, some costs remain with the operator and others move to users, employers or public institutions. The operator may pay for recovery equipment and staff. A traveler may lose time or purchase an alternative trip. A baggage disruption may require sorting and rehandling elsewhere in the airport. These are possible consequences, not quantified findings about the cases. An all-in comparison needs to decide which perspective it uses and which costs it can observe. Mixing an operator-only figure for one option with a social-cost figure for another creates a false comparison.",
+            "Not every burden can or should be converted into money. A missed essential appointment, uncertainty for a person needing assistance and the stress of repeated interruptions are not interchangeable with a simple hourly wage calculation. Reporting can preserve these outcomes separately. Where a monetary scenario is useful, state the assumptions and avoid presenting them as observed willingness to pay. The aim is to expose the distribution of burdens, not to manufacture a single precise number from uncertain inputs. A smaller set of well-defined measures can be more informative than a composite index that obscures whose experience it represents."
+          ],
+          "source_ids": [
+            "219-auto-reporting",
+            "219-auto-punggol-open",
+            "219-auto-changi"
+          ]
+        },
+        {
+          "heading": "Recovery work can create its own hazards",
+          "paragraphs": [
+            "Non-routine work deserves attention because the conditions that prompted assistance may differ from the conditions of ordinary operation. OSHA's industrial guidance highlights application-specific hazards, including maintenance and other interventions. This does not authorize a reader to intervene in a vehicle or robot. It supports an institutional question: has the organization designed and evaluated the recovery process as carefully as the normal task? Training, communication, authority and the separation of roles matter. A successful normal-operation demonstration says little about whether the recovery arrangement has been practiced.",
+            "A case account should identify who owns the recovery decision and what evidence shows the arrangement works. The owner may depend on contractors, equipment suppliers or another operator. Those dependencies should remain visible in the service boundary. A contract can allocate responsibilities without demonstrating that they were successfully exercised. A drill can test selected handovers without proving all circumstances are covered. A real recovery can supply strong evidence about one event while still leaving questions about repeatability. These distinctions allow the investigation to credit genuine progress without making a broader assurance claim than the record supports."
+          ],
+          "source_ids": [
+            "219-auto-osha",
+            "219-auto-changi-route"
+          ]
+        },
+        {
+          "heading": "Build the next operating record",
+          "paragraphs": [
+            "The next useful record would connect an event identifier to the service version, operating boundary, request state and relevant timestamps. It would record the reason for the interruption, who handled each handover and whether the original task was completed. Personal data should be minimized and public reporting should avoid exposing individuals. Unknown reasons and open cases should remain visible. An aggregate can then report distributions, not just an average, while preserving a clear relationship to the underlying events. CPUC's reporting categories show that incident and fleet records can coexist; this article does not claim to have reproduced those filings.",
+            "The conclusion is practical: automation changes who must be ready when ordinary operation ends. A credible service account follows that obligation across technology, staffing, customer support and public infrastructure. The available records support asking these questions, but do not establish a common recovery-performance ranking for Waymo, Punggol, Changi and AI applications. Their tasks and institutions differ. The transferable lesson is the investigation method. Trace one useful task, identify its interruption points and require evidence for the handovers that determine whether the person relying on it receives a satisfactory outcome."
+          ],
+          "source_ids": [
+            "219-auto-reporting",
+            "219-auto-aria",
+            "219-auto-mot"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Recognition, response, restoration and user resolution have different clocks.",
+        "Support capacity must account for concurrent exceptions.",
+        "A recovery plan, a drill and an observed recovery are different evidence."
+      ],
+      "limits": "The event sequence is hypothetical. No operator's support workload, recovery distribution or social cost has been independently measured here.",
+      "next_evidence": "Privacy-protected event records linking service boundaries, handovers, timestamps and user outcomes, with independent review of selected incidents.",
+      "related_slugs": [
+        "219-auto-answer-availability",
+        "219-auto-waymo-revision",
+        "219-auto-aria-revision"
+      ]
+    },
+    {
+      "id": "219-auto-baggage-service-chain",
+      "slug": "219-auto-baggage-service-chain",
+      "kind": "investigation",
+      "title": "From an autonomous tractor to a bag on the right flight",
+      "summary": "Automating a transfer route changes one link in an airport system. The useful outcome still depends on identification, loading, handovers, aircraft schedules and people able to recover from exceptions.",
+      "sections": [
+        {
+          "heading": "The vehicle is one link",
+          "paragraphs": [
+            "A baggage tractor moves a load between places. An airport baggage service must get the correct bag to the correct aircraft or collection point within the required window. Those are related tasks with different boundaries. Changi's January 2026 operator announcement describes two autonomous tractors transferring baggage between Terminal 1 and Terminal 4 handling areas, with remote supervision. The February account distinguishes that route from a proposed aircraft-stand operation. The announcement is evidence of a bounded deployment, not a measured improvement in the complete passenger-baggage outcome.",
+            "This investigation follows the broader service conceptually. It does not reconstruct a particular passenger's bag or claim access to airport operating logs. The chain begins when a bag is accepted and identified, continues through sorting and transfer, and ends at the destination defined by the service. At each handover, identity and timing must remain connected. A vehicle can execute its route correctly while the wrong load was assigned or the receiving team was unavailable. Conversely, staff can recover a transport problem and still complete the overall task. Measuring only the vehicle misses both possibilities."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-changi-route"
+          ]
+        },
+        {
+          "heading": "Physical movement depends on information",
+          "paragraphs": [
+            "The physical bag and its information record travel through different systems. The record identifies where the bag should go, while equipment and staff move it. A useful evaluation asks where these paths are reconciled and what happens when they disagree. This is an analytical service model, not a claim about the architecture of Changi's internal systems. Its purpose is to show why an automated transport metric should not be treated as a complete baggage metric. Correct movement requires the right instruction, the right load and a successful handover at the other end.",
+            "Timing information is equally important. A transfer that is fast on average may still miss a critical connection if its longer delays occur during demanding periods. A completed-trip count does not identify those cases. The denominator could be tractor movements, baggage containers, individual bags or eligible flight connections, and each answers a different question. The selected measure should match the claim. If the claim concerns vehicle utilization, vehicle-hours may be appropriate. If it concerns passenger baggage delivery, the evaluator needs the bag-level service boundary and suitable privacy and security protections."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-rmf"
+          ]
+        },
+        {
+          "heading": "A new route is a new interaction problem",
+          "paragraphs": [
+            "The operator's February narrative describes the planned aircraft-stand route as different from the terminal-to-terminal route. That distinction matters because an aircraft stand concentrates multiple time-sensitive activities. This edition does not infer that the proposed route subsequently entered service, nor does it reproduce a safety assessment. The reporting principle is that results from one route should not be transferred automatically to another merely because the vehicle model is similar. Geometry, neighboring activity, handover arrangements and the cost of interruption may change.",
+            "A staged expansion can therefore be a rational learning process rather than evidence of delay or failure. The relevant questions are what was learned, which assumptions remain valid and which new interactions need evaluation. An expansion plan should identify its acceptance conditions. A later operating report should identify what actually entered service and under what restrictions. These records should not be collapsed into a single launch date. Readers need to know whether they are seeing a successful earlier route, a newly tested route or a future target. The calendar passing does not resolve that distinction."
+          ],
+          "source_ids": [
+            "219-auto-changi-route",
+            "219-auto-osha"
+          ]
+        },
+        {
+          "heading": "The work boundary reaches beyond driving",
+          "paragraphs": [
+            "Changi's announcement describes an intention to redirect work toward last-mile tasks, with remote operators available for intervention. The claim should remain attributed to the operator. It is not an independently measured labor-productivity result. A substantive workforce account would examine preparation, loading, unloading, supervision, maintenance and recovery alongside the driving task. It would distinguish transition training from recurring work and show how responsibilities changed for existing staff. No such complete workforce dataset was retrieved in this review.",
+            "The general lesson is that work redesign can be valuable without reducing headcount. An airport may use the same staff to handle more demand, improve conditions or cover difficult tasks. It may also encounter new burdens, such as monitoring several movements or responding to rare but complex exceptions. These outcomes require evidence rather than assumptions. A report should not infer job quality from the phrase higher-value work. Pay, training, schedules, progression and worker experience are separate dimensions. The ILO's caution about exposure estimates reinforces why technical task change cannot establish the eventual employment effect."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-ilo"
+          ]
+        },
+        {
+          "heading": "The cost of a completed transfer",
+          "paragraphs": [
+            "The price of a tractor would not establish the cost of a baggage service even if it were available. Integration, route preparation, supervision, maintenance, energy, software and fallback capacity can matter. Some costs are shared with other airport operations. A comparison should state whether it allocates those shared costs and how. It should also distinguish a public contribution from the operator's own spending. The reviewed announcement identifies co-funding but does not supply an audited all-in service account. FTFN therefore does not calculate a cost saving or payback period from it.",
+            "A hypothetical comparison could instead show which inputs would be needed. Define a complete transfer, count transfers over a stated period and collect all included costs for that same scope. Separate startup work from recurring operation, while retaining replacements and later route changes. Compare with an actual alternative under similar demand and conditions. If assumptions are used for future utilization, label them. A sensitivity test can reveal whether the conclusion depends mainly on service volume, support workload or equipment life. It cannot turn those assumed inputs into observed airport economics."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-changi-route"
+          ]
+        },
+        {
+          "heading": "When one link stops",
+          "paragraphs": [
+            "A disruption can originate outside the autonomous vehicle. A handover point may be unavailable, a load may need checking or the wider airport schedule may change. The correct response depends on the service's procedures and authority structure. This article does not prescribe an intervention. It asks whether the operating account explains who recognizes the problem, who decides the next action and who confirms the bag's eventual disposition. Those handovers determine whether a transport interruption becomes a passenger-facing failure or a successfully recovered event.",
+            "The recovery measure should therefore preserve both the equipment clock and the service clock. A tractor can return to service before a delayed bag reaches its destination. Another vehicle can complete the baggage task while the original tractor remains unavailable. Both situations are informative. Reporting only the first machine's uptime would misdescribe the service outcome. Reporting only the final successful delivery would hide the recovery burden. An integrated account retains the event, the workaround and its cost without converting every recoverable interruption into a claim that the entire technology failed."
+          ],
+          "source_ids": [
+            "219-auto-osha",
+            "219-auto-changi"
+          ]
+        },
+        {
+          "heading": "What a stronger public account would contain",
+          "paragraphs": [
+            "A stronger account would define the operating route and period, identify what entered service, and separate test trips from normal work. It would show completed movements, interruption categories, elapsed-time distributions and the relevant downstream baggage measure. It would state how staffing and fallback work were counted. An independent evaluator could then examine whether the chosen comparator and definitions support the conclusion. That would be a different evidentiary product from an operator launch story, even if both are accurate within their own scope.",
+            "The current bounded conclusion is that the reviewed operator records describe a real change in how a particular transfer task is organized, while the complete economics and passenger outcomes remain unquantified here. The next content upgrade should not be another fleet-count headline. It should connect the transport link to the task the airport and traveler actually need. That connection would make the case useful beyond one airport: other organizations could see which handovers, cost boundaries and responsibilities they must investigate before assuming that a successful autonomous route delivers an improved end-to-end service.",
+            "The reporting date also matters for open tasks. A movement started near the end of a reporting period may finish afterward. A consistent account should say whether it assigns that task by start date, completion date or a linked cohort, and should retain unresolved work rather than count it as a completed transfer. Changing that convention can create an apparent improvement without changing operations. This is a general accounting concern, not a discovered defect in an airport report. Defining it before extraction makes the resulting comparison reproducible and prevents a later analyst from choosing whichever convention produces the most favorable result."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-changi-route",
+            "219-auto-ilo"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A successful vehicle movement and a successful baggage outcome have different boundaries.",
+        "New routes can create new interactions even with the same equipment.",
+        "Workforce and cost claims need complete service accounts."
+      ],
+      "limits": "No airport logs, passenger-level records or audited operating-cost dataset were acquired. The service-chain model is FTFN analysis, not a description of confidential airport architecture.",
+      "next_evidence": "A route-specific operating evaluation connecting movements, handovers, staffing, costs and downstream baggage outcomes.",
+      "related_slugs": [
+        "219-auto-changi-revision",
+        "219-auto-work-transfer",
+        "219-auto-exception-chain"
+      ]
+    },
+    {
+      "id": "219-auto-waymo-revision",
+      "slug": "219-auto-waymo-revision",
+      "kind": "revision",
+      "revision_of": "218-waymo-changing-operating-boundary",
+      "what_changed": "Adds a request-to-resolution reporting boundary and a dated restriction-aware comparison method, without changing the historical permission or declaring the final recall remedy complete.",
+      "title": "Waymo: measure the service after the operating boundary changes",
+      "country": "United States",
+      "region": "North America",
+      "canonical_route": "/atlas/projects/waymo-california-service/",
+      "summary": "The November recall record makes a narrower current question useful: what service was offered under the revised boundary, and how should its results be compared with the earlier operation?",
+      "sections": [
+        {
+          "heading": "The bounded current answer",
+          "paragraphs": [
+            "The manufacturer recall report inspected on November 30 describes interim operational constraints related to closed freeway lanes and says the final remedy was being developed. CPUC separately lists Waymo's driverless deployment authorization. These records answer different questions. The permit does not erase the restriction, and the restriction does not erase the historical authorization. This revision adds a service-measurement dimension to the earlier case rather than claiming a new project stage or an independently verified safety outcome.",
+            "The precise date matters. The filing is dated November 19, 2026; November 30 is this review's inspection date. The filing describes earlier operational actions. None of those dates is a newly verified final-remedy date. No later completion record was established in this bounded review. That is a limit on the evidence retrieved, not proof that no later work occurred. A future update should use the exact remedy and implementation record rather than infer completion from elapsed time or a renewed promotional claim."
+          ],
+          "source_ids": [
+            "219-auto-recall",
+            "219-auto-permits"
+          ]
+        },
+        {
+          "heading": "What changes when the scope narrows",
+          "paragraphs": [
+            "A narrower operating scope changes which requests the service can accept and which conditions its performance statistics cover. A lower interruption rate could reflect improved behavior, reduced exposure or both. A fair comparison should preserve the dated boundary beside each reporting period. It should distinguish requests declined because they are outside scope from accepted trips that cannot be completed. Neither category should disappear from the account simply because it makes a single headline less tidy.",
+            "The same issue applies to geography and time. A service may be authorized over an area while not offering every route or condition at every moment. The relevant customer question is what was actually available when needed. This revision does not reconstruct live routing or provide travel advice. It identifies the data required to connect a general authorization to the service people encountered. The exact scope documents, dated operating notices and appropriately aggregated request records would be more informative than a map without a version or observation period."
+          ],
+          "source_ids": [
+            "219-auto-permits",
+            "219-auto-recall"
+          ]
+        },
+        {
+          "heading": "A useful denominator already has a reporting home",
+          "paragraphs": [
+            "CPUC's reporting framework distinguishes several operational categories, including pickup travel, occupancy, wheelchair-access requests and stoppage events. Those categories suggest a more useful public question than total trips alone: how does a valid request progress to a completed service, and where do exclusions or delays occur? This edition inspected the reporting framework and index but did not reproduce the submitted data. It therefore makes no numerical claim about Waymo's completion rate, accessibility performance or stoppage frequency.",
+            "A future analysis should preserve versioned definitions and compare compatible periods. Passenger miles and empty pickup miles should not be treated as the same output. A request rejected before a trip starts should not be quietly omitted from an access question. A stopped vehicle should not be assumed to have stranded a passenger unless the record supports that statement. These distinctions protect against both favorable and unfavorable overstatement. They also make it possible to identify a genuine improvement without giving the technology credit for an unrelated change in demand or service scope."
+          ],
+          "source_ids": [
+            "219-auto-reporting"
+          ]
+        },
+        {
+          "heading": "Who carries the effect of a restriction?",
+          "paragraphs": [
+            "An operational constraint can reduce exposure to a risk while changing users' available journeys. The burden may appear as a longer route, a declined request or the need to choose another service. Those are possible consequences, not measured outcomes established here. A complete evaluation would consider the operator's recovery and support work alongside the user's experience. It would avoid treating an interim control as either a complete failure or a finished technical correction.",
+            "The next evidence should connect the exact service boundary to observed requests, completions and interruptions, then identify any independently reviewed remedy. Until then, the strongest supported statement remains bounded: authorization, current operational controls and measured performance must be read together. The original canonical project identity remains unchanged. This revision adds an accountability and comparison method to the case; it does not supply a new operating admission, certify safety or infer a final recall outcome that the inspected record does not establish.",
+            "A future comparison should retain the original raw categories and document any aggregation so that another reviewer can reproduce the denominator without relying on a headline chart."
+          ],
+          "source_ids": [
+            "219-auto-recall",
+            "219-auto-reporting"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Keep the scope version beside each performance period.",
+        "Separate authorization, interim controls and final remedy evidence.",
+        "Use request and interruption categories without inventing a rate."
+      ],
+      "limits": "Manufacturer recall and regulator reporting sources are distinct. No submitted operating series or completed final remedy was independently reproduced.",
+      "next_evidence": "Exact final-remedy evidence and compatible request-to-completion records under each dated operating boundary.",
+      "related_slugs": [
+        "219-auto-trip-denominators",
+        "219-auto-exception-chain"
+      ]
+    },
+    {
+      "id": "219-auto-punggol-revision",
+      "slug": "219-auto-punggol-revision",
+      "kind": "revision",
+      "revision_of": "218-punggol-service-before-autonomy",
+      "what_changed": "Adds a complete-journey access and recurring-cost boundary, separating the announced introductory service, prospective fare and onboard work from measured travel outcomes.",
+      "title": "Punggol: compare the complete connection, not only the ride",
+      "country": "Singapore",
+      "region": "Southeast Asia",
+      "canonical_route": null,
+      "summary": "The public shuttle service is a connection within a wider journey. Its useful evaluation should include access to the stop, waiting, transfers, fare conditions and the work supporting the ride.",
+      "sections": [
+        {
+          "heading": "Public service and promised benefits",
+          "paragraphs": [
+            "Singapore's transport ministry overview, updated October 13, 2026 and inspected November 30, confirms that Punggol public rides began in April. The earlier LTA opening announcement described an initial free period and prospective revenue service. This revision does not treat that prospective fare as a verified current tariff, nor the announced maximum travel-time saving as an observed average. It adds a complete-journey comparison to the earlier case while retaining its narrative-only identity.",
+            "The distinction matters because a public opening is a real milestone even when broader benefits remain unmeasured. A service can become available before its recurring economics or effect on household travel is established. The correct account can credit the opening without completing the next claims by assumption. For a later update, exact fare and timetable information should be inspected separately from the launch announcement. An observed travel-time study would need its own dates, sample and comparator rather than inheriting a number from a prospective statement."
+          ],
+          "source_ids": [
+            "219-auto-mot",
+            "219-auto-punggol-open"
+          ]
+        },
+        {
+          "heading": "The comparison starts at the front door",
+          "paragraphs": [
+            "A shuttle's in-vehicle travel time is only one part of a journey. The user must reach a stop, wait, board and possibly transfer. A faster vehicle segment may not improve the complete trip if waiting or transfer time grows. Conversely, a modest vehicle-time saving may be valuable if the route removes a difficult transfer. These are analytical possibilities, not results measured in this review. The relevant question is which journey the service makes easier for which users under which timetable.",
+            "A fair comparison could examine a set of common origins, destinations and departure times using the actual alternatives available. It should retain walking and waiting assumptions and distinguish scheduled from observed travel. It should also state whether the user can board independently and whether the stop and booking process are accessible. A route planned around community feedback is evidence about design input, not a representative estimate of realized benefits. The comparison needs to follow users through the complete connection rather than assume that a favorable ride experience resolves every access issue."
+          ],
+          "source_ids": [
+            "219-auto-punggol-plan",
+            "219-auto-punggol-open"
+          ]
+        },
+        {
+          "heading": "Onboard work is part of the operating model",
+          "paragraphs": [
+            "LTA's announced phased approach includes onboard safety operators during the described stages. That means the service should not be represented as labor-free. The relevant work account includes the operator's actual duties, customer assistance, dispatch, maintenance and exception response. This edition has not acquired staffing or time records and does not calculate a labor saving. It treats the operating model as a distinct design that needs to be evaluated on its own terms.",
+            "That design may offer benefits beyond reducing driving tasks. It could support a useful connection while allowing the operator to learn about route conditions and user needs. Whether those benefits occur, and at what cost, requires evidence. A comparison with a conventional feeder service should match hours, capacity, supported users and the complete journey. Simply comparing vehicle size or a nominal fare would omit important differences. A public service can be worthwhile even when it is not the cheapest movement per vehicle-hour, but the justification should identify the outcome being purchased."
+          ],
+          "source_ids": [
+            "219-auto-punggol-plan",
+            "219-auto-ilo"
+          ]
+        },
+        {
+          "heading": "The next meaningful upgrade",
+          "paragraphs": [
+            "The next useful evidence would combine current service details with observed request, boarding, completion and journey-time records. It would separate introductory conditions from recurring service and preserve differences between routes. A workforce account would identify the tasks retained and changed without inferring job losses from technical capability. A cost account would identify who pays for the service and which expenses the passenger fare covers, if any. None of these missing fields should be replaced with a zero or a forecast presented as actual.",
+            "This revision's conclusion is therefore narrower than a claim of proven affordability or productivity: the shuttle is a documented public connection whose complete value depends on its fit within daily travel. The earlier opening remains history; the new dimension is a practical way to evaluate the journey, work and funding boundary. The case remains narrative-only, and no new Atlas project, performance admission or stage promotion is created. Future reporting should follow the same route and service period closely enough that a reader can tell what changed."
+          ],
+          "source_ids": [
+            "219-auto-mot",
+            "219-auto-punggol-open",
+            "219-auto-reporting"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Measure walking, waiting and transfers alongside the ride.",
+        "Do not turn an announced fare or maximum benefit into a current measured average.",
+        "Include onboard and support work in the service boundary."
+      ],
+      "limits": "No current tariff verification, representative travel-time study or all-in cost account is established here.",
+      "next_evidence": "Current route/fare records and a defined complete-journey evaluation with accessible-user and work dimensions.",
+      "related_slugs": [
+        "219-auto-trip-denominators",
+        "219-auto-work-transfer"
+      ]
+    },
+    {
+      "id": "219-auto-changi-revision",
+      "slug": "219-auto-changi-revision",
+      "kind": "revision",
+      "revision_of": "218-changi-airside-work-redesign",
+      "what_changed": "Adds a baggage handover, whole-service cost and worker-task account, keeping the existing route distinct from planned aircraft-stand expansion.",
+      "title": "Changi: the handovers around the driverless tractor",
+      "country": "Singapore",
+      "region": "Southeast Asia",
+      "canonical_route": null,
+      "summary": "The tractor's route is a real but bounded part of baggage handling. The next useful account connects that movement to loading, receiving, recovery and the people responsible for the complete task.",
+      "sections": [
+        {
+          "heading": "What the inspected record establishes",
+          "paragraphs": [
+            "Changi Airport Group's January 20, 2026 release describes two autonomous tractors in live terminal-to-terminal baggage transfer, with remote supervision. Its February account distinguishes that existing work from a proposed aircraft-stand route. On November 30, the direct release page returned navigation to the text reader, while the official indexed release text was available and inspected. This limitation is explicit. The account remains attributed to the operator and is not an independently audited operating or workforce series.",
+            "The revision does not promote the planned expansion into completed service. It also does not treat the word driverless as evidence that human support disappeared. Instead, it adds a handover-centered question: how does the transport link connect to a complete baggage task? That question is more useful than repeating the fleet count because it identifies where the technical result must meet the airport's wider operating system. The canonical status remains narrative-only, with no new project identity or performance admission."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-changi-route"
+          ]
+        },
+        {
+          "heading": "The task begins before the wheels move",
+          "paragraphs": [
+            "A load must be prepared and assigned before transport, and received correctly afterward. These handovers can determine whether a successful vehicle movement becomes a successful baggage outcome. This is a general service model, not a claim about confidential Changi procedures. It suggests that an evaluation should define the beginning and end of the measured task. A trip count, a container count and an individual-bag outcome use different denominators. None should substitute for another without explanation.",
+            "Timing also belongs to the handover. A receiving point can be ready or unavailable; a schedule can change; an exception can require a different disposition. The vehicle may operate correctly while the broader task needs intervention. A useful public report would preserve these distinctions rather than attributing every baggage delay to the automated component or every on-time outcome to it. The operator's launch narrative alone cannot isolate that causal contribution. A stronger study would connect route records to the wider process over a defined observation window."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-osha"
+          ]
+        },
+        {
+          "heading": "Work redesign needs a complete denominator",
+          "paragraphs": [
+            "The operator describes remote supervision and an intention to focus people on last-mile tasks. This is a proposed work-redesign benefit, not a measured change in pay, workload or employment established by this review. The complete account should include preparation, loading, unloading, monitoring, maintenance and recovery. It should identify which tasks are recurring and which belong to introduction or expansion. A later route may introduce new work even if it uses a familiar vehicle.",
+            "The same boundary applies to cost. Equipment, software, route preparation, support, energy and fallback capacity can belong to different budgets. Without an explicit allocation, a claim of cost per trip may omit obligations that are necessary to deliver the service. No comparable cost-per-completed-baggage-task series was retrieved here. FTFN therefore does not calculate a payback or savings percentage. It identifies the inputs a reader would need before comparing the automated arrangement with an actual alternative under similar conditions."
+          ],
+          "source_ids": [
+            "219-auto-changi",
+            "219-auto-ilo",
+            "219-auto-changi-route"
+          ]
+        },
+        {
+          "heading": "A route expansion needs its own evidence",
+          "paragraphs": [
+            "The February account's distinction between transfer routes and aircraft stands is important. A new environment can alter interactions, timing and recovery requirements. Results from the earlier route can inform the next evaluation without establishing it. A later update should name the exact route, date of acceptance, operating restrictions and observed work period. It should separate test activity from normal operation and distinguish an owner report from an independent assessment.",
+            "The bounded conclusion is that the described deployment changes one part of an airport service chain. The substantive upgrade is to follow its handovers and obligations, not to assume a complete airport outcome from a machine milestone. The next record should connect movements to the task the airport actually needs, while showing the work and cost of handling exceptions. That would let readers judge whether the arrangement improves service, redistributes work beneficially or creates new constraints. Until then, those are questions for evidence rather than labels to attach at launch.",
+            "That future record should preserve its reporting cutoff and unresolved tasks, so that delayed completion is not silently counted in the earlier period or omitted from both periods."
+          ],
+          "source_ids": [
+            "219-auto-changi-route",
+            "219-auto-osha"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Identify the loading and receiving handovers around the route.",
+        "Keep planned expansion separate from observed service.",
+        "Treat work-redesign and cost benefits as claims requiring evidence."
+      ],
+      "limits": "Fresh official indexed text was inspected; direct HTML was navigation-only. No audited labor, cost or downstream baggage-outcome series is reproduced.",
+      "next_evidence": "Route-specific acceptance and operating records connected to staffing, exception handling and baggage outcomes.",
+      "related_slugs": [
+        "219-auto-baggage-service-chain",
+        "219-auto-work-transfer"
+      ]
+    },
+    {
+      "id": "219-auto-aria-revision",
+      "slug": "219-auto-aria-revision",
+      "kind": "revision",
+      "revision_of": "218-discovery-aria",
+      "what_changed": "Adds an evaluation-to-acceptance responsibility map and version-change review triggers, retaining the pilot's methodological status rather than implying application certification.",
+      "title": "NIST ARIA: connect evaluation findings to an operating decision",
+      "country": "United States",
+      "region": "North America",
+      "canonical_route": "/reference/delivery-cases/ai-for-science/nist-aria-assurance/",
+      "summary": "ARIA's pilot helps distinguish what an application does in different testing settings. The next institutional question is how an owner uses those findings to decide, monitor and revise a real service.",
+      "sections": [
+        {
+          "heading": "A methodological result with a boundary",
+          "paragraphs": [
+            "NIST's November 2025 ARIA pilot report, inspected November 30, 2026, describes model testing, red teaming and field testing for a bounded set of applications. Its publication is a completed methodological output. It is not a blanket approval of the applications or an assurance that their later versions are suitable for every use. This revision retains the existing delivery-case identity and adds the missing bridge from evaluation evidence to an accountable operating decision.",
+            "That bridge is not a new certification invented by FTFN. It is an analytical responsibility map. An evaluator records what was tested and found. A service owner decides whether the intended use is acceptable under stated conditions. Operational teams maintain the implementation, monitor problems and respond to users. These roles can interact without becoming interchangeable. A framework document cannot make the owner's decision, and a favorable test cannot supply an operating procedure that was never defined."
+          ],
+          "source_ids": [
+            "219-auto-aria",
+            "219-auto-rmf"
+          ]
+        },
+        {
+          "heading": "The user interface is part of the application",
+          "paragraphs": [
+            "A model's answer reaches a person through a particular interface and task. Wording, available choices, source presentation and escalation routes can change how the person interprets it. The same underlying model can therefore support different applications with different risks. A field evaluation should observe the user's task rather than assume that plausible text means successful service. This edition does not reproduce ARIA's raw sessions or claim new participant findings.",
+            "For a hypothetical policy-help application, useful questions include whether users locate the authoritative record, understand a qualification and know when to seek responsible staff. These questions differ from whether a generated sentence matches a reference answer. A person may receive a technically accurate statement but still take an unsuitable next step because the interface hides context. Conversely, a clear refusal and usable handover may be the correct service outcome. The evaluation should define those outcomes before scoring the application, rather than rewarding every confident answer as success."
+          ],
+          "source_ids": [
+            "219-auto-aria"
+          ]
+        },
+        {
+          "heading": "Version changes need an evidence decision",
+          "paragraphs": [
+            "A new model, retrieval source, instruction set or interface can affect the conclusions of an earlier evaluation. The practical response is not necessarily to repeat every test from scratch. It is to identify which assumptions changed and which findings require another check. That decision should be recorded. A product name alone is not a sufficient version identifier, and a historical passing score should not be presented as a current property without examining the changed application.",
+            "An acceptance record can state the allowed task, supported users, known limits and required fallback. It can identify the observations that trigger another review, such as a material change or a newly discovered failure mode. These are proposed operating-record fields, not claims that ARIA mandates a particular deployment process. The NIST risk-management resources provide context, while the deploying institution retains responsibility for its own choices. The distinction keeps a useful public methodology from being used as an undeserved endorsement."
+          ],
+          "source_ids": [
+            "219-auto-rmf",
+            "219-auto-aria"
+          ]
+        },
+        {
+          "heading": "What would make the next case stronger",
+          "paragraphs": [
+            "A stronger follow-up would select a named application and trace one evaluation finding into a documented change, retest and owner decision. It would preserve the exact versions and the remaining uncertainty. If real user sessions were conducted, the report would state the tasks, sample and limits without inventing satisfaction or safety scores. No independent human review or reader study has been performed for this edition, and none is implied by the existence of a structured review plan.",
+            "The bounded conclusion is that ARIA offers a useful way to investigate application behavior across settings. The new content dimension is accountability after the findings arrive. An organization must decide what to change, what to monitor and when to stop or restrict use. Readers should be able to see that chain without confusing a method, a test result and a service acceptance. The existing canonical case remains intact, and this revision does not create an operating admission or assert that any participating system is certified.",
+            "The acceptance record should also preserve rejected uses. A bounded approval for one task should not become an implied endorsement of a later, more consequential application without another explicit decision."
+          ],
+          "source_ids": [
+            "219-auto-aria",
+            "219-auto-rmf"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Separate evaluator findings from the service owner's acceptance.",
+        "Include interface and user task in the application boundary.",
+        "Review material changes against the assumptions of earlier tests."
+      ],
+      "limits": "No raw pilot data, new participant study or named deployment acceptance was reproduced. This is methodological reporting, not certification.",
+      "next_evidence": "A versioned application case connecting a finding to corrective action, retest, owner decision and observed operation.",
+      "related_slugs": [
+        "219-auto-test-versus-service",
+        "219-auto-exception-chain"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id":"219-automation-service-guide-fr","slug":"219-automation-service-guide-fr","kind":"translation","language":"fr-CA","translation_of":"219-automation-service-guide","title":"Mesurer le service après l'automatisation","summary":"L'automatisation réussit lorsque les gens obtiennent un service utile avec des contraintes acceptables, pas simplement lorsqu'une machine réussit une démonstration. La comparaison pratique comprend le travail courant, les situations difficiles, l'entretien, l'accès et le rétablissement.",
+      "sections":[
+        {"heading":"Définir la tâche du point de vue de l'utilisateur","paragraphs":["Une personne veut se rendre à un rendez-vous, une compagnie aérienne veut placer un bagage dans le bon avion et un appelant veut une réponse exacte qui résout son problème. Ce sont des résultats de service. Conduire, remorquer et produire des phrases sont des tâches intermédiaires. L'automatisation peut améliorer une composante alors que le service complet devient plus lent ou plus difficile à utiliser. La première étape consiste donc à décrire, dans une phrase ordinaire, ce dont une personne a besoin, dans quelles conditions et avant quelle échéance. Cette description devrait rester valable si la technologie change. Si elle n'a de sens qu'en présence d'un robot, elle décrit probablement la démonstration plutôt que le besoin.","Imaginons une personne qui doit arriver à une clinique avant la fermeture de l'accueil. Un trajet effectué est utile, mais ce n'est pas le résultat complet. La réservation doit fonctionner, le point de prise en charge doit être accessible, la personne doit pouvoir monter, le véhicule doit arriver à temps et le parcours final doit être praticable. Si le nouveau service exclut son aide à la mobilité ou exige un téléphone intelligent qu'elle ne peut utiliser, la performance de conduite ne répond pas à son problème. Cet exemple est illustratif et ne constitue pas une observation sur un exploitant présenté ici. Il montre pourquoi les utilisateurs visés doivent figurer dans la définition du service avant de compter les actions réussies d'une machine."],"source_ids":["219-auto-reporting","219-auto-nhtsa"]},
+        {"heading":"Décrire le domaine d'exploitation","paragraphs":["Tout service comporte des limites. Un autobus classique a des parcours, des heures, des restrictions de chargement et des procédures en cas de mauvais temps. Un service automatisé a aussi des limites, notamment les conditions dans lesquelles sa technologie est conçue et autorisée à fonctionner. Les distinctions de responsabilité de la NHTSA permettent de ne pas confondre assistance et conduite automatisée. Le registre de la CPUC renvoie séparément aux documents décrivant le domaine d'exploitation. FTFN en déduit qu'une comparaison nécessite deux cartes : le domaine autorisé et le service effectivement offert pendant la période observée. Ni l'un ni l'autre ne correspond automatiquement à une carte promotionnelle. Une autorisation élargie peut précéder le service, tandis qu'une restriction temporaire peut réduire une exploitation autrement autorisée.","Conservez une version datée de ce domaine à côté de toute affirmation de performance. Supposons qu'un service hypothétique retire ses parcours les plus difficiles pendant un essai. Son taux d'achèvement pourrait augmenter alors que moins de personnes peuvent l'utiliser. L'amélioration peut être réelle dans le périmètre réduit, sans prouver que le service initial s'est amélioré. Une description équitable présente le résultat conditionnel et le nombre ou la proportion des demandes hors du nouveau périmètre. Il ne s'agit pas de s'opposer aux restrictions nécessaires, qui peuvent être prudentes. Il s'agit de rendre le compromis visible plutôt que de présenter une offre plus sûre et plus étroite comme une couverture inchangée."],"source_ids":["219-auto-nhtsa","219-auto-permits","219-auto-recall"]},
+        {"heading":"Compter les tentatives et les exclusions","paragraphs":["Un taux d'achèvement exige un dénominateur. Les demandes acceptées puis achevées répondent à une question différente de toutes les demandes tentées puis achevées. Aucune de ces mesures ne décrit, à elle seule, les personnes qui n'ont pas essayé parce que le service était inaccessible. Les catégories de déclaration de la CPUC distinguent le déplacement avec passager, le déplacement vers la prise en charge et les demandes liées aux fauteuils roulants. Elles montrent pourquoi un total de trajets ne suffit pas. Avant de comparer des périodes, il faut définir chaque étape : demande tentée, admissible, acceptée, commencée, achevée et résolue. Les systèmes ne consignent pas nécessairement toutes ces étapes. Une donnée manquante clairement indiquée vaut mieux qu'une donnée disponible renommée pour correspondre à la question souhaitée.","Un exemple illustratif rend la conséquence concrète. Si un service accepte 80 demandes sur 100 et en achève 76, son taux d'achèvement des demandes acceptées est de 95 %, tandis que la proportion achevée parmi toutes les demandes est de 76 %. Les deux calculs sont justes. Leurs dénominateurs décrivent des expériences différentes. Les demandes refusées peuvent être hors zone, en double ou liées à des besoins non pris en charge; il ne faut pas automatiquement les qualifier d'échecs. Une classification permet de vérifier cette distinction. Consignez les raisons et conservez les cas inconnus. On peut alors demander si la fiabilité s'est améliorée, si l'admissibilité a changé ou si la demande s'est déplacée, plutôt que d'attribuer toute variation du pourcentage à l'automatisation."],"source_ids":["219-auto-reporting"]},
+        {"heading":"Rendre visible le travail qui demeure","paragraphs":["Retirer une personne d'un siège ne démontre pas que le service n'a plus besoin de personnel. Quelqu'un peut préparer l'équipement, nettoyer les capteurs, aider la clientèle, inspecter les dommages, gérer des événements inhabituels ou déplacer une machine immobilisée. Le compte rendu de Changi mentionne explicitement la supervision à distance et le travail du dernier segment. Le modèle annoncé à Punggol comprend des opérateurs de sécurité à bord. Ce sont des arrangements différents, pas les étapes d'une progression universelle. La question utile est de savoir quelles tâches se déplacent, qui les reçoit et si ces personnes disposent du temps, de l'autorité et de la formation nécessaires pour les accomplir en sécurité.","Construisez une carte du travail autour d'un service achevé plutôt qu'autour des titres de poste. Incluez la production courante, la surveillance, le soutien à la clientèle, l'entretien, la supervision et la gestion des exceptions. Précisez ce qui relève des employés, des sous-traitants, des clients ou des intervenants publics. Certains transferts peuvent être bénéfiques : une tâche répétitive exigeante physiquement peut disparaître tandis qu'un poste technique mieux soutenu apparaît. D'autres peuvent faire dépendre l'économie apparente d'efforts non rémunérés des clients ou d'une équipe d'intervention très sollicitée. Ce sont des hypothèses à examiner, pas des conséquences automatiques. Des entrevues et des relevés de temps permettraient de les tester; une annonce d'effectifs ou un indicateur d'exposition des emplois ne démontre pas le changement réalisé."],"source_ids":["219-auto-changi","219-auto-punggol-plan","219-auto-ilo"]},
+        {"heading":"Séparer l'exposition, l'emploi et la qualité du travail","paragraphs":["L'OIT rappelle qu'une mesure d'exposition à l'IA n'est pas une prévision de pertes d'emplois. La distinction importe aussi au-delà des modèles de langage. Une tâche peut devenir techniquement automatisable sans qu'il soit économiquement intéressant de l'automatiser. Un employeur peut utiliser le temps économisé pour élargir le service, réduire les heures supplémentaires, réaffecter le travail ou diminuer les effectifs. Les conséquences diffèrent. FTFN traite donc la capacité technique, l'adoption, les effectifs et les conditions de travail comme des observations séparées. Une discussion sur l'une ne doit pas devenir discrètement une prévision chiffrée sur une autre. L'automatisation des véhicules ne doit pas recevoir un score d'exposition à l'IA générative simplement parce que les deux portent le nom d'automatisation.","La qualité de l'emploi exige également plus qu'un salaire moyen. Un nouveau rôle peut offrir une meilleure rémunération tout en concentrant les interventions stressantes dans une petite équipe. La formation peut être rémunérée ou non, accessible au personnel actuel ou réservée aux nouvelles recrues. Les quarts de nuit, le statut contractuel, la prévisibilité des horaires et la possibilité de refuser un travail dangereux comptent. Une révision utile demande ce qui a changé pour de vraies personnes et quels documents pourraient l'étayer. Si ces documents ne sont pas disponibles, elle peut expliquer la réorganisation proposée sans affirmer que les travailleurs en ont bénéficié ou souffert. Cette prudence est particulièrement importante lorsqu'une annonce présente des aspirations plutôt qu'une évaluation terminée."],"source_ids":["219-auto-ilo","219-auto-changi-route","219-auto-osha"]},
+        {"heading":"Traiter les exceptions comme une partie du service","paragraphs":["Une exception n'interrompt pas l'évaluation : elle fait partie du service évalué. Un véhicule peut rencontrer une route bloquée, un transfert de bagages peut atteindre un point de réception indisponible et une application d'information peut recevoir une demande ambiguë. La réponse peut consister à attendre, à demander de l'aide, à refuser la tâche ou à utiliser un autre processus. Chaque réponse a un effet différent sur la sécurité et l'utilité. Les directives industrielles de l'OSHA soulignent les dangers du travail non courant. Cette leçon liée à l'application est pertinente, mais elle ne certifie aucun service de transport et ne prescrit pas sa procédure détaillée d'intervention.","Un compte rendu pratique distingue la reconnaissance du problème, son escalade, la réponse et le rétablissement. Une machine peut détecter rapidement un problème puis attendre longtemps de l'aide. Un centre de soutien peut répondre vite sans résoudre la situation. Le rétablissement de l'équipement peut laisser le besoin initial du client insatisfait. Ces distinctions expliquent pourquoi le seul temps moyen de réponse peut tromper. Conservez la distribution, surtout les événements longs, et le nombre de cas non résolus à la date de clôture. Un incident ouvert ne doit pas disparaître parce que le mois se termine. Sa résolution ne doit pas non plus être antidatée au premier accusé de réception."],"source_ids":["219-auto-osha","219-auto-reporting"]},
+        {"heading":"Comparer le périmètre complet des coûts","paragraphs":["Une comparaison de coûts commence par l'unité de service et le payeur. Le coût par transfert de bagages achevé diffère du coût par heure-véhicule. Un tarif est le prix payé par un passager, pas nécessairement le coût de l'exploitant. Une subvention publique, l'ingénierie initiale, le financement, le soutien logiciel et le remplacement d'équipement peuvent être exclus d'un chiffre d'exploitation. Consignez la devise, l'année des prix, la période et les coûts inclus avant de conclure. Si la source ne donne que le prix d'achat de l'équipement, présentez-le ainsi. Le transformer en coût complet exige des hypothèses supplémentaires, pas un adjectif plus assuré.","Pour un achat hypothétique, séparez les coûts d'intégration ponctuels des coûts récurrents de personnel, d'énergie, d'entretien et de logiciel. Déterminez ensuite le volume attendu et le coût du maintien d'une solution de repli. Un petit projet pilote peut sembler cher parce que les coûts fixes sont répartis sur peu de tâches; un grand déploiement peut rencontrer des coûts de coordination absents du pilote. Aucun effet ne prouve que la technologie pourra ou non changer d'échelle. Montrez la sensibilité au volume et aux exceptions. Si les hypothèses déterminent le résultat, appelez-le un scénario et permettez au lecteur de les modifier. Ne comparez pas un déploiement mature supposé à un service initial observé en qualifiant l'écart d'économie mesurée."],"source_ids":["219-auto-changi","219-auto-punggol-open","219-auto-rmf"]},
+        {"heading":"Évaluer l'application réellement utilisée","paragraphs":["Le pilote ARIA du NIST a étudié des applications d'IA par des essais du modèle, des essais adversariaux et des essais sur le terrain. Sa contribution est méthodologique : différents essais révèlent différents aspects. Un modèle peut produire une réponse plausible qui devient inadaptée dans un processus réel. Une personne peut interpréter une suggestion comme une instruction, mal comprendre les choix ou ne pas remarquer une réserve importante. Ces interactions nécessitent leur propre évaluation. Le pilote n'est pas une approbation générale des applications participantes, et un cadre publié ne remplace pas la décision d'acceptation de l'organisation qui déploie le service.","Pour un service d'information ordinaire, définissez la réussite selon la tâche de l'utilisateur. A-t-il trouvé la bonne politique? Peut-il distinguer une source faisant autorité d'une explication générée? L'étape suivante est-elle réalisable? Existe-t-il un moyen accessible de joindre une personne lorsque l'application ne peut résoudre la demande? Un banc d'essai peut éclairer ces questions sans répondre à toutes. Conservez la version logicielle, les instructions, les sources récupérées et l'interface suffisamment stables pour expliquer le test. Lorsqu'un élément change, déterminez quelles conclusions demeurent valides. Réutiliser un ancien résultat favorable sans vérifier l'application modifiée constitue une erreur de gestion des versions autant qu'une erreur d'évaluation."],"source_ids":["219-auto-aria","219-auto-rmf"]},
+        {"heading":"Construire des comparaisons qui permettent le désaccord","paragraphs":["Une comparaison crédible précise ce qui modifierait sa conclusion. Une option automatisée peut être intéressante seulement lorsque la demande est prévisible, le parcours limité et l'aide proche. Une option avec conduite humaine peut s'adapter davantage à une demande incertaine tout en faisant face à d'autres contraintes de personnel. La comparaison doit décrire ces conditions sans désigner un gagnant universel. Le principe vaut aussi pour le travail soutenu par l'IA : une rédaction plus rapide peut être utile, mais la vérification, la correction et la responsabilité doivent être incluses. Le lecteur devrait pouvoir contester une hypothèse tout en suivant le calcul.","Choisissez un comparateur explicite : le service précédent, une solution disponible ou un scénario contrefactuel bien défini. Une comparaison avant-après peut être déformée par un nouvel horaire, une modification de la voirie, des utilisateurs différents ou une demande saisonnière. Indiquez ces changements et évitez un langage causal si la méthode ne le permet pas. Un temps d'attente moyen inférieur après le déploiement n'isole pas, à lui seul, l'effet de l'automatisation plutôt que celui de véhicules supplémentaires. Le reportage peut néanmoins décrire l'amélioration. Il distingue simplement ce qui s'est produit de sa cause et explique les données nécessaires pour départager les explications."],"source_ids":["219-auto-aria","219-auto-reporting","219-auto-mot"]},
+        {"heading":"Conserver un dossier de service vérifiable","paragraphs":["Le produit final devrait être un dossier que le lecteur peut examiner : tâche exacte, utilisateurs, domaine d'exploitation, dates, quantités, coûts, exceptions et responsables. Séparez les autorisations, les déclarations de l'exploitant et les constats indépendants. Consignez les changements plutôt que de remplacer silencieusement les anciennes affirmations. Un rappel peut modifier l'état actuel sans effacer l'autorisation historique. Un nouveau parcours peut élargir le service sans démontrer que les résultats antérieurs sont transférables. Cette structure facilite la mise à jour, car le prochain réviseur sait quelle proposition nécessite de nouvelles preuves.","Pour les cas de cette édition, la conclusion limitée est que l'automatisation modifie l'organisation de tâches particulières. Les documents consultés ne fournissent pas une série commune, reproduite indépendamment, sur les coûts complets ou les résultats pour la main-d'œuvre. FTFN ne remplit pas cette lacune par un classement. Les révisions indiquent plutôt la prochaine observation utile : un dossier allant de la demande à sa résolution, un compte rendu complet du transfert de bagages, une distribution du travail exceptionnel ou une évaluation reproductible d'application. Le but est de faciliter le jugement, y compris lorsque les preuves soutiennent une conclusion plus étroite ou moins flatteuse que l'annonce de lancement."],"source_ids":["219-auto-recall","219-auto-changi","219-auto-aria"]},
+        {"heading":"Prévoir le repli à partir d'une interruption réelle","paragraphs":["Une solution de repli doit décrire le service reçu lorsque le processus privilégié ne peut continuer. Une machine de réserve ne suffit pas si personne ne peut la dépêcher, atteindre le lieu ou expliquer le retard. Un canal d'aide humaine ne suffit pas si son personnel ne peut résoudre le problème. Partez d'une interruption plausible et suivez les transferts de responsabilité. Qui en prend connaissance? Qui décide? Que fait l'utilisateur pendant l'attente? Quelles informations doivent circuler? Ce sont des questions de planification, pas des instructions pour intervenir sur une machine ou un véhicule.","Le repli a aussi un périmètre économique. Maintenir une capacité disponible peut coûter de l'argent même si elle sert rarement. Cette dépense n'est pas nécessairement un gaspillage parce que le service normal fonctionne. À l'inverse, un repli décrit dans une présentation peut manquer de personnel aux heures requises. Une évaluation doit distinguer le plan écrit, l'arrangement testé et un véritable rétablissement. Un exercice sur table peut révéler des responsabilités floues, et un essai contrôlé peut vérifier certains transferts. Aucun ne devrait être présenté comme la preuve que toutes les interruptions possibles sont maîtrisées."],"source_ids":["219-auto-osha","219-auto-rmf"]},
+        {"heading":"Présenter les résultats pour éclairer les décisions","paragraphs":["Un long rapport technique n'est pas automatiquement un compte rendu compréhensible. Présentez d'abord la réponse limitée : quel service a été observé, pendant quelle période et avec quelles exclusions importantes. Montrez ensuite les définitions et les documents permettant de la vérifier. Un tableau de bord utile peut juxtaposer les demandes, les achèvements, les interruptions et les délais sans les fusionner dans un score inventé. Si les données ne concernent qu'une partie des utilisateurs ou des parcours, cette limite doit être aussi visible que le résultat. Le lecteur ne devrait pas la découvrir dans une note après avoir retenu le titre.","Il faut aussi distinguer une observation manquante d'un zéro. L'absence de demandes consignées peut signifier une demande nulle, un canal indisponible ou une extraction incomplète. L'absence d'un relevé d'intervention ne prouve pas que personne n'est intervenu. Ces distinctions importent dans un pilote évolutif, où les définitions peuvent changer. Conservez les définitions antérieures et expliquez les ruptures de comparabilité. On peut décrire des progrès dans un programme changeant sans joindre des périodes incompatibles dans une tendance lisse. Une présentation claire donne un point de départ aux futurs réviseurs au lieu de les obliger à reconstruire le sens initial de chaque chiffre.","Une révision doit également avoir un point d'arrêt clair. Si une source ne soutient pas la comparaison centrale, publiez l'explication limitée et identifiez le document manquant plutôt que de fabriquer une estimation. Cela ne signifie pas que toute question ouverte empêche un reportage utile. Une organisation documentée peut expliquer comment fonctionne un service. Il faut distinguer cette explication d'un résultat non observé. Rendre cette distinction visible permet d'ajouter de vraies données lors de la prochaine mise à jour sans réécrire l'histoire ni transformer une incertitude passée en prétendue prévision."],"source_ids":["219-auto-reporting","219-auto-aria"]}
+      ],
+      "takeaways":["Définir la tâche achevée de l'utilisateur avant de choisir une mesure technologique.","Conserver le domaine d'exploitation, le dénominateur et la période près de chaque résultat.","Compter les exceptions, le travail restant et les coûts du repli.","Distinguer les autorisations, les déclarations de l'exploitant et les résultats indépendants."],
+      "limits":"Il s'agit d'un cadre analytique lié à ses sources, non d'une évaluation de sécurité, d'une estimation des effets sur l'emploi ou d'une recommandation d'achat. Les exemples chiffrés sont explicitement hypothétiques. Les documents examinés n'établissent pas des coûts complets comparables pour les services présentés.",
+      "next_evidence":"Des dossiers allant de la demande à sa résolution, des périmètres de coûts comparables, des données sur les travailleurs recueillies adéquatement et des évaluations indépendantes de versions précises permettraient des conclusions plus fortes.",
+      "related_slugs":["219-automation-service-guide","219-auto-work-transfer","219-auto-exception-chain"]
+    },
+    {
+      "id":"219-automation-service-guide-es","slug":"219-automation-service-guide-es","kind":"translation","language":"es-419","translation_of":"219-automation-service-guide","title":"Medir el servicio después de automatizar","summary":"La automatización funciona cuando las personas reciben un servicio útil con cargas aceptables, no simplemente cuando una máquina supera una demostración. La comparación práctica incluye el trabajo habitual, los casos difíciles, el mantenimiento, el acceso y la recuperación.",
+      "sections":[
+        {"heading":"Definir la tarea desde el punto de vista del usuario","paragraphs":["Una persona quiere llegar a una cita, una aerolínea quiere que una maleta suba al avión correcto y alguien que llama quiere una respuesta exacta que resuelva su problema. Esos son resultados de servicio. Conducir, remolcar y generar oraciones son tareas intermedias. La automatización puede mejorar una parte mientras el servicio completo se vuelve más lento o difícil de usar. Por eso, el primer paso es escribir una oración sencilla que describa qué necesita alguien, en qué condiciones y antes de qué momento. Esa descripción debería seguir siendo válida si cambia la tecnología. Si solo tiene sentido cuando hay un robot, probablemente describe la demostración y no la necesidad.","Pensemos en una persona hipotética que debe llegar a una clínica antes del cierre de admisión. Completar el recorrido es útil, pero no representa todo el resultado. La reserva debe funcionar, el punto de recogida debe ser accesible, la persona debe poder subir, el vehículo debe llegar a tiempo y el tramo final debe ser transitable. Si el nuevo servicio excluye su dispositivo de movilidad o exige un teléfono inteligente que no puede usar, el desempeño de conducción no resuelve su problema. Este ejemplo es ilustrativo, no un hallazgo sobre un operador presentado aquí. Muestra por qué la definición del servicio debe incluir a sus usuarios antes de contar las acciones exitosas de una máquina."],"source_ids":["219-auto-reporting","219-auto-nhtsa"]},
+        {"heading":"Describir el ámbito de operación","paragraphs":["Todo servicio tiene límites. Un autobús convencional tiene rutas, horarios, restricciones de carga y procedimientos para el mal tiempo. Un servicio automatizado también tiene límites, incluidas las condiciones para las que su tecnología está diseñada y autorizada. Las distinciones de responsabilidad de NHTSA ayudan a no confundir asistencia con conducción automatizada. El registro de permisos de CPUC enlaza por separado los documentos del ámbito operativo. FTFN deduce que una comparación necesita dos mapas: el ámbito autorizado y el servicio realmente ofrecido durante el período observado. Ninguno coincide automáticamente con un mapa promocional. Una autorización ampliada puede preceder al servicio, mientras una restricción temporal puede reducir una operación previamente autorizada.","Conserve una versión fechada de ese ámbito junto a cualquier afirmación de desempeño. Supongamos que un servicio hipotético retira sus rutas más difíciles durante una prueba. Su porcentaje de recorridos completados podría mejorar aunque menos personas puedan utilizarlo. La mejora puede ser real dentro del ámbito reducido, pero no demuestra que mejoró el servicio original. Una descripción justa informa el resultado condicionado y la cantidad o proporción de solicitudes fuera del nuevo límite. Esto no es un argumento contra las restricciones necesarias, que pueden ser prudentes. El objetivo es mostrar el intercambio, evitando presentar una oferta más segura y limitada como si mantuviera la misma cobertura."],"source_ids":["219-auto-nhtsa","219-auto-permits","219-auto-recall"]},
+        {"heading":"Contar intentos y exclusiones además de recorridos","paragraphs":["Una tasa de finalización necesita un denominador. Las solicitudes aceptadas y completadas responden una pregunta distinta de todas las solicitudes intentadas y completadas. Ninguna describe por sí sola a quienes no intentaron usar un servicio inaccesible. Las categorías de CPUC distinguen viajes con pasajeros, desplazamientos hacia la recogida y solicitudes relacionadas con sillas de ruedas. Muestran por qué un total de viajes no basta. Antes de comparar períodos, deben definirse las etapas: intento, elegibilidad, aceptación, inicio, finalización y resolución. No todos los sistemas registran cada etapa. Es preferible reconocer un campo faltante que renombrar el disponible como si respondiera la pregunta deseada.","Un ejemplo ilustrativo muestra la consecuencia. Si un servicio acepta 80 de 100 solicitudes y completa 76, su tasa de finalización entre las aceptadas es de 95%, mientras la proporción completada de todas las solicitudes es de 76%. Ambos cálculos son correctos. Sus denominadores describen experiencias distintas. Las solicitudes rechazadas podrían estar fuera del área, duplicadas o relacionadas con necesidades no admitidas; no deben clasificarse automáticamente como fallas. La clasificación permite verificar esa diferencia. Registre las razones y mantenga los casos desconocidos. Así se puede preguntar si mejoró la confiabilidad, cambió la elegibilidad o se modificó la demanda, en lugar de atribuir cada variación a la automatización."],"source_ids":["219-auto-reporting"]},
+        {"heading":"Hacer visible el trabajo que permanece","paragraphs":["Quitar a una persona de un asiento no demuestra que el servicio ya no necesite personas. Alguien puede preparar el equipo, limpiar sensores, ayudar a clientes, inspeccionar daños, atender sucesos inusuales o mover una máquina inmovilizada. El relato de Changi incluye supervisión remota y tareas del último tramo. El diseño anunciado en Punggol incluye operadores de seguridad a bordo. Son arreglos diferentes, no etapas de una escalera universal. La pregunta útil es qué tareas se trasladan, quién las recibe y si esas personas cuentan con tiempo, autoridad y capacitación suficientes para realizarlas de forma segura.","Construya un mapa del trabajo alrededor de un servicio completado, no de los títulos de los puestos. Incluya producción habitual, monitoreo, atención al cliente, mantenimiento, supervisión y recuperación de excepciones. Identifique qué realizan empleados, contratistas, clientes o servicios públicos. Algunos cambios pueden ser beneficiosos: una tarea repetitiva físicamente exigente puede desaparecer mientras crece un puesto técnico mejor respaldado. Otros pueden hacer que el ahorro aparente dependa del esfuerzo no remunerado del cliente o de un equipo de respuesta sobrecargado. Son hipótesis que investigar, no consecuencias automáticas. Las entrevistas y los registros de tiempo podrían comprobarlas; un anuncio de personal o un indicador de exposición ocupacional no demuestra el cambio realizado."],"source_ids":["219-auto-changi","219-auto-punggol-plan","219-auto-ilo"]},
+        {"heading":"Separar exposición, empleo y calidad del trabajo","paragraphs":["La OIT advierte que una medida de exposición a la IA no predice pérdidas de empleo. La distinción importa también fuera de los modelos de lenguaje. Una tarea puede volverse técnicamente automatizable sin que resulte económicamente conveniente automatizarla. Un empleador puede usar el tiempo ahorrado para ampliar el servicio, reducir horas extra, reasignar trabajo o disminuir personal. Las consecuencias son distintas. FTFN trata la capacidad técnica, la adopción, el personal y las condiciones laborales como observaciones separadas. Hablar de una no debe convertirse silenciosamente en un pronóstico numérico de otra. La automatización vehicular no debe heredar una puntuación de exposición a IA generativa solo porque ambas se llaman automatización.","La calidad del empleo también requiere más que un salario promedio. Un nuevo puesto puede mejorar la remuneración y concentrar intervenciones estresantes en un equipo pequeño. La capacitación puede ser remunerada o no, accesible al personal actual o reservada para nuevas contrataciones. Importan los turnos nocturnos, la relación contractual, la previsibilidad del horario y la posibilidad de rechazar trabajo inseguro. Una revisión útil pregunta qué cambió para trabajadores reales y qué registros podrían sustentarlo. Si faltan, puede explicar la reorganización propuesta sin afirmar que hubo beneficios o daños. La incertidumbre es especialmente importante cuando un anuncio describe aspiraciones y no una evaluación laboral concluida."],"source_ids":["219-auto-ilo","219-auto-changi-route","219-auto-osha"]},
+        {"heading":"Tratar las excepciones como parte de la producción","paragraphs":["Una excepción no interrumpe la evaluación: forma parte del servicio evaluado. Un vehículo puede encontrar una ruta bloqueada, un traslado de equipaje puede llegar a un punto de entrega no disponible y una aplicación informativa puede recibir una petición ambigua. La respuesta puede ser esperar, pedir ayuda, rechazar la tarea o cambiar de proceso. Cada opción afecta de manera distinta la seguridad y la utilidad. La guía industrial de OSHA destaca peligros asociados al trabajo no rutinario. Esa lección específica es relevante, pero no certifica un servicio de transporte ni prescribe su procedimiento detallado de respuesta.","Un registro práctico separa reconocimiento, escalamiento, respuesta y restablecimiento. Una máquina puede reconocer pronto el problema y esperar mucho por ayuda. Un centro de atención puede responder rápido sin resolverlo. El equipo puede volver a funcionar mientras la necesidad original del cliente sigue pendiente. Esto explica por qué el tiempo promedio de respuesta puede ser engañoso. Mantenga la distribución, especialmente los eventos largos, y el número de casos aún abiertos al cierre del informe. Un incidente no debe desaparecer porque terminó el mes. Tampoco debe fecharse su resolución en el momento del primer acuse de recibo."],"source_ids":["219-auto-osha","219-auto-reporting"]},
+        {"heading":"Comparar el alcance completo de los costos","paragraphs":["Una comparación de costos empieza por la unidad de servicio y quién paga. El costo por traslado de equipaje completado difiere del costo por hora de vehículo. Una tarifa es el precio que paga el pasajero, no necesariamente el costo del operador. Subsidios, ingeniería inicial, financiamiento, soporte de software y reemplazos pueden quedar fuera de una cifra operativa. Registre moneda, año de precios, período y conceptos incluidos antes de concluir. Si una fuente solo ofrece el precio de compra, preséntelo como tal. Convertirlo en costo completo exige hipótesis adicionales, no un adjetivo más seguro.","En una compra hipotética, separe la integración inicial de los gastos recurrentes de personal, energía, mantenimiento y software. Después identifique el volumen previsto y el costo de conservar una alternativa. Un piloto pequeño puede parecer caro porque reparte costos fijos entre pocas tareas; una operación grande puede encontrar costos de coordinación que el piloto nunca tuvo. Ningún efecto demuestra por sí solo si la tecnología puede escalar. Muestre la sensibilidad al volumen y a las excepciones. Si las hipótesis determinan el resultado, llámelo escenario y permita modificarlas. No mezcle una operación madura supuesta con un servicio inicial observado y presente la diferencia como ahorro medido."],"source_ids":["219-auto-changi","219-auto-punggol-open","219-auto-rmf"]},
+        {"heading":"Evaluar la aplicación que las personas encuentran","paragraphs":["El piloto ARIA de NIST estudió aplicaciones mediante pruebas del modelo, pruebas adversariales y pruebas de campo. Su aporte es metodológico: diferentes pruebas muestran aspectos distintos. Un modelo puede producir una respuesta plausible que resulte inadecuada dentro de un proceso real. Una persona puede interpretar una sugerencia como instrucción, confundir las opciones o no advertir una salvedad importante. Estas interacciones necesitan evaluación propia. El piloto no aprueba de manera general las aplicaciones participantes, y un marco publicado no sustituye la decisión de aceptación de la organización que despliega el servicio.","Para un servicio informativo común, defina el éxito según la tarea del usuario. ¿Encontró la política correcta? ¿Distinguió un registro autorizado de una explicación generada? ¿Era viable el siguiente paso? ¿Había una vía accesible hacia una persona cuando la aplicación no podía resolver la solicitud? Una prueba de referencia puede ayudar sin responder todo. Mantenga identificadas la versión, las instrucciones, las fuentes y la interfaz para explicar el ensayo. Cuando cambie un componente, determine qué conclusiones siguen siendo válidas. Reutilizar un resultado favorable antiguo sin revisar la aplicación modificada es un error de control de versiones y de evaluación."],"source_ids":["219-auto-aria","219-auto-rmf"]},
+        {"heading":"Usar comparaciones que permitan el desacuerdo","paragraphs":["Una comparación creíble indica qué cambiaría su conclusión. Tal vez una opción automatizada sea atractiva solo con demanda predecible, una ruta limitada y ayuda cercana. Una opción operada por personas podría adaptarse mejor a demanda incierta, pero enfrentar otras restricciones de personal. La comparación debe describir esas condiciones sin proclamar un ganador universal. Lo mismo vale para el trabajo asistido por IA: redactar más rápido puede ser valioso si se incluyen revisión, corrección y responsabilidad. El lector debería poder cuestionar una hipótesis y aun así seguir el cálculo.","Elija un comparador explícito: el servicio anterior, una alternativa disponible o un escenario contrafactual bien definido. Una comparación antes-después puede distorsionarse por nuevos horarios, cambios viales, usuarios diferentes o demanda estacional. Informe esos cambios y evite lenguaje causal si el diseño no lo permite. Por ejemplo, una espera promedio menor después del despliegue no identifica por sí sola cuánto aportó la automatización y cuánto los vehículos adicionales. Aun así, se puede describir la mejora. Solo hay que distinguir lo ocurrido de su causa y explicar qué evidencia permitiría separar las distintas explicaciones."],"source_ids":["219-auto-aria","219-auto-reporting","219-auto-mot"]},
+        {"heading":"Conservar un registro de servicio verificable","paragraphs":["El producto final debería ser un registro que permita examinar la tarea exacta, los usuarios, el ámbito operativo, las fechas, las cantidades, los costos, las excepciones y los responsables. Mantenga separados permisos, informes del operador y hallazgos independientes. Registre cambios en vez de reemplazar silenciosamente afirmaciones antiguas. Un retiro de seguridad puede modificar el estado actual sin borrar el permiso histórico. Una nueva ruta puede ampliar el servicio sin demostrar que los resultados anteriores se transfieren. Esta estructura permite mantener la información porque la siguiente revisión sabe qué afirmación necesita evidencia nueva.","Para los casos de esta edición, la conclusión limitada es que la automatización cambia la organización de tareas particulares. Los registros revisados no ofrecen una serie común, reproducida independientemente, sobre costos completos o resultados laborales. FTFN no llena ese vacío con una clasificación. Las revisiones identifican la próxima observación útil: un registro de solicitud a resolución, una cuenta completa del traslado de equipaje, una distribución del trabajo excepcional o una evaluación repetible de aplicaciones. El objetivo es facilitar el juicio, incluso cuando la evidencia respalda una conclusión más limitada o menos favorable que el anuncio inicial."],"source_ids":["219-auto-recall","219-auto-changi","219-auto-aria"]},
+        {"heading":"Diseñar la alternativa alrededor de una interrupción","paragraphs":["Una alternativa debe describir el servicio que recibe alguien cuando el proceso preferido no puede continuar. Una máquina de reserva no basta si nadie puede enviarla, llegar al lugar o explicar la demora. Un canal humano de ayuda no basta si su personal no tiene autoridad para resolver. Empiece por una interrupción plausible y siga los traspasos. ¿Quién se entera? ¿Quién decide? ¿Qué hace el usuario mientras espera? ¿Qué información debe pasar entre equipos? Son preguntas de planificación, no instrucciones para intervenir en una máquina o vehículo.","La alternativa también tiene un alcance económico. Mantener capacidad disponible puede costar dinero aunque se use poco. Ese gasto no debe llamarse desperdicio solo porque funciona el servicio habitual. A la inversa, una alternativa descrita en una presentación puede no tener personal en las horas necesarias. La evaluación debe distinguir un plan escrito, un arreglo probado y una recuperación real. Un ejercicio de mesa puede revelar responsabilidades confusas; una prueba controlada puede verificar ciertos traspasos. Ninguno demuestra que se pueden manejar todas las interrupciones posibles."],"source_ids":["219-auto-osha","219-auto-rmf"]},
+        {"heading":"Presentar información útil para decidir","paragraphs":["Un informe técnico largo no es automáticamente comprensible. Presente primero la respuesta limitada: qué servicio se observó, durante qué período y con qué exclusiones importantes. Después muestre definiciones y registros originales para verificarla. Un tablero útil puede colocar solicitudes, finalizaciones, interrupciones y tiempos uno junto a otro sin combinarlos en una puntuación inventada. Si los datos cubren solo ciertos usuarios o rutas, muestre esa limitación al mismo nivel que el resultado. El lector no debería descubrirla en una nota después de aceptar el titular.","También debe distinguirse una observación faltante de un cero. No registrar solicitudes puede significar ausencia de demanda, un canal no disponible o una extracción incompleta. La falta de un registro de intervención no demuestra que nadie intervino. Esto importa en pilotos cambiantes, donde evolucionan las definiciones. Conserve las definiciones previas y explique las rupturas de comparabilidad. Se puede describir progreso sin unir períodos incompatibles en una tendencia uniforme. La claridad da un punto de partida a futuras revisiones, evitando que deban reconstruir qué significaba originalmente cada número.","Una revisión también necesita un punto de cierre claro. Si una fuente no respalda la comparación central, publique la explicación limitada e identifique el registro faltante en vez de inventar una estimación. Esto no implica que toda cuestión abierta impida informar algo útil. Un arreglo documentado puede enseñar cómo se organiza el servicio. La diferencia está entre explicar ese arreglo y afirmar un resultado no observado. Mantener visible esa distinción permite agregar evidencia real después sin reescribir la historia ni convertir una incertidumbre anterior en una supuesta predicción."],"source_ids":["219-auto-reporting","219-auto-aria"]}
+      ],
+      "takeaways":["Defina la tarea completada del usuario antes de elegir una métrica tecnológica.","Mantenga el ámbito operativo, el denominador y el período junto a cada resultado.","Cuente las excepciones, el trabajo restante y los costos de la alternativa.","Distinga permisos, afirmaciones del operador y resultados independientes."],
+      "limits":"Este es un marco analítico con fuentes, no una evaluación de seguridad, una estimación del impacto laboral ni una recomendación de compra. Los ejemplos numéricos son explícitamente hipotéticos. Los registros revisados no establecen costos completos comparables para los servicios presentados.",
+      "next_evidence":"Registros de solicitud a resolución, alcances de costos comparables, evidencia laboral recopilada adecuadamente y evaluaciones independientes de versiones operativas exactas permitirían conclusiones más firmes.",
+      "related_slugs":["219-automation-service-guide","219-auto-work-transfer","219-auto-exception-chain"]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../../../components/layout/BaseLayout.astro';
+import {operatingTools,toolCalculations,toolRows} from '../../../../lib/phase219-tools.mjs';
+import {operatingDatasets,windowNames} from '../../../../lib/phase219-data-view.mjs';
+export function getStaticPaths(){return operatingTools.map(tool=>({params:{id:tool.id},props:{tool}}));}
+const {tool}=Astro.props;
+const example=Object.fromEntries(tool.fields.map(f=>[f.name,f.value]));
+const initialRows=toolRows(tool.id,toolCalculations[tool.id as keyof typeof toolCalculations](example));
+const observed=tool.id==='construction-stock-flow'?operatingDatasets.find(d=>d.id==='housing-current'):null;
+---
+<BaseLayout title={`${tool.title} | FTFN`} description={tool.summary}>
+ <article class="page-section prose-page operating-tool" data-operating-tool={tool.id}>
+  <p><a href="/reference/operating-outcomes/">Operating outcomes, costs and trade-offs</a></p><div class="eyebrow">Interactive explainer · illustrative inputs</div><h1>{tool.title}</h1><p class="lede">{tool.summary}</p>
+  <p>All starting values below are invented examples, not measured project values. The calculation runs in your browser; inputs are not submitted to FTFN.</p>
+  <form novalidate data-operating-form={tool.id}>
+   <fieldset><legend>Change the illustrative inputs</legend>{tool.fields.map(f=><label>{f.label}{'options'in f?<select name={f.name}>{f.options!.map(option=><option value={option} selected={option===f.value}>{option}</option>)}</select>:<input name={f.name} type={'type'in f&&f.type==='text'?'text':'number'} value={f.value} min={'min'in f?f.min:undefined} max={'max'in f?f.max:undefined} step={'step'in f?f.step:undefined} required/>}</label>)}</fieldset>
+   <button type="submit">Calculate</button><p role="status" aria-live="polite" data-tool-status>Showing the starting illustrative example.</p>
+   <div class="table-scroll"><table><caption>Calculated output for the displayed assumptions</caption><thead><tr><th scope="col">Measure</th><th scope="col">Value</th><th scope="col">Unit</th></tr></thead><tbody data-tool-results>{initialRows.map(row=><tr><th scope="row">{row[0]}</th><td>{row[1]===null?'Not available':typeof row[1]==='number'?Number(row[1].toFixed(6)):row[1]}</td><td>{row[2]}</td></tr>)}</tbody></table></div>
+  </form>
+  <noscript><p>The table shows the labeled starting example. Enable JavaScript to vary the inputs. The formula and interpretation below remain available.</p></noscript>
+  <h2>Calculation</h2><p>{tool.method}</p><h2>What is outside this calculation?</h2><p>{tool.limits}</p>
+  {tool.id==='construction-stock-flow'&&<><h2>How the synthetic cohorts move</h2><p>The opening cohort and this period's new starts are separate groups. Completed or cancelled homes leave their own group. The closing stock combines the homes remaining in both groups. Increasing completions from the opening group does not mean that this period's starts finished faster.</p></>}
+  {observed&&<section class="observed-panel"><h2>Observed data: a separate account</h2><p>These published aggregates are not inputs to the synthetic cohort calculation above. They do not identify the homes in either example cohort.</p><p>{observed.attribution}</p><p><a href={observed.reuse_url}>CMHC data licence</a>. Downloads require the recipient acknowledgement on the data page.</p>{['annual-flow','matched-flow','december-stock','october-stock'].map(window=><details><summary>{windowNames[window]}</summary><div class="table-scroll"><table><caption>{windowNames[window]} — actual selected CMHC aggregates</caption><thead><tr><th scope="col">Place</th><th scope="col">Period</th><th scope="col">Measure</th><th scope="col">Dwelling units</th></tr></thead><tbody>{observed.rows.filter(r=>r.window===window).map(r=><tr><th scope="row">{r.geography}</th><td>{r.period}</td><td>{r.series_label}</td><td>{r.value}</td></tr>)}</tbody></table></div></details>)}</section>}
+  {tool.data&&<p><a href={`/reference/operating-outcomes/data/${tool.data}/`}>Inspect the observed data, sources and limits</a></p>}
+  <p><a href="/reference/operating-outcomes/#explainers">Explore the other explainers</a></p>
+ </article>
+</BaseLayout>
+<script>
+ import {toolCalculations,toolRows} from '../../../../lib/phase219-tools.mjs';
+ for(const form of document.querySelectorAll<HTMLFormElement>('[data-operating-form]')){
+  form.addEventListener('input',()=>{form.querySelector('[data-tool-results]')!.replaceChildren();form.querySelector('[data-tool-status]')!.textContent='Inputs changed. Calculate to show a result for these assumptions.';});
+  form.addEventListener('submit',event=>{event.preventDefault();const id=form.dataset.operatingForm as keyof typeof toolCalculations;const status=form.querySelector<HTMLElement>('[data-tool-status]')!,body=form.querySelector<HTMLTableSectionElement>('[data-tool-results]')!;
+   try{const input=Object.fromEntries(new FormData(form).entries());const result=toolCalculations[id](input);const rows=toolRows(id,result);body.replaceChildren(...rows.map(row=>{const tr=document.createElement('tr');row.forEach((value,index)=>{const cell=document.createElement(index===0?'th':'td');if(index===0)cell.setAttribute('scope','row');cell.textContent=value===null?'Not available':typeof value==='number'?String(Number(value.toFixed(6))):String(value);tr.append(cell);});return tr;}));status.textContent='Updated from the displayed illustrative inputs. No data was sent.';}
+   catch(error){body.replaceChildren();status.textContent=error instanceof Error?error.message:'Check the inputs.';}
+  });
+ }
+</script>
+<style>.operating-tool{max-width:80ch}.operating-tool p{line-height:1.7}.operating-tool fieldset{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:1.5rem 0;padding:1rem}.operating-tool label{display:grid;gap:.5rem;font-size:1rem}.operating-tool input,.operating-tool select{font:inherit;padding:.6rem;width:100%;box-sizing:border-box;color:var(--color-ink);background:var(--color-panel);border:1px solid var(--border-color,#65757d)}.operating-tool button{font:inherit;padding:.65rem 1rem}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%}th,td{padding:.65rem;text-align:left;border-bottom:1px solid var(--border-color,#65757d)}caption{text-align:left;font-weight:700;margin:1rem 0}.observed-panel{border-top:3px solid currentColor;margin-top:2rem;padding-top:1rem}details{margin-block:1rem}summary{cursor:pointer;font-weight:600}</style>

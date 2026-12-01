@@ -1,0 +1,14 @@
+{
+ "schema_version":"1.0",
+ "scope":"Phase219 public-source packaging; no publication or hosting authority supplied by this policy.",
+ "base_commit":"f10407505224eef7aea25d59537844395f17c653",
+ "public_root_commit":"b4971a2a576e619c16613070ee0ddf6989dcaae0",
+ "private_history_commits":["90439653","59b51c13","c899bf542b37a39c970e2b72e450e2e8822dc7bb"],
+ "inherited_private_policy":"deployment/phase218-public-source-policy.json",
+ "additional_private_paths":["docs/research/phase219-inputs/mcs2026.pdf"],
+ "additional_private_reason":"Only the selected public-domain USGS statistical rows and reviewed transcription are republished. The full PDF is a local reproduction input; embedded third-party material is not added to unrestricted Git history.",
+ "retained_public_only_paths":["deployment/phase218-public-source-manifest.json"],
+ "public_clone_requires_private_inputs":true,
+ "automatic_download_or_terms_acceptance":false,
+ "phase218_rollback_required":true
+}

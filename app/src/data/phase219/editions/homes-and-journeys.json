@@ -1,0 +1,1464 @@
+{
+  "id": "219-HOMES-JOURNEYS",
+  "slug": "homes-and-journeys",
+  "title": "Homes and journeys",
+  "question": "Do homes and transport reduce the cost and difficulty of daily life?",
+  "summary": "Follow household costs and complete trips through housing, streets, transit, fares and the institutions responsible for them.",
+  "topics": [
+    "Housing",
+    "Transport",
+    "Public Services"
+  ],
+  "source_cutoff": "2026-11-30",
+  "sources": [
+    {
+      "id": "219-homes-need",
+      "title": "Identifying core housing need",
+      "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/core-housing-need/identifying-core-housing-need",
+      "publisher": "Canada Mortgage and Housing Corporation",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Adequacy, suitability and affordability definition, including the second test of available acceptable local housing.",
+      "limitations": "Definition is not a construction outcome or a combined housing-and-transport affordability metric."
+    },
+    {
+      "id": "219-homes-seestadt-eva",
+      "title": "EVA Reporting 2026",
+      "url": "https://www.seestadt.at/de/blog/post/19112026-eva-reporting-2026",
+      "publisher": "Wien 3420 aspern Development AG",
+      "published_date": "2026-11-19",
+      "inspected_date": "2026-11-30",
+      "scope": "Developer's indicator account with observations from 2024 and 2025.",
+      "limitations": "Issuer summary; underlying survey sample and independent household-level reproduction not established."
+    },
+    {
+      "id": "219-homes-seestadt-groups",
+      "title": "Baugruppen in der Seestadt",
+      "url": "https://www.seestadt.at/de/leben/wohnen/baugruppen",
+      "publisher": "Wien 3420 aspern Development AG",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Self-organized housing groups and participation in planning and management.",
+      "limitations": "Institutional description, not controlled evidence of affordability or equal access."
+    },
+    {
+      "id": "219-homes-auckland-opening",
+      "title": "CRL opening puts Auckland on track for the future",
+      "url": "https://www.beehive.govt.nz/release/crl-opening-puts-auckland-track-future",
+      "publisher": "New Zealand Government",
+      "published_date": "2026-09-11",
+      "inspected_date": "2026-11-30",
+      "scope": "Opening announcement with passenger services beginning September 13.",
+      "limitations": "Opening does not establish long-run reliability or housing outcomes."
+    },
+    {
+      "id": "219-homes-auckland-trips",
+      "title": "City Rail Link: one million trips and counting",
+      "url": "https://www.beehive.govt.nz/release/city-rail-link-one-million-trips-and-counting",
+      "publisher": "New Zealand Government",
+      "published_date": "2026-09-30",
+      "inspected_date": "2026-11-30",
+      "scope": "First two weeks of Auckland rail-network boardings after opening.",
+      "limitations": "Network boardings, not unique people, CRL-only ridership or a causal housing result."
+    },
+    {
+      "id": "219-homes-auckland-planning",
+      "title": "Unlocking Auckland city centre after City Rail Link",
+      "url": "https://www.beehive.govt.nz/release/unlocking-auckland-city-centre-after-city-rail-link",
+      "publisher": "New Zealand Government",
+      "published_date": "2026-09-18",
+      "inspected_date": "2026-11-30",
+      "scope": "Consultation proposals and modeled development capacity.",
+      "limitations": "Proposed rules and modeled capacity are not enacted permission or built dwellings."
+    },
+    {
+      "id": "219-homes-auckland-audit",
+      "title": "Follow-up on City Rail Link benefits planning",
+      "url": "https://ao.parliament.nz/2025/city-rail-link-follow-up",
+      "publisher": "New Zealand Audit Office",
+      "published_date": "2025-06-16",
+      "inspected_date": "2026-11-30",
+      "scope": "Independent audit office's recommendations for measurable benefits and accountable reporting.",
+      "limitations": "The office explicitly says it did not audit the council response reproduced with the follow-up."
+    },
+    {
+      "id": "219-homes-auckland-governance",
+      "title": "City Rail Link governance",
+      "url": "https://www.cityraillink.co.nz/crl-ltd-governance",
+      "publisher": "City Rail Link Ltd",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Crown/council ownership and project interfaces with Auckland Transport and KiwiRail.",
+      "limitations": "Governance description, not a current measured outcome or every operating contract."
+    },
+    {
+      "id": "219-homes-auckland-closeout",
+      "title": "Leadership succession at City Rail Link",
+      "url": "https://www.cityraillink.co.nz/media-centre",
+      "publisher": "City Rail Link Ltd",
+      "published_date": "2026-10-02",
+      "inspected_date": "2026-11-30",
+      "scope": "Dated release describes the organization moving into final project closeout after opening.",
+      "limitations": "Page contains many dated releases; this account uses the October 2 entry, not all page content."
+    },
+    {
+      "id": "219-homes-jakarta-loan",
+      "title": "Jakarta MRT Phase 2 (II)",
+      "url": "https://www.jica.go.jp/oda/project/IP-585/?wovn=en",
+      "publisher": "Japan International Cooperation Agency",
+      "published_date": "2023-03",
+      "inspected_date": "2026-11-30",
+      "scope": "Exact north–south loan scope, depot-land-driven route change and Phase 2B exclusion.",
+      "limitations": "Japanese original inspected; machine-translation warning retained. Loan amount is not total project cost."
+    },
+    {
+      "id": "219-homes-jakarta-integration",
+      "title": "Jakarta metropolitan transport planning cooperation",
+      "url": "https://www.jica.go.jp/english/information/press/2026/20260831_14.html",
+      "publisher": "Japan International Cooperation Agency",
+      "published_date": "2026-09-02",
+      "inspected_date": "2026-11-30",
+      "scope": "August 26 agreement for planned 36-month coordination and feeder-interchange work.",
+      "limitations": "Agreement objectives are not completed integration or measured household benefits."
+    },
+    {
+      "id": "219-homes-rem-finance",
+      "title": "Réseau express métropolitain investment profile",
+      "url": "https://cib-bic.ca/en/projects/enabling-housing-supply/reseau-express-metropolitain-rem/",
+      "publisher": "Canada Infrastructure Bank",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Investment/loan scope, main network open and future extensions distinguished.",
+      "limitations": "Investment is not total project cost; incremental trip figure is a forecast, not observed use."
+    },
+    {
+      "id": "219-homes-rem-agreements",
+      "title": "Publication des ententes de gestion et d'intégration du REM",
+      "url": "https://rem.info/fr/communiques/publication-ententes-gestion-realisation-integration-rem",
+      "publisher": "REM / CDPQ Infra",
+      "published_date": "2018-04-23",
+      "inspected_date": "2026-11-30",
+      "scope": "Historical allocation of construction, operating and integration roles and ridership-linked payments.",
+      "limitations": "Original agreement description; current numerical contract terms not inferred."
+    },
+    {
+      "id": "219-homes-rem-fares",
+      "title": "Grilles tarifaires 2026–2027",
+      "url": "https://www.artm.quebec/indexation-grilles-tarifaires-2026-2027/",
+      "publisher": "Autorité régionale de transport métropolitain",
+      "published_date": "2026-06-26",
+      "inspected_date": "2026-11-30",
+      "scope": "July 1 effective fare/product changes and withdrawal of South Shore REM transitional tickets.",
+      "limitations": "Dated fare notice is not household affordability evidence or a complete current itinerary quote."
+    },
+    {
+      "id": "219-homes-rem-zones",
+      "title": "ARTM fare grid",
+      "url": "https://www.artm.quebec/grille-tarifaire/",
+      "publisher": "Autorité régionale de transport métropolitain",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "All-modes products and geographic zones for Montréal-region journeys.",
+      "limitations": "No fare prices reproduced; traveler must use exact current zones, eligibility and product."
+    },
+    {
+      "id": "219-homes-tfl-periods",
+      "title": "Public transport journeys by mode",
+      "url": "https://data.london.gov.uk/dataset/public-transport-journeys-by-type-of-transport-ep8ow",
+      "publisher": "Transport for London / Greater London Authority",
+      "published_date": "2026-11-02",
+      "inspected_date": "2026-11-30",
+      "scope": "Metadata warns about unequal reporting periods and mode-specific counting methods.",
+      "limitations": "Metadata only in this editorial review; no new observation series reproduced in these readings."
+    },
+    {
+      "id": "219-homes-funding",
+      "title": "Infrastructure funding and finance",
+      "url": "https://ppp.worldbank.org/insufficient-funds",
+      "publisher": "World Bank",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Distinguishes initial finance from revenues supporting a service.",
+      "limitations": "General framework; no actual contract terms or current global estimates inferred."
+    },
+    {
+      "id": "219-homes-construction",
+      "title": "CMHC housing starts, under construction and completions, monthly",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410015401",
+      "publisher": "Statistics Canada / Canada Mortgage and Housing Corporation",
+      "published_date": "2026-11-18",
+      "inspected_date": "2026-11-30",
+      "scope": "Table metadata identifies monthly construction measures and CMA geography; historical correction notice retained.",
+      "limitations": "No observations reproduced in these readings. CMHC-specific reuse terms remain applicable to numerical data."
+    }
+  ],
+  "articles": [
+    {
+      "id": "219-homes-complete-household-journey",
+      "slug": "219-homes-complete-household-journey",
+      "kind": "guide",
+      "title": "Comparing the complete household journey",
+      "summary": "A useful home is connected to work, care, education and daily services. Compare the household's complete costs, time, access and exposure to interruption, while keeping construction counts separate from lived outcomes.",
+      "sections": [
+        {
+          "heading": "Begin with the household's actual task",
+          "paragraphs": [
+            "A home and a transport service become useful together through a person's day. The relevant task might be getting a child to school before starting work, reaching a medical appointment or returning safely after an evening shift. A faster train can matter, but so can the walk to the station, the time between services and the ability to make the return trip. Begin with a complete journey and a real category of household need rather than an isolated building or vehicle. This keeps the comparison connected to what people are trying to do.",
+            "Use an illustrative household with two required destinations and a fixed arrival time. Record departure from the home, access to the first service, waiting, transfers, travel and the final walk. Then record the return trip and any care-related stop. The example does not represent a measured household or a recommendation about where to live. It shows why a station-to-station time can be accurate while leaving much of the daily task unexplained. A service that works for a direct commute may not work equally well for a more complicated trip chain.",
+            "The first comparison document should therefore state who is traveling, for what purpose, at what time and with which constraints. Avoid assuming that every household owns a car, can walk the same distance or can change working hours. These conditions should be explicit rather than hidden in an average traveler. When an alternative cannot meet a necessary task, describe that limitation before adding up its advantages. A cheap or fast segment does not complete a journey that fails at an essential connection."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Keep housing quality and housing cost in view",
+          "paragraphs": [
+            "A rent or mortgage payment is important, but a useful housing account also asks whether the dwelling is adequate and suitable for the household. CMHC's core-housing-need definition combines a shortfall in housing standards with a test of access to acceptable local housing. It is not simply a label for every household above one spending ratio. FTFN uses that distinction to keep quality, space and alternatives visible. A low payment for an unsuitable dwelling should not be treated as an unqualified affordability success.",
+            "At the household level, compare recurring shelter payments with utilities, mandatory fees and the costs necessary to use the home. Keep deposits and one-time moving costs separate from monthly expenses. If the comparison concerns ownership, distinguish a cash payment from a resource cost or an asset transaction; do not casually equate all mortgage principal with rent. The appropriate treatment depends on the question. A simple monthly cash-flow comparison can be useful without pretending to be a full lifetime financial model.",
+            "Also identify the population. A new building's advertised rents do not describe all existing residents, and a metropolitan average does not describe the households eligible for one programme. An improvement for incoming residents can coexist with a difficulty for people who cannot qualify or remain in the area. The account should state whose experience is measured and whose remains unknown. That is not an argument against new supply; it is the information needed to understand how supply, access and household circumstances interact."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-seestadt-groups"
+          ]
+        },
+        {
+          "heading": "Add transport costs without inventing one universal threshold",
+          "paragraphs": [
+            "The cost of reaching daily activities can change the meaning of an apparently inexpensive home. Include the fares, vehicle costs or other payments actually required for the chosen journey. Distinguish costs that disappear when a trip changes from costs that remain. A household that keeps a vehicle may save some fuel while continuing to pay insurance and other fixed charges. A household able to avoid owning an additional vehicle faces a different calculation. Do not assign the same saving to both without evidence.",
+            "An explicitly synthetic comparison can demonstrate the method. Suppose one option has a shelter payment of 900 illustrative currency units and necessary monthly travel payments of 250. Another has shelter at 1,050 and travel at 80. Their included cash totals are 1,150 and 1,130. These invented values are not prices for any city and do not establish which option is affordable. They show that the lower shelter payment need not produce the lower combined payment. Income, housing quality, time and uncertainty still matter.",
+            "Do not convert this illustration into a new universal affordability threshold. A combined budget can help describe trade-offs while remaining distinct from an official housing-need measure. State the currency, period, included categories and household assumptions. If a fare product depends on zones or eligibility, use the correct product for the actual trip. ARTM's fare structure illustrates why a generic ticket price is insufficient: the relevant entitlement must match the modes and geography. A comparison should explain that boundary, not encourage readers to infer a personal fare from an unrelated example."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-rem-zones"
+          ]
+        },
+        {
+          "heading": "Measure time as a complete and variable experience",
+          "paragraphs": [
+            "Travel time includes more than the time inside a vehicle. Access, waiting, transfers and the final approach can dominate a short trip. A faster trunk service may produce a smaller door-to-door improvement if reaching it takes longer. The relevant comparison should also consider variation. A journey that usually takes forty minutes but occasionally misses an essential connection may require a larger departure buffer than a slightly slower but more predictable alternative. Do not assume a single average captures the household's scheduling burden.",
+            "Use a synthetic pair of trips to separate the components. One has a short ride and a long wait; another has a longer ride but frequent departures. Keep the total visible and test the actual departure time. The familiar half-headway estimate for random arrivals is not automatically appropriate when passengers time their arrival, services are irregular or transfers are coordinated. Where no detailed timetable or observed interval record has been inspected, present the example as an illustration rather than a measured advantage of a named network.",
+            "The household may value a minute differently depending on its consequences. Missing a work start, a care pickup or the last return service can matter more than the same delay during a flexible outing. FTFN does not assign a universal monetary value to those experiences. Instead, show the required arrival, the acceptable variation and the fallback. That makes the comparison useful to different readers without claiming that one average traveler represents everyone. Time savings are most informative when the task they enable is visible."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration",
+            "219-homes-auckland-trips"
+          ]
+        },
+        {
+          "heading": "Treat accessibility as a chain of usable links",
+          "paragraphs": [
+            "A nominally connected route can remain unusable if one required link fails. The relevant chain may include a building entrance, sidewalk, crossing, station access, vehicle boarding, transfer and destination entrance. The needs of a wheelchair user, a person carrying supplies and a caregiver with children are not identical, but each depends on a complete route. A map showing a nearby station does not establish that the route is practical for the person who needs it. Identify the relevant user and inspect the actual links.",
+            "Service information is part of that chain. A person needs to know whether an entrance is open, whether a transfer is possible and what alternative exists during disruption. An accessible feature that is unavailable at the required time may not provide the intended access. The public account should distinguish designed provision, accepted equipment and observed availability. This is a framework for asking the right questions, not a claim that FTFN has audited every station or household route in the named cases.",
+            "Responsibility can be divided among building managers, municipalities, transport agencies and operators. The traveler experiences one journey even when the institutions manage separate pieces. A useful case account should name the interface where a problem is reported and the party responsible for resolving it. If those responsibilities are unclear in the public evidence, say so rather than assume seamless coordination. The practical standard is whether a person can complete the task and obtain a workable response when a link is unavailable."
+          ],
+          "source_ids": [
+            "219-homes-rem-agreements",
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Keep construction, occupancy and household outcomes separate",
+          "paragraphs": [
+            "Construction statistics describe activity and stock at defined stages. Starts, completions and homes under construction answer different questions. A monthly completion count cannot be divided by that month's starts and interpreted as a cohort success rate, because the dwellings generally entered the process at different times. Similarly, completed units do not by themselves reveal occupancy, tenure, price or suitability. These distinctions prevent a useful production series from being asked to answer a household-outcome question it was not designed to measure.",
+            "A transport opening is another distinct event. Auckland's City Rail Link opening established a new service opportunity; its early network boardings provide a bounded usage observation. Neither record proves that a particular number of homes was completed or that housing costs fell. A planning proposal can create another potential step, but proposed rules and modeled development capacity are not built dwellings. The account becomes clearer when each stage has its own date and evidence rather than a single broad claim that infrastructure has transformed affordability.",
+            "The same principle applies to a new district. Seestadt's developer reporting includes resident and mobility observations from specific years. Those observations can be informative without demonstrating a causal effect or describing everyone who wanted to live there. Keep issuer, sample and observation period attached to the finding. A future update can add household-level or independent evidence without erasing the existing record. The aim is to connect the stages carefully, not to deny the value of either construction statistics or lived-experience research."
+          ],
+          "source_ids": [
+            "219-homes-auckland-opening",
+            "219-homes-auckland-trips",
+            "219-homes-auckland-planning",
+            "219-homes-seestadt-eva",
+            "219-homes-construction"
+          ]
+        },
+        {
+          "heading": "Ask who receives the benefit and who carries the transition",
+          "paragraphs": [
+            "A new connection can improve access while construction creates temporary disruption. A district can offer attractive amenities while access to its housing remains uneven. A meaningful account should describe both the delivered opportunity and the people facing costs, without assuming that one cancels the other. The relevant groups can include residents, businesses, workers, tenants, property owners and people excluded from the new service. Their experiences should not be collapsed into an invented average benefit.",
+            "For an illustrative redevelopment, a business may face reduced access during construction while a later resident gains a shorter trip. Those effects occur at different times and to different people. A final net figure, if produced, requires explicit assumptions about valuation and distribution. FTFN's first task is more basic: identify the effects, the affected groups, the duration and any documented mitigation. Do not count a proposed compensation mechanism as a payment already received, or a planned amenity as a service already used.",
+            "Participation also deserves a concrete account. A self-organized housing group may give residents a role in shaping a project, but participation requires time, resources and an entry route. The institutional model should not be treated as proof that all households have equal access to it. Ask what obligations participants accept and what support makes participation possible. This turns a broad promise of community into a set of inspectable arrangements while leaving room for both benefits and limitations."
+          ],
+          "source_ids": [
+            "219-homes-seestadt-groups",
+            "219-homes-auckland-opening"
+          ]
+        },
+        {
+          "heading": "Follow the institutions that keep the journey connected",
+          "paragraphs": [
+            "The household's daily task crosses organizational boundaries. A rail project team can deliver infrastructure while another body sets fares, an operator runs services and a municipality manages surrounding streets. Housing approvals, utilities and schools may sit elsewhere again. A successful opening does not automatically align all of these responsibilities. The useful public question is who coordinates the remaining interfaces and who reports whether the intended benefits are being realized. An organizational chart is a starting point, not evidence that coordination succeeded.",
+            "The New Zealand Audit Office's benefits-planning follow-up is useful because it asks for measurable benefits and accountable reporting. It also explicitly distinguishes the office's recommendations from a council response that it did not audit. Preserve that distinction. A response describing progress is not automatically independent assurance of the progress. For a reader, the next useful document would connect named benefits to measures, responsible organizations and an observation schedule after opening.",
+            "Montréal REM provides another institutional boundary. Historical integration agreements, a current investment profile and a dated fare notice concern different objects. A loan is not the total project cost; a projected trip benefit is not observed patronage; a fare-product change is not proof of household affordability. Following these records separately makes the whole journey easier to understand. It also identifies where an apparent contradiction comes from different scopes rather than from a factual disagreement."
+          ],
+          "source_ids": [
+            "219-homes-auckland-audit",
+            "219-homes-rem-finance",
+            "219-homes-rem-agreements",
+            "219-homes-rem-fares"
+          ]
+        },
+        {
+          "heading": "Compare observations using matched periods and definitions",
+          "paragraphs": [
+            "Ridership measures require careful denominators. Boardings, journeys, passenger-kilometres and unique people describe different things. A person can generate several boardings during a trip with transfers. A network can record more boardings without a matching increase in the number of individuals served. This does not make boardings unhelpful; it means their meaning must remain visible. The appropriate measure depends on whether the question concerns use, access, revenue, crowding or the completion of a household task.",
+            "Periods also matter. TfL's official metadata warns that some reporting periods have different lengths. Raw totals across unequal periods are therefore not automatically comparable. A daily rate can address duration if the exact dates and counting methods support it, but it does not remove holidays, service changes or other context. Likewise, early opening weeks should not be presented as a mature annual pattern. Keep the window and method beside the result so readers can reproduce the comparison.",
+            "Revisions should be retained. A corrected count is not necessarily evidence that earlier reporting was dishonest; methods and source information can improve. Record which version was used, what changed and whether the interpretation changed with it. Missing observations should remain missing rather than be converted to zero. A clear table of definitions and periods often contributes more to trustworthy analysis than an elaborate chart that makes unlike measures appear continuous."
+          ],
+          "source_ids": [
+            "219-homes-tfl-periods",
+            "219-homes-auckland-trips"
+          ]
+        },
+        {
+          "heading": "End with a household service account, not a league table",
+          "paragraphs": [
+            "The result should answer a practical question: can this household complete its necessary activities from this home with acceptable cost, time, quality and interruption risk? It should state the assumptions and the people to whom the answer applies. A comparison between cities can be useful, but only if differences in geography, institutions and measurement remain visible. Avoid a universal ranking that rewards whichever city publishes the most convenient number. Evidence availability and service quality are not the same thing.",
+            "Keep source observations, calculations and interpretation distinct. A construction count is an observation; adding selected monthly flows is a transformation; saying that a household has better access is an interpretation requiring additional evidence. A reader should be able to trace each step and challenge an assumption without losing the underlying record. Translations and summaries should preserve the same boundaries rather than turn a cautious account into a stronger headline.",
+            "The strongest outcome is a clear explanation of what improved, what remains difficult and what evidence would change the account. A faster connection may help while a fare barrier persists. More dwellings may be completed while suitable options remain scarce for a particular household. These are not contradictions to be smoothed away. They are the relationships a useful public reference should explain. Homes and journeys belong in the same account because people experience them together, but each claim still needs its own evidence."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-auckland-audit",
+            "219-homes-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Compare a complete household task, not only a building or vehicle segment.",
+        "Keep cash cost, time, housing quality and usable access separate before combining conclusions.",
+        "Construction, forecasts, boardings and household outcomes need different evidence."
+      ],
+      "limits": "A reader framework, not personal housing or financial advice. Household budgets and journey examples are synthetic. No causal affordability result, universal threshold or accessibility certification is claimed.",
+      "next_evidence": "Matched household costs and journey observations, clear user populations and independently assessed benefits would support stronger conclusions about particular places.",
+      "related_slugs": [
+        "219-homes-rent-and-travel",
+        "219-homes-fast-or-frequent",
+        "219-homes-station-to-household"
+      ]
+    },
+    {
+      "id": "219-homes-rent-and-travel",
+      "slug": "219-homes-rent-and-travel",
+      "kind": "comparison",
+      "title": "Lower rent or lower total daily cost?",
+      "summary": "A lower housing payment can coexist with higher necessary travel costs. Compare the same household's complete cash requirements without confusing that exercise with an official affordability measure.",
+      "comparison_boundary": {
+        "service": "A household can occupy suitable housing and reach its required daily activities.",
+        "geography": "Two hypothetical locations for the same household; no city ranking.",
+        "period": "Matched monthly cash requirements, with one-time costs reported separately.",
+        "cost_scope": "Shelter, necessary travel and specified recurring payments; ownership wealth effects excluded.",
+        "evidence": "CMHC housing-need definition and official fare/integration context; invented budget examples.",
+        "exclusions": "No personal financial advice, real market quote or new universal affordability threshold."
+      },
+      "sections": [
+        {
+          "heading": "Hold the household and its tasks constant",
+          "paragraphs": [
+            "The comparison concerns a household's ability to live and complete its daily activities, not the cheapest advertised dwelling. Specify the required space, housing condition, work or care destinations and travel times before comparing locations. If one dwelling is unsuitable or one route cannot serve a necessary shift, that difference belongs in the main result. It should not disappear because the monthly payment is lower. CMHC's housing-need definition is useful here because it keeps housing standards and access to acceptable alternatives in view.",
+            "Use a fictional household to make the arithmetic clear. Location A costs 900 illustrative currency units in shelter and 250 in necessary travel each month. Location B costs 1,050 in shelter and 80 in travel. The included totals are 1,150 and 1,130. These are invented values, not prices for a named city. They show a possible reversal in the ranking when the boundary changes. They do not establish that either location is affordable or that the household should choose one.",
+            "Keep the assumptions visible. Does the household work every weekday, make several care trips or travel mainly at night? Does it already own a vehicle? Are fares capped or dependent on zones? A comparison can be simple and still identify these conditions. What makes it unreliable is treating one unspoken household pattern as universal. The reader needs to know which changes in circumstances would reverse the result before using the method for a real decision."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-rem-zones"
+          ]
+        },
+        {
+          "heading": "Distinguish avoidable costs from costs that remain",
+          "paragraphs": [
+            "A changed trip can reduce some payments without eliminating others. If a household keeps its vehicle, fewer kilometres may reduce fuel use while insurance, financing or parking obligations remain. Avoiding the purchase of an additional vehicle creates a different comparison. Neither effect should be assumed without evidence. The useful account separates fixed, variable and one-time costs and states which are actually expected to change. This prevents a small travel change from being credited with the full cost of an asset the household still needs.",
+            "Housing also has mixed cost categories. Deposits and moving expenses should not be silently treated as recurring rent. Utilities may be included in one offer and excluded in another. For ownership, a monthly cash-flow comparison can be useful, but principal repayment and changes in asset value require different treatment in a lifetime economic analysis. Do not combine these perspectives halfway through the comparison. State the question first, then use the cost treatment that answers it.",
+            "Transport entitlements can be equally specific. A fare product may cover several modes within defined zones, while another product covers a narrower journey. ARTM's structure illustrates why a generic ticket price is not enough to price an actual trip chain. This article does not reproduce a current personal fare quotation. It asks the reader to use the exact applicable product, eligibility and geography. A payment that does not cover the required journey is not a valid low-cost alternative."
+          ],
+          "source_ids": [
+            "219-homes-rem-zones",
+            "219-homes-rem-fares"
+          ]
+        },
+        {
+          "heading": "Keep time, quality and uncertainty beside the total",
+          "paragraphs": [
+            "A combined cash total does not capture the entire choice. A lower payment may involve longer travel, a less suitable dwelling or a fragile last connection. Present these dimensions separately rather than assigning them arbitrary monetary values to force a single answer. Some readers may reasonably accept a longer trip for other benefits; others cannot because of a fixed work or care obligation. The comparison becomes more useful when those constraints remain explicit.",
+            "Test a few declared changes: a different number of travel days, a missed connection requiring an alternative, or a recurring cost excluded from the initial quotation. These are sensitivities, not forecasts. If an input is missing, label the affected result unavailable rather than use zero. A good comparison can conclude that one option has a lower known cash total while the complete cost remains uncertain. That is a precise finding, not an admission that comparison is impossible.",
+            "Finally, keep this household exercise distinct from official population measures. It does not redefine core housing need or establish a citywide causal effect of transit on rents. It provides a transparent way to ask whether a particular housing-and-travel arrangement serves a stated set of needs. The next evidence should be the household's actual costs and journey conditions, collected with consent and appropriate privacy, not a claim that an illustrative calculation represents all residents."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Compare the same household's necessary tasks.",
+        "Only count costs that actually change.",
+        "Keep non-cash constraints visible beside the payment total."
+      ],
+      "limits": "All numerical examples are fictional. No actual household records, market rents or causal affordability estimate are used.",
+      "next_evidence": "Matched local costs, applicable fare products and actual journey requirements for the stated household population.",
+      "related_slugs": [
+        "219-homes-complete-household-journey",
+        "219-homes-affordability-question"
+      ]
+    },
+    {
+      "id": "219-homes-fast-or-frequent",
+      "slug": "219-homes-fast-or-frequent",
+      "kind": "comparison",
+      "title": "A faster train or a more frequent connection?",
+      "summary": "The fastest vehicle segment need not produce the easiest door-to-door journey. Compare access, waiting, transfers and recovery against the same arrival requirement.",
+      "comparison_boundary": {
+        "service": "Complete the same origin-to-destination task by its required arrival time.",
+        "geography": "A hypothetical household route; named records supply context, not measured route times.",
+        "period": "Specific departure and return windows, including disruption conditions.",
+        "cost_scope": "Time components and any necessary fallback payments; no universal value of time.",
+        "evidence": "Official integration objectives and bounded network-use records.",
+        "exclusions": "No timetable recommendation, measured accessibility audit or city-level performance ranking."
+      },
+      "sections": [
+        {
+          "heading": "Use the complete trip as the unit",
+          "paragraphs": [
+            "Suppose a fictional rail option has a short in-vehicle time but requires a long walk and an infrequent feeder. A second option has a longer ride but departs more often near the home. The relevant question is which completes the household's task, not which vehicle moves faster. Record access, waiting, transfer, ride and final approach separately. This decomposition lets a reader see where an improvement matters and where a bottleneck remains. It also prevents an attractive station-to-station comparison from being mistaken for a door-to-door result.",
+            "The departure time matters. A traveler who can choose a convenient departure may experience a service differently from a worker with a fixed start. Return travel can be more constrained than outbound travel, particularly if the last connection is important. A comparison should test both directions and any intermediate care stop. Otherwise an option may look successful in the morning while failing the household's actual daily sequence.",
+            "Do not apply a simple average-wait formula without its assumptions. Half the scheduled interval can be a useful illustration for random arrivals and regular service, but passengers may time arrivals, services may vary and transfers may be coordinated. This article supplies no measured wait for a named network. It shows why the definition of arrival behavior belongs beside the calculation. A comparison should use actual timetable or observed interval evidence when making an empirical claim."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration",
+            "219-homes-auckland-trips"
+          ]
+        },
+        {
+          "heading": "Compare frequency and speed under the same constraint",
+          "paragraphs": [
+            "A faster segment reduces travel time only for the part it changes. Higher frequency can reduce waiting or make recovery after a missed departure easier. Their relative value depends on the trip chain. If a traveler must wait for an infrequent connecting service anyway, a faster first segment may not change arrival time. If the faster segment makes a previously impossible connection, the effect can be larger. The useful comparison follows the schedule rather than adding isolated advertised time savings.",
+            "Consider an invented connection with two possible arrivals at an interchange. The first reaches the platform just after a departure; the second arrives a little earlier and catches it. A small difference in one segment can therefore create a large difference in the completed trip. Reverse the timing and the advantage may disappear. This is a reason to test several relevant departure windows, not evidence that one transport mode is inherently superior. Keep the household's required arrival and tolerance for variation fixed.",
+            "Frequency also has an operating cost and a capacity context. More departures require the resources and arrangements needed to run them. A proposal to increase service is not the same as an observed schedule with measured reliability. Identify whether the comparison uses a planned timetable, an operating timetable or actual observed departures. Those records can support different conclusions. The reader should not have to infer the evidence stage from optimistic wording."
+          ],
+          "source_ids": [
+            "219-homes-auckland-opening",
+            "219-homes-auckland-governance"
+          ]
+        },
+        {
+          "heading": "Include the recovery journey",
+          "paragraphs": [
+            "A complete comparison asks what happens when a connection is missed or a link is unavailable. Is there another departure, a feasible alternative route or an affordable fallback? A route with a small normal-time advantage may impose a much larger burden during interruption. Conversely, a frequent service may offer useful recovery even when its fastest trip is slower. Report the normal and disrupted cases separately rather than averaging them into a number that hides the practical difference.",
+            "The institutional boundary matters here. A rail operator may control the trunk service while another organization controls a feeder or nearby street. The traveler experiences a single failed journey even if each organization considers its own service satisfactory. Integration agreements and coordination programmes can establish responsibilities, but their existence does not demonstrate that every transfer works. A useful operating review needs a defined journey and evidence of how the interfaces perform.",
+            "The result should be conditional: this option better meets the specified task during these windows, subject to the stated connection and access requirements. It should not become a universal ranking of fast rail against frequent local service. Both can be valuable, and a well-designed combination may outperform either alone. The practical insight is that speed, frequency and recovery are different dimensions of a household service. Compare them together only after each has been measured or explicitly assumed."
+          ],
+          "source_ids": [
+            "219-homes-rem-agreements",
+            "219-homes-jakarta-integration"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Use door-to-door time, not just the ride.",
+        "Test the actual transfer and return windows.",
+        "Recovery after a missed connection is part of the service."
+      ],
+      "limits": "Trip examples are synthetic and are not current travel advice. No named route's timetable or accessibility has been certified.",
+      "next_evidence": "Observed or exact scheduled trip components, passenger arrival behavior and tested fallback routes.",
+      "related_slugs": [
+        "219-homes-complete-household-journey",
+        "219-homes-feeder-responsibility"
+      ]
+    },
+    {
+      "id": "219-homes-boardings-and-access",
+      "slug": "219-homes-boardings-and-access",
+      "kind": "comparison",
+      "title": "More boardings or better access: what does the evidence show?",
+      "summary": "Usage counts and access measures answer different questions. A network can record more boardings without proving that more distinct people can complete their necessary activities.",
+      "comparison_boundary": {
+        "service": "Distinguish network use from the ability of a stated population to reach necessary destinations.",
+        "geography": "Exact network or household catchment must be specified; no cross-city pooled count.",
+        "period": "Matched reporting windows, preserving opening effects and unequal period lengths.",
+        "cost_scope": "No monetary benefit estimate; measurement definitions only.",
+        "evidence": "Auckland's bounded early network-boardings announcement, TfL metadata and benefits-planning guidance.",
+        "exclusions": "No unique-person inference, causal ridership attribution or household-affordability claim."
+      },
+      "sections": [
+        {
+          "heading": "Define what was counted",
+          "paragraphs": [
+            "A boarding counts an entry into a service under the source's method. A journey may combine segments, and a person can generate multiple boardings. Passenger-kilometres add distance, while an access measure asks which opportunities can be reached under defined conditions. These quantities are not interchangeable. The first step is to identify the unit and the population before interpreting a trend. A rising count can be meaningful without answering every question about public value.",
+            "Auckland's early post-opening announcement describes rail-network boardings during a bounded initial window. That is not a count of unique people, a CRL-only measure or a causal estimate of housing benefits. The record can demonstrate reported use within its scope. The mistake would be to attach a different denominator or a broader outcome to it. A useful summary keeps the network, window and counting unit in the same sentence as the result.",
+            "For a synthetic example, one person making an outward and return trip with a transfer each way can create several boardings in a day. Another person making a direct round trip creates fewer. An increase in boardings could partly reflect more transfers, more travel or a changed counting method. This does not mean any increase is misleading. It means the analyst needs the service and measurement context before translating the count into a claim about people served."
+          ],
+          "source_ids": [
+            "219-homes-auckland-trips"
+          ]
+        },
+        {
+          "heading": "Match the observation periods and methods",
+          "paragraphs": [
+            "Two totals cannot be compared fairly if their periods differ in length without acknowledging that difference. TfL's metadata explicitly warns about unequal reporting periods. A rate per day may help when exact dates and compatible methods are available, but it does not remove holidays, changes in service or seasonal travel patterns. A comparison should state which adjustment it makes and which differences remain. It should not call an unadjusted chart a like-for-like result merely because the points are adjacent.",
+            "Opening periods deserve particular care. They may include curiosity trips, special events or service patterns that differ from later routine operation. A short initial window is still evidence, but it should not be stretched into an annual forecast without a method. Similarly, a pre-opening and post-opening difference does not isolate the effect of the project if other network changes occurred. The right conclusion may be that reported use changed while causal attribution remains unresolved.",
+            "Counting methods can also differ between modes. Automatic counts at stations and on vehicles can involve different assumptions. An analyst should retain the source's definitions and revision notes rather than silently harmonize them into a common series. Missing values are not zero use. If a method changes, mark the break and consider whether the earlier and later observations answer the same question. The strongest chart is the one whose apparent continuity matches the underlying evidence."
+          ],
+          "source_ids": [
+            "219-homes-tfl-periods"
+          ]
+        },
+        {
+          "heading": "Add an access question rather than replacing the count",
+          "paragraphs": [
+            "To evaluate access, define the opportunities and population of interest. Can residents reach specified jobs, education, care or shops within a stated time and cost? Does the route work at the required hours and for the relevant mobility needs? This requires different evidence from a network boarding total. The two measures can complement each other: one describes use, while the other examines what the system makes possible for a particular group.",
+            "A benefits plan should name the expected outcome, its measure and the organization responsible for reporting it. The Audit Office's follow-up on City Rail Link emphasizes these responsibilities, while distinguishing its recommendations from an unaudited response. This helps readers avoid treating a plan to measure benefits as proof that benefits have already been measured. A complete account needs the actual later observation and its method.",
+            "The final comparison should say what each measure can establish and what remains outside it. More reported use may coexist with gaps for some households. Better theoretical access may coexist with low use because fares, information or other constraints matter. These are questions to investigate, not contradictions to hide. Keep the original count intact, add the household task and seek the evidence that connects them. That produces a more useful account than forcing every number into a single claim of success."
+          ],
+          "source_ids": [
+            "219-homes-auckland-audit",
+            "219-homes-need"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Boardings are not unique people.",
+        "Match reporting windows and counting methods.",
+        "Use a separate, defined measure for household access."
+      ],
+      "limits": "No new ridership series is reproduced here. The article explains evidence boundaries rather than estimating causal benefits.",
+      "next_evidence": "Matched count definitions and a completed benefits measurement for an explicitly defined user population.",
+      "related_slugs": [
+        "219-homes-complete-household-journey",
+        "219-homes-boardings-question"
+      ]
+    },
+    {
+      "id": "219-homes-affordability-question",
+      "slug": "219-homes-affordability-question",
+      "kind": "answer",
+      "title": "Does a new transit line prove that nearby housing is affordable?",
+      "summary": "No. A transit line can create a useful travel opportunity without establishing the prices, quality or suitability of nearby housing for a particular household. Affordability requires evidence about the household and the options it can actually access.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "No. A transit line can create a useful travel opportunity without establishing the prices, quality or suitability of nearby housing for a particular household. Affordability requires evidence about the household and the options it can actually access.",
+            "An opening record, a development proposal and a household survey describe different stages. More permitted floor area is not the same as completed homes, and completed homes are not automatically affordable to every intended resident. Keep each stage attached to its own source and date.",
+            "A useful investigation combines housing conditions, recurring costs and the journeys needed for work, care and daily life. It should identify who benefits and who remains excluded. CMHC's core-housing-need definition is one specific measure, not a label to apply to every combined housing-and-transport calculation. A lower illustrative total can teach a comparison method, but it does not establish a real population outcome. The next evidence is a matched household account, not a stronger inference from an opening ceremony."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-auckland-planning"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No. A transit line can create a useful travel opportunity without establishing the prices, quality or suitability of nearby housing for a particular household. Affordability requires evidence about the household and the options it can actually access."
+      ],
+      "limits": "Explanatory context; no personal recommendation, causal outcome or new project admission is claimed.",
+      "next_evidence": "Exact definitions, observation periods and household or project records appropriate to the question.",
+      "related_slugs": [
+        "219-homes-rent-and-travel"
+      ]
+    },
+    {
+      "id": "219-homes-boardings-question",
+      "slug": "219-homes-boardings-question",
+      "kind": "answer",
+      "title": "Are boardings the same as people served?",
+      "summary": "No. A person can create several boardings through return travel or transfers. A boarding total measures use under the source's counting method, not necessarily the number of distinct people who can complete their daily activities.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "No. A person can create several boardings through return travel or transfers. A boarding total measures use under the source's counting method, not necessarily the number of distinct people who can complete their daily activities.",
+            "Auckland's early post-CRL announcement concerns network boardings within a specific initial window. It should retain that boundary. It is not automatically a count of CRL-only users, unique residents or households whose access improved.",
+            "The appropriate denominator depends on the question. Use counts can help describe demand and operations; an access assessment needs a stated population, destinations, hours, cost and usability conditions. A network can show more use while some people still face barriers. That does not invalidate the use count. It means the count and the household question require different evidence. Before comparing periods, check length, service changes and counting methods, and preserve revisions rather than treating every published number as directly interchangeable."
+          ],
+          "source_ids": [
+            "219-homes-auckland-trips",
+            "219-homes-tfl-periods"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No. A person can create several boardings through return travel or transfers. A boarding total measures use under the source's counting method, not necessarily the number of distinct people who can complete their daily activities."
+      ],
+      "limits": "Explanatory context; no personal recommendation, causal outcome or new project admission is claimed.",
+      "next_evidence": "Exact definitions, observation periods and household or project records appropriate to the question.",
+      "related_slugs": [
+        "219-homes-boardings-and-access"
+      ]
+    },
+    {
+      "id": "219-homes-completion-question",
+      "slug": "219-homes-completion-question",
+      "kind": "answer",
+      "title": "Can this month's completions be divided by this month's starts?",
+      "summary": "The arithmetic is possible, but it is not generally a cohort completion rate. Homes completed this month usually began construction in earlier periods, while homes started this month will finish later. A ratio of the two flows does not follow the same dwellings through construction.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "The arithmetic is possible, but it is not generally a cohort completion rate. Homes completed this month usually began construction in earlier periods, while homes started this month will finish later. A ratio of the two flows does not follow the same dwellings through construction.",
+            "To measure a cohort, the data would need to connect the relevant starts to their later outcomes. Aggregate monthly totals do not establish that connection. A stock of homes under construction is another measure again: it describes a point in time, not an amount to sum across months.",
+            "For a reader, the safe comparison is to keep flows and stocks separate and use consistent periods. Complete-year flows can be summed; a period-end stock should be identified by its observation date. Neither measure alone establishes occupancy, tenure, housing quality or affordability. The construction account remains valuable when it is used for the question it actually answers, rather than being converted into a household outcome without additional evidence."
+          ],
+          "source_ids": [
+            "219-homes-construction"
+          ]
+        }
+      ],
+      "takeaways": [
+        "The arithmetic is possible, but it is not generally a cohort completion rate. Homes completed this month usually began construction in earlier periods, while homes started this month will finish later. A ratio of the two flows does not follow the same dwellings through construction."
+      ],
+      "limits": "Explanatory context; no personal recommendation, causal outcome or new project admission is claimed.",
+      "next_evidence": "Exact definitions, observation periods and household or project records appropriate to the question.",
+      "related_slugs": [
+        "219-homes-station-to-household"
+      ]
+    },
+    {
+      "id": "219-homes-door-to-door-question",
+      "slug": "219-homes-door-to-door-question",
+      "kind": "answer",
+      "title": "Why can a faster train leave my total trip almost unchanged?",
+      "summary": "Because the train ride is only one part of the journey. Access, waiting, transfers and the final walk can remain the limiting steps. A faster segment may not change arrival time if the traveler still waits for the same connecting service.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "Because the train ride is only one part of the journey. Access, waiting, transfers and the final walk can remain the limiting steps. A faster segment may not change arrival time if the traveler still waits for the same connecting service.",
+            "Consider a synthetic trip in which a quicker train reaches an interchange earlier but the feeder leaves at the same scheduled time. The passenger may simply wait longer at the interchange. In another timing pattern, the quicker train could make a connection that was previously missed and produce a much larger benefit. The difference depends on the actual trip chain.",
+            "A useful comparison records the full route in both directions and tests the household's required arrival and return times. It also asks what happens after a missed connection. Integration programmes can establish an intention to improve these interfaces, but the intention is not an observed travel-time result. Use exact schedules or measured intervals for a named route and label illustrative examples as such."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Because the train ride is only one part of the journey. Access, waiting, transfers and the final walk can remain the limiting steps. A faster segment may not change arrival time if the traveler still waits for the same connecting service."
+      ],
+      "limits": "Explanatory context; no personal recommendation, causal outcome or new project admission is claimed.",
+      "next_evidence": "Exact definitions, observation periods and household or project records appropriate to the question.",
+      "related_slugs": [
+        "219-homes-fast-or-frequent"
+      ]
+    },
+    {
+      "id": "219-homes-loan-question",
+      "slug": "219-homes-loan-question",
+      "kind": "answer",
+      "title": "Is an infrastructure loan the project's total cost?",
+      "summary": "No. A loan is a financing instrument with a defined scope. It may cover only part of the project or a particular component. The total construction or whole-life service cost requires a separate account, and the revenues that repay the loan are another question.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "No. A loan is a financing instrument with a defined scope. It may cover only part of the project or a particular component. The total construction or whole-life service cost requires a separate account, and the revenues that repay the loan are another question.",
+            "The REM investment profile and Jakarta's specific loan record illustrate why exact objects matter. A financing amount should remain attached to its named borrower, component and period. It should not be relabeled as total cost, and an extension's financing should not be imported into an earlier project's account.",
+            "For a comparison, distinguish committed finance, actual expenditure, remaining forecast and recurring operation. State currency and price basis before comparing numbers. A funding arrangement can make a project possible while leaving users or public budgets with future payment obligations. This does not make the arrangement inherently good or bad. It means a useful public explanation follows both the money available initially and the obligations that sustain the service over time."
+          ],
+          "source_ids": [
+            "219-homes-rem-finance",
+            "219-homes-jakarta-loan",
+            "219-homes-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No. A loan is a financing instrument with a defined scope. It may cover only part of the project or a particular component. The total construction or whole-life service cost requires a separate account, and the revenues that repay the loan are another question."
+      ],
+      "limits": "Explanatory context; no personal recommendation, causal outcome or new project admission is claimed.",
+      "next_evidence": "Exact definitions, observation periods and household or project records appropriate to the question.",
+      "related_slugs": [
+        "219-homes-rem-journey-contract"
+      ]
+    },
+    {
+      "id": "219-homes-survey-question",
+      "slug": "219-homes-survey-question",
+      "kind": "answer",
+      "title": "Does a satisfied-resident survey prove a district caused better outcomes?",
+      "summary": "Not by itself. A survey can describe the respondents' reported experience within its sampling and question design. A causal claim requires additional evidence about what would have happened otherwise and about who entered, remained in or left the district.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "Not by itself. A survey can describe the respondents' reported experience within its sampling and question design. A causal claim requires additional evidence about what would have happened otherwise and about who entered, remained in or left the district.",
+            "Seestadt's developer reporting distinguishes publication from the years of its resident and mobility observations. Those results can be useful without being an independent causal evaluation. Readers should preserve the issuer, observation window and any limits on the sample rather than treat a headline as the experience of every resident.",
+            "Ask which households were included, how responses were collected and whether the measure changed between surveys. Also ask about people who wanted to live there but could not access the housing. Their experience may be outside the respondent population. The appropriate next step is a transparent method and complementary evidence, not the assumption that a positive response is either meaningless or proof of every claimed benefit."
+          ],
+          "source_ids": [
+            "219-homes-seestadt-eva",
+            "219-homes-seestadt-groups"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Not by itself. A survey can describe the respondents' reported experience within its sampling and question design. A causal claim requires additional evidence about what would have happened otherwise and about who entered, remained in or left the district."
+      ],
+      "limits": "Explanatory context; no personal recommendation, causal outcome or new project admission is claimed.",
+      "next_evidence": "Exact definitions, observation periods and household or project records appropriate to the question.",
+      "related_slugs": [
+        "219-homes-seestadt-participation"
+      ]
+    },
+    {
+      "id": "219-homes-station-to-household",
+      "slug": "219-homes-station-to-household",
+      "kind": "investigation",
+      "title": "From a new station to a useful home: the missing steps",
+      "summary": "A station can improve a location without delivering a dwelling or proving affordability. Follow land, permissions, servicing, construction, occupancy and household access as separate stages with separate responsibilities.",
+      "sections": [
+        {
+          "heading": "The station changes an opportunity, not every outcome",
+          "paragraphs": [
+            "A new transport connection can make a location more useful, but the path from that opportunity to a household outcome contains several distinct steps. Land must be available for the intended use, the relevant permissions must exist, services must support development, construction must be financed and completed, and a household must be able to occupy a suitable dwelling. A station opening does not establish all of those conditions. The investigation begins by separating them rather than treating the transport investment as a direct count of homes delivered.",
+            "Auckland provides a useful bounded sequence. The CRL opening, early network-use announcement and later planning proposal are different records. The proposal describes potential development under contemplated changes, not dwellings already built. FTFN does not infer a causal housing result from the sequence. Instead, it asks what evidence connects the stages and who is responsible for the next one. This makes the account more useful than either assuming automatic urban transformation or dismissing the transport improvement because housing outcomes require additional work. An opportunity can be real while its realization remains conditional."
+          ],
+          "source_ids": [
+            "219-homes-auckland-opening",
+            "219-homes-auckland-planning"
+          ]
+        },
+        {
+          "heading": "Land and permission need exact identities",
+          "paragraphs": [
+            "A broad planning change does not tell a reader whether a specific parcel can support a specific project. The relevant account needs the site, permitted use, conditions and any remaining approvals. A consultation document should not be relabeled as enacted permission. Likewise, a general development envelope should not be treated as a construction commitment. These distinctions are particularly important when a headline reports a large theoretical capacity. The number may describe what rules could allow under a model, rather than what owners will actually build.",
+            "For an illustrative station-area proposal, identify which land is controlled, which rights are needed and whether necessary servicing is included. Do not assume that proximity to a station settles those questions. A parcel may have a different ownership, access or utility constraint from a neighboring parcel. A useful investigation keeps the geographic object stable as it follows decisions. If the plan changes, record the change rather than combining old area assumptions with new cost or output figures. Exact identity is a practical protection against counting the same potential dwelling several times."
+          ],
+          "source_ids": [
+            "219-homes-auckland-planning"
+          ]
+        },
+        {
+          "heading": "Servicing links housing to other infrastructure",
+          "paragraphs": [
+            "Housing relies on water, wastewater, electricity, streets and other services that can have their own construction and operating schedules. A transport project may improve access while another network limits occupancy. The relevant question is not simply whether infrastructure exists somewhere nearby, but whether the proposed development has an accepted service connection with the necessary capacity and responsibility. A general policy commitment is not the same as a completed local connection. Missing evidence should remain a named dependency rather than become an assumed zero-cost input.",
+            "This creates a coordination problem across institutions. A developer may control the building while a municipality or utility controls the interface. An approval can allocate an obligation without completing the work. For a synthetic project account, place each service dependency beside its owner, cost boundary and acceptance criterion. Then identify which one controls the earliest useful occupancy date. This simple method prevents a building schedule from being interpreted as a complete household-service schedule when an essential external connection is still unresolved. It also distinguishes a genuine delay from a gap in the public record."
+          ],
+          "source_ids": [
+            "219-homes-auckland-governance",
+            "219-homes-funding"
+          ]
+        },
+        {
+          "heading": "Construction measures do not follow a household",
+          "paragraphs": [
+            "Starts, completions and stock under construction describe the production process at different points. The monthly table metadata identifies these as separate measures and retains a correction history. A completion flow can indicate that dwellings reached a construction stage without establishing who occupies them, at what cost or under which tenure. A stock at a particular date should not be summed across months as if each observation represented additional homes. The construction account is valuable when its unit and timing remain intact.",
+            "An analyst seeking a cohort result needs linked information about the same dwellings across stages. Dividing one month's completions by that month's starts does not supply that linkage. Nor does a regional construction total identify the effect of one station-area project. A geographical match is required before combining the series with a local claim. The appropriate next evidence might be a project-level occupancy record or a consistent local dataset. Until then, report the construction activity as construction activity rather than using it as a shortcut to a household outcome."
+          ],
+          "source_ids": [
+            "219-homes-construction"
+          ]
+        },
+        {
+          "heading": "Occupancy and affordability introduce another population",
+          "paragraphs": [
+            "Even after a dwelling is available, access depends on price, eligibility, quality and household circumstances. A new unit may serve a household well while remaining inaccessible to another. An affordability measure must therefore identify the population and the alternatives it can obtain. CMHC's definition keeps housing standards and access to acceptable local options together; it should not be reduced to a single construction statistic. The service question is whether the intended household can live there and complete its necessary activities, not simply whether a unit exists.",
+            "A station-area improvement can also change costs and opportunities differently for residents, owners and businesses. Do not assume that every group receives the same benefit. A meaningful account should identify documented changes in rents, tenure, travel costs or access and preserve uncertainty about causation. If only advertised prices are available, say which market segment they describe. If a survey includes only current residents, do not extend its result to people who could not enter the area. These boundaries make the public-value account more precise without denying that new housing or transport can be useful."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-seestadt-eva"
+          ]
+        },
+        {
+          "heading": "Benefits need an owner after the project team leaves",
+          "paragraphs": [
+            "Construction organizations are designed to deliver assets, but household benefits may unfold after the construction team closes. The New Zealand Audit Office's benefits-planning follow-up asks for measurable outcomes and responsibility for reporting them. The office also warns that the council response it presents was not audited. These distinctions are directly relevant to the station-to-household chain. A plan to measure benefits is not yet a measured benefit, and a response describing progress is not automatically independent assurance.",
+            "The operating arrangement should identify who tracks the relevant outcomes and how evidence from different agencies is reconciled. A transport operator may report use, a planning authority may report permissions and another body may observe housing conditions. Their datasets can differ in geography and period. The coordinating task is not to force them into one convenient total, but to explain which relationships can actually be tested. A clear reporting owner can also preserve the original baseline so later updates do not rewrite the starting point to make the project appear more successful."
+          ],
+          "source_ids": [
+            "219-homes-auckland-audit",
+            "219-homes-auckland-closeout"
+          ]
+        },
+        {
+          "heading": "Report the chain's strongest supported conclusion",
+          "paragraphs": [
+            "The final account should identify which links are observed and which remain conditional. It may be possible to say that a station opened, a planning proposal was published and particular construction activity occurred, while a causal affordability result remains unestablished. That is a substantial account if the relationships and next evidence are clear. It is not necessary to collapse every stage into a binary success or failure. Different stages can progress at different rates and benefit different people.",
+            "A useful update adds a dated decision or observation at the correct point in the chain. It preserves earlier records, distinguishes publication from inspection and does not turn an absent document into proof of nonexistence. The next action should name the missing link: enacted permission, accepted servicing, completed dwelling, occupied tenure or household cost evidence. This approach makes the reference useful over time because readers can see what changed and why the conclusion did or did not change. It connects homes and transport through evidence while resisting the temptation to manufacture a complete outcome from a promising beginning.",
+            "Timing also affects who can benefit. A household that needs a dwelling now cannot occupy a modeled future unit, just as a planned connection cannot serve today's trip. Report interim arrangements separately from the eventual target. If an existing service is removed before its replacement is usable, the transition itself becomes part of the household account. That possibility requires evidence about the actual sequence; it should not be inferred from the mere existence of a redevelopment plan. A useful schedule therefore records when the necessary combination of dwelling and services becomes available, not only when each component is announced."
+          ],
+          "source_ids": [
+            "219-homes-auckland-planning",
+            "219-homes-need"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A station opening and a dwelling delivery are different events.",
+        "Follow exact land, servicing and household populations.",
+        "Benefits reporting needs responsibility after construction closeout."
+      ],
+      "limits": "This investigation describes a dependency chain, not a causal estimate of transit's effect on housing prices or supply. Synthetic examples are not named project facts.",
+      "next_evidence": "Exact site permissions and servicing, project occupancy records and matched household outcomes would connect the remaining stages.",
+      "related_slugs": [
+        "219-homes-complete-household-journey",
+        "219-homes-auckland-benefits",
+        "219-homes-completion-question"
+      ]
+    },
+    {
+      "id": "219-homes-feeder-responsibility",
+      "slug": "219-homes-feeder-responsibility",
+      "kind": "investigation",
+      "title": "Who owns the journey between the front door and the train?",
+      "summary": "The traveler experiences one trip while institutions manage separate links. Follow access, feeders, fares, information and recovery to understand whether a trunk investment becomes a usable household service.",
+      "sections": [
+        {
+          "heading": "A transport investment can succeed inside its boundary",
+          "paragraphs": [
+            "A rail project can deliver the infrastructure it was commissioned to build while a traveler still struggles to reach it. This is not necessarily a contradiction or evidence that the rail project failed. It can reveal that the project boundary and the household journey boundary differ. The traveler needs an entire sequence: leave home, reach the stop, obtain the correct entitlement, board, transfer and reach the destination. Each link can have a different owner and a different definition of satisfactory performance.",
+            "Begin with a stated journey rather than a generalized complaint about integration. Specify the origin, destination, required time and relevant access needs. Then identify which organization controls each link. This is an analytical method, not a claim that FTFN has audited a particular person's route. Its value is that it can locate the missing responsibility. A broad statement that a district is well connected provides little help when the final crossing, the last feeder or the information about a disruption is the part preventing completion."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration",
+            "219-homes-rem-agreements"
+          ]
+        },
+        {
+          "heading": "The street connection is a service interface",
+          "paragraphs": [
+            "The route between a dwelling and a station can involve sidewalks, crossings, lighting, construction diversions and entrances. Physical distance alone does not establish usability. A short route can be impractical for a particular user if a required link is unavailable. Conversely, a somewhat longer route may provide a more usable connection. The investigation should therefore describe the actual path and relevant conditions rather than use a circular distance around a station as proof of access for everyone inside it.",
+            "Responsibility may be divided between a municipality, a property owner and the transport operator. A defect report can fall between these boundaries if no organization owns the complete journey question. A useful service account identifies where the user reports the problem, who assesses it and who coordinates a remedy. This does not require pretending that all responsibility should belong to one institution. It requires an explicit interface so that the traveler is not left to reconcile organizational boundaries during an essential trip. The same approach applies when temporary construction changes the route."
+          ],
+          "source_ids": [
+            "219-homes-auckland-governance",
+            "219-homes-seestadt-groups"
+          ]
+        },
+        {
+          "heading": "Feeder frequency must meet the trunk service in time",
+          "paragraphs": [
+            "A frequent train cannot compensate for every gap in a feeder service. The useful connection depends on when both operate, how transfers are made and what happens when one is late. A timetable-based assessment should test the household's required departure and return windows, not just the busiest period. A feeder that works for a conventional commute may not support a late shift or a care-related trip. These distinctions should be visible in the stated user population.",
+            "JICA's 2026 Jakarta cooperation announcement identifies planning and coordination of transport systems and interchanges as work to be undertaken. It is evidence of a defined programme objective, not proof that every connection has improved. The distinction is important because the interface work can be substantial even when a trunk system already exists. A later operating evaluation would need exact routes, schedules and outcomes. Until then, a reader can understand the responsibility being addressed without being asked to accept the planned benefit as an observed result."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "A through journey also needs the correct fare entitlement",
+          "paragraphs": [
+            "A traveler may face several services within one daily task. The fare product must cover the actual modes and geographic zones, and the purchase method must be usable. A cheap ticket for only one segment is not the full cost of the journey. A combined entitlement can simplify the trip, but its affordability depends on the household and its travel pattern. The investigation should distinguish the design of the fare system from the measured effect of that design on users.",
+            "The ARTM's dated 2026 notice illustrates a specific product transition affecting REM users on the South Shore. It should be read with its effective date and the applicable fare grid. FTFN does not infer a personal current fare or claim that the change made every household better off. The useful addition is to make the entitlement boundary visible: a service can be physically available while the required payment arrangement differs from what an older traveler guide suggests. Updating that information is part of keeping the journey usable."
+          ],
+          "source_ids": [
+            "219-homes-rem-fares",
+            "219-homes-rem-zones"
+          ]
+        },
+        {
+          "heading": "Information and recovery connect the institutions during failure",
+          "paragraphs": [
+            "Routine operation can hide weak interfaces. When a link fails, the traveler needs accurate information and a feasible alternative. The announcement should distinguish a disruption affecting the whole route from one affecting a particular entrance, segment or period. It should explain the alternative in terms the user can act on. A notice that is technically correct but leaves the traveler unable to complete the task may satisfy a narrow reporting obligation without delivering a useful recovery service.",
+            "A hypothetical disruption plan might direct passengers to a replacement bus. The plan still needs to consider where they board, whether the vehicle and stop meet their needs, whether their ticket remains valid and whether the replacement connects with the final service. These are questions for the actual responsible organizations, not an assertion that any named operator has failed them. A recovery exercise should test the complete route rather than merely confirm that a vehicle was dispatched. The measure is whether the user can continue the necessary activity under the stated alternative."
+          ],
+          "source_ids": [
+            "219-homes-rem-agreements",
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Funding determines which interfaces can be maintained",
+          "paragraphs": [
+            "Coordination requires recurring work. Someone must maintain information, inspect access links, update schedules and fund the service that completes the journey. Initial construction finance does not automatically provide those resources indefinitely. The World Bank's distinction between financing and funding helps frame the question: how is money raised for the asset, and what revenues sustain the service later? A complete journey account should identify the recurring responsibility without assuming that one capital announcement includes every future obligation.",
+            "The REM investment profile, historical integration agreements and fare information each illuminate a different part of that account. Their amounts and terms should not be pooled into a single total without reconciliation. A loan is not a fare, a projected benefit is not revenue already received and a historical allocation may need a current amendment before being used as an exact legal account. The reader benefits from seeing these distinctions because they reveal which institution can act when a weak interface needs improvement. Money and responsibility should be traced together rather than discussed as unrelated topics."
+          ],
+          "source_ids": [
+            "219-homes-funding",
+            "219-homes-rem-finance",
+            "219-homes-rem-agreements"
+          ]
+        },
+        {
+          "heading": "Evaluate the journey with real tasks and honest limits",
+          "paragraphs": [
+            "A useful future review could ask participants to find the route, identify the correct fare, locate a disruption alternative and explain which numbers are observed rather than assumed. Such sessions require real participants and appropriate consent. This article does not claim that they have occurred. Their results would complement technical route and service records by showing where information or usability breaks down. Neither a small user session nor a technical checklist alone should be promoted into a universal accessibility certification.",
+            "The final public account should state which links were inspected, when, for whom and under what conditions. It should preserve unresolved questions rather than fill them with a general claim of integration. The next action can then be precise: verify the feeder window, clarify the fare entitlement, inspect the access path or assign a recovery responsibility. This makes the reference useful to readers and accountable institutions alike. A train becomes a household service through the complete journey, and that journey deserves an evidence boundary wide enough to include the work between the front door and the platform.",
+            "Information should also identify its own freshness. A route description can remain online after a fare change or a temporary entrance closure. The appropriate response is to verify the specific affected item, not assume that every older instruction is wrong. A useful notice states the effective period and the service object so a reader can distinguish a permanent rule from a short disruption. The inspection date should remain separate from those dates.",
+            "Language and format can affect whether information is usable. A correct message may still be difficult to act on if the key instruction is buried or the alternative route is not described. A future reader test should ask participants to complete a concrete task rather than merely rate whether they like the page. Any findings should report the actual sample and observed difficulty. No participant success rate or satisfaction result can be claimed before those sessions occur."
+          ],
+          "source_ids": [
+            "219-homes-auckland-audit",
+            "219-homes-jakarta-integration"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Map the complete journey to responsible institutions.",
+        "Fare, information and recovery are service interfaces.",
+        "A coordination programme is not an observed integration outcome."
+      ],
+      "limits": "No actual participant sessions or comprehensive accessibility audit were performed for this article. Illustrative disruptions are not allegations about named operators.",
+      "next_evidence": "Exact route inspections, fare and timetable checks, recovery tests and real user observations under a defined method.",
+      "related_slugs": [
+        "219-homes-fast-or-frequent",
+        "219-homes-jakarta-interfaces",
+        "219-homes-rem-journey-contract"
+      ]
+    },
+    {
+      "id": "219-homes-seestadt-participation",
+      "slug": "219-homes-seestadt-participation",
+      "kind": "revision",
+      "title": "Seestadt: participation and mobility still need a household denominator",
+      "summary": "Seestadt's district indicators and self-organized housing model are useful evidence, but a household account must distinguish current respondents, participants and people who cannot access the same opportunities.",
+      "revision_of": "218-seestadt-place-and-household-outcomes",
+      "country": "Austria",
+      "region": "Europe",
+      "canonical_route": "/atlas/projects/seestadt-aspern/",
+      "what_changed": "Adds an explicit participation and selection account: who enters the housing model, what work participation requires, and why respondent satisfaction is not a causal or universal affordability result.",
+      "sections": [
+        {
+          "heading": "The useful finding has a defined population",
+          "paragraphs": [
+            "The developer's EVA reporting, published in November 2026, draws on observations from 2024 and 2025. Those dates remain separate in this revision. The account is useful because it connects district objectives with indicators, but the bounded review did not establish the underlying survey sample or independently reproduce household results. This update therefore does not turn the developer's summary into a causal evaluation.",
+            "The new question is whose experience the indicators describe. Current residents can report satisfaction while people unable to obtain housing in the district remain outside the sample. Workers, visitors and residents may also experience the same place differently. A useful public account should identify the population for each measure and avoid moving between them unnoticed. This does not invalidate positive observations. It determines which conclusions they can support and which additional groups need their own evidence."
+          ],
+          "source_ids": [
+            "219-homes-seestadt-eva"
+          ]
+        },
+        {
+          "heading": "Participation is an arrangement with obligations",
+          "paragraphs": [
+            "The developer describes self-organized building groups in which prospective residents contribute to planning and collective organization. This institutional account is distinct from a measured affordability result. It suggests a useful additional dimension for the case: what work participants undertake and what makes participation accessible. Time, decision-making capacity and an entry route can matter alongside the dwelling's eventual cost.",
+            "An illustrative household may value the opportunity to shape shared space while another cannot attend repeated meetings or carry uncertain commitments before moving. Those possibilities are not findings about actual Seestadt households. They show why participation should be described through its practical requirements rather than treated as an automatically equal opportunity. A stronger future account would document entry criteria, support, financial obligations and the distribution of decision-making work. It would also identify how conflicts are resolved after residents occupy the building."
+          ],
+          "source_ids": [
+            "219-homes-seestadt-groups"
+          ]
+        },
+        {
+          "heading": "Follow the complete daily task",
+          "paragraphs": [
+            "The district's mobility reporting provides context for how residents travel, but a mode share does not describe every necessary journey. A household may usually walk or use transit and still face a difficult late-night return or care trip. The revised case therefore asks for a complete journey account alongside district-level indicators. The relevant dimensions include access, waiting, transfers, fare entitlement and the reliability of the return route.",
+            "This is not a demand that every case publish every household's private movements. A carefully defined, consent-based sample could test representative tasks while protecting individuals. The public method should explain which tasks were selected and which users were included. A short survey or route inspection should not be presented as a universal accessibility audit. Its value lies in making a specific gap visible, such as a necessary activity that is difficult to reach at a particular hour, and identifying the organization able to address it."
+          ],
+          "source_ids": [
+            "219-homes-seestadt-eva",
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Connect the indicators without overstating causation",
+          "paragraphs": [
+            "A district can show attractive housing, public spaces and mobility patterns without proving which design choice caused each result. Residents may select into a place for reasons related to their travel preferences or resources. A causal account would need an appropriate comparison and a method that addresses those differences. This revision does not supply one. It preserves the developer's observations while explaining why an observed pattern is not automatically an effect attributable to the project.",
+            "The next substantive update should therefore add either transparent measurement methods or a new household-service dimension, rather than merely refresh the publication date. Keep the original indicator years and distinguish targets from observations. Seestadt remains the same canonical project. The contribution of this revision is a clearer account of access to participation and of the people represented by the evidence. A reader can recognize genuine district achievements while still asking who benefits, what work supports them and which experiences remain outside the published account.",
+            "A useful cost comparison would also distinguish recurring housing charges from the time and responsibilities associated with collective management. Neither should be assumed free. The relevant question is whether the arrangement meets the household's needs under explicit obligations, not whether one organizational label is inherently more affordable than another."
+          ],
+          "source_ids": [
+            "219-homes-seestadt-eva",
+            "219-homes-seestadt-groups"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Seestadt's district indicators and self-organized housing model are useful evidence, but a household account must distinguish current respondents, participants and people who cannot access the same opportunities."
+      ],
+      "limits": "Additive editorial revision of an existing case, not a new project identity, causal impact evaluation or operating admission.",
+      "next_evidence": "Matched household and service observations, with exact periods, populations and independently reviewed methods.",
+      "related_slugs": [
+        "219-homes-survey-question",
+        "219-homes-rent-and-travel"
+      ]
+    },
+    {
+      "id": "219-homes-auckland-benefits",
+      "slug": "219-homes-auckland-benefits",
+      "kind": "revision",
+      "title": "Auckland CRL: assign the benefits account after opening",
+      "summary": "The railway's opening and early network use are established records. The next public-value task is accountable measurement of benefits, distinct from construction closeout and proposed city-centre development.",
+      "revision_of": "218-auckland-rail-opening-and-city-delivery",
+      "country": "New Zealand",
+      "region": "Oceania",
+      "canonical_route": "/atlas/projects/auckland-city-rail-link/",
+      "what_changed": "Adds the Audit Office's benefits-reporting follow-up and October 2026 project-closeout context, separating audited recommendations, unaudited responses and later household outcomes.",
+      "sections": [
+        {
+          "heading": "Opening changes the questions, not the evidence standard",
+          "paragraphs": [
+            "CRL passenger service began in September 2026, and the government's early-use account describes rail-network boardings after opening. Those milestones remain intact. A later October 2 release from CRL Ltd describes the organization moving into final project closeout. This new context is useful because it distinguishes a functioning transport asset from the completion of every obligation held by the delivery organization.",
+            "The next questions are operational and institutional. Who maintains the benefits baseline? Who reports whether the intended users experience better access? Who reconciles network use with the separate city-development programme? These questions do not negate the opening. They make the case useful after the opening, when a reader needs more than a construction narrative. A delivery team can complete its assigned asset while other institutions remain responsible for realizing and measuring wider benefits."
+          ],
+          "source_ids": [
+            "219-homes-auckland-opening",
+            "219-homes-auckland-trips",
+            "219-homes-auckland-closeout"
+          ]
+        },
+        {
+          "heading": "Read independent oversight and institutional responses separately",
+          "paragraphs": [
+            "The Audit Office's June 2025 follow-up asks for clearly defined benefits, specific measures and accountable reporting. It also explicitly states that the council response presented with the follow-up was not audited. This distinction is central to the revision. The recommendation is independent oversight; the response is the institutions' account of their progress. Publishing the response does not automatically convert it into independently verified performance.",
+            "A reader should therefore look for the next layer: an actual post-opening measurement with a defined method and responsible organization. A plan can specify a future measure, but it cannot supply the result before observation. Similarly, an assurance that coordination is improving should be linked to the specific arrangements and evidence. The public-value account becomes stronger when each claim retains its issuer and stage, rather than collecting all favorable statements under a broad label of audited success."
+          ],
+          "source_ids": [
+            "219-homes-auckland-audit"
+          ]
+        },
+        {
+          "heading": "Keep city-building separate from rail use",
+          "paragraphs": [
+            "The September city-centre announcement describes consultation proposals and modeled development opportunities. It is not evidence that the corresponding dwellings or jobs have already appeared. This revision connects that boundary to benefits management: a rail-use metric and a development metric require different responsible bodies, geographic definitions and observation windows. A rise in network boardings cannot substitute for a housing-delivery record.",
+            "For an illustrative station-area benefits account, list the transport service, the planning decision, accepted utility servicing, construction and occupancy as separate steps. Identify which institution reports each one. If the policy changes, preserve the original proposal and add the enacted decision rather than overwrite the earlier stage. A household outcome would require still more evidence about cost, suitability and journeys. This chain can explain why a rail improvement is useful while some wider ambitions remain conditional, without forcing the case into either complete transformation or disappointment."
+          ],
+          "source_ids": [
+            "219-homes-auckland-planning",
+            "219-homes-auckland-governance"
+          ]
+        },
+        {
+          "heading": "Define a durable post-project reporting responsibility",
+          "paragraphs": [
+            "The project organization, transport agencies and public sponsors have different roles. Their records need to remain accessible when construction closes. A useful handover should identify who owns the original benefit definitions, who updates the data and how changes in scope or method are explained. Otherwise a future comparison may unknowingly use a new baseline and make progress appear larger or smaller than it was. The responsibility is therefore partly archival as well as operational.",
+            "The next evidence that would materially improve this case is a matched post-opening benefits report, not simply another milestone announcement. It should preserve boardings as boardings, distinguish unique users if measured and state which household or development outcomes remain unobserved. Auckland CRL keeps its existing canonical identity. This revision adds an independent oversight boundary and a concrete reporting question for the period after opening. It helps readers follow the asset into service while keeping proposed city-building and actual lived benefits separate.",
+            "The observation schedule should include ordinary operating periods rather than only opening events. It should also explain any service changes that affect comparability. A benefits account can preserve an encouraging early result while acknowledging that a longer series is needed to understand persistence, distribution and the household tasks actually enabled."
+          ],
+          "source_ids": [
+            "219-homes-auckland-audit",
+            "219-homes-auckland-closeout"
+          ]
+        }
+      ],
+      "takeaways": [
+        "The railway's opening and early network use are established records. The next public-value task is accountable measurement of benefits, distinct from construction closeout and proposed city-centre development."
+      ],
+      "limits": "Additive editorial revision of an existing case, not a new project identity, causal impact evaluation or operating admission.",
+      "next_evidence": "Matched household and service observations, with exact periods, populations and independently reviewed methods.",
+      "related_slugs": [
+        "219-homes-station-to-household",
+        "219-homes-boardings-and-access"
+      ]
+    },
+    {
+      "id": "219-homes-jakarta-interfaces",
+      "slug": "219-homes-jakarta-interfaces",
+      "kind": "revision",
+      "title": "Jakarta MRT: the feeder and depot belong in the service account",
+      "summary": "Jakarta's north–south extension and metropolitan integration work address different constraints. A useful journey depends on both the exact infrastructure scope and the interfaces that connect it to daily destinations.",
+      "revision_of": "218-jakarta-land-scope-and-connected-service",
+      "country": "Indonesia",
+      "region": "Southeast Asia",
+      "canonical_route": "/atlas/projects/jakarta-mrt-north-south/",
+      "what_changed": "Adds a household-journey and interface-responsibility account to the exact loan/land scope, preserving the separate 2026 coordination programme as planned work rather than delivered integration.",
+      "sections": [
+        {
+          "heading": "Keep the financing object exact",
+          "paragraphs": [
+            "JICA's Phase 2 (II) record identifies a specific north–south loan and explains a route revision associated with depot land. It also distinguishes the excluded Phase 2B scope. These boundaries are retained. The loan is not the total cost of every Jakarta rail project, and the north–south account must not absorb the separate east–west programme simply because both appear in transport news.",
+            "The substantive extension is to follow what that scope means for service. A depot is not just a remote construction item; it supports the equipment and work needed to operate the network. Yet a financing record does not prove that every associated operating condition is satisfied. The reader needs the exact infrastructure object, its delivery stage and its interface with the rest of the railway. This avoids turning a broad ambition for metropolitan mobility into an unsupported claim about one financed component."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-loan"
+          ]
+        },
+        {
+          "heading": "Treat metropolitan coordination as a separate work programme",
+          "paragraphs": [
+            "JICA's September 2026 announcement describes an August agreement for planning and coordination work, including feeder interchanges and financing arrangements. Its stated implementation period is planned work, not an observed outcome. The programme is relevant to the case because a trunk line alone cannot answer every household journey. It does not establish that new feeders, integrated fares or improved transfers have already been delivered.",
+            "A useful future report would identify the selected pilot areas, the institutions making decisions and the actual operating changes. It should separate a completed plan from a service implemented under that plan. A handbook or coordination mechanism can be a meaningful output while its effect on travel remains unmeasured. The revised case keeps that distinction visible so the programme's progress can be followed without repeatedly promoting an intention into a result."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Follow a complete journey across the boundary",
+          "paragraphs": [
+            "Imagine a synthetic traveler who reaches the MRT through a feeder and must return after an evening activity. The trunk service can be useful while the feeder window remains the limiting condition. A station-to-station improvement would not by itself establish a shorter complete journey. The relevant account needs access, waiting, transfer, fare entitlement and the final approach, tested at the times the person actually needs to travel.",
+            "This example does not describe a measured Jakarta route or make travel recommendations. It identifies the evidence an integration claim would need. For each link, name the responsible organization and the recovery arrangement if the link fails. If the traveler must buy another entitlement or use an alternative service, include that cost in the stated boundary. The purpose is not to assume fragmentation, but to test whether the interfaces work rather than infer them from the presence of infrastructure on a map."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Separate project progress from household effects",
+          "paragraphs": [
+            "A changed route, a loan, a construction milestone and a coordination agreement can each be accurately reported without proving a household affordability or congestion result. A causal evaluation would need a defined population and a comparison method. This revision does not manufacture one. It adds a service-account structure that shows which observations would connect the project's scope to the user's task and which questions remain open.",
+            "The next useful evidence could be an exact accepted infrastructure milestone, an implemented feeder arrangement or a measured journey under a transparent method. Preserve the original loan and programme dates when adding those records. A later inspection date should not become a new issuance date. Jakarta MRT retains its existing canonical identity and region. The revised case is more complete because it explains the operating role of land and depot choices, the separate work of metropolitan coordination and the practical household interfaces that must be observed before a broader public-value conclusion can be drawn.",
+            "For numerical comparisons, preserve currency and the exact financing object before considering conversion. A yen-denominated loan, local expenditure and a broader programme estimate are not interchangeable totals. An exchange-rate conversion alone would not reconcile different scopes, observation dates or included responsibilities, so it cannot create comparability where those conditions remain unresolved."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-loan",
+            "219-homes-jakarta-integration"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Jakarta's north–south extension and metropolitan integration work address different constraints. A useful journey depends on both the exact infrastructure scope and the interfaces that connect it to daily destinations."
+      ],
+      "limits": "Additive editorial revision of an existing case, not a new project identity, causal impact evaluation or operating admission.",
+      "next_evidence": "Matched household and service observations, with exact periods, populations and independently reviewed methods.",
+      "related_slugs": [
+        "219-homes-feeder-responsibility",
+        "219-homes-fast-or-frequent"
+      ]
+    },
+    {
+      "id": "219-homes-rem-journey-contract",
+      "slug": "219-homes-rem-journey-contract",
+      "kind": "revision",
+      "title": "Montréal REM: connect the financing account to the fare and the trip",
+      "summary": "REM's investment, integration and fare records describe different obligations. The household service becomes clearer when those records are connected without treating a loan or forecast as an observed travel benefit.",
+      "revision_of": "218-governance-rem",
+      "country": "Canada",
+      "region": "North America",
+      "canonical_route": null,
+      "what_changed": "Adds the July 2026 fare-product transition and an explicit household journey account, separating financing, historical integration responsibilities, current entitlement and observed outcomes.",
+      "sections": [
+        {
+          "heading": "The investment profile is not the household account",
+          "paragraphs": [
+            "The Canada Infrastructure Bank's REM profile distinguishes its investment and loan scope, the open main network and future extensions. Its incremental-trip figure is a forecast. This revision retains those boundaries rather than presenting the investment amount as total project cost or projected trips as observed ridership. The new question is how the financing and integration arrangements connect to what a household must pay and do to complete a journey.",
+            "A capital contribution can help deliver infrastructure, but the recurring service needs its own funding and operating responsibilities. A household may experience the result through fares, taxes, travel time and available connections rather than through the investment headline. These are related accounts, not interchangeable measures. A useful explanation should let the reader trace the connection while seeing which quantities are reported, forecast or unavailable."
+          ],
+          "source_ids": [
+            "219-homes-rem-finance",
+            "219-homes-funding"
+          ]
+        },
+        {
+          "heading": "Use the dated fare transition as a concrete service update",
+          "paragraphs": [
+            "ARTM's June 26, 2026 notice describes fare changes effective July 1 and the withdrawal of transitional South Shore REM products. Users were directed to the applicable all-modes products. This is a specific new dimension added to the earlier financing case. It is not a complete current fare quotation for every itinerary, and it does not establish whether the change improved affordability for a particular household.",
+            "The practical lesson is that a physical service can remain available while the entitlement needed to use it changes. An older guide may therefore be incomplete even if the station and route are unchanged. A household comparison should identify the actual modes, zones, eligibility and travel pattern before assigning a payment. This revision deliberately avoids copying a price detached from those conditions. Readers should consult the exact current product rather than infer their fare from a generic project profile."
+          ],
+          "source_ids": [
+            "219-homes-rem-fares",
+            "219-homes-rem-zones"
+          ]
+        },
+        {
+          "heading": "Follow integration through the complete trip",
+          "paragraphs": [
+            "The historical integration announcement describes roles and ridership-linked payment arrangements. It remains useful context, but original numerical terms should not be assumed unchanged without the current agreement and amendments. The institutional question is who coordinates the household's complete journey across services. A traveler does not experience separate contracts; the traveler experiences whether the connection, entitlement and information allow the task to be completed.",
+            "An illustrative trip might combine a local bus, REM and a final walk. A good account tests the required arrival and return windows, not just the REM segment. If a disruption occurs, the alternative should be examined across the same chain. Who supplies information, which ticket remains valid and which organization resolves a failed interface? These are questions for actual operating evidence. The existence of an integration agreement establishes a framework, not proof that every household journey works under every condition."
+          ],
+          "source_ids": [
+            "219-homes-rem-agreements"
+          ]
+        },
+        {
+          "heading": "Measure the benefit after defining the user",
+          "paragraphs": [
+            "A forecast of incremental trips can help explain an investment rationale, but it does not identify unique people or the distribution of benefits. A household outcome needs a defined population, observed costs and a journey method. Some users may gain a useful connection while others remain constrained by timing, access or payment. A complete public account should allow these outcomes to coexist rather than use a single forecast to represent all residents.",
+            "The next substantive evidence would combine an exact observation window with clearly defined use and access measures. It should also distinguish the main network from extensions and keep construction, financing and service dates separate. No new Atlas identity is created here; the original REM narrative remains intact. The revision adds a concrete fare transition and a way to connect financing to the daily task. It makes the case more useful by showing which organization controls each obligation and which claims still require household-level or independent operating evidence.",
+            "The same household may travel differently across the week. A monthly entitlement and occasional trips can therefore produce different cost patterns even within one geographic zone. Any future comparison should declare the travel frequency and applicable eligibility rather than present a single product as the correct answer for all users."
+          ],
+          "source_ids": [
+            "219-homes-rem-finance",
+            "219-homes-rem-fares",
+            "219-homes-rem-agreements"
+          ]
+        }
+      ],
+      "takeaways": [
+        "REM's investment, integration and fare records describe different obligations. The household service becomes clearer when those records are connected without treating a loan or forecast as an observed travel benefit."
+      ],
+      "limits": "Additive editorial revision of an existing case, not a new project identity, causal impact evaluation or operating admission.",
+      "next_evidence": "Matched household and service observations, with exact periods, populations and independently reviewed methods.",
+      "related_slugs": [
+        "219-homes-loan-question",
+        "219-homes-feeder-responsibility"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "219-homes-complete-household-journey-fr",
+      "slug": "219-homes-complete-household-journey-fr",
+      "kind": "translation",
+      "language": "fr-CA",
+      "translation_of": "219-homes-complete-household-journey",
+      "title": "Comparer le trajet complet du ménage",
+      "summary": "Un logement utile est relié au travail, aux soins, à l’éducation et aux services quotidiens. Comparez coûts complets, temps, accès et interruptions, en séparant les comptes de construction des résultats vécus.",
+      "sections": [
+        {
+          "heading": "Commencer par la tâche réelle du ménage",
+          "paragraphs": [
+            "Un logement et un service de transport deviennent utiles ensemble dans la journée d’une personne. Il peut s’agir d’amener un enfant à l’école avant de travailler, d’aller à un rendez-vous médical ou de rentrer en sécurité après un quart de soir. Un train plus rapide peut compter, mais aussi la marche jusqu’à la station, l’intervalle entre les services et la possibilité de revenir. Commencez par un trajet complet et un besoin réel plutôt que par un bâtiment ou un véhicule isolé. La comparaison reste ainsi liée à ce que les gens cherchent à accomplir.",
+            "Prenez un ménage illustratif ayant deux destinations nécessaires et une heure d’arrivée fixe. Notez le départ du logement, l’accès au premier service, l’attente, les correspondances, le déplacement et la marche finale. Notez ensuite le retour et tout arrêt lié aux soins ou à la garde. Cet exemple ne représente pas un ménage mesuré et ne recommande pas un lieu de résidence. Il montre pourquoi une durée entre stations peut être exacte tout en laissant une grande partie de la tâche quotidienne inexpliquée. Un service adapté à un trajet direct ne convient pas forcément à une chaîne plus complexe.",
+            "Le premier document de comparaison devrait donc préciser qui se déplace, pourquoi, quand et avec quelles contraintes. Ne supposez pas que tous les ménages possèdent une voiture, peuvent marcher la même distance ou modifier leurs heures de travail. Ces conditions doivent être explicites plutôt que cachées dans un voyageur moyen. Lorsqu’une option ne permet pas une tâche nécessaire, décrivez cette limite avant d’additionner ses avantages. Un segment bon marché ou rapide ne complète pas un trajet qui échoue à une correspondance essentielle."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Garder en vue la qualité et le coût du logement",
+          "paragraphs": [
+            "Le loyer ou le paiement hypothécaire compte, mais un compte utile demande aussi si le logement est adéquat et convenable pour le ménage. La définition des besoins impérieux en matière de logement de la SCHL combine une insuffisance des normes de logement avec un test d’accès à un logement local acceptable. Ce n’est pas simplement une étiquette pour tout ménage dépassant un ratio de dépenses. FTFN utilise cette distinction pour garder qualité, espace et options visibles. Un faible paiement pour un logement inadapté ne doit pas devenir une réussite d’abordabilité sans réserve.",
+            "À l’échelle du ménage, comparez les paiements récurrents avec les services publics, frais obligatoires et coûts nécessaires à l’usage du logement. Séparez dépôts et déménagement des dépenses mensuelles. Pour la propriété, distinguez un paiement monétaire d’un coût de ressources ou d’une transaction sur un actif; n’assimilez pas automatiquement tout remboursement du capital hypothécaire au loyer. Le traitement dépend de la question. Une comparaison simple des sorties mensuelles peut être utile sans prétendre constituer un modèle financier complet sur toute la vie.",
+            "Identifiez aussi la population. Les loyers annoncés dans un nouvel immeuble ne décrivent pas tous les résidents existants, et une moyenne métropolitaine ne décrit pas les ménages admissibles à un programme. Un progrès pour les nouveaux arrivants peut coexister avec une difficulté pour ceux qui ne peuvent être admissibles ou rester dans le secteur. Le compte devrait préciser quelle expérience est mesurée et laquelle reste inconnue. Ce n’est pas un argument contre l’offre nouvelle, mais l’information nécessaire pour comprendre les liens entre offre, accès et situation des ménages."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-seestadt-groups"
+          ]
+        },
+        {
+          "heading": "Ajouter le transport sans inventer un seuil universel",
+          "paragraphs": [
+            "Le coût d’accès aux activités quotidiennes peut changer le sens d’un logement apparemment peu coûteux. Incluez les titres de transport, coûts de véhicule et autres paiements réellement nécessaires au trajet choisi. Distinguez les coûts qui disparaissent lorsque le trajet change de ceux qui restent. Un ménage qui conserve son véhicule peut économiser du carburant tout en payant encore assurances et frais fixes. Un ménage qui évite un véhicule supplémentaire fait un autre calcul. N’attribuez pas la même économie aux deux sans preuve.",
+            "Une comparaison explicitement synthétique peut montrer la méthode. Supposons qu’une option coûte 900 unités monétaires illustratives pour le logement et 250 pour les déplacements mensuels nécessaires. Une autre coûte 1 050 pour le logement et 80 pour le transport. Les totaux inclus sont 1 150 et 1 130. Ces valeurs inventées ne sont les prix d’aucune ville et ne disent pas quelle option est abordable. Elles montrent que le paiement de logement inférieur ne donne pas forcément le paiement combiné inférieur. Revenu, qualité, temps et incertitude comptent encore.",
+            "Ne transformez pas cette illustration en nouveau seuil universel d’abordabilité. Un budget combiné peut décrire des compromis tout en restant distinct d’une mesure officielle de besoins en logement. Précisez devise, période, catégories incluses et hypothèses du ménage. Si un titre dépend de zones ou de l’admissibilité, utilisez le produit correspondant au trajet réel. La structure de l’ARTM montre pourquoi un prix générique ne suffit pas : le titre doit couvrir les modes et la géographie. La comparaison devrait expliquer cette limite, pas inciter à déduire un tarif personnel d’un exemple sans rapport."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-rem-zones"
+          ]
+        },
+        {
+          "heading": "Mesurer le temps comme une expérience complète et variable",
+          "paragraphs": [
+            "Le temps de déplacement dépasse le temps dans le véhicule. Accès, attente, correspondances et approche finale peuvent dominer un court trajet. Un service principal plus rapide peut produire un gain porte-à-porte plus faible si l’accès prend plus longtemps. La comparaison doit aussi considérer la variabilité. Un trajet habituellement de quarante minutes, mais qui manque parfois une correspondance essentielle, peut exiger une marge de départ supérieure à une option un peu plus lente et prévisible. Une seule moyenne ne capture pas forcément la contrainte d’horaire du ménage.",
+            "Utilisez deux trajets synthétiques pour séparer les composantes. L’un comprend un court parcours et une longue attente; l’autre, un parcours plus long avec des départs fréquents. Gardez le total visible et testez l’heure réelle de départ. L’estimation habituelle d’une attente égale à la moitié de l’intervalle n’est pas automatiquement adaptée aux arrivées planifiées, aux services irréguliers ou aux correspondances coordonnées. Sans horaire détaillé ni observations inspectées, présentez l’exemple comme une illustration, pas comme un avantage mesuré d’un réseau nommé.",
+            "Le ménage peut accorder une importance différente à une minute selon sa conséquence. Manquer le début du travail, une prise en charge ou le dernier retour peut compter davantage que le même retard lors d’une sortie flexible. FTFN n’attribue pas une valeur monétaire universelle à ces expériences. Montrez plutôt l’arrivée nécessaire, la variation acceptable et la solution de rechange. La comparaison devient utile à différents lecteurs sans prétendre qu’un voyageur moyen représente tout le monde. Les gains de temps renseignent surtout lorsque la tâche rendue possible reste visible."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration",
+            "219-homes-auckland-trips"
+          ]
+        },
+        {
+          "heading": "Traiter l’accessibilité comme une chaîne de liens utilisables",
+          "paragraphs": [
+            "Un parcours nominalement connecté peut rester inutilisable si un lien requis échoue. La chaîne peut comprendre entrée du bâtiment, trottoir, traversée, accès à la station, embarquement, correspondance et entrée de destination. Les besoins d’une personne en fauteuil roulant, d’une personne portant des fournitures et d’un adulte avec enfants ne sont pas identiques, mais chacun dépend d’un parcours complet. Une carte montrant une station proche ne prouve pas que le parcours est pratique pour la personne concernée. Identifiez l’utilisateur pertinent et inspectez les liens réels.",
+            "L’information fait partie de cette chaîne. Une personne doit savoir si une entrée est ouverte, si une correspondance est possible et quelle option existe en cas de perturbation. Un équipement accessible indisponible au moment nécessaire peut ne pas fournir l’accès prévu. Le compte public devrait distinguer conception, équipement accepté et disponibilité observée. C’est un cadre pour poser les bonnes questions, pas une affirmation que FTFN a audité toutes les stations ou tous les trajets des cas nommés.",
+            "Les responsabilités peuvent être réparties entre gestionnaires d’immeubles, municipalités, organismes de transport et exploitants. Le voyageur vit un seul trajet, même si les institutions gèrent des morceaux distincts. Un compte utile devrait nommer l’interface de signalement d’un problème et la partie responsable de sa résolution. Si les preuves publiques ne les précisent pas, dites-le plutôt que de supposer une coordination parfaite. La norme pratique est la capacité de compléter la tâche et d’obtenir une réponse utilisable lorsqu’un lien devient indisponible."
+          ],
+          "source_ids": [
+            "219-homes-rem-agreements",
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Séparer construction, occupation et résultats des ménages",
+          "paragraphs": [
+            "Les statistiques de construction décrivent activité et stock à des étapes définies. Mises en chantier, achèvements et logements en construction répondent à des questions différentes. Diviser les achèvements mensuels par les mises en chantier du même mois ne donne pas un taux de réussite de cohorte, puisque les logements ont généralement commencé à des moments différents. De même, les unités achevées ne révèlent pas à elles seules occupation, mode d’occupation, prix ou convenance. Ces distinctions évitent de demander à une série productive de répondre à une question de ménage pour laquelle elle n’a pas été conçue.",
+            "L’ouverture d’un transport est encore un événement distinct. Celle du City Rail Link d’Auckland a créé une possibilité de service; les embarquements initiaux du réseau apportent une observation d’usage délimitée. Aucun de ces dossiers ne prouve qu’un nombre précis de logements a été terminé ou que les coûts ont baissé. Une proposition d’urbanisme peut ajouter une étape possible, mais règles proposées et capacité modélisée ne sont pas des logements bâtis. Le compte devient plus clair lorsque chaque étape conserve sa date et sa preuve, plutôt qu’une affirmation générale de transformation de l’abordabilité.",
+            "Le principe vaut aussi pour un nouveau quartier. Le développeur de Seestadt rapporte des observations de résidents et de mobilité pour des années précises. Elles peuvent informer sans démontrer un effet causal ni décrire tous ceux qui voulaient y habiter. Gardez émetteur, échantillon et période attachés au résultat. Une mise à jour peut ajouter des preuves individuelles ou indépendantes sans effacer le dossier existant. L’objectif est de relier soigneusement les étapes, pas de nier l’utilité des statistiques de construction ou de la recherche sur l’expérience vécue."
+          ],
+          "source_ids": [
+            "219-homes-auckland-opening",
+            "219-homes-auckland-trips",
+            "219-homes-auckland-planning",
+            "219-homes-seestadt-eva",
+            "219-homes-construction"
+          ]
+        },
+        {
+          "heading": "Demander qui bénéficie et qui supporte la transition",
+          "paragraphs": [
+            "Une nouvelle connexion peut améliorer l’accès pendant que les travaux créent des perturbations temporaires. Un quartier peut offrir de bons équipements tandis que l’accès au logement reste inégal. Un compte significatif devrait décrire l’occasion livrée et les personnes qui supportent des coûts, sans supposer que l’une annule l’autre. Les groupes concernés peuvent comprendre résidents, entreprises, travailleurs, locataires, propriétaires et personnes exclues du nouveau service. Leurs expériences ne devraient pas être réduites à un bénéfice moyen inventé.",
+            "Dans un réaménagement illustratif, une entreprise peut subir un accès réduit pendant les travaux alors qu’un résident ultérieur bénéficie d’un trajet raccourci. Les effets touchent des personnes et des moments différents. Un total net éventuel exige des hypothèses explicites de valorisation et de répartition. La première tâche de FTFN est plus élémentaire : identifier les effets, groupes, durées et mesures d’atténuation documentées. Ne comptez pas une indemnisation proposée comme déjà reçue, ni un équipement planifié comme déjà utilisé.",
+            "La participation mérite aussi un compte concret. Un groupe d’habitation autogéré peut permettre aux résidents de façonner le projet, mais participer exige temps, ressources et voie d’entrée. Le modèle institutionnel ne prouve pas un accès égal pour tous. Demandez quelles obligations sont acceptées et quel soutien rend la participation possible. Une promesse générale de communauté devient ainsi un ensemble d’arrangements vérifiables, tout en laissant place aux avantages et aux limites."
+          ],
+          "source_ids": [
+            "219-homes-seestadt-groups",
+            "219-homes-auckland-opening"
+          ]
+        },
+        {
+          "heading": "Suivre les institutions qui maintiennent le trajet connecté",
+          "paragraphs": [
+            "La tâche quotidienne traverse des frontières organisationnelles. Une équipe ferroviaire peut livrer l’infrastructure pendant qu’un autre organisme fixe les tarifs, qu’un exploitant assure le service et qu’une municipalité gère les rues. Autorisations de logement, services publics et écoles peuvent relever d’autres instances. Une ouverture réussie n’aligne pas automatiquement toutes ces responsabilités. La question publique utile est de savoir qui coordonne les interfaces restantes et qui rapporte la réalisation des bénéfices prévus. Un organigramme est un départ, pas une preuve de coordination réussie.",
+            "Le suivi du bureau d’audit néo-zélandais sur les bénéfices est utile parce qu’il demande des résultats mesurables et une responsabilité de rapport. Il distingue aussi explicitement ses recommandations d’une réponse municipale qu’il n’a pas auditée. Préservez cette distinction. Une réponse décrivant des progrès n’est pas automatiquement une assurance indépendante. Le prochain document utile relierait les bénéfices nommés à des mesures, à des organismes responsables et à un calendrier d’observation après ouverture.",
+            "Le REM de Montréal présente une autre limite institutionnelle. Ententes historiques d’intégration, profil actuel d’investissement et avis tarifaire daté concernent des objets différents. Un prêt n’est pas le coût total; une prévision de déplacements n’est pas l’achalandage observé; un changement de titre ne prouve pas l’abordabilité pour les ménages. Suivre ces dossiers séparément rend le trajet plus compréhensible. Cela permet aussi de voir lorsqu’une contradiction apparente provient de portées différentes plutôt que d’un désaccord factuel."
+          ],
+          "source_ids": [
+            "219-homes-auckland-audit",
+            "219-homes-rem-finance",
+            "219-homes-rem-agreements",
+            "219-homes-rem-fares"
+          ]
+        },
+        {
+          "heading": "Comparer des observations de mêmes périodes et définitions",
+          "paragraphs": [
+            "Les mesures d’achalandage exigent des dénominateurs précis. Embarquements, voyages, voyageurs-kilomètres et personnes uniques décrivent des objets différents. Une personne peut générer plusieurs embarquements lors d’un trajet avec correspondances. Le réseau peut en compter davantage sans hausse équivalente du nombre de personnes servies. Cela ne rend pas l’embarquement inutile; son sens doit rester visible. La mesure appropriée dépend de la question : usage, accès, recettes, encombrement ou réalisation d’une tâche.",
+            "Les périodes comptent aussi. Les métadonnées officielles de TfL avertissent que certaines périodes ont des durées différentes. Les totaux bruts ne sont donc pas automatiquement comparables. Un taux journalier peut traiter la durée si les dates exactes et méthodes le permettent, mais n’efface pas congés, changements de service ou contexte. De même, les premières semaines d’ouverture ne sont pas un profil annuel mature. Gardez fenêtre et méthode avec le résultat pour permettre la reproduction.",
+            "Conservez les révisions. Un compte corrigé ne prouve pas nécessairement une malhonnêteté antérieure; méthodes et information peuvent s’améliorer. Notez la version utilisée, le changement et son effet éventuel sur l’interprétation. Les observations manquantes doivent rester manquantes, pas devenir zéro. Un tableau clair de définitions et périodes contribue souvent davantage à une analyse fiable qu’un graphique élaboré donnant une continuité artificielle à des mesures différentes."
+          ],
+          "source_ids": [
+            "219-homes-tfl-periods",
+            "219-homes-auckland-trips"
+          ]
+        },
+        {
+          "heading": "Conclure par un compte de service, pas un palmarès",
+          "paragraphs": [
+            "Le résultat devrait répondre à une question pratique : ce ménage peut-il réaliser ses activités nécessaires depuis ce logement avec un coût, un temps, une qualité et un risque d’interruption acceptables? Il devrait préciser les hypothèses et les personnes concernées. Une comparaison entre villes peut être utile si géographie, institutions et mesures restent visibles. Évitez un classement universel récompensant la ville qui publie le chiffre le plus commode. Disponibilité des preuves et qualité du service ne sont pas la même chose.",
+            "Séparez observations, calculs et interprétation. Un compte de construction est une observation; additionner certains flux mensuels est une transformation; affirmer qu’un ménage a un meilleur accès est une interprétation qui exige d’autres preuves. Le lecteur devrait pouvoir suivre chaque étape et contester une hypothèse sans perdre le dossier de base. Traductions et résumés doivent préserver ces limites au lieu de transformer un compte prudent en titre plus fort.",
+            "Le résultat le plus solide explique clairement ce qui s’améliore, ce qui reste difficile et quelles preuves changeraient le compte. Une connexion plus rapide peut aider alors qu’une barrière tarifaire persiste. Davantage de logements peuvent être achevés alors que les options convenables restent rares pour un ménage. Ce ne sont pas des contradictions à effacer, mais des relations qu’une référence publique utile doit expliquer. Logements et trajets appartiennent au même compte parce que les gens les vivent ensemble, mais chaque affirmation conserve son propre besoin de preuve."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-auckland-audit",
+            "219-homes-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Comparez une tâche complète du ménage, pas seulement un bâtiment ou un segment de transport.",
+        "Séparez coût monétaire, temps, qualité du logement et accès utilisable avant de combiner les conclusions.",
+        "Construction, prévisions, embarquements et résultats des ménages exigent des preuves différentes."
+      ],
+      "limits": "Cadre de lecture, non conseil personnel de logement ou de finances. Les budgets et trajets illustratifs sont synthétiques. Aucun effet causal d’abordabilité, seuil universel ou certificat d’accessibilité n’est affirmé.",
+      "next_evidence": "Des coûts et trajets appariés, des populations explicites et des bénéfices évalués indépendamment permettraient des conclusions plus fortes sur des lieux précis.",
+      "related_slugs": [
+        "219-homes-complete-household-journey"
+      ]
+    },
+    {
+      "id": "219-homes-complete-household-journey-es",
+      "slug": "219-homes-complete-household-journey-es",
+      "kind": "translation",
+      "language": "es-419",
+      "translation_of": "219-homes-complete-household-journey",
+      "title": "Comparar el viaje completo del hogar",
+      "summary": "Una vivienda útil está conectada con trabajo, cuidados, educación y servicios cotidianos. Compare costos completos, tiempo, acceso e interrupciones, manteniendo separados los conteos de construcción y los resultados vividos.",
+      "sections": [
+        {
+          "heading": "Comenzar por la tarea real del hogar",
+          "paragraphs": [
+            "Una vivienda y un servicio de transporte se vuelven útiles juntos a lo largo del día de una persona. La tarea puede ser llevar a un niño a la escuela antes de trabajar, llegar a una consulta médica o regresar con seguridad después de un turno nocturno. Un tren más rápido puede importar, pero también la caminata hasta la estación, el intervalo entre servicios y la posibilidad de volver. Comience con un viaje completo y una necesidad real, no con un edificio o vehículo aislado. Así, la comparación sigue conectada con lo que las personas intentan hacer.",
+            "Utilice un hogar ilustrativo con dos destinos necesarios y una hora fija de llegada. Registre salida de la vivienda, acceso al primer servicio, espera, transbordos, viaje y caminata final. Después registre el regreso y cualquier parada relacionada con cuidados. El ejemplo no representa un hogar medido ni recomienda dónde vivir. Muestra por qué un tiempo entre estaciones puede ser correcto y dejar gran parte de la tarea cotidiana sin explicar. Un servicio adecuado para un traslado directo puede no funcionar igual de bien para una cadena de viajes más compleja.",
+            "El primer documento de comparación debe indicar quién viaja, con qué propósito, a qué hora y bajo qué restricciones. No suponga que todos los hogares tienen automóvil, pueden caminar la misma distancia o cambiar sus horarios laborales. Esas condiciones deben ser explícitas, no quedar ocultas en un viajero promedio. Si una alternativa no permite cumplir una tarea necesaria, describa esa limitación antes de sumar sus ventajas. Un segmento barato o rápido no completa un viaje que falla en una conexión esencial."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Mantener visibles la calidad y el costo de la vivienda",
+          "paragraphs": [
+            "El alquiler o pago hipotecario importa, pero una cuenta útil también pregunta si la vivienda es adecuada y apropiada para el hogar. La definición de necesidad habitacional básica de CMHC combina una insuficiencia en estándares con una prueba de acceso a vivienda local aceptable. No es simplemente una etiqueta para todos los hogares que superan una proporción de gasto. FTFN usa esa distinción para mantener visibles calidad, espacio y alternativas. Un pago bajo por una vivienda inadecuada no debe presentarse como un éxito de asequibilidad sin reservas.",
+            "En el hogar, compare pagos recurrentes con servicios públicos, cargos obligatorios y costos necesarios para usar la vivienda. Separe depósitos y mudanza de los gastos mensuales. Si se trata de propiedad, distinga un pago de efectivo de un costo de recursos o una transacción de activos; no equipare automáticamente todo el capital hipotecario con alquiler. El tratamiento depende de la pregunta. Una comparación simple del flujo mensual puede ser útil sin pretender ser un modelo financiero completo de toda la vida.",
+            "Identifique también la población. Los alquileres anunciados de un edificio nuevo no describen a todos los residentes existentes, y un promedio metropolitano no describe a los hogares elegibles para un programa. Una mejora para nuevos residentes puede coexistir con dificultades para quienes no califican o no pueden permanecer en el área. La cuenta debe decir de quién se mide la experiencia y qué sigue sin conocerse. No es un argumento contra nueva oferta; es información necesaria para entender cómo interactúan oferta, acceso y circunstancias del hogar."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-seestadt-groups"
+          ]
+        },
+        {
+          "heading": "Añadir transporte sin inventar un umbral universal",
+          "paragraphs": [
+            "El costo de llegar a las actividades diarias puede cambiar el significado de una vivienda aparentemente económica. Incluya tarifas, costos de vehículo u otros pagos realmente necesarios para el viaje elegido. Distinga costos que desaparecen cuando cambia el viaje de costos que permanecen. Un hogar que conserva un vehículo puede ahorrar combustible y seguir pagando seguro y otros cargos fijos. Un hogar que evita un vehículo adicional enfrenta otro cálculo. No atribuya el mismo ahorro a ambos sin evidencia.",
+            "Una comparación explícitamente sintética puede demostrar el método. Suponga que una opción cuesta 900 unidades monetarias ilustrativas en vivienda y 250 en viajes mensuales necesarios. Otra cuesta 1,050 en vivienda y 80 en transporte. Los totales incluidos son 1,150 y 1,130. Esos valores inventados no son precios de ninguna ciudad ni establecen cuál opción es asequible. Muestran que el menor pago de vivienda no necesariamente produce el menor pago combinado. Ingreso, calidad, tiempo e incertidumbre todavía importan.",
+            "No convierta la ilustración en un nuevo umbral universal de asequibilidad. Un presupuesto combinado puede describir compensaciones y seguir siendo distinto de una medida oficial de necesidad habitacional. Declare moneda, período, categorías y supuestos del hogar. Si un producto tarifario depende de zonas o elegibilidad, use el correspondiente al viaje real. La estructura de ARTM muestra por qué un precio genérico no basta: el título debe cubrir modos y geografía. La comparación debe explicar ese límite, no invitar a deducir una tarifa personal de un ejemplo ajeno."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-rem-zones"
+          ]
+        },
+        {
+          "heading": "Medir el tiempo como una experiencia completa y variable",
+          "paragraphs": [
+            "El tiempo de viaje incluye más que el recorrido dentro del vehículo. Acceso, espera, transbordos y aproximación final pueden dominar un viaje corto. Un servicio principal más rápido puede producir una mejora puerta a puerta menor si llegar a él toma más tiempo. La comparación también debe considerar variación. Un viaje normalmente de cuarenta minutos, pero que a veces pierde una conexión esencial, puede exigir un margen de salida mayor que una alternativa algo más lenta y predecible. Un promedio no necesariamente representa la carga de organizar el día.",
+            "Utilice dos viajes sintéticos para separar componentes. Uno tiene un trayecto corto y una espera larga; otro, un trayecto mayor con salidas frecuentes. Mantenga visible el total y pruebe la hora real de salida. La estimación habitual de una espera igual a la mitad del intervalo entre servicios para llegadas aleatorias no es automáticamente adecuada cuando los pasajeros coordinan su llegada, el servicio es irregular o hay transbordos programados. Si no se inspeccionó un horario detallado o un registro observado, presente el ejemplo como ilustración, no como ventaja medida de una red nombrada.",
+            "El hogar puede valorar un minuto de manera distinta según sus consecuencias. Perder el inicio del trabajo, una recogida de cuidados o el último servicio de regreso puede importar más que el mismo retraso en una salida flexible. FTFN no asigna un valor monetario universal a esas experiencias. Muestre llegada necesaria, variación aceptable y alternativa. Así la comparación sirve a diferentes lectores sin afirmar que un viajero promedio representa a todos. Los ahorros de tiempo informan más cuando se ve la tarea que hacen posible."
+          ],
+          "source_ids": [
+            "219-homes-jakarta-integration",
+            "219-homes-auckland-trips"
+          ]
+        },
+        {
+          "heading": "Tratar la accesibilidad como una cadena de enlaces utilizables",
+          "paragraphs": [
+            "Una ruta nominalmente conectada puede seguir siendo inutilizable si falla un enlace necesario. La cadena puede incluir entrada del edificio, acera, cruce, acceso a estación, abordaje, transbordo y entrada al destino. Las necesidades de una persona en silla de ruedas, alguien que lleva suministros y un cuidador con niños no son idénticas, pero todos dependen de una ruta completa. Un mapa con una estación cercana no demuestra que la ruta sea práctica para quien la necesita. Identifique al usuario relevante e inspeccione los enlaces reales.",
+            "La información es parte de esa cadena. Una persona necesita saber si una entrada está abierta, si puede hacer el transbordo y qué alternativa existe durante una interrupción. Una instalación accesible no disponible a la hora necesaria puede no proporcionar el acceso previsto. La cuenta pública debe distinguir diseño, equipo aceptado y disponibilidad observada. Es un marco para formular preguntas, no una afirmación de que FTFN auditó todas las estaciones o rutas de los casos mencionados.",
+            "La responsabilidad puede dividirse entre administradores de edificios, municipios, agencias y operadores. El viajero experimenta un solo viaje aunque las instituciones gestionen piezas separadas. Un caso útil debe identificar dónde se reporta un problema y quién lo resuelve. Si esas responsabilidades no están claras en la evidencia pública, indíquelo en vez de suponer coordinación perfecta. El criterio práctico es si una persona puede completar la tarea y obtener una respuesta viable cuando un enlace no está disponible."
+          ],
+          "source_ids": [
+            "219-homes-rem-agreements",
+            "219-homes-jakarta-integration"
+          ]
+        },
+        {
+          "heading": "Separar construcción, ocupación y resultados del hogar",
+          "paragraphs": [
+            "Las estadísticas de construcción describen actividad y existencias en etapas definidas. Inicios, terminaciones y viviendas en construcción responden preguntas distintas. Dividir terminaciones mensuales entre inicios del mismo mes no produce una tasa de éxito de cohorte, porque generalmente se trata de viviendas iniciadas en momentos diferentes. Las unidades terminadas tampoco revelan por sí solas ocupación, tenencia, precio o adecuación. Esas distinciones evitan pedir a una serie productiva que responda una pregunta sobre hogares para la cual no fue diseñada.",
+            "La apertura de transporte es otro evento. City Rail Link de Auckland estableció una nueva oportunidad de servicio; los abordajes iniciales de la red aportan una observación delimitada de uso. Ningún registro demuestra que se terminó cierta cantidad de viviendas o que bajaron sus costos. Una propuesta urbanística puede crear otro paso potencial, pero normas propuestas y capacidad modelada no son viviendas construidas. La cuenta mejora cuando cada etapa conserva fecha y evidencia, en vez de una afirmación general de que la infraestructura transformó la asequibilidad.",
+            "El mismo principio se aplica a un distrito nuevo. El desarrollador de Seestadt presenta observaciones de residentes y movilidad de años específicos. Pueden informar sin demostrar causalidad ni describir a todos los que querían vivir allí. Mantenga emisor, muestra y período junto al hallazgo. Una actualización futura puede añadir evidencia de hogares o independiente sin borrar el registro existente. El objetivo es conectar cuidadosamente las etapas, no negar el valor de las estadísticas de construcción o de la investigación de experiencia vivida."
+          ],
+          "source_ids": [
+            "219-homes-auckland-opening",
+            "219-homes-auckland-trips",
+            "219-homes-auckland-planning",
+            "219-homes-seestadt-eva",
+            "219-homes-construction"
+          ]
+        },
+        {
+          "heading": "Preguntar quién recibe el beneficio y quién soporta la transición",
+          "paragraphs": [
+            "Una conexión nueva puede mejorar el acceso mientras las obras generan interrupciones temporales. Un distrito puede ofrecer servicios atractivos y mantener un acceso desigual a la vivienda. Una cuenta significativa debe describir la oportunidad entregada y las personas que enfrentan costos, sin suponer que una cancela a la otra. Los grupos pueden incluir residentes, negocios, trabajadores, inquilinos, propietarios y personas excluidas del nuevo servicio. Sus experiencias no deben colapsar en un beneficio promedio inventado.",
+            "En una renovación urbana ilustrativa, un negocio puede perder acceso durante las obras mientras un residente posterior gana un viaje más corto. Los efectos ocurren en momentos y personas diferentes. Una cifra neta final exige supuestos explícitos de valoración y distribución. La primera tarea de FTFN es más básica: identificar efectos, grupos, duración y mitigación documentada. No cuente una compensación propuesta como pago recibido ni una instalación planeada como servicio ya utilizado.",
+            "La participación también merece una cuenta concreta. Un grupo de vivienda autogestionado puede dar a residentes un papel en el proyecto, pero participar exige tiempo, recursos y una vía de entrada. El modelo institucional no prueba acceso igual para todos. Pregunte qué obligaciones aceptan los participantes y qué apoyo hace posible participar. Esto convierte una promesa amplia de comunidad en acuerdos verificables, dejando espacio tanto para beneficios como para límites."
+          ],
+          "source_ids": [
+            "219-homes-seestadt-groups",
+            "219-homes-auckland-opening"
+          ]
+        },
+        {
+          "heading": "Seguir a las instituciones que mantienen conectado el viaje",
+          "paragraphs": [
+            "La tarea diaria cruza límites organizacionales. Un equipo ferroviario puede entregar infraestructura mientras otra entidad fija tarifas, un operador presta servicio y un municipio gestiona calles. Permisos de vivienda, servicios públicos y escuelas pueden depender de otras instituciones. Una apertura exitosa no alinea automáticamente todas esas responsabilidades. La pregunta pública útil es quién coordina las interfaces restantes y quién informa si se realizan los beneficios previstos. Un organigrama es un punto de partida, no prueba de coordinación exitosa.",
+            "El seguimiento de la Oficina de Auditoría de Nueva Zelanda sobre beneficios es útil porque pide resultados medibles y responsabilidad de reporte. También distingue explícitamente sus recomendaciones de una respuesta municipal que no auditó. Preserve esa diferencia. Una respuesta que describe avances no es automáticamente una garantía independiente. El siguiente documento útil conectaría beneficios identificados con medidas, organizaciones responsables y un calendario de observación posterior a la apertura.",
+            "REM de Montréal ofrece otro límite institucional. Acuerdos históricos de integración, perfil actual de inversión y aviso tarifario fechado tratan objetos distintos. Un préstamo no es el costo total; un beneficio proyectado de viajes no es uso observado; un cambio de producto tarifario no prueba asequibilidad. Seguir los registros por separado facilita entender el viaje completo. También identifica cuándo una contradicción aparente surge de alcances diferentes y no de un desacuerdo factual."
+          ],
+          "source_ids": [
+            "219-homes-auckland-audit",
+            "219-homes-rem-finance",
+            "219-homes-rem-agreements",
+            "219-homes-rem-fares"
+          ]
+        },
+        {
+          "heading": "Comparar observaciones con períodos y definiciones compatibles",
+          "paragraphs": [
+            "Las medidas de uso requieren denominadores cuidadosos. Abordajes, viajes, pasajero-kilómetros y personas únicas describen cosas distintas. Una persona puede generar varios abordajes al transbordar. Una red puede registrar más abordajes sin un aumento equivalente de individuos atendidos. Esto no vuelve inútil la medida; su significado debe permanecer visible. La medida apropiada depende de si la pregunta trata uso, acceso, ingresos, saturación o cumplimiento de una tarea del hogar.",
+            "Los períodos también importan. Los metadatos oficiales de TfL advierten que algunos períodos tienen distinta duración. Los totales brutos no son automáticamente comparables. Una tasa diaria puede ajustar duración si fechas exactas y métodos lo permiten, pero no elimina feriados, cambios de servicio ni contexto. Las primeras semanas de apertura tampoco representan necesariamente un patrón anual maduro. Mantenga ventana y método junto al resultado para que el lector reproduzca la comparación.",
+            "Conserve las revisiones. Un conteo corregido no necesariamente demuestra deshonestidad anterior; métodos e información pueden mejorar. Registre la versión utilizada, qué cambió y si cambió la interpretación. Las observaciones faltantes deben seguir faltando, no convertirse en cero. Una tabla clara de definiciones y períodos suele aportar más a un análisis confiable que un gráfico elaborado que aparenta continuidad entre medidas distintas."
+          ],
+          "source_ids": [
+            "219-homes-tfl-periods",
+            "219-homes-auckland-trips"
+          ]
+        },
+        {
+          "heading": "Terminar con una cuenta de servicio, no una clasificación",
+          "paragraphs": [
+            "El resultado debe responder una pregunta práctica: ¿puede este hogar realizar sus actividades necesarias desde esta vivienda con costo, tiempo, calidad y riesgo de interrupción aceptables? Debe declarar supuestos y personas a quienes aplica. Comparar ciudades puede ser útil si diferencias geográficas, institucionales y de medición siguen visibles. Evite una clasificación universal que premie a la ciudad que publica la cifra más conveniente. Disponibilidad de evidencia y calidad de servicio no son lo mismo.",
+            "Separe observaciones, cálculos e interpretación. Un conteo de construcción es una observación; sumar ciertos flujos mensuales es una transformación; afirmar que un hogar tiene mejor acceso es una interpretación que exige evidencia adicional. El lector debe poder seguir cada paso y cuestionar un supuesto sin perder el registro original. Traducciones y resúmenes deben conservar los mismos límites, no convertir una cuenta prudente en un titular más fuerte.",
+            "El resultado más sólido explica qué mejoró, qué sigue siendo difícil y qué evidencia cambiaría la cuenta. Una conexión más rápida puede ayudar mientras persiste una barrera tarifaria. Pueden terminarse más viviendas y seguir escasas las opciones adecuadas para un hogar. No son contradicciones que deban suavizarse, sino relaciones que una referencia pública útil debe explicar. Viviendas y viajes pertenecen a la misma cuenta porque las personas los viven juntos, pero cada afirmación todavía necesita su propia evidencia."
+          ],
+          "source_ids": [
+            "219-homes-need",
+            "219-homes-auckland-audit",
+            "219-homes-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Compare una tarea completa del hogar, no solo un edificio o segmento de transporte.",
+        "Separe costo monetario, tiempo, calidad de vivienda y acceso utilizable antes de combinar conclusiones.",
+        "Construcción, pronósticos, abordajes y resultados del hogar requieren evidencias distintas."
+      ],
+      "limits": "Marco de lectura, no asesoría personal de vivienda o finanzas. Presupuestos y viajes ilustrativos son sintéticos. No se afirma causalidad en asequibilidad, umbral universal ni certificación de accesibilidad.",
+      "next_evidence": "Costos y viajes compatibles, poblaciones explícitas y beneficios evaluados independientemente permitirían conclusiones más firmes sobre lugares concretos.",
+      "related_slugs": [
+        "219-homes-complete-household-journey"
+      ]
+    }
+  ]
+}

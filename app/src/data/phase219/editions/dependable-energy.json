@@ -1,0 +1,1443 @@
+{
+  "id": "219-DEPENDABLE-ENERGY",
+  "slug": "dependable-energy",
+  "title": "Dependable energy",
+  "question": "What does dependable energy cost over the whole service life?",
+  "summary": "Compare delivered service, whole-life obligations and the people carrying risk, with revised accounts of Hornsdale, Hinkley Point C, Site C and HYBRIT.",
+  "topics": [
+    "Energy",
+    "Finance and Risk",
+    "Infrastructure"
+  ],
+  "source_cutoff": "2026-11-30",
+  "sources": [
+    {
+      "id": "219-energy-eia-capacity",
+      "title": "Capacity and electricity generation",
+      "url": "https://www.eia.gov/tools/faqs/faq.php?id=101&t=3",
+      "publisher": "U.S. Energy Information Administration",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Definitions of power, energy, seasonal capability and net generation.",
+      "limitations": "Definitions are not an asset-level operating record."
+    },
+    {
+      "id": "219-energy-eia-grid",
+      "title": "How electricity is delivered to consumers",
+      "url": "https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php",
+      "publisher": "U.S. Energy Information Administration",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Generation, transmission, distribution and system operation.",
+      "limitations": "General explanation, not a local connection assessment."
+    },
+    {
+      "id": "219-energy-queues",
+      "title": "Queued Up 2026",
+      "url": "https://emp.lbl.gov/queues/",
+      "publisher": "Lawrence Berkeley National Laboratory",
+      "published_date": "2026-06",
+      "inspected_date": "2026-11-30",
+      "scope": "End-2025 interconnection snapshot and study/cost-allocation process.",
+      "limitations": "Landing page inspected; workbook not reproduced. Entries are proposed projects."
+    },
+    {
+      "id": "219-energy-hornsdale-operation",
+      "title": "Hornsdale expansion H1 2023 operations report extract",
+      "url": "https://arena.gov.au/knowledge-bank/neoen-hornsdale-power-reserve-expansion-hprx-operations-report-h12023/",
+      "publisher": "ARENA / Neoen",
+      "published_date": "2023-10-25",
+      "inspected_date": "2026-11-30",
+      "scope": "Operator extract explains inverter headroom and response settings.",
+      "limitations": "Historical reporting interval; not November 2026 availability. Date is page update."
+    },
+    {
+      "id": "219-energy-hornsdale-aer",
+      "title": "AER v Hornsdale Power Reserve Pty Ltd [2022] FCA 738",
+      "url": "https://www.aer.gov.au/publications/reports/compliance/aer-v-hornsdale-power-reserve-pty-ltd-2022-fca-738",
+      "publisher": "Australian Energy Regulator",
+      "published_date": "2022-06-28",
+      "inspected_date": "2026-11-30",
+      "scope": "Regulator summary of a court finding concerning 2019 service offers.",
+      "limitations": "Specific historical breach, not continuing incapacity."
+    },
+    {
+      "id": "219-energy-hinkley-target",
+      "title": "EDF backing An Electric Britain",
+      "url": "https://www.edfenergy.com/media-centre/edf-backing-electric-britain-15bn-investment-planned-2026",
+      "publisher": "EDF",
+      "published_date": "2026-02-20",
+      "inspected_date": "2026-11-30",
+      "scope": "Issuer's Unit 1 operational target of 2030.",
+      "limitations": "A target, not generation, final cost or regulatory permission."
+    },
+    {
+      "id": "219-energy-hinkley-onr",
+      "title": "Hinkley Point C regulatory overview",
+      "url": "https://www.onr.org.uk/our-work/what-we-regulate/new-reactors/construction/hinkley-point-c",
+      "publisher": "Office for Nuclear Regulation",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Licensee identity and staged construction, installation and commissioning permissioning.",
+      "limitations": "Page mixes historical overview wording with dated links; no future permission inferred."
+    },
+    {
+      "id": "219-energy-hinkley-fire",
+      "title": "Hinkley Point C organisations demonstrate fire safety compliance",
+      "url": "https://www.onr.org.uk/news/all-news/2026/11/hinkley-point-c-organisations-demonstrate-fire-safety-compliance-to-onr",
+      "publisher": "Office for Nuclear Regulation",
+      "published_date": "2026-11-16",
+      "inspected_date": "2026-11-30",
+      "scope": "Five MEH alliance organisations complied with fire notices; further trials and monitoring continue.",
+      "limitations": "Construction fire arrangements, not reactor operating acceptance. Page updated November 19."
+    },
+    {
+      "id": "219-energy-hinkley-nao",
+      "title": "Hinkley Point C",
+      "url": "https://www.nao.org.uk/reports/hinkley-point-c/",
+      "publisher": "UK National Audit Office",
+      "published_date": "2017-06-23",
+      "inspected_date": "2026-11-30",
+      "scope": "Independent historical assessment of the deal and consumer risk.",
+      "limitations": "2017 analysis is not a current cost forecast."
+    },
+    {
+      "id": "219-energy-hinkley-finance",
+      "title": "Hinkley Point C: financing and risk-sharing analysis",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2017/06/Hinkley-Point-C.pdf",
+      "publisher": "UK National Audit Office",
+      "published_date": "2017-06-23",
+      "inspected_date": "2026-11-30",
+      "scope": "Paragraphs 1.16–1.17 discuss financing costs and risk allocation.",
+      "limitations": "Historical counterfactual analysis; no contemporary tariff comparison reproduced."
+    },
+    {
+      "id": "219-energy-sitec-service",
+      "title": "Site C comes into full operation",
+      "url": "https://www.bchydro.com/news/press_centre/news_releases/2025/site-c-full-operation.html",
+      "publisher": "BC Hydro",
+      "published_date": "2025-08-09",
+      "inspected_date": "2026-11-30",
+      "scope": "Sixth unit in service, with remaining construction and deficiency work.",
+      "limitations": "Owner milestone; not a complete operating-year reliability series or final closeout."
+    },
+    {
+      "id": "219-energy-sitec-budget",
+      "title": "Province provides update and next steps for Site C",
+      "url": "https://news.gov.bc.ca/releases/2021PREM0014-000342",
+      "publisher": "Government of British Columbia",
+      "published_date": "2021-02-26",
+      "inspected_date": "2026-11-30",
+      "scope": "Historical decision, oversight changes and revised construction programme.",
+      "limitations": "Government rationale is not independent proof of value for money."
+    },
+    {
+      "id": "219-energy-sitec-report",
+      "title": "Site C semi-annual progress report, October 2025–March 2026",
+      "url": "https://www.sitecproject.com/sites/default/files/SiteC-Semi-Annual-Progress-Report-1-Oct2025-Mar2026_0.pdf",
+      "publisher": "BC Hydro",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Executive summary and sections 6.2–6.5 of the exact 103-page owner report: March 31 expenditure, completion forecast, financing and operational transition.",
+      "limitations": "Rounded owner-reported project figures are not final outturn, constant-price comparators or November 2026 actuals. Publication date was not established."
+    },
+    {
+      "id": "219-energy-hybrit-storage",
+      "title": "HYBRIT hydrogen storage pilot results",
+      "url": "https://www.hybritdevelopment.se/en/hybrit-large-scale-storage-of-fossil-free-hydrogen-gas-successfully-proven/",
+      "publisher": "HYBRIT Development",
+      "published_date": "2025-02-27",
+      "inspected_date": "2026-11-30",
+      "scope": "Pilot storage and variable-cost optimisation account.",
+      "limitations": "Issuer's pilot findings, not industrial cost or continuous output acceptance."
+    },
+    {
+      "id": "219-energy-hybrit-extension",
+      "title": "HYBRIT storage pilot extended operation",
+      "url": "https://www.hybritdevelopment.se/en/vattenfall-decision-on-extended-operation-of-hybrits-pilot-facility-for-fossil-free-hydrogen-storage-in-lulea/",
+      "publisher": "HYBRIT Development",
+      "published_date": "2026-02-24",
+      "inspected_date": "2026-11-30",
+      "scope": "Temporary pilot permit extended until 2031; intermittent campaign context.",
+      "limitations": "Not an investment or commissioning decision for the separate industrial demonstration."
+    },
+    {
+      "id": "219-energy-hybrit-audit",
+      "title": "LKAB's transition: planning for a new value chain",
+      "url": "https://www.riksrevisionen.se/en/audits/audit-reports/2025/lkabs-transition---planning-for-a-new-value-chain.html",
+      "publisher": "Swedish National Audit Office",
+      "published_date": "2025-05-19",
+      "inspected_date": "2026-11-30",
+      "scope": "Independent assessment of commercial planning and uncertain electricity/product assumptions.",
+      "limitations": "Historical audit, not evidence that a deferred decision remains unchanged today."
+    },
+    {
+      "id": "219-energy-demand",
+      "title": "Federal demand flexibility",
+      "url": "https://www.energy.gov/cmei/femp/federal-demand-flexibility",
+      "publisher": "U.S. Department of Energy",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Demand response, time-varying pricing and load management.",
+      "limitations": "Federal-site guidance; eligibility and terms require the actual local programme."
+    },
+    {
+      "id": "219-energy-funding",
+      "title": "Infrastructure funding and finance",
+      "url": "https://ppp.worldbank.org/insufficient-funds",
+      "publisher": "World Bank",
+      "published_date": null,
+      "inspected_date": "2026-11-30",
+      "scope": "Distinguishes finance raised initially from funding revenues.",
+      "limitations": "Historical aggregate estimates not used as current measurements."
+    }
+  ],
+  "articles": [
+    {
+      "id": "219-energy-buying-dependable-service",
+      "slug": "219-energy-buying-dependable-service",
+      "kind": "guide",
+      "title": "Buying dependable energy rather than a nameplate",
+      "summary": "The useful purchase is an electricity service at a particular place and time. Compare its construction, connection, operation, recovery and payment obligations before comparing the equipment that supplies it.",
+      "sections": [
+        {
+          "heading": "Write the service requirement before comparing suppliers",
+          "paragraphs": [
+            "Begin with a practical question: what must continue working, for how long, and under which conditions? A cold store protecting food, a passenger railway returning people home and a factory protecting a production batch do not necessarily need the same electricity arrangement. They may have different tolerances for a brief interruption, different opportunities to postpone activity and different ways to recover. A comparison that ignores these distinctions can produce a precise price for the wrong service. The first document should therefore be a description of the task and its acceptable interruption, not a preferred technology.",
+            "An example makes the boundary visible. Suppose an illustrative workshop needs 4 MW for a three-hour evening shift. Multiplication gives 12 MWh at its chosen connection before additional losses or reserves. This is arithmetic, not an engineering design or a measurement of any named project. A supplier still has to explain whether the power is available throughout the shift, whether the workshop can restart safely after a break, and whether another obligation can take priority. The calculation is useful because it exposes missing questions rather than answering them by assumption.",
+            "EIA's distinction between generating capacity and accumulated generation supplies the basic vocabulary. FTFN's proposed service description adds the customer's location, time window and recovery requirement. Keep this description unchanged while testing alternatives. If one proposal serves fewer hours, excludes difficult weather or assumes that workers change shifts, show that difference explicitly. It may be a sensible bargain, but it is not the same purchase. A reader should be able to identify the concession without decoding a technical appendix."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity"
+          ]
+        },
+        {
+          "heading": "Count the connection as part of the product",
+          "paragraphs": [
+            "Electricity must reach the user through an operable network. A completed machine can therefore coexist with an unfinished service. The remaining task might be a transformer, a protection setting, a transmission upgrade or a tested connection. The ownership boundary matters because the company building the machine may not control the delayed part. Ask for a sequence of responsibilities: who specifies the interface, who pays for the upgrade, who accepts the test, and who authorizes routine operation. This turns a vague reference to grid readiness into a set of inspectable obligations.",
+            "Berkeley Lab explains that interconnection studies identify system effects and allocate necessary upgrade costs. Its queue statistics describe development proposals, not electricity already available. For a particular customer, an executed agreement still needs to be read alongside the construction and commissioning sequence. An agreement can establish responsibility without establishing that work has finished. Conversely, a withdrawal from a queue need not mean that a technology is physically incapable. Commercial choices, competing sites and revised demand can all change the proposal without yielding a universal engineering verdict.",
+            "Consider two hypothetical offers with identical equipment prices. One includes a completed connection, while the other excludes a network contribution that has not yet been determined. They cannot be compared simply by dividing their advertised capital costs by capacity. Record the unresolved contribution as missing, not zero. A sensitivity can show several explicitly assumed contributions, but it must not disguise those assumptions as quotations. The same discipline applies to an industrial customer's own internal distribution equipment, which may sit outside the utility's work package."
+          ],
+          "source_ids": [
+            "219-energy-eia-grid",
+            "219-energy-queues"
+          ]
+        },
+        {
+          "heading": "Separate equipment capability from a service commitment",
+          "paragraphs": [
+            "A useful asset can perform several functions, but not necessarily all of them simultaneously. A storage unit may sell energy, reserve response capability and support network operation. The reader's question is which physical margin remains when these commitments overlap. A brochure rating gives little help if the operating schedule uses the same margin twice. The relevant account is therefore a service stack with priorities, not a list of capabilities added together. It should identify the controlling instruction and what happens when commitments conflict.",
+            "Hornsdale illustrates the need for this distinction. The historical operator report extract discusses headroom, while the regulator's separate court summary concerns a mismatch between service offers and capability during a defined 2019 period. Neither record is a November 2026 availability assessment. Their value here is methodological: a purchase needs evidence that settings, telemetry and obligations agree. Do not erase the historical breach because later work succeeded, or treat the breach as proof that every later service failed.",
+            "For an illustrative procurement, require a stated response window, an energy envelope, a recharge condition and a rule for competing calls. Then ask how readiness is measured during quiet periods when the service is not dispatched. Low annual energy output can be compatible with a valuable standby function, but standby value is not automatically proven by remaining idle. A contractual promise needs a test that could fail. That test should be intelligible to the buyer and connected to a remedy, rather than buried in a promotional description."
+          ],
+          "source_ids": [
+            "219-energy-hornsdale-operation",
+            "219-energy-hornsdale-aer"
+          ]
+        },
+        {
+          "heading": "Build a cost account with separate columns",
+          "paragraphs": [
+            "Start with construction expenditure, then add connection work, routine operation, maintenance, replacement, financing and end-of-life obligations where they belong. State the currency, price basis and period for every numerical comparison. A historical estimate in constant prices is not interchangeable with a later cash total. A supplier's price is not necessarily society's total cost, and a public subsidy is not evidence that the subsidized resource consumes no resources. Keeping these columns separate is more informative than forcing every concern into a single headline figure.",
+            "A simple invented example helps. Asset A costs 100 illustrative currency units initially and 4 each year to maintain. Asset B costs 80 initially and 8 each year. Over ten years, with no discounting, replacement, residual value, taxes or inflation, their included totals are 140 and 160. These deliberately incomplete assumptions show why the lower purchase price need not produce the lower included total. They do not identify the better real investment. Change the period or introduce a replacement and the comparison may change again.",
+            "Also separate who advances money from who ultimately pays. The World Bank's funding-and-finance distinction is useful because a loan can solve an immediate cash constraint without removing repayment obligations. A tariff, tax allocation or contracted payment must support those obligations later. A reader evaluating public value should ask which users and taxpayers carry the payment, when it arrives, and whether it depends on a service actually being delivered. A cheaper financing rate can be important without settling every question about risk or distribution."
+          ],
+          "source_ids": [
+            "219-energy-funding",
+            "219-energy-hinkley-finance"
+          ]
+        },
+        {
+          "heading": "Treat schedule as a service variable",
+          "paragraphs": [
+            "A promised future resource cannot serve a present shortage. That observation does not justify abandoning every long construction programme; it requires an explicit bridge between current needs and future delivery. Show what supplies the service during construction, which temporary arrangements can end when the project opens, and what persists if opening is late. The comparison should include the cost and practical availability of that bridge. Otherwise a long-term project can look inexpensive partly because the work of getting to its start date has disappeared from the account.",
+            "EDF's February 2026 statement organizes Hinkley Point C around a 2030 Unit 1 operational target. A target is different from the regulator's staged permissioning. Those two records answer different questions: the owner's intended delivery programme and the conditions for proceeding safely. Readers should not interpret an installation permission as electricity sold, or a successful construction correction as reactor acceptance. Equally, a schedule revision does not by itself establish the final cost of the completed station.",
+            "Test an illustrative delayed-opening case without pretending to forecast it. Keep the underlying service demand constant, extend the bridge arrangement by one period and show the additional included payments. Then identify what cannot be priced from the available record, such as unavailable replacement supply or a lost production opportunity. Do not fill that gap with an arbitrary value and call the result an audit. The useful outcome may be a clear statement that an important exposure remains unquantified, together with the document needed to resolve it."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-target",
+            "219-energy-hinkley-onr"
+          ]
+        },
+        {
+          "heading": "Make maintenance and recovery visible",
+          "paragraphs": [
+            "Dependability is maintained through repeated work. Inspection, spare parts, trained crews, software configuration and planned outages support a service after its opening ceremony. These obligations deserve names and budgets. A customer should know who receives an alarm, who can isolate equipment, what stock is available and how restoration is coordinated. An operating account that only reports successful output leaves out the part of the system that manages unsuccessful intervals. That omission can make two apparently similar services difficult to distinguish.",
+            "Site C's owner announced all six units in service in August 2025 while also describing remaining construction and deficiency work. The distinction is normal but important: an asset can enter use before every project obligation is closed. FTFN's extension of the case asks how the construction account hands over to the recurring service account. It does not turn an opening announcement into a measured annual reliability result, nor does it presume that all remaining work prevents useful generation.",
+            "Compare interruption frequency, total unavailable time and recovery time separately. Two synthetic services could each lose four hours in a month, with one experiencing a single four-hour interruption and the other four one-hour interruptions. Their arithmetic availability would match for the same observation window, but the consequences for a batch process or a passenger trip could differ. The appropriate metric depends on the task. A useful report therefore describes events and exclusions, not just a flattering percentage that hides how the percentage was constructed."
+          ],
+          "source_ids": [
+            "219-energy-sitec-service",
+            "219-energy-sitec-report"
+          ]
+        },
+        {
+          "heading": "Ask whether the user can move demand",
+          "paragraphs": [
+            "Flexibility can reduce the supply challenge when a task can safely move to another time. It can also impose costs on the person doing the moving. A workshop may need another shift, a household may need different equipment, and a production line may need storage between stages. Begin by identifying the specific activity that can change and the limits that protect its purpose. Do not describe an involuntary interruption as a voluntary service simply because the electricity demand fell.",
+            "DOE's demand-flexibility guidance distinguishes load reduction, shifting and time-varying prices. FTFN's comparison adds a distribution question: who has the practical ability to respond? A customer with automated controls and spare storage may have more options than someone with a fixed work schedule or an essential continuous load. A programme that rewards flexibility can still leave some users exposed to high-price periods. This is a reason to examine eligibility and safeguards, not evidence that flexibility is inherently unfair or universally available.",
+            "In a stated hypothetical case, moving a non-urgent process from one interval to another does not necessarily reduce its total energy. It changes when the energy is required. Check whether the later interval remains available and whether many users receive the same signal. Also identify rebound demand, monitoring obligations and any penalty for not responding. A credible comparison includes the user's equipment and participation costs alongside the system's expected benefit. Otherwise the apparent saving may partly be an unreported transfer of work."
+          ],
+          "source_ids": [
+            "219-energy-demand"
+          ]
+        },
+        {
+          "heading": "Follow industrial energy into the final product",
+          "paragraphs": [
+            "Industrial electrification changes more than a fuel label. A process may need a qualified input at a steady rate, while electricity prices and availability vary. Intermediate storage can separate the timing of electricity use from the timing of production, but it introduces its own equipment, losses, safety duties and maintenance. The appropriate denominator is the useful accepted product, not merely electricity consumed or an intermediate material produced. Rejected output and interrupted production matter when deciding whether the whole chain works.",
+            "HYBRIT's hydrogen-storage pilot is evidence about a bounded part of such a chain. Its owner describes intermittent campaigns and an extended pilot permit. Sweden's audit office separately examined commercial planning for LKAB's proposed transition and the sensitivity of important assumptions. These records should not be merged into a statement that an entire industrial operation is commissioned or profitable. They help identify different remaining questions: technical integration, commercial commitments and the capacity to deliver accepted output repeatedly.",
+            "Imagine a synthetic factory that can buy cheap electricity overnight but needs material throughout the day. A storage buffer might help, provided its usable inventory, refill rate and maintenance plan cover the chosen production schedule. A large storage volume alone does not prove that condition. Draw the sequence from electricity to intermediate input to finished product, then mark where a failure stops delivery. The resulting map makes it easier to ask whether a proposed saving survives the costs of the additional equipment and its operating responsibilities."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-storage",
+            "219-energy-hybrit-extension",
+            "219-energy-hybrit-audit"
+          ]
+        },
+        {
+          "heading": "Distinguish a correction from complete assurance",
+          "paragraphs": [
+            "Public reporting is most useful when it records both a problem and the bounded response. A regulator can confirm that a particular notice has been satisfied without certifying every aspect of a project. An owner can report a successful test without proving performance in all seasons. These are meaningful advances, but their scope should remain attached to the claim. Readers should be able to tell what changed, which earlier limitation remains and who made the determination.",
+            "ONR's November 2026 Hinkley notice-compliance account provides a concrete example: construction fire-safety improvements and continuing trials are not an authorization to generate power. The proper update preserves that distinction. It neither ignores the correction nor inflates it into a universal clean bill of health. This approach also protects the historical record. A later improvement should be visible alongside the earlier problem so that readers can understand how oversight affected the work.",
+            "Use the same discipline for a cost revision. Identify the previous estimate, the new scope and the reason the numbers differ before calculating a percentage change. If a report excludes financing or includes additional assets, say so. A comparison can remain useful with an unavailable figure if it explains why the missing item matters. False completeness is more damaging than a clearly bounded account, because it invites readers to make decisions using a total that quietly omits an essential obligation."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-fire",
+            "219-energy-sitec-budget"
+          ]
+        },
+        {
+          "heading": "Make the final comparison conditional and reproducible",
+          "paragraphs": [
+            "A defensible conclusion identifies the service, the alternatives, the observed evidence and the assumptions that still drive the result. It should explain what would change the conclusion. For example, an option may be attractive only if a connection is delivered by a stated date, if the customer can shift a process, or if a maintenance arrangement is funded. Stating those conditions makes the conclusion more useful, not less decisive. It gives a future reader something concrete to check when circumstances change.",
+            "Keep three layers visible. The first is the original source record, with publication and observation dates. The second is the transformation or comparison, with units, exclusions and arithmetic. The third is FTFN's interpretation of what the record means for the service. A new source can change the interpretation without requiring the old record to be overwritten. A reader should also be able to disagree with a stated assumption while retaining the reproduced observations.",
+            "The aim is not a universal ranking of batteries, dams, nuclear plants and industrial buffers. Those assets can serve different tasks and can complement one another. The useful result is a complete account of a defined service and its burdens: what is delivered, where, when, by whom, at whose expense and with what recovery arrangement. When these questions are answered, an equipment label becomes part of the explanation rather than a substitute for it. That is the standard against which the comparisons and revised cases in this edition should be read."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity",
+            "219-energy-funding",
+            "219-energy-hinkley-nao"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Define the task and observation window before comparing equipment.",
+        "Keep construction, connection, recurring service and payment obligations visible.",
+        "A bounded correction, pilot or permission does not certify an entire operating system."
+      ],
+      "limits": "This is an analytical purchasing framework, not engineering design, investment advice or a project certification. Numerical examples are synthetic. Named evidence retains its own historical period and issuer or regulator scope.",
+      "next_evidence": "Comparable service-level operating intervals, complete cost boundaries and exact contractual responsibilities would support a firmer comparison of particular alternatives.",
+      "related_slugs": [
+        "219-energy-storage-and-demand",
+        "219-energy-price-and-service",
+        "219-energy-who-pays-for-delay"
+      ]
+    },
+    {
+      "id": "219-energy-storage-and-demand",
+      "slug": "219-energy-storage-and-demand",
+      "kind": "comparison",
+      "title": "Storage or flexible demand: compare the same difficult hours",
+      "summary": "Storage changes when electricity is supplied; flexible demand changes when a task needs it. Compare both against the same task, including the work and risk transferred to the customer.",
+      "sections": [
+        {
+          "heading": "Start with a common service window",
+          "paragraphs": [
+            "The comparison is a defined evening requirement at one connection, not the general merits of two technologies. Suppose a fictional workshop needs a task completed by midnight and would normally operate during an expensive early-evening interval. One proposal stores electricity beforehand. Another moves the task later. Both might reduce demand during the original interval, but only if their respective constraints are satisfied. State the task's deadline, energy requirement and allowable interruption before estimating either option. Those conditions form the common comparison boundary.",
+            "Storage requires a usable energy inventory and a discharge rate sufficient for the task. Flexible demand requires a later opportunity to do the work, or a genuinely avoidable task. Neither condition follows from a broad label. The storage provider must explain how inventory is restored and whether other commitments take priority. The workshop must explain whether later staffing, noise restrictions, delivery deadlines or equipment limits permit the shift. An annual electricity total does not resolve these questions because the difficulty occurs within particular hours.",
+            "A useful side-by-side record therefore contains the same location, deadline and required output. List the constraints beside each proposal rather than hiding them in a common footnote. If one option fails the deadline, it has not met the original task even if its energy is cheaper. The deadline itself can be reconsidered, but that creates a different service specification. This distinction prevents an apparent technical saving from becoming an unexplained reduction in what the user receives."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity",
+            "219-energy-demand"
+          ]
+        },
+        {
+          "heading": "Expose the extra work each option requires",
+          "paragraphs": [
+            "For storage, include charging access, conversion losses where established, maintenance, reserve requirements and replacement obligations. For a demand shift, include scheduling, control equipment, changed labor arrangements and any buffer inventory needed between production stages. These are categories to investigate, not claims that every implementation has the same cost. The point is to make each proposal's dependencies visible. A comparison that counts the battery hardware but treats the customer's time as free has chosen an uneven boundary.",
+            "Consider an invented ten-unit task that can be completed later without changing staffing or other costs. In that narrow case, moving the task may require very little additional equipment. Now change one assumption: the later shift needs a second crew. The result changes even though the electricity requirement does not. Conversely, a storage option may be more useful if it can also support a task that cannot move. Any additional service must be allocated honestly rather than credited in full to several buyers.",
+            "Read the actual programme terms. A payment for reducing demand can depend on a baseline, event notice, measured response and penalties. A storage contract can reserve capacity for another service. FTFN does not infer these terms from a generic programme description. DOE's guidance supplies the categories; the customer's agreement supplies the enforceable detail. The relevant question is whether the customer can consistently perform the promised response under the conditions that trigger it."
+          ],
+          "source_ids": [
+            "219-energy-demand",
+            "219-energy-hornsdale-operation"
+          ]
+        },
+        {
+          "heading": "Compare outcomes without pretending the options are interchangeable",
+          "paragraphs": [
+            "Measure the useful task completed, the peak requirement avoided and the total included cost over a stated period. Keep energy savings separate from time shifting. A successful shift may use the same energy at another hour. Storage may consume additional energy while still serving a valuable timing function. Neither observation establishes the overall environmental result without the relevant supply and operating evidence. Avoid turning a single bill reduction into a conclusion about the entire system.",
+            "Test failure conditions explicitly. What if the later slot is unavailable? What if the storage inventory is low? What if a worker cannot accept the changed schedule? The best option for one customer can be inappropriate for another because their fallback arrangements differ. A synthetic sensitivity can vary these assumptions, but it should not claim a measured probability of failure. Where there is no operating record, label the comparison conditional and identify the record that would resolve it.",
+            "The result may be a combination rather than a winner. A workshop could move some tasks and reserve storage for a smaller non-deferrable requirement. That combination needs its own complete account; it should not inherit every advertised benefit of its components. The decision becomes clearer when the reader can see exactly which hours are covered, what work has moved and who responds when the arrangement fails. The purpose of the comparison is to preserve the service while making its obligations understandable."
+          ],
+          "source_ids": [
+            "219-energy-eia-grid",
+            "219-energy-hornsdale-aer"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Use the same task, deadline and connection for both options.",
+        "Include customer-side work and fallback arrangements.",
+        "Time shifting is not necessarily an energy saving."
+      ],
+      "limits": "Synthetic workshop examples illustrate comparison boundaries. No named project's prices or performance are ranked.",
+      "next_evidence": "Actual interval demand, programme terms, storage operating limits and customer participation costs.",
+      "related_slugs": [
+        "219-energy-buying-dependable-service",
+        "219-energy-can-demand-shift"
+      ],
+      "comparison_boundary": {
+        "service": "Complete the same fictional workshop task within its stated deadline.",
+        "geography": "One hypothetical customer connection; no cross-country asset ranking.",
+        "period": "A specified difficult interval and the following recharge or shifted-work window.",
+        "cost_scope": "Equipment, participation, staffing, maintenance and fallback categories; no real price quotation.",
+        "evidence": "EIA definitions, DOE programme guidance and bounded Hornsdale operating context.",
+        "exclusions": "No measured saving, emissions result, tariff recommendation or engineering design."
+      }
+    },
+    {
+      "id": "219-energy-price-and-service",
+      "slug": "219-energy-price-and-service",
+      "kind": "comparison",
+      "title": "A low energy price and a dependable supply are different purchases",
+      "summary": "A price per unit of energy becomes meaningful only after location, timing, delivery and interruption conditions are aligned. The comparison is between service contracts, not slogans about cheap technologies.",
+      "sections": [
+        {
+          "heading": "Identify what the quoted number purchases",
+          "paragraphs": [
+            "A price for energy can describe electricity generated at a plant, delivered at a connection, sold during a market interval or bundled with additional obligations. Those are different transactions. Before comparing two prices, write down the unit, currency, price year, observation period and delivery point. Then identify whether the figure is an observed payment, a contract term, an estimate or an analytical average. A precise number can still be unsuitable for the question if its boundary differs from the service the reader wants.",
+            "Imagine two fictional quotations in the same currency and year. The first sells whatever a plant produces when it produces it. The second promises a stated delivery profile to a customer. Even if the first price is lower, the customer may need additional arrangements to cover the rest of the profile. That does not make the first product misleading. It means its price should be compared with the same product, or supplemented with the cost and availability of the missing service.",
+            "Do not assume the supplement is either free or prohibitively expensive. Its significance depends on the receiving system, the customer's flexibility and the time pattern of the resource. If the necessary information is absent, show the price comparison as incomplete. An honest missing field is more informative than a manufactured all-in number. The objective is to establish the boundaries that make a comparison possible, not to select a favored technology before those boundaries are known."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity",
+            "219-energy-eia-grid"
+          ]
+        },
+        {
+          "heading": "Separate the customer's bill from the resource account",
+          "paragraphs": [
+            "The customer's payment can include network charges, capacity-related charges, taxes, subsidies and other components in addition to energy. Some costs may be collected elsewhere. A resource account instead asks what real equipment, labor and materials are required. These perspectives overlap but answer different questions. A policy can lower a customer's bill by moving a payment to a public budget without removing the underlying resource requirement. Conversely, a valuable system improvement may not immediately appear as a lower bill for every customer.",
+            "Financing adds another boundary. Money raised during construction is not the same as the revenue that repays it. The historical Hinkley financing analysis illustrates how allocating risk can affect required returns. It does not supply a current universal financing rate or a price for every nuclear project. The useful analytical question is who bears a delay, overrun or underperformance and how that responsibility affects the payment. A low rate cannot be evaluated without understanding the accompanying public or private exposure.",
+            "Use a small reconciliation rather than a composite score. Begin with the customer's quoted payment, identify included services, then list relevant payments or obligations outside it. State whether each exclusion is known, estimated or unavailable. This approach permits a reader to understand why two apparently contradictory cost claims can both be accurate within different boundaries. It also makes disagreement productive: the parties can identify a missing category instead of arguing over an unexplained headline."
+          ],
+          "source_ids": [
+            "219-energy-funding",
+            "219-energy-hinkley-finance"
+          ]
+        },
+        {
+          "heading": "Compare a defined delivery profile and its exceptions",
+          "paragraphs": [
+            "For a practical comparison, specify the hours, location, allowed interruption and recovery arrangement. Ask each proposal to meet that profile using its own combination of equipment and contracts. Then compare included costs over the same horizon, with replacement and residual value treated consistently. If a proposal offers a different level of service, present that difference directly. Do not conceal it by dividing both proposals by annual energy and treating the resulting ratios as equivalent.",
+            "An illustrative sensitivity might compare a short operating horizon with a longer one. A higher initial cost can be offset by lower recurring cost, but the result depends on the chosen horizon and the assumptions. Add a delayed start or replacement event separately so readers can see why the answer changes. There is no need to invent a market forecast to teach this logic. Clearly labeled assumptions and reproducible arithmetic provide a useful comparison without pretending to be an investment recommendation.",
+            "A final judgment should state its conditions in ordinary language. For example: this offer covers the specified window only if the connection is ready and the customer can accept the stated interruption rule. The reader can then test that condition against future evidence. The strongest comparison is not necessarily the one with the most decimal places. It is the one that makes the promised service, the excluded obligations and the remaining uncertainty visible enough to challenge."
+          ],
+          "source_ids": [
+            "219-energy-queues",
+            "219-energy-demand"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Compare prices for equivalent delivery boundaries.",
+        "A lower bill does not prove lower total resource cost.",
+        "Show exclusions and conditional obligations beside the result."
+      ],
+      "limits": "No real tariff, levelized-cost estimate or investment is ranked. Examples are analytical, with no market forecasts.",
+      "next_evidence": "Matched contract scopes, currency and price-year reconciliation, and complete service costs.",
+      "related_slugs": [
+        "219-energy-buying-dependable-service",
+        "219-energy-cost-boundary-question"
+      ],
+      "comparison_boundary": {
+        "service": "Electricity delivered to a specified point over an agreed profile.",
+        "geography": "Contract-bound comparison, not a technology ranking across jurisdictions.",
+        "period": "Common delivery horizon and currency/price-year basis must be established.",
+        "cost_scope": "Quoted energy price separated from connection, network, financing and other obligations.",
+        "evidence": "Official definitions and historical financing analysis; synthetic sensitivities.",
+        "exclusions": "No current market-price series, investment recommendation or universal least-cost claim."
+      }
+    },
+    {
+      "id": "219-energy-build-or-recover",
+      "slug": "219-energy-build-or-recover",
+      "kind": "comparison",
+      "title": "New capacity or better recovery: two ways to improve a service",
+      "summary": "Additional supply and faster restoration address different failure patterns. Compare them against the customer's actual interruption problem before assuming that more equipment is the only useful investment.",
+      "sections": [
+        {
+          "heading": "Diagnose the problem the customer experiences",
+          "paragraphs": [
+            "A customer may lose service because supply is insufficient, because a network component fails or because restoration takes too long after a fault. These problems can overlap, but they do not have identical remedies. Adding generation does not automatically repair a local connection. Improving repair arrangements does not automatically cover a prolonged shortage. The comparison should therefore begin with an event account: what stopped working, which customers were affected, how long the interruption lasted and what restored it.",
+            "For a synthetic example, consider two systems observed over the same month. One experiences a single long interruption caused by unavailable replacement equipment. The other experiences several brief interruptions while maintaining adequate total energy supply. They can have similar unavailable hours and very different practical consequences. A new supply resource might be useful in one scenario, while better protection, spares or operating procedures matter more in another. The example is not a diagnosis of any named utility.",
+            "The evidence required is correspondingly specific. Annual generation totals do not identify the cause of a local outage. An opening announcement does not establish restoration capability. Ask for event definitions, exclusions and the service area before interpreting a reliability indicator. If a report omits major events or reports only an average, retain that boundary. The omitted cases may be precisely the ones that matter to a customer whose task cannot tolerate a long interruption."
+          ],
+          "source_ids": [
+            "219-energy-eia-grid",
+            "219-energy-sitec-service"
+          ]
+        },
+        {
+          "heading": "Compare complete interventions rather than equipment categories",
+          "paragraphs": [
+            "A new-capacity proposal needs a connection, operating staff, maintenance and a dispatch arrangement. A recovery proposal might need spare equipment, trained crews, communications and rehearsed responsibilities. Both consume resources, and both need evidence that they address the identified problem. The relevant cost denominator is an improvement in the defined service, not the number of assets purchased. A larger capital programme can be justified, but its size is not evidence of effectiveness.",
+            "An illustrative recovery intervention could reduce the time needed to replace one component, provided the spare is compatible and a qualified crew can use it. The same spare provides little benefit if access to the site remains blocked. This shows why the intervention boundary must include its dependencies. Similarly, an additional generator may not help a customer behind a failed distribution connection. A service map should show the path from each intervention to the customer outcome and identify the assumptions along that path.",
+            "Accountability is part of the comparison. Who owns the spare, who maintains it, and who can authorize its deployment? Who verifies that the new capacity is actually available during the critical interval? Historical Hornsdale records remind readers that capability and an offered service can diverge. The lesson is not that one intervention is superior, but that readiness must be demonstrated against the promise. A plan that names equipment but leaves operational responsibility unresolved is not a complete intervention."
+          ],
+          "source_ids": [
+            "219-energy-hornsdale-aer",
+            "219-energy-hornsdale-operation"
+          ]
+        },
+        {
+          "heading": "Keep prevention, restoration and consequences separate",
+          "paragraphs": [
+            "Prevention reduces the chance of a particular event. Restoration reduces its duration after it happens. A fallback reduces the harm while the main service is unavailable. These effects should be reported separately before any combined assessment. A household, railway and industrial process can value them differently. Avoid assuming that a percentage reduction in unavailable hours translates into the same percentage reduction in harm. The timing and sequence of interruptions can matter as much as their sum.",
+            "A useful evaluation compares the original event pattern with an observed later pattern under a defined method, while recognizing changes in weather, demand and network configuration. Before that evidence exists, a proposed improvement remains a conditional expectation. Simulations can be informative if their inputs and validation are disclosed; they should not be labeled measured outcomes. Where a regulator confirms a specific correction, retain its precise scope rather than treating it as proof that the whole system is now dependable.",
+            "The conclusion can support a portfolio of measures. Some additional supply, targeted network work and improved restoration may jointly address a customer's needs. Each component still requires a reason for inclusion and a responsible party. The practical question is which remaining interruption mechanism is left uncovered. That question gives readers a better understanding of service quality than a contest between impressive construction and less visible maintenance work. Both should be judged by what they enable the customer to keep doing."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-fire",
+            "219-energy-demand"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Diagnose interruption causes before selecting an intervention.",
+        "Prevention, restoration and fallback reduce different risks.",
+        "Readiness requires responsible people as well as equipment."
+      ],
+      "limits": "This is a comparison framework with synthetic event examples, not a diagnosis or reliability claim for a named network.",
+      "next_evidence": "Comparable event logs and intervention-specific operating evidence with exclusions and service boundaries.",
+      "related_slugs": [
+        "219-energy-buying-dependable-service",
+        "219-energy-availability-question"
+      ],
+      "comparison_boundary": {
+        "service": "Reduce interruptions to a defined customer task.",
+        "geography": "A specified service area would be required for an empirical comparison.",
+        "period": "Matched event windows; examples use synthetic interruption sequences.",
+        "cost_scope": "New supply and connection versus spares, repair capability and fallback obligations.",
+        "evidence": "Official delivery context and bounded project/regulator records.",
+        "exclusions": "No asset-specific reliability diagnosis, modeled failure probability or valuation of harm."
+      }
+    },
+    {
+      "id": "219-energy-can-demand-shift",
+      "slug": "219-energy-can-demand-shift",
+      "kind": "answer",
+      "title": "Does shifting electricity use mean using less energy?",
+      "summary": "No. Moving a task to another hour can leave its energy requirement unchanged. The benefit may be that the new hour is easier or less expensive to supply, rather than that the task consumes fewer units. Reducing a task and moving it are different actions, and a report should say which occurred.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "No. Moving a task to another hour can leave its energy requirement unchanged. The benefit may be that the new hour is easier or less expensive to supply, rather than that the task consumes fewer units. Reducing a task and moving it are different actions, and a report should say which occurred.",
+            "Imagine an explicitly synthetic process needing 6 MWh. Running it later still requires 6 MWh under the example's unchanged assumptions. Additional storage or a changed process could alter that total, but those effects must be specified rather than presumed. The user may also incur different staffing or equipment costs even if the energy is unchanged.",
+            "A sound comparison identifies the task's deadline, the hours available and the cost of participating. It also checks what happens if the later slot is unavailable or many customers move together. DOE's guidance describes flexibility programmes; the actual programme agreement determines eligibility and payment. A lower bill is evidence about the bill, not automatically a measured reduction in energy, emissions or system cost."
+          ],
+          "source_ids": [
+            "219-energy-demand"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No. Moving a task to another hour can leave its energy requirement unchanged. The benefit may be that the new hour is easier or less expensive to supply, rather than that the task consumes fewer units. Reducing a task and moving it are different actions, and a report should say which occurred."
+      ],
+      "limits": "Explanatory context; any numerical example is synthetic, not a measured project outcome.",
+      "next_evidence": "The exact service definition and underlying operating or cost record for the proposed comparison.",
+      "related_slugs": [
+        "219-energy-storage-and-demand"
+      ]
+    },
+    {
+      "id": "219-energy-cost-boundary-question",
+      "slug": "219-energy-cost-boundary-question",
+      "kind": "answer",
+      "title": "Why is the cheapest equipment not necessarily the cheapest service?",
+      "summary": "Because the equipment price can exclude connection, recurring operation, maintenance, replacement and recovery. The useful comparison holds the service constant and includes the obligations needed to deliver it over a stated period. It does not assume that every excluded item is large, only that an unknown item is not zero.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "Because the equipment price can exclude connection, recurring operation, maintenance, replacement and recovery. The useful comparison holds the service constant and includes the obligations needed to deliver it over a stated period. It does not assume that every excluded item is large, only that an unknown item is not zero.",
+            "For illustration, a fictional purchase of 50 currency units with 5 each year of included upkeep costs 75 over five years before discounting and other exclusions. Another purchase of 60 with 2 each year totals 70 on the same narrow basis. These invented numbers teach the boundary; they are not prices for real technologies or an investment recommendation.",
+            "A reader should ask for currency, price year, horizon and residual value, then check who pays costs outside the supplier's quotation. Financing provides money initially; funding provides the revenues that support repayment. A subsidy can change the payer without erasing the resource cost. If an important category is unavailable, report the comparison as conditional rather than manufacture an all-in total."
+          ],
+          "source_ids": [
+            "219-energy-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Because the equipment price can exclude connection, recurring operation, maintenance, replacement and recovery. The useful comparison holds the service constant and includes the obligations needed to deliver it over a stated period. It does not assume that every excluded item is large, only that an unknown item is not zero."
+      ],
+      "limits": "Explanatory context; any numerical example is synthetic, not a measured project outcome.",
+      "next_evidence": "The exact service definition and underlying operating or cost record for the proposed comparison.",
+      "related_slugs": [
+        "219-energy-price-and-service"
+      ]
+    },
+    {
+      "id": "219-energy-capacity-question",
+      "slug": "219-energy-capacity-question",
+      "kind": "answer",
+      "title": "Can I compare megawatts directly with megawatt-hours?",
+      "summary": "No. Megawatts describe a rate of power; megawatt-hours describe energy accumulated over time. A service requirement needs both a rate and a duration. EIA's definitions distinguish these measures and also distinguish nameplate ratings from capability under specified operating conditions.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "No. Megawatts describe a rate of power; megawatt-hours describe energy accumulated over time. A service requirement needs both a rate and a duration. EIA's definitions distinguish these measures and also distinguish nameplate ratings from capability under specified operating conditions.",
+            "An illustrative 3 MW requirement lasting two hours corresponds to 6 MWh before any extra losses or reserves in the example. That multiplication does not demonstrate that a proposed asset can supply the full interval. The asset may have operating limits, competing commitments or a need to recharge. The receiving connection also has to work.",
+            "For a real comparison, state the required delivery point, time window and acceptable interruption. Ask for evidence of usable energy and output under those conditions. Annual generation can be useful for a different question, but it cannot by itself establish performance during one demanding evening. Keep the arithmetic visible while resisting the temptation to treat a correct unit conversion as a complete engineering or dependability assessment."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No. Megawatts describe a rate of power; megawatt-hours describe energy accumulated over time. A service requirement needs both a rate and a duration. EIA's definitions distinguish these measures and also distinguish nameplate ratings from capability under specified operating conditions."
+      ],
+      "limits": "Explanatory context; any numerical example is synthetic, not a measured project outcome.",
+      "next_evidence": "The exact service definition and underlying operating or cost record for the proposed comparison.",
+      "related_slugs": [
+        "219-energy-buying-dependable-service"
+      ]
+    },
+    {
+      "id": "219-energy-opening-question",
+      "slug": "219-energy-opening-question",
+      "kind": "answer",
+      "title": "Does an opening announcement settle the operating account?",
+      "summary": "No. It establishes the milestone described by the issuing organization, not every subsequent outcome. A project can enter service while remaining construction, commercial closeout or deficiency work continues. The operating account then needs its own observation window, output definitions and responsibility for maintenance.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "No. It establishes the milestone described by the issuing organization, not every subsequent outcome. A project can enter service while remaining construction, commercial closeout or deficiency work continues. The operating account then needs its own observation window, output definitions and responsibility for maintenance.",
+            "Site C's August 2025 owner announcement illustrates this distinction by identifying all six units in service alongside remaining work. The milestone is meaningful and should not be ignored. It also should not be expanded into an independently measured annual reliability series or a final whole-life cost.",
+            "A useful next report would separate accepted assets, actual service intervals, planned and unplanned interruptions, and outstanding obligations. Readers should preserve the earlier construction history because it explains how the asset reached operation. The appropriate update is additive: what is now delivering service, what evidence supports that statement and what still needs to be completed or measured. Neither celebratory language nor skepticism is a substitute for that bounded account."
+          ],
+          "source_ids": [
+            "219-energy-sitec-service",
+            "219-energy-sitec-report"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No. It establishes the milestone described by the issuing organization, not every subsequent outcome. A project can enter service while remaining construction, commercial closeout or deficiency work continues. The operating account then needs its own observation window, output definitions and responsibility for maintenance."
+      ],
+      "limits": "Explanatory context; any numerical example is synthetic, not a measured project outcome.",
+      "next_evidence": "The exact service definition and underlying operating or cost record for the proposed comparison.",
+      "related_slugs": [
+        "219-energy-sitec-handover"
+      ]
+    },
+    {
+      "id": "219-energy-availability-question",
+      "slug": "219-energy-availability-question",
+      "kind": "answer",
+      "title": "Why can identical availability percentages hide different experiences?",
+      "summary": "Because a percentage compresses an event sequence. Two services can have the same total unavailable time within the same window while differing in interruption frequency, timing and recovery. Those differences can matter greatly to the task that depends on the service.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "Because a percentage compresses an event sequence. Two services can have the same total unavailable time within the same window while differing in interruption frequency, timing and recovery. Those differences can matter greatly to the task that depends on the service.",
+            "Imagine a synthetic 100-hour window with four unavailable hours. One system loses all four hours at once; another loses one hour on four occasions. Both have 96 percent arithmetic availability under this deliberately simple definition. A batch process may be disrupted differently by the two patterns. No measured project performance is asserted by the example.",
+            "Ask whether planned maintenance, major events and partial service are included, and whether the denominator is elapsed time, scheduled service or something else. Also ask how an interruption is detected and when recovery is considered complete. A single number can summarize a defined record, but it should not replace the record's meaning. The most useful comparison shows frequency, duration and consequences separately before drawing a conclusion about dependability."
+          ],
+          "source_ids": [
+            "219-energy-eia-grid"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Because a percentage compresses an event sequence. Two services can have the same total unavailable time within the same window while differing in interruption frequency, timing and recovery. Those differences can matter greatly to the task that depends on the service."
+      ],
+      "limits": "Explanatory context; any numerical example is synthetic, not a measured project outcome.",
+      "next_evidence": "The exact service definition and underlying operating or cost record for the proposed comparison.",
+      "related_slugs": [
+        "219-energy-build-or-recover"
+      ]
+    },
+    {
+      "id": "219-energy-pilot-question",
+      "slug": "219-energy-pilot-question",
+      "kind": "answer",
+      "title": "Does a successful storage pilot prove industrial economics?",
+      "summary": "No. A pilot can establish useful technical behavior within its tested conditions while leaving industrial integration and commercial costs unresolved. The next questions concern the scale, observation window, operating duty and costs of the complete production chain.",
+      "sections": [
+        {
+          "heading": "The direct answer",
+          "paragraphs": [
+            "No. A pilot can establish useful technical behavior within its tested conditions while leaving industrial integration and commercial costs unresolved. The next questions concern the scale, observation window, operating duty and costs of the complete production chain.",
+            "HYBRIT's storage account and the separate Swedish audit of LKAB's planning examine different objects. A pilot campaign is not the same as an industrial facility repeatedly delivering accepted product. A permit to continue pilot work is also not a commissioning decision for a different installation.",
+            "For an industrial comparison, identify the required material quality, production schedule, usable storage inventory and refill capability. Include the equipment and labor needed to connect those stages. Separate observed test results from simulations and commercial forecasts. A successful pilot reduces uncertainty about what it actually tested; it does not eliminate every other uncertainty. Preserving that distinction makes the result more useful because readers can see both the genuine achievement and the next evidence required for scale."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-storage",
+            "219-energy-hybrit-extension",
+            "219-energy-hybrit-audit"
+          ]
+        }
+      ],
+      "takeaways": [
+        "No. A pilot can establish useful technical behavior within its tested conditions while leaving industrial integration and commercial costs unresolved. The next questions concern the scale, observation window, operating duty and costs of the complete production chain."
+      ],
+      "limits": "Explanatory context; any numerical example is synthetic, not a measured project outcome.",
+      "next_evidence": "The exact service definition and underlying operating or cost record for the proposed comparison.",
+      "related_slugs": [
+        "219-energy-hybrit-buffer"
+      ]
+    },
+    {
+      "id": "219-energy-who-pays-for-delay",
+      "slug": "219-energy-who-pays-for-delay",
+      "kind": "investigation",
+      "title": "Who pays when the electricity connection is late?",
+      "summary": "A late connection can shift costs among the asset owner, network provider, customer and public budget. Follow the contracts and the unfinished interfaces rather than assuming that the construction delay has only one payer.",
+      "sections": [
+        {
+          "heading": "The machine and the service can finish on different dates",
+          "paragraphs": [
+            "Consider an invented factory that has completed its production equipment while the external electricity connection remains unfinished. The machinery is physically present, but the intended service cannot yet begin. Interest, security, retained staff and contractual commitments may continue while output does not. This example is not a report about a named company. It exposes the first analytical distinction: completion of one asset does not establish completion of the chain needed to use it. A public project narrative should identify the limiting interface rather than call the entire programme either finished or failed.",
+            "The connection can involve several organizations with different responsibilities and timetables. A network company might own the substation, a developer might procure a transformer, and a customer might complete internal wiring and acceptance tests. The interface between them matters as much as the separate work packages. EIA describes the physical delivery chain; FTFN's investigation follows the corresponding responsibility chain. A schedule should show when each party can use the previous party's work, not simply when each expects to report its own activity complete. This makes a delayed handover visible before it becomes an unexplained operating shortfall."
+          ],
+          "source_ids": [
+            "219-energy-eia-grid"
+          ]
+        },
+        {
+          "heading": "The queue is an early warning, not a delivery guarantee",
+          "paragraphs": [
+            "Interconnection studies establish network effects and necessary upgrades. Berkeley Lab's queue research is useful because it distinguishes proposals from projects reaching operation. For an individual buyer, however, an aggregate queue statistic cannot establish the probability that one connection will arrive on time. The buyer needs the actual study, agreement and construction sequence. Treating an agreement as completed infrastructure skips the procurement, testing and acceptance work that follows it. Treating a queue withdrawal as technical failure skips the commercial reasons a developer may choose not to proceed.",
+            "Create a dated interface register. For each required connection element, record its owner, prerequisite, acceptance criterion and current evidence. An unissued approval should not be replaced with an expected date labeled as an achievement. Equally, an older outstanding field should not override a later completed receipt. This register need not become a complex management system. A concise set of exact obligations is enough to reveal whether two parties have scheduled the same handover differently. The goal is to expose the dependency that controls useful service, rather than count the largest number of apparently completed tasks."
+          ],
+          "source_ids": [
+            "219-energy-queues"
+          ]
+        },
+        {
+          "heading": "Separate immediate cash costs from lost opportunities",
+          "paragraphs": [
+            "A delay can produce several kinds of economic effect, but they should not be added casually. There may be actual payments for idle equipment, additional construction management or temporary service. There may also be forgone revenue or a lost opportunity to use the asset. The first category can sometimes be verified from invoices and accounts. The second requires a counterfactual: what would have happened if the connection had been ready? A forecast of lost sales is not the same kind of evidence as a payment already made.",
+            "For a hypothetical one-period delay, show the included bridge cost and any continuing financing cost separately. If the factory would have produced a product, do not multiply nominal capacity by a market price and call the result an audited loss. Utilization, input availability, customer demand and variable costs affect that estimate. The investigation can identify these missing inputs without inventing them. A useful public account might conclude that a payment is known while the wider economic effect remains uncertain. That is more informative than a single large number combining measured expenditure and optimistic counterfactual output."
+          ],
+          "source_ids": [
+            "219-energy-funding",
+            "219-energy-hinkley-finance"
+          ]
+        },
+        {
+          "heading": "Find the payer in the actual agreement",
+          "paragraphs": [
+            "The organization experiencing a problem is not always the organization contractually paying for it. A construction contract can allocate some delay exposure, while a supply agreement allocates another part. Insurance or public guarantees may cover specified events and exclude others. FTFN does not infer these terms from the words public-private partnership or fixed price. The actual agreement, its amendments and the event definition determine what can be claimed. General financing guidance helps classify the questions but cannot answer them for an unnamed contract.",
+            "Trace a payment through the chain. A contractor may compensate an owner, yet the owner may still owe customers a different remedy. A public authority may support a bridge arrangement while retaining a claim against another party. These are possible structures, not assertions about a particular case. The reader needs to know the scope and timing of each obligation. A contractual transfer also has limits if the responsible party cannot perform. For that reason, a complete account distinguishes the allocation written on paper from the practical capacity to pay, repair or provide replacement service."
+          ],
+          "source_ids": [
+            "219-energy-funding"
+          ]
+        },
+        {
+          "heading": "A temporary bridge needs its own evidence",
+          "paragraphs": [
+            "A delayed permanent supply often creates pressure to describe a temporary arrangement as straightforward. It may not be. The bridge can require permits, equipment, fuel or network access that must also be secured. Its environmental, staffing and reliability characteristics may differ from the intended permanent service. Do not assume that any available energy source can meet the same connection and operating requirements. A bridge should be specified and tested as a service in its own right, with a clear end condition and a plan if the permanent asset slips again.",
+            "An illustrative decision record could compare three actions: reduce the customer's activity, postpone selected tasks or purchase temporary supply. Keep the useful output and the consequences for workers and customers visible in each case. Reducing activity may avoid a supply payment while creating other costs. Moving tasks may require a different schedule. Temporary supply may preserve output while adding expense and operational complexity. A numerical sensitivity can explore these choices using declared assumptions, but it cannot establish their real availability. The relevant evidence is a feasible arrangement, not an attractive number in an unverified scenario."
+          ],
+          "source_ids": [
+            "219-energy-demand",
+            "219-energy-eia-grid"
+          ]
+        },
+        {
+          "heading": "Use project history to improve the handover",
+          "paragraphs": [
+            "The Hinkley and Site C records demonstrate why construction, permission and operation deserve separate dates. EDF's schedule target is not a regulatory decision. Site C's operating milestone did not mean that every remaining project task had disappeared. These are not equivalent projects and are not ranked here. They provide different examples of how a large asset moves through stages. An analyst should preserve each stage and its evidence rather than compress years of work into a single completion label.",
+            "A handover account should identify which obligations migrate into routine operations and which stay with the project team. Outstanding defects, warranties, training and documentation can affect future maintenance. An opening date alone does not show whether those responsibilities are understood. For the hypothetical factory, the connection's final test should be linked to the customer's operating limits and emergency procedure. The service becomes dependable through the alignment of equipment, information and accountable people. If one of these remains unresolved, the next action should name it specifically instead of declaring the programme broadly ready."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-target",
+            "219-energy-hinkley-onr",
+            "219-energy-sitec-service"
+          ]
+        },
+        {
+          "heading": "Report the burden without manufacturing a verdict",
+          "paragraphs": [
+            "The final account should distinguish four questions: what delayed, what was paid, who carried the exposure and what service users experienced. These questions can have different answers and different levels of certainty. A project might eventually deliver useful service while imposing substantial interim costs. A successful recovery might reduce the harm without reversing every earlier payment. Conversely, a delay does not establish that abandoning the project would have been less costly. That alternative needs its own evidence and cannot be inferred from frustration with the actual schedule.",
+            "FTFN's proposed result is a transparent chain of obligations and a bounded cost account. It should identify known payments, conditional claims, unpriced consequences and the next document needed. The reader can then evaluate whether the allocation seems reasonable without being asked to accept an invented total. Future updates should add actual settlement or operating evidence while retaining the original schedule and inspection dates. This is how a connection story becomes a public-value investigation: not by making the delay sound larger, but by showing whose work, money and daily activity were affected and what evidence supports that account.",
+            "The record should also distinguish a scheduled appointment from an actual inspection. A missed checkpoint does not create evidence that the connection failed, and a later inspection must use its real date. This prevents a schedule-management gap from becoming a false statement about the physical asset."
+          ],
+          "source_ids": [
+            "219-energy-queues",
+            "219-energy-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Connection readiness is a chain of interfaces, not one equipment milestone.",
+        "Keep paid costs separate from estimated lost opportunities.",
+        "Read actual risk allocations and verify the temporary bridge."
+      ],
+      "limits": "The factory and payment examples are hypothetical. No damages, contract interpretation or project-specific financial loss is asserted.",
+      "next_evidence": "Exact connection agreements, acceptance records, bridge-service arrangements and dated payments would support a project-specific account.",
+      "related_slugs": [
+        "219-energy-buying-dependable-service",
+        "219-energy-price-and-service",
+        "219-energy-hinkley-obligations"
+      ]
+    },
+    {
+      "id": "219-energy-industrial-buffer",
+      "slug": "219-energy-industrial-buffer",
+      "kind": "investigation",
+      "title": "When a factory stores an input instead of electricity",
+      "summary": "A material buffer can separate electricity use from production, but the saving depends on the entire chain. Follow usable inventory, accepted output, operating schedules and responsibility for interruptions.",
+      "sections": [
+        {
+          "heading": "The factory wants output, not an energy statistic",
+          "paragraphs": [
+            "A production process is valuable because it delivers an accepted product. Its energy requirement is one part of that service. A factory that can use an intermediate material stored earlier may have more freedom about when it consumes electricity. The storage object could be different from an electrical battery, but the central question is the same: does the buffer preserve the required task across a difficult interval? This is a question about production and logistics as well as energy. A large inventory number is not sufficient to answer it.",
+            "Use a fictional two-stage process. Stage one uses electricity to prepare an input; stage two consumes that input to make the product. If the stages run continuously together, a disruption to stage one can stop stage two. A buffer may permit them to operate on different schedules. However, the buffer must contain usable material, not simply material that exists somewhere in the system. Quality, pressure, temperature, accessibility and transfer rate can matter. These are categories for an engineering assessment, not design instructions or claims that a particular factory can safely decouple its stages."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-storage"
+          ]
+        },
+        {
+          "heading": "Map the rates as well as the inventory",
+          "paragraphs": [
+            "Inventory describes how much is available at a point in time. A flow describes how quickly it can be produced, transferred or consumed. Both are needed. An illustrative stock of 20 units could support a demand of 2 units per hour for ten hours only under the example's assumptions of full usability, adequate transfer rate and no other constraints. If the transfer system can deliver only 1 unit per hour, the production requirement is not met even though the stock looks large. The arithmetic is deliberately simple so the missing assumptions remain visible.",
+            "After the difficult interval, the buffer must be restored before the next one. A refill rate that merely equals ongoing consumption does not rebuild depleted inventory. The process may need spare upstream capacity, a longer operating window or lower downstream output. This creates a useful public question: is the proposed buffer sized and scheduled for an isolated event or repeated events? A demonstration that survives one interruption does not necessarily establish a repeatable operating cycle. The relevant evidence includes starting inventory, consumption, replenishment and the end condition, all measured within the same boundary."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity",
+            "219-energy-hybrit-storage"
+          ]
+        },
+        {
+          "heading": "Separate price opportunities from guaranteed savings",
+          "paragraphs": [
+            "A buffer may permit electricity consumption during lower-price intervals. The resulting economic benefit depends on the prices actually available, the amount of activity shifted and the added costs of storage and operation. A modeled saving in one variable cost category is not automatically a reduction in total production cost. Capital, maintenance, losses and staffing can sit outside the calculation. The comparison should identify which categories are included before repeating a percentage. Otherwise a narrowly defined result can be mistaken for a complete industrial business case.",
+            "HYBRIT's storage publications are useful precisely because they concern a bounded pilot object. Their technical and economic statements should remain attached to that object and its campaign conditions. FTFN does not treat them as an audited cost series for commercial sponge iron production. The separate Swedish audit of LKAB's planning shows why product and electricity assumptions deserve scrutiny. The analytical lesson is to connect a proposed operating saving to the rest of the production account rather than either dismissing the pilot or assuming that the pilot settles industrial profitability."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-storage",
+            "219-energy-hybrit-audit"
+          ]
+        },
+        {
+          "heading": "The buffer creates work and responsibility",
+          "paragraphs": [
+            "Storage introduces tasks that deserve explicit ownership. Someone must monitor inventory, maintain equipment, manage quality and decide when to preserve material rather than consume it. A control system needs a rule for conflicting priorities: minimize electricity cost, protect downstream production or preserve reserve for an interruption. Those priorities may agree most of the time and diverge during stress. A credible operating account identifies which objective has precedence and who can override the routine schedule. Without that information, a low-cost operating scenario may assume a freedom the actual plant does not have.",
+            "This is also a labor question. A changed production schedule may move maintenance or supervision into different hours. New controls can reduce some manual work while requiring new skills and escalation procedures. These possibilities should be investigated rather than automatically counted as either job creation or job loss. For a public comparison, report the actual task changes and training obligations where evidence exists. If only a process diagram is available, say that the staffing effect remains unmeasured. A technical buffer should not become a rhetorical device for making the people who operate it disappear from the cost account."
+          ],
+          "source_ids": [
+            "219-energy-demand",
+            "219-energy-hybrit-extension"
+          ]
+        },
+        {
+          "heading": "Qualification can become the limiting step",
+          "paragraphs": [
+            "A factory's output may require acceptance against a customer specification. More intermediate material does not automatically mean more accepted final product. If a downstream test, qualified component or skilled operation is limiting, expanding the buffer may have little effect on deliveries. This is why the denominator should be useful accepted output over a defined period. Report produced, rejected and delivered quantities separately when the records support them. Do not substitute a demonstration batch for a recurring series or infer customer qualification from an equipment commissioning announcement.",
+            "For the fictional process, suppose the upstream stage becomes more flexible while final inspection remains a bottleneck. Energy cost per intermediate unit could improve even if deliveries do not. That is a real improvement within its boundary, but it is not the same outcome as higher service availability to customers. An investigation should follow the material through the next constraint and identify the party responsible. The useful question is where the proposed change stops helping. This keeps the account focused on the final service rather than on the most impressive intermediate milestone."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-audit"
+          ]
+        },
+        {
+          "heading": "Pilot evidence and industrial evidence serve different purposes",
+          "paragraphs": [
+            "A pilot can reveal mechanisms, test controls and reduce uncertainty about a proposed design. It can also operate under campaign conditions that differ from a continuous industrial duty. The next stage therefore needs evidence about scale, repeated operation, maintenance and integration. A permit to continue pilot activity extends the opportunity to learn; it does not certify a separate industrial facility. An accelerated test can address a particular failure mechanism without reproducing every aspect of decades of real operation. These distinctions are important because technical progress is most useful when its actual scope is clear.",
+            "The 2026 HYBRIT extension concerns the Luleå storage pilot. The industrial demonstration discussed in the audit is a different object with its own investment and delivery questions. FTFN preserves that separation. A current research update can add useful detail without changing an unrelated project stage. The next record that would strengthen the industrial account is not merely another statement of readiness. It is a documented integration and operating result linked to a defined plant, duty cycle, accepted product and complete set of responsibilities. That evidence would allow a reader to test whether the expected flexibility survives contact with routine production."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-extension",
+            "219-energy-hybrit-audit"
+          ]
+        },
+        {
+          "heading": "Evaluate the chain under a repeatable set of conditions",
+          "paragraphs": [
+            "A practical comparison begins with a production requirement and tests the unbuffered and buffered arrangements against it. Keep product quality, delivery period and customer obligation constant. Show the added equipment and operating costs, the electricity intervals used and the assumptions about prices. Then test a disruption and the time required to restore inventory. If one arrangement cannot meet the required output, do not conceal the shortfall by comparing only average energy costs. A cheaper incomplete service is a different service.",
+            "The conclusion should identify what the buffer changes and what it leaves unchanged. It might improve scheduling freedom while leaving a permit, transport link or customer qualification unresolved. It might reduce a modeled variable cost while requiring capital that has not yet been committed. Those are useful findings, not reasons to inflate or dismiss the technology. The reader benefits from seeing the whole dependency chain and its evidence. Future updates can add operating intervals and accepted output without rewriting the pilot history or pretending that a promising mechanism was already a fully delivered industrial service.",
+            "The comparison should retain unavailable observations rather than interpolate them into a continuous production history. A gap can be an important limit on what the reader can conclude. Filling it with an assumed normal day would make the apparent operating record smoother without making it more informative."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-storage",
+            "219-energy-funding"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Track usable inventory, transfer rate and replenishment together.",
+        "A variable-cost saving is not a whole-factory cost result.",
+        "Pilot permission, industrial investment and accepted output are separate objects."
+      ],
+      "limits": "The two-stage process and inventory example are synthetic. No industrial design recommendation, lifetime assurance or production qualification is supplied.",
+      "next_evidence": "Industrial integration records, complete recurring costs and repeated accepted-output observations would test the proposed benefit.",
+      "related_slugs": [
+        "219-energy-hybrit-buffer",
+        "219-energy-storage-and-demand",
+        "219-energy-pilot-question"
+      ]
+    },
+    {
+      "id": "219-energy-hornsdale-obligation",
+      "slug": "219-energy-hornsdale-obligation",
+      "kind": "revision",
+      "title": "Hornsdale: put the service obligation beside the hardware",
+      "summary": "Hornsdale's useful operating question is whether its settings, reserved headroom and market commitment agree during the interval being purchased.",
+      "revision_of": "218-power-hornsdale-services",
+      "country": "Australia",
+      "region": "Oceania",
+      "canonical_route": "/atlas/projects/hornsdale-power-reserve/",
+      "what_changed": "Adds an explicit service-obligation account: readiness, competing commitments, response evidence and remedies, without changing the historical breach or pilot dates.",
+      "sections": [
+        {
+          "heading": "What this revision adds",
+          "paragraphs": [
+            "The earlier case separated an installed battery from a promised service. This revision follows the promise into the operating account: what has been reserved, how readiness is demonstrated and who bears the consequences of a mismatch. It does not announce a new Hornsdale performance result. The named evidence remains historical. The purpose is to make the case more useful to a reader comparing services rather than comparing equipment labels.",
+            "A battery can be physically capable of several functions while the usable margin for one function depends on its current operating point. A buyer therefore needs to know which obligation takes priority. If a provider sells energy and a response service, the reader should not automatically add both advertised capabilities as if they were independent. The service account must show the conditions under which each promise is available. This is an analytical requirement, not an allegation about an uninspected current contract."
+          ],
+          "source_ids": [
+            "219-energy-hornsdale-operation"
+          ]
+        },
+        {
+          "heading": "Preserve the historical failure accurately",
+          "paragraphs": [
+            "The Australian regulator's court-outcome summary concerns a defined period in 2019 when offered ancillary services did not match capability. The court outcome was published in 2022. These dates should remain attached to the finding. It is neither a current availability series nor evidence that every subsequent service failed. Keeping the historical result visible matters because it shows why a service offer is a testable obligation rather than a synonym for installed hardware.",
+            "The new reader question is what evidence would demonstrate alignment today. A useful record would connect the offered service, the operating configuration, the relevant telemetry and the dispatch instruction over the same interval. A summary percentage without that relationship may conceal exclusions. Conversely, a quiet interval with no dispatch need not show that readiness was absent. The challenge is to define a test of readiness that remains meaningful even when the service is not called. This is a procurement and reporting question, not a claim that FTFN has performed that test."
+          ],
+          "source_ids": [
+            "219-energy-hornsdale-aer"
+          ]
+        },
+        {
+          "heading": "Account for headroom and the opportunity to use it",
+          "paragraphs": [
+            "The H1 2023 operator extract discusses how available headroom affects inverter response. The source gives a bounded explanation of operating behavior; it is not a November 2026 certification. Its importance for the revised case is that reserved capability has an opportunity cost. If capacity is held for one purpose, a complete commercial account should explain whether that limits another use and how the provider is compensated.",
+            "An illustrative buyer could request a defined response while another buyer requests energy delivery. The contract needs a priority rule for the case in which both requests arrive together. The total economic value cannot be found by adding each service's maximum possible revenue without checking whether both can actually be earned. Similarly, the cost of maintaining readiness may exist even when the asset delivers little energy. Readers should look for the reservation, its duration, its operating constraints and the evidence that those constraints were respected."
+          ],
+          "source_ids": [
+            "219-energy-hornsdale-operation",
+            "219-energy-eia-capacity"
+          ]
+        },
+        {
+          "heading": "Follow responsibility through an interruption",
+          "paragraphs": [
+            "The next layer is response when the promise cannot be met. Who detects the problem, who notifies the system operator, who changes the offer and what remedy applies? These questions connect engineering settings to market conduct. The case should not assume that a financial penalty restores the physical service, or that a technical correction settles every commercial consequence. Both may be important, but they address different parts of the failure.",
+            "For public reporting, a concise event account would state the service requested, the response achieved, the duration of any shortfall and the corrective action. It would distinguish operator statements from regulator findings and preserve the observation window. That is a stronger basis for evaluating usefulness than repeating either a celebratory technology narrative or a permanent-failure narrative. Hornsdale remains the same canonical project. What changes in this revision is the reader's ability to inspect the obligation behind the capability and identify the evidence required for a current conclusion.",
+            "A useful contract summary should also identify whether readiness is measured at the asset terminals or at the point where the receiving system requires the response. That location can change the meaning of otherwise similar figures."
+          ],
+          "source_ids": [
+            "219-energy-hornsdale-aer",
+            "219-energy-hornsdale-operation"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Hornsdale's useful operating question is whether its settings, reserved headroom and market commitment agree during the interval being purchased."
+      ],
+      "limits": "Additive editorial revision of the existing case. Historical observations retain their dates; this is not a new project identity or operating admission.",
+      "next_evidence": "Exact service-level operating records, complete cost boundaries and documented closure of the remaining obligations.",
+      "related_slugs": [
+        "219-energy-storage-and-demand",
+        "219-energy-build-or-recover"
+      ]
+    },
+    {
+      "id": "219-energy-hinkley-obligations",
+      "slug": "219-energy-hinkley-obligations",
+      "kind": "revision",
+      "title": "Hinkley Point C: construction assurance is part of the cost of delivery",
+      "summary": "A current construction correction can be meaningful without establishing reactor operation. Hinkley's service account needs separate schedule, permission, safety and payment records.",
+      "revision_of": "218-power-hinkley-delivery",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "canonical_route": "/atlas/projects/europe/hinkley-point-c/",
+      "what_changed": "Adds the November 2026 ONR fire-notice compliance update and explains construction assurance, continuing trials and the separation from operating acceptance and financing exposure.",
+      "sections": [
+        {
+          "heading": "A bounded new construction update",
+          "paragraphs": [
+            "ONR reported on November 16, 2026 that the five organizations in Hinkley Point C's MEH alliance had complied with fire enforcement notices. It also described continuing trials and monitoring. This is the specific new record added to the earlier delivery case. The correction concerns construction fire-safety arrangements. It is not permission to generate electricity, a reactor commissioning result or a final judgment on the whole project.",
+            "This distinction matters for both supporters and critics. Ignoring the correction would leave the account incomplete. Describing it as complete operating acceptance would enlarge the regulator's finding beyond its scope. A reader should be able to see the original issue, the responsible organizations, the bounded correction and the work still being observed. The updated case therefore keeps construction assurance visible as a sequence of actions, rather than treating safety as a single badge that can be attached permanently to a project."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-fire"
+          ]
+        },
+        {
+          "heading": "Keep the delivery target separate from permission",
+          "paragraphs": [
+            "EDF's February 2026 statement uses 2030 as the operational target for Unit 1. ONR describes staged permissioning for construction, installation and commissioning. Those are different records from different organizations. A target communicates the owner's programme; a permission allows a specified activity under the regulator's process. Neither should be silently substituted for the other. The overview also contains historical wording, so its dated links must be read in their own context.",
+            "The useful public account is a sequence of deliverable interfaces. A completed structure must support installed systems; installed systems must support testing; testing and the applicable permissions must support operation. This analytical sequence is not a claim that FTFN has verified every stage. It explains why a photograph of completed equipment or a corrected construction notice cannot answer the eventual service question. Readers need to know which stage a record actually addresses and which evidence would demonstrate the next stage."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-target",
+            "219-energy-hinkley-onr"
+          ]
+        },
+        {
+          "heading": "The financing question survives the milestone",
+          "paragraphs": [
+            "The NAO's historical analysis examined how financing and risk-sharing choices could affect consumer costs. That analysis is useful for understanding the structure of a long delivery programme, but its old estimates must not be presented as current forecasts. This revision does not calculate a new Hinkley tariff or final project cost. It instead identifies which obligations a complete comparison would need: construction expenditure, financing, the payment arrangement, timing and responsibility for delay.",
+            "An illustrative service comparison should include the period before the new asset supplies electricity. Existing or temporary resources may serve demand during that interval. Their costs do not automatically belong to the project's construction account, but they can matter to the wider system question. Distinguish that wider comparison from the owner's budget. Otherwise two apparently inconsistent cost claims may simply be using different boundaries. A useful reader should be able to locate the boundary rather than choose a number because it supports a preferred conclusion."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-finance",
+            "219-energy-hinkley-nao"
+          ]
+        },
+        {
+          "heading": "Make assurance work visible without monetizing what is unknown",
+          "paragraphs": [
+            "Construction assurance consumes skilled work, inspections, trials and documentation. Its purpose is not merely to protect a schedule; it is to establish that the relevant activity can proceed within its requirements. A delay associated with correction should therefore not be reduced to a generic claim that oversight is wasteful. Equally, the existence of oversight does not prove that every commercial decision is efficient. The safety and economic questions require related but distinct evidence.",
+            "The next useful update would connect a dated permission or operating result to its exact scope, while preserving unresolved cost and delivery questions. It would also identify whether a quoted cost is an estimate, a commitment or an outturn, with currency and price year. Hinkley remains the existing canonical project, not a new identity created by this update. The revised case adds a concrete assurance record and a clearer account of what it does and does not resolve. That is substantive progress in understanding delivery without manufacturing an operating outcome.",
+            "Publication, inspection and activity dates should remain separate. A record retrieved today may document an older action, and a page update does not necessarily indicate a new permission or a changed construction schedule."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-fire",
+            "219-energy-hinkley-onr"
+          ]
+        }
+      ],
+      "takeaways": [
+        "A current construction correction can be meaningful without establishing reactor operation. Hinkley's service account needs separate schedule, permission, safety and payment records."
+      ],
+      "limits": "Additive editorial revision of the existing case. Historical observations retain their dates; this is not a new project identity or operating admission.",
+      "next_evidence": "Exact service-level operating records, complete cost boundaries and documented closure of the remaining obligations.",
+      "related_slugs": [
+        "219-energy-who-pays-for-delay",
+        "219-energy-price-and-service"
+      ]
+    },
+    {
+      "id": "219-energy-sitec-handover",
+      "slug": "219-energy-sitec-handover",
+      "kind": "revision",
+      "title": "Site C: the operating handover does not close every cost obligation",
+      "summary": "Site C's six units entered service before the remaining project account closed. The March 2026 report makes the trailing-cost and operational-handover questions more concrete.",
+      "revision_of": "218-power-sitec-operation",
+      "country": "Canada",
+      "region": "North America",
+      "canonical_route": null,
+      "what_changed": "Adds the exact October 2025–March 2026 owner report, distinguishes life-to-date expenditure from forecast completion and examines remaining handover responsibilities.",
+      "sections": [
+        {
+          "heading": "Follow the asset beyond the opening announcement",
+          "paragraphs": [
+            "BC Hydro's August 2025 announcement established that all six generating units were in service while remaining work continued. The new source for this revision is its semi-annual report covering October 2025 through March 2026. The report provides a later project-account window, not a new opening date. It allows readers to distinguish an operating asset from a fully closed construction programme.",
+            "That distinction changes the questions worth asking. Before opening, a reader may focus on whether the asset can enter service. After opening, the account also needs to explain maintenance ownership, outstanding defects, documents, warranties and remaining commercial obligations. These are not reasons to deny the operating milestone. They are the work that connects the milestone to a durable service. The revised case therefore follows the handover instead of repeating the announcement as if it settled every later question."
+          ],
+          "source_ids": [
+            "219-energy-sitec-service",
+            "219-energy-sitec-report"
+          ]
+        },
+        {
+          "heading": "Read the expenditure and forecast as different measures",
+          "paragraphs": [
+            "The owner report states approximately C$14.9 billion in life-to-date costs at March 31, 2026 and approximately C$1.1 billion remaining against a C$16 billion forecast. The source's project-cost boundary includes more than physical equipment; its tables distinguish construction and indirect costs from interest during construction and contingency. These are reported project-account amounts, not a new constant-price international comparison or a final outturn.",
+            "The analytical consequence is straightforward. Money not yet spent can represent remaining obligations rather than a saving. A difference between planned spending and actual spending can reflect timing as well as a change in total expected cost. A reader should therefore compare the period, scope and forecast together. Dividing accumulated spending by installed capacity would not by itself produce a whole-life service cost, because operation, maintenance, future output and the selected financing treatment would still need to be specified."
+          ],
+          "source_ids": [
+            "219-energy-sitec-report"
+          ]
+        },
+        {
+          "heading": "Make the transfer into operations an accountable task",
+          "paragraphs": [
+            "The report identifies the transition into operations and project closeout as work carrying remaining risk. FTFN's extension asks what a usable handover should demonstrate: accepted equipment information, resolved operating requirements, responsible teams and a clear process for outstanding items. The reader does not need every engineering document to understand why this matters. A plant can generate while still carrying obligations whose ownership must be settled.",
+            "Consider an illustrative defect discovered after a unit enters service. The construction team may retain responsibility for correction while the operating team controls access and outage timing. If that interface is poorly defined, the defect can create additional coordination effort even when the physical correction is straightforward. This is a general example, not a reported Site C defect. It shows why project completion and service continuity must be managed together, rather than assuming that a handover date automatically resolves every boundary between the teams."
+          ],
+          "source_ids": [
+            "219-energy-sitec-report"
+          ]
+        },
+        {
+          "heading": "Do not turn a budget account into a household outcome",
+          "paragraphs": [
+            "The historical provincial decision and the later owner report address construction and governance. They do not, by themselves, demonstrate the effect of Site C on a particular household's electricity bill or the complete reliability of the provincial system. Those questions require the relevant rate, dispatch, hydrological and network evidence. The project can provide useful generation while those broader effects remain difficult to isolate. A public account should preserve this distinction rather than use either a budget total or a commissioning milestone as a universal verdict.",
+            "A meaningful next operating review would state its observation window and distinguish generation, availability, planned maintenance and service effects elsewhere in the system. A financial closeout would separately reconcile final obligations to the project forecast. These would strengthen different parts of the account. This revision creates no new Atlas identity and does not change any evidence-cycle decision. It adds an exact later project report and a clearer interpretation of the handover work that remains relevant after the turbines begin serving the grid.",
+            "Retain the report's exact observation cutoff when adding later evidence. A November inspection of the March account does not turn its spending figures into November actuals. This is particularly important while trailing costs continue to accumulate."
+          ],
+          "source_ids": [
+            "219-energy-sitec-budget",
+            "219-energy-eia-grid"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Site C's six units entered service before the remaining project account closed. The March 2026 report makes the trailing-cost and operational-handover questions more concrete."
+      ],
+      "limits": "Additive editorial revision of the existing case. Historical observations retain their dates; this is not a new project identity or operating admission.",
+      "next_evidence": "Exact service-level operating records, complete cost boundaries and documented closure of the remaining obligations.",
+      "related_slugs": [
+        "219-energy-opening-question",
+        "219-energy-build-or-recover"
+      ]
+    },
+    {
+      "id": "219-energy-hybrit-buffer",
+      "slug": "219-energy-hybrit-buffer",
+      "kind": "revision",
+      "title": "HYBRIT: judge the buffer by the production obligation it supports",
+      "summary": "The hydrogen-storage pilot addresses an important timing problem, but its value at industrial scale depends on usable inventory, replenishment and accepted output across the full chain.",
+      "revision_of": "218-materials-hybrit-scale",
+      "country": "Sweden",
+      "region": "Europe",
+      "canonical_route": null,
+      "what_changed": "Adds a production-obligation view of the storage pilot: inventory versus flow, refill cycles, commercial boundaries and the separate industrial decision, rather than repeating pilot-readiness language.",
+      "sections": [
+        {
+          "heading": "The new question is what production the buffer protects",
+          "paragraphs": [
+            "The earlier case separated successful pilot work from industrial delivery. This revision asks how a storage buffer would support a production obligation. The relevant endpoint is not simply hydrogen present in a cavern. It is accepted material delivered through the downstream process during a defined operating window. A useful account must therefore relate the buffer to consumption, refill and the quality requirements of the next stage.",
+            "HYBRIT's February 2026 update concerns continued pilot operation in Luleå under an extended temporary permit. It is not a commissioning decision for the separate industrial demonstration. This boundary should remain explicit even when both developments appear in the same broad programme narrative. The pilot can reduce technical uncertainty without resolving every investment, permitting, transport or customer question elsewhere in the chain."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-extension"
+          ]
+        },
+        {
+          "heading": "Distinguish volume from the ability to sustain a task",
+          "paragraphs": [
+            "A storage inventory has meaning only alongside usable quantity and delivery rate. An illustrative buffer holding twelve units does not necessarily support a process needing four units per hour for three hours if transfer equipment cannot deliver at that rate. Nor does it prove repeatability if replenishment is too slow before the next production window. The example is synthetic and deliberately omits engineering detail; its purpose is to show why a single inventory number cannot establish service.",
+            "For industrial reporting, the useful record would include starting inventory, consumption, replenishment and end inventory over comparable intervals. It should state whether the process operated continuously or in campaigns, and whether unavailable equipment was excluded from the reported window. A successful bounded test remains valuable, but its denominator should not disappear when the finding is summarized. Readers need to know whether a result concerns an individual component, an integrated pilot or a recurring commercial duty."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-storage"
+          ]
+        },
+        {
+          "heading": "Keep the economic saving inside its stated boundary",
+          "paragraphs": [
+            "The owner's storage publications discuss variable hydrogen-production cost opportunities. A whole-industrial-cost comparison would also need capital, maintenance, integration, staffing and the accepted-output denominator. This revision does not calculate a new saving or adopt a pilot result as a commercial forecast. It identifies the additional evidence needed to decide whether the operating flexibility remains valuable when all required obligations are included.",
+            "The Swedish National Audit Office's 2025 assessment separately considered LKAB's commercial planning and sensitivity to important assumptions. Its historical findings should not be presented as proof that every decision remains unchanged today. Their analytical value is to identify the questions that need current evidence: electricity terms, product demand, investment conditions and dependencies beyond the storage facility. A technical result and a commercial commitment can both matter without being interchangeable. A price hedge may address one exposure while leaving physical delivery or customer acceptance unresolved."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-audit"
+          ]
+        },
+        {
+          "heading": "Name the operating responsibilities created by flexibility",
+          "paragraphs": [
+            "A buffer changes the control problem. Someone decides when to build inventory, when to draw it down and how much to preserve for an interruption. A low-price interval may encourage production while maintenance or downstream conditions favor a different action. The operating procedure needs a priority rule and an escalation path. This is not a claim about the confidential HYBRIT control system; it is the responsibility account that a reader should expect when an industrial flexibility claim is made.",
+            "The same account should include the people who maintain and supervise the new equipment. Automation does not erase inspection, training or emergency response. If no staffing evidence has been inspected, do not turn the process change into a claimed labor saving. The next substantive update should connect industrial-scale operation, repeated accepted output and complete cost categories to the same facility and period. Until then, the case can accurately describe a useful pilot and a promising mechanism while leaving the larger service claim conditional. That is a more informative result than either celebrating scale as achieved or dismissing the pilot because scale remains unfinished.",
+            "The revised account should also preserve which organization made each claim. An owner's readiness statement, an auditor's planning assessment and a permitting decision represent different forms of evidence, even when they concern related facilities."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-extension",
+            "219-energy-demand"
+          ]
+        }
+      ],
+      "takeaways": [
+        "The hydrogen-storage pilot addresses an important timing problem, but its value at industrial scale depends on usable inventory, replenishment and accepted output across the full chain."
+      ],
+      "limits": "Additive editorial revision of the existing case. Historical observations retain their dates; this is not a new project identity or operating admission.",
+      "next_evidence": "Exact service-level operating records, complete cost boundaries and documented closure of the remaining obligations.",
+      "related_slugs": [
+        "219-energy-industrial-buffer",
+        "219-energy-pilot-question"
+      ]
+    }
+  ],
+  "translations": [
+    {
+      "id": "219-energy-buying-dependable-service-fr",
+      "slug": "219-energy-buying-dependable-service-fr",
+      "kind": "translation",
+      "language": "fr-CA",
+      "translation_of": "219-energy-buying-dependable-service",
+      "title": "Acheter un service énergétique fiable plutôt qu’une capacité nominale",
+      "summary": "L’achat utile est un service électrique à un lieu et à un moment précis. Comparez construction, raccordement, exploitation, rétablissement et paiements avant de comparer les équipements qui le fournissent.",
+      "sections": [
+        {
+          "heading": "Définir le service avant de comparer les fournisseurs",
+          "paragraphs": [
+            "Commencez par une question pratique : qu’est-ce qui doit continuer de fonctionner, pendant combien de temps et dans quelles conditions? Un entrepôt frigorifique qui protège des aliments, un chemin de fer qui ramène des voyageurs et une usine qui protège un lot de production n’ont pas nécessairement besoin du même arrangement électrique. Leur tolérance à une brève interruption, leur capacité à reporter une activité et leurs moyens de rétablissement peuvent différer. Une comparaison qui ignore ces différences peut donner un prix précis pour le mauvais service. Le premier document devrait donc décrire la tâche et l’interruption acceptable, plutôt qu’une technologie préférée.",
+            "Un exemple rend la limite visible. Supposons qu’un atelier fictif ait besoin de 4 MW pendant un quart de soir de trois heures. La multiplication donne 12 MWh au point de raccordement choisi, avant les pertes ou les réserves supplémentaires. Il s’agit d’un calcul, pas d’une conception technique ni d’une mesure portant sur un projet nommé. Le fournisseur doit encore expliquer si la puissance est disponible durant tout le quart, si l’atelier peut redémarrer sans danger après une interruption et si une autre obligation peut avoir priorité. Le calcul est utile parce qu’il révèle les questions manquantes au lieu d’y répondre par hypothèse.",
+            "La distinction faite par l’EIA entre capacité de production et énergie produite fournit le vocabulaire de base. La description proposée par FTFN y ajoute le lieu du client, la plage horaire et le besoin de rétablissement. Conservez cette description lorsque vous examinez les options. Si une proposition dessert moins d’heures, exclut une météo difficile ou suppose que les travailleurs changent de quart, indiquez-le clairement. Ce compromis peut être raisonnable, mais ce n’est pas le même achat. Le lecteur devrait pouvoir reconnaître la concession sans décoder une annexe technique."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity"
+          ]
+        },
+        {
+          "heading": "Inclure le raccordement dans le produit",
+          "paragraphs": [
+            "L’électricité doit parvenir à l’utilisateur par un réseau fonctionnel. Une machine achevée peut donc coexister avec un service inachevé. Il peut rester un transformateur, un réglage de protection, un renforcement du transport ou un essai de raccordement. La limite de propriété compte parce que l’entreprise qui construit la machine ne contrôle pas nécessairement l’élément en retard. Demandez une chaîne de responsabilités : qui définit l’interface, qui paie le renforcement, qui accepte l’essai et qui autorise l’exploitation courante? Une référence vague à la disponibilité du réseau devient ainsi un ensemble d’obligations vérifiables.",
+            "Berkeley Lab explique que les études de raccordement déterminent les effets sur le réseau et attribuent les coûts des renforcements nécessaires. Ses statistiques de file d’attente décrivent des propositions, pas de l’électricité déjà disponible. Pour un client précis, une entente signée doit encore être lue avec la séquence de construction et de mise en service. Elle peut établir une responsabilité sans établir que les travaux sont terminés. À l’inverse, un retrait de la file ne signifie pas forcément qu’une technologie est physiquement incapable. Des choix commerciaux, des sites concurrents et une demande révisée peuvent modifier la proposition sans produire un verdict technique universel.",
+            "Considérez deux offres hypothétiques ayant le même prix d’équipement. L’une comprend un raccordement achevé; l’autre exclut une contribution au réseau encore indéterminée. On ne peut pas les comparer simplement en divisant leur coût annoncé par leur capacité. Inscrivez la contribution inconnue comme manquante, et non comme nulle. Une analyse de sensibilité peut montrer plusieurs contributions supposées et clairement étiquetées, mais ne doit pas les déguiser en devis. La même rigueur s’applique à la distribution interne du client industriel, qui peut être hors du lot de travaux du service public."
+          ],
+          "source_ids": [
+            "219-energy-eia-grid",
+            "219-energy-queues"
+          ]
+        },
+        {
+          "heading": "Distinguer la capacité de l’équipement de l’engagement de service",
+          "paragraphs": [
+            "Un actif utile peut remplir plusieurs fonctions, mais pas nécessairement toutes en même temps. Une unité de stockage peut vendre de l’énergie, réserver une capacité de réponse et soutenir le réseau. La question est de savoir quelle marge physique reste lorsque ces engagements se chevauchent. Une valeur nominale renseigne peu si le programme d’exploitation utilise deux fois la même marge. Le compte pertinent est donc un ensemble de services assortis de priorités, et non une addition de capacités. Il devrait préciser l’instruction qui prévaut et ce qui arrive lorsque les engagements entrent en conflit.",
+            "Hornsdale illustre cette distinction. L’extrait historique du rapport d’exploitant traite de marge disponible, tandis que le résumé judiciaire distinct du régulateur concerne un écart entre offres de service et capacité durant une période définie de 2019. Aucun des deux n’est une évaluation de disponibilité pour novembre 2026. Leur intérêt est méthodologique : l’achat exige des preuves que réglages, télémesure et obligations concordent. Il ne faut ni effacer l’infraction historique parce que des travaux ultérieurs ont réussi, ni la traiter comme une preuve d’échec de tous les services ultérieurs.",
+            "Dans un approvisionnement illustratif, exigez une fenêtre de réponse, une enveloppe énergétique, une condition de recharge et une règle pour les demandes concurrentes. Demandez ensuite comment l’état de préparation est mesuré durant les périodes calmes où le service n’est pas sollicité. Une faible production annuelle peut être compatible avec une fonction de réserve utile, mais l’inactivité ne prouve pas automatiquement cette utilité. Une promesse contractuelle doit être soumise à un essai susceptible d’échouer. Cet essai devrait être compréhensible pour l’acheteur et lié à un recours, plutôt qu’enfoui dans une description promotionnelle."
+          ],
+          "source_ids": [
+            "219-energy-hornsdale-operation",
+            "219-energy-hornsdale-aer"
+          ]
+        },
+        {
+          "heading": "Construire un compte de coûts avec des colonnes distinctes",
+          "paragraphs": [
+            "Commencez par les dépenses de construction, puis ajoutez au bon endroit le raccordement, l’exploitation courante, l’entretien, le remplacement, le financement et les obligations de fin de vie. Précisez la devise, la base de prix et la période de chaque comparaison numérique. Une estimation historique en prix constants n’équivaut pas à un total monétaire ultérieur. Le prix du fournisseur n’est pas nécessairement le coût total pour la société, et une subvention ne prouve pas que la ressource ne consomme rien. Garder ces colonnes séparées informe davantage que de forcer toutes les préoccupations dans un chiffre principal.",
+            "Un exemple inventé aide à comprendre. L’actif A coûte initialement 100 unités monétaires fictives et 4 par année en entretien. L’actif B coûte 80 au départ et 8 par année. Sur dix ans, sans actualisation, remplacement, valeur résiduelle, impôts ni inflation, les totaux inclus sont 140 et 160. Ces hypothèses volontairement incomplètes montrent pourquoi le prix d’achat inférieur ne donne pas forcément le total inclus inférieur. Elles ne désignent pas le meilleur investissement réel. Changez la durée ou ajoutez un remplacement, et la comparaison peut encore changer.",
+            "Distinguez aussi celui qui avance l’argent de celui qui paie finalement. La distinction de la Banque mondiale entre financement initial et revenus de financement est utile : un emprunt peut résoudre un manque immédiat de liquidités sans supprimer le remboursement. Un tarif, une affectation fiscale ou un paiement contractuel doit ensuite soutenir cette obligation. Pour évaluer la valeur publique, demandez quels utilisateurs et contribuables paient, à quel moment et si le paiement dépend d’un service réellement livré. Un taux de financement inférieur peut être important sans régler toutes les questions de risque ou de répartition."
+          ],
+          "source_ids": [
+            "219-energy-funding",
+            "219-energy-hinkley-finance"
+          ]
+        },
+        {
+          "heading": "Traiter l’échéancier comme une variable de service",
+          "paragraphs": [
+            "Une ressource future promise ne peut pas répondre à une pénurie présente. Ce constat ne justifie pas l’abandon de tout long programme de construction; il exige un lien explicite entre les besoins actuels et la livraison future. Montrez ce qui fournit le service durant les travaux, quels arrangements temporaires peuvent prendre fin à l’ouverture et lesquels persistent si celle-ci tarde. La comparaison devrait inclure le coût et la disponibilité pratique de cette transition. Sinon, un projet à long terme peut paraître peu coûteux en partie parce que le travail nécessaire avant son démarrage a disparu du compte.",
+            "La déclaration d’EDF de février 2026 organise Hinkley Point C autour d’une cible d’exploitation en 2030 pour l’unité 1. Une cible diffère des autorisations par étapes du régulateur. Ces dossiers répondent à deux questions : le programme de livraison voulu par le propriétaire et les conditions permettant d’avancer en sécurité. Une autorisation d’installation ne doit pas être interprétée comme de l’électricité vendue, ni une correction réussie en construction comme l’acceptation d’un réacteur. De même, une révision d’échéancier n’établit pas à elle seule le coût final de la centrale achevée.",
+            "Testez un retard d’ouverture illustratif sans prétendre le prévoir. Maintenez le besoin de service, prolongez l’arrangement transitoire d’une période et montrez les paiements supplémentaires inclus. Indiquez ensuite ce que les dossiers disponibles ne permettent pas de chiffrer, par exemple une offre de remplacement indisponible ou une occasion de production perdue. Ne comblez pas cette lacune avec une valeur arbitraire en appelant le résultat un audit. Le résultat utile peut être une déclaration claire qu’une exposition importante reste non quantifiée, accompagnée du document nécessaire pour la préciser."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-target",
+            "219-energy-hinkley-onr"
+          ]
+        },
+        {
+          "heading": "Rendre visibles l’entretien et le rétablissement",
+          "paragraphs": [
+            "La fiabilité se maintient par un travail répété. Inspections, pièces de rechange, équipes formées, configuration logicielle et arrêts planifiés soutiennent le service après la cérémonie d’ouverture. Ces obligations méritent des responsables et des budgets. Le client devrait savoir qui reçoit une alarme, qui peut isoler l’équipement, quels stocks existent et comment le rétablissement est coordonné. Un compte d’exploitation qui ne rapporte que la production réussie omet la partie du système qui gère les périodes moins réussies. Cette omission peut rendre deux services apparemment similaires difficiles à distinguer.",
+            "Le propriétaire de Site C a annoncé la mise en service des six unités en août 2025 tout en décrivant des travaux de construction et de correction restants. La distinction est normale, mais importante : un actif peut être utilisé avant la fermeture de toutes les obligations du projet. L’approfondissement de FTFN demande comment le compte de construction passe au compte de service récurrent. Il ne transforme pas une annonce d’ouverture en résultat annuel mesuré de fiabilité et ne suppose pas que tous les travaux restants empêchent une production utile.",
+            "Comparez séparément la fréquence des interruptions, le temps total d’indisponibilité et le temps de rétablissement. Deux services synthétiques pourraient perdre chacun quatre heures en un mois : l’un lors d’une interruption de quatre heures, l’autre lors de quatre interruptions d’une heure. Leur disponibilité arithmétique serait identique pour la même fenêtre, mais les conséquences pour un procédé par lots ou un trajet pourraient différer. La bonne mesure dépend de la tâche. Un rapport utile décrit donc les événements et les exclusions, plutôt qu’un pourcentage avantageux qui masque sa construction."
+          ],
+          "source_ids": [
+            "219-energy-sitec-service",
+            "219-energy-sitec-report"
+          ]
+        },
+        {
+          "heading": "Demander si l’utilisateur peut déplacer sa demande",
+          "paragraphs": [
+            "La flexibilité peut réduire le défi d’approvisionnement lorsqu’une tâche peut être déplacée sans danger. Elle peut aussi imposer des coûts à la personne qui la déplace. Un atelier peut avoir besoin d’un autre quart, un ménage d’un équipement différent et une ligne de production d’un stockage entre étapes. Commencez par identifier l’activité qui peut changer et les limites qui protègent sa fonction. Ne décrivez pas une interruption involontaire comme un service volontaire simplement parce que la consommation électrique a diminué.",
+            "Les conseils du DOE distinguent réduction de charge, déplacement et tarification variable dans le temps. FTFN ajoute une question de répartition : qui a réellement la capacité de répondre? Un client équipé de commandes automatiques et de stockage disponible peut avoir davantage d’options qu’une personne dont l’horaire est fixe ou dont la charge essentielle est continue. Un programme récompensant la flexibilité peut laisser certains utilisateurs exposés aux périodes chères. Cela justifie l’examen de l’admissibilité et des protections, mais ne prouve pas que la flexibilité est intrinsèquement injuste ou universellement disponible.",
+            "Dans un cas hypothétique explicite, déplacer un procédé non urgent ne réduit pas nécessairement son énergie totale. Cela change le moment où elle est requise. Vérifiez si la période ultérieure reste disponible et si beaucoup d’utilisateurs reçoivent le même signal. Identifiez aussi la demande de rattrapage, les obligations de suivi et toute pénalité en cas de non-réponse. Une comparaison crédible inclut les coûts d’équipement et de participation de l’utilisateur avec le bénéfice attendu pour le système. Sinon, l’économie apparente peut en partie être un transfert de travail non déclaré."
+          ],
+          "source_ids": [
+            "219-energy-demand"
+          ]
+        },
+        {
+          "heading": "Suivre l’énergie industrielle jusqu’au produit final",
+          "paragraphs": [
+            "L’électrification industrielle change plus qu’une étiquette de combustible. Un procédé peut avoir besoin d’un intrant qualifié à débit constant alors que prix et disponibilité électriques varient. Un stockage intermédiaire peut séparer le moment de consommation électrique de celui de la production, mais ajoute équipement, pertes, obligations de sécurité et entretien. Le bon dénominateur est le produit utile accepté, pas seulement l’électricité consommée ou la matière intermédiaire produite. Les rejets et interruptions comptent pour déterminer si toute la chaîne fonctionne.",
+            "Le pilote de stockage d’hydrogène HYBRIT apporte des preuves sur une partie délimitée de cette chaîne. Son propriétaire décrit des campagnes intermittentes et une prolongation de permis pilote. Le bureau d’audit suédois a examiné séparément la planification commerciale de la transition proposée par LKAB et la sensibilité d’hypothèses importantes. Ces dossiers ne doivent pas être fusionnés pour affirmer qu’une exploitation industrielle entière est mise en service ou rentable. Ils aident à identifier des questions distinctes : intégration technique, engagements commerciaux et capacité de livrer régulièrement un produit accepté.",
+            "Imaginez une usine synthétique pouvant acheter de l’électricité bon marché la nuit, mais ayant besoin de matière toute la journée. Un tampon de stockage pourrait aider si son inventaire utilisable, son débit de remplissage et son entretien couvrent l’horaire choisi. Un grand volume seul ne prouve pas cette condition. Dessinez la séquence allant de l’électricité à l’intrant intermédiaire puis au produit fini, et marquez où une défaillance arrête la livraison. Cette carte facilite l’examen de la survie d’une économie proposée après les coûts de l’équipement supplémentaire et de ses responsabilités d’exploitation."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-storage",
+            "219-energy-hybrit-extension",
+            "219-energy-hybrit-audit"
+          ]
+        },
+        {
+          "heading": "Distinguer une correction d’une assurance complète",
+          "paragraphs": [
+            "Le compte rendu public est particulièrement utile lorsqu’il décrit un problème et sa réponse délimitée. Un régulateur peut confirmer qu’un avis précis a été satisfait sans certifier tous les aspects du projet. Un propriétaire peut rapporter un essai réussi sans prouver le rendement dans toutes les saisons. Ces progrès sont significatifs, mais leur portée doit rester liée à l’affirmation. Le lecteur devrait pouvoir reconnaître ce qui a changé, quelle limite subsiste et qui a pris la décision.",
+            "Le compte rendu de conformité d’ONR pour Hinkley en novembre 2026 donne un exemple concret : des améliorations de sécurité incendie en construction et des essais continus ne constituent pas une autorisation de produire de l’électricité. La bonne mise à jour préserve cette distinction. Elle n’ignore pas la correction et ne l’élargit pas en certificat universel. Cette approche protège aussi l’historique. Une amélioration ultérieure devrait rester visible avec le problème antérieur pour permettre de comprendre l’effet de la surveillance sur les travaux.",
+            "Appliquez la même rigueur à une révision de coût. Identifiez l’ancienne estimation, la nouvelle portée et la raison de l’écart avant de calculer une variation en pourcentage. Si un rapport exclut le financement ou inclut des actifs supplémentaires, dites-le. Une comparaison peut rester utile avec un chiffre indisponible si elle explique pourquoi l’élément manquant compte. Une fausse impression d’exhaustivité est plus nuisible qu’un compte clairement délimité, car elle invite à décider à partir d’un total qui omet discrètement une obligation essentielle."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-fire",
+            "219-energy-sitec-budget"
+          ]
+        },
+        {
+          "heading": "Rendre la comparaison finale conditionnelle et reproductible",
+          "paragraphs": [
+            "Une conclusion défendable identifie le service, les options, les preuves observées et les hypothèses qui déterminent encore le résultat. Elle devrait expliquer ce qui pourrait la modifier. Une option peut être intéressante seulement si un raccordement arrive à temps, si le client peut déplacer un procédé ou si l’entretien est financé. Déclarer ces conditions rend la conclusion plus utile, pas moins ferme. Cela donne au lecteur futur quelque chose de concret à vérifier lorsque les circonstances changent.",
+            "Gardez trois niveaux visibles. Le premier est le dossier source, avec dates de publication et d’observation. Le deuxième est la transformation ou la comparaison, avec unités, exclusions et calculs. Le troisième est l’interprétation de FTFN sur la signification pour le service. Une nouvelle source peut changer l’interprétation sans obliger à écraser l’ancien dossier. Le lecteur devrait aussi pouvoir contester une hypothèse déclarée tout en conservant les observations reproduites.",
+            "L’objectif n’est pas un classement universel des batteries, barrages, centrales nucléaires et tampons industriels. Ces actifs peuvent remplir des tâches différentes et se compléter. Le résultat utile est un compte complet d’un service défini et de ses charges : ce qui est livré, où, quand, par qui, aux frais de qui et avec quel rétablissement. Lorsque ces questions reçoivent une réponse, l’étiquette d’équipement devient une partie de l’explication plutôt qu’un substitut. C’est la norme selon laquelle il faut lire les comparaisons et les cas révisés de cette édition."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity",
+            "219-energy-funding",
+            "219-energy-hinkley-nao"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Définissez la tâche et la fenêtre d’observation avant de comparer l’équipement.",
+        "Gardez visibles les obligations de construction, de raccordement, de service récurrent et de paiement.",
+        "Une correction délimitée, un pilote ou une permission ne certifie pas tout un système d’exploitation."
+      ],
+      "limits": "Cadre analytique d’achat, et non conception technique, conseil d’investissement ou certification de projet. Les exemples numériques sont synthétiques. Les preuves nommées conservent leur période et leur portée d’émetteur ou de régulateur.",
+      "next_evidence": "Des périodes d’exploitation comparables, des limites de coûts complètes et des responsabilités contractuelles exactes permettraient une comparaison plus ferme des options particulières.",
+      "related_slugs": [
+        "219-energy-buying-dependable-service"
+      ]
+    },
+    {
+      "id": "219-energy-buying-dependable-service-es",
+      "slug": "219-energy-buying-dependable-service-es",
+      "kind": "translation",
+      "language": "es-419",
+      "translation_of": "219-energy-buying-dependable-service",
+      "title": "Comprar un servicio energético confiable, no solo capacidad nominal",
+      "summary": "La compra útil es un servicio eléctrico en un lugar y momento específicos. Compare construcción, conexión, operación, recuperación y obligaciones de pago antes de comparar los equipos que lo suministran.",
+      "sections": [
+        {
+          "heading": "Definir el servicio antes de comparar proveedores",
+          "paragraphs": [
+            "Comience con una pregunta práctica: ¿qué debe seguir funcionando, durante cuánto tiempo y bajo qué condiciones? Una cámara frigorífica que protege alimentos, un ferrocarril que lleva personas a casa y una fábrica que protege un lote de producción no necesariamente necesitan el mismo suministro eléctrico. Pueden tolerar interrupciones distintas, tener diferentes oportunidades para posponer actividades y recuperarse de maneras diferentes. Una comparación que ignore esas diferencias puede producir un precio preciso para el servicio equivocado. El primer documento debería describir la tarea y la interrupción aceptable, no una tecnología preferida.",
+            "Un ejemplo hace visible el límite. Supongamos que un taller ilustrativo necesita 4 MW durante un turno nocturno de tres horas. La multiplicación da 12 MWh en la conexión elegida, antes de pérdidas o reservas adicionales. Es aritmética, no un diseño de ingeniería ni una medición de un proyecto específico. El proveedor todavía debe explicar si la potencia estará disponible durante todo el turno, si el taller puede reiniciarse de forma segura después de una interrupción y si otra obligación puede tener prioridad. El cálculo resulta útil porque expone preguntas pendientes en vez de responderlas mediante supuestos.",
+            "La distinción de la EIA entre capacidad de generación y energía acumulada aporta el vocabulario básico. La descripción de servicio propuesta por FTFN añade la ubicación del cliente, la ventana temporal y la necesidad de recuperación. Mantenga esa descripción al evaluar alternativas. Si una propuesta cubre menos horas, excluye condiciones meteorológicas difíciles o supone que los trabajadores cambien de turno, muestre la diferencia. Puede ser un acuerdo razonable, pero no es la misma compra. El lector debería reconocer la concesión sin descifrar un anexo técnico."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity"
+          ]
+        },
+        {
+          "heading": "Incluir la conexión como parte del producto",
+          "paragraphs": [
+            "La electricidad debe llegar al usuario a través de una red operativa. Por eso, una máquina terminada puede coexistir con un servicio incompleto. Puede faltar un transformador, un ajuste de protección, una ampliación de transmisión o una conexión probada. El límite de propiedad importa porque quien construye la máquina puede no controlar la parte retrasada. Solicite una secuencia de responsabilidades: quién define la interfaz, quién paga la ampliación, quién acepta la prueba y quién autoriza la operación habitual. Así, una referencia vaga a la preparación de la red se convierte en obligaciones verificables.",
+            "Berkeley Lab explica que los estudios de interconexión identifican efectos sobre la red y asignan costos de mejoras necesarias. Sus estadísticas de solicitudes describen propuestas de desarrollo, no electricidad ya disponible. Para un cliente concreto, incluso un acuerdo firmado debe leerse junto con la secuencia de construcción y puesta en servicio. Un acuerdo puede establecer responsabilidad sin demostrar que el trabajo terminó. A la inversa, retirar una solicitud no necesariamente prueba incapacidad física de una tecnología. Decisiones comerciales, ubicaciones alternativas y demanda revisada pueden cambiar la propuesta sin producir un veredicto técnico universal.",
+            "Considere dos ofertas hipotéticas con precios de equipo idénticos. Una incluye una conexión terminada; la otra excluye una contribución a la red todavía indeterminada. No pueden compararse simplemente dividiendo el costo de capital anunciado entre la capacidad. Registre la contribución desconocida como faltante, no como cero. Un análisis de sensibilidad puede mostrar varias contribuciones supuestas y claramente identificadas, pero no debe presentarlas como cotizaciones. La misma disciplina se aplica al equipo de distribución interno del cliente industrial, que puede estar fuera del paquete de trabajo de la empresa eléctrica."
+          ],
+          "source_ids": [
+            "219-energy-eia-grid",
+            "219-energy-queues"
+          ]
+        },
+        {
+          "heading": "Separar la capacidad del equipo del compromiso de servicio",
+          "paragraphs": [
+            "Un activo útil puede cumplir varias funciones, aunque no necesariamente todas al mismo tiempo. Una unidad de almacenamiento puede vender energía, reservar capacidad de respuesta y apoyar la operación de la red. La pregunta es qué margen físico queda cuando esos compromisos coinciden. Una capacidad de catálogo ayuda poco si el programa operativo utiliza dos veces el mismo margen. Por eso, la descripción relevante es un conjunto de servicios con prioridades, no una lista de capacidades sumadas. Debe identificar la instrucción que prevalece y qué sucede cuando las obligaciones entran en conflicto.",
+            "Hornsdale ilustra esta necesidad. El extracto histórico del informe del operador explica el margen disponible, mientras que el resumen judicial independiente del regulador trata una diferencia entre ofertas de servicio y capacidad durante un período definido de 2019. Ninguno es una evaluación de disponibilidad de noviembre de 2026. Su valor aquí es metodológico: una compra necesita evidencia de que configuraciones, telemetría y obligaciones coinciden. No debe borrarse la infracción histórica porque un trabajo posterior tuvo éxito, ni interpretarla como prueba de que todos los servicios posteriores fallaron.",
+            "En una contratación ilustrativa, exija una ventana de respuesta, una cantidad de energía disponible, una condición de recarga y una regla para solicitudes simultáneas. Después pregunte cómo se mide la preparación durante períodos tranquilos en los que el servicio no se solicita. Una baja producción anual puede ser compatible con una reserva valiosa, pero permanecer inactivo no demuestra automáticamente ese valor. Una promesa contractual necesita una prueba que pueda fallar. Esa prueba debería ser comprensible para el comprador y estar vinculada a una solución, en lugar de quedar escondida en una descripción promocional."
+          ],
+          "source_ids": [
+            "219-energy-hornsdale-operation",
+            "219-energy-hornsdale-aer"
+          ]
+        },
+        {
+          "heading": "Construir una cuenta de costos con columnas separadas",
+          "paragraphs": [
+            "Comience con el gasto de construcción y agregue conexión, operación habitual, mantenimiento, reemplazo, financiamiento y obligaciones de fin de vida donde correspondan. Declare moneda, base de precios y período de cada comparación numérica. Una estimación histórica a precios constantes no equivale a un total monetario posterior. El precio de un proveedor no necesariamente es el costo total para la sociedad, y un subsidio no demuestra que el recurso no consuma recursos. Mantener estas columnas separadas informa más que forzar todas las preocupaciones dentro de una cifra principal.",
+            "Un ejemplo inventado ayuda. El activo A cuesta inicialmente 100 unidades monetarias ilustrativas y 4 cada año en mantenimiento. El activo B cuesta 80 al inicio y 8 cada año. En diez años, sin descuento, reemplazo, valor residual, impuestos ni inflación, los totales incluidos son 140 y 160. Estos supuestos deliberadamente incompletos muestran por qué el menor precio de compra no necesariamente produce el menor total incluido. No identifican la mejor inversión real. Cambie el período o introduzca un reemplazo y la comparación puede cambiar de nuevo.",
+            "También separe a quien adelanta el dinero de quien finalmente paga. La distinción del Banco Mundial entre financiamiento inicial e ingresos para sostenerlo es útil: un préstamo puede resolver una restricción inmediata de efectivo sin eliminar su devolución. Una tarifa, una asignación fiscal o un pago contractual debe sostener esas obligaciones después. Quien evalúa valor público debe preguntar qué usuarios y contribuyentes pagan, cuándo y si el pago depende de un servicio realmente entregado. Una tasa financiera menor puede importar sin resolver todas las preguntas sobre riesgo o distribución."
+          ],
+          "source_ids": [
+            "219-energy-funding",
+            "219-energy-hinkley-finance"
+          ]
+        },
+        {
+          "heading": "Tratar el calendario como una variable del servicio",
+          "paragraphs": [
+            "Un recurso futuro prometido no puede atender una escasez presente. Esto no justifica abandonar todos los programas largos de construcción; exige un puente explícito entre necesidades actuales y entrega futura. Muestre qué presta el servicio durante la construcción, qué acuerdos temporales pueden terminar cuando abra el proyecto y cuáles continúan si la apertura se retrasa. La comparación debe incluir el costo y la disponibilidad práctica de ese puente. De otro modo, un proyecto de largo plazo puede parecer económico porque desapareció de la cuenta el trabajo necesario para llegar a su fecha de inicio.",
+            "La declaración de EDF de febrero de 2026 organiza Hinkley Point C alrededor de una meta de operación en 2030 para la unidad 1. Una meta difiere de las autorizaciones por etapas del regulador. Esos registros responden preguntas distintas: el programa deseado por el propietario y las condiciones para avanzar con seguridad. Una autorización de instalación no equivale a electricidad vendida, ni una corrección exitosa durante la construcción equivale a aceptación del reactor. Del mismo modo, una revisión del calendario no establece por sí sola el costo final de la central terminada.",
+            "Pruebe un caso ilustrativo de apertura retrasada sin pretender pronosticarlo. Mantenga constante la demanda de servicio, extienda el acuerdo transitorio un período y muestre los pagos adicionales incluidos. Después identifique lo que no puede valorarse con el registro disponible, como suministro de reemplazo no disponible o una oportunidad productiva perdida. No llene ese vacío con un valor arbitrario y lo llame auditoría. El resultado útil puede ser una declaración clara de que una exposición importante sigue sin cuantificarse, junto con el documento necesario para resolverla."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-target",
+            "219-energy-hinkley-onr"
+          ]
+        },
+        {
+          "heading": "Hacer visibles el mantenimiento y la recuperación",
+          "paragraphs": [
+            "La confiabilidad se mantiene mediante trabajo repetido. Inspecciones, repuestos, personal capacitado, configuración de software y paradas programadas sostienen el servicio después de la inauguración. Esas obligaciones merecen responsables y presupuestos. El cliente debe saber quién recibe una alarma, quién puede aislar equipos, qué existencias hay y cómo se coordina la recuperación. Una descripción operativa que solo presenta producción exitosa omite la parte del sistema que gestiona intervalos problemáticos. Esa omisión puede dificultar distinguir dos servicios que parecen similares.",
+            "El propietario de Site C anunció que sus seis unidades estaban en servicio en agosto de 2025 y también describió obras y correcciones pendientes. La distinción es normal, pero importante: un activo puede entrar en uso antes de cerrar todas las obligaciones del proyecto. La ampliación de FTFN pregunta cómo se transfiere la cuenta de construcción a la cuenta del servicio recurrente. No convierte una inauguración en una serie anual medida de confiabilidad ni presume que todo trabajo restante impide una generación útil.",
+            "Compare por separado frecuencia de interrupciones, tiempo total no disponible y tiempo de recuperación. Dos servicios sintéticos podrían perder cuatro horas en un mes: uno en una sola interrupción de cuatro horas y otro en cuatro interrupciones de una hora. Su disponibilidad aritmética sería igual para la misma ventana, pero las consecuencias para un proceso por lotes o un viaje podrían diferir. La medida adecuada depende de la tarea. Por eso, un informe útil describe eventos y exclusiones, no solo un porcentaje favorable que oculta cómo fue construido."
+          ],
+          "source_ids": [
+            "219-energy-sitec-service",
+            "219-energy-sitec-report"
+          ]
+        },
+        {
+          "heading": "Preguntar si el usuario puede desplazar la demanda",
+          "paragraphs": [
+            "La flexibilidad puede reducir la dificultad de suministro cuando una tarea puede moverse a otro momento de forma segura. También puede imponer costos a quien realiza el cambio. Un taller puede necesitar otro turno, un hogar equipos diferentes y una línea productiva almacenamiento entre etapas. Comience por identificar la actividad concreta que puede cambiar y los límites que protegen su propósito. No describa una interrupción involuntaria como un servicio voluntario solo porque disminuyó la demanda eléctrica.",
+            "La orientación del DOE distingue reducción de carga, desplazamiento y precios variables en el tiempo. FTFN añade una pregunta distributiva: ¿quién tiene la capacidad práctica de responder? Un cliente con controles automáticos y almacenamiento disponible puede tener más opciones que alguien con horario laboral fijo o una carga esencial continua. Un programa que recompensa flexibilidad puede dejar a algunos usuarios expuestos a períodos caros. Esto exige examinar elegibilidad y salvaguardas; no demuestra que la flexibilidad sea inherentemente injusta o esté disponible para todos.",
+            "En un caso hipotético declarado, mover un proceso no urgente entre intervalos no necesariamente reduce su energía total. Cambia cuándo se necesita. Compruebe si el intervalo posterior sigue disponible y si muchos usuarios reciben la misma señal. Identifique también demanda de recuperación, obligaciones de monitoreo y penalidades por no responder. Una comparación creíble incluye costos de equipo y participación del usuario junto con el beneficio esperado para el sistema. De lo contrario, el ahorro aparente puede ser parcialmente una transferencia de trabajo no informada."
+          ],
+          "source_ids": [
+            "219-energy-demand"
+          ]
+        },
+        {
+          "heading": "Seguir la energía industrial hasta el producto final",
+          "paragraphs": [
+            "La electrificación industrial cambia más que una etiqueta de combustible. Un proceso puede necesitar un insumo calificado a ritmo constante mientras varían los precios y la disponibilidad eléctrica. El almacenamiento intermedio puede separar el momento del consumo eléctrico del momento de producción, pero introduce equipos, pérdidas, responsabilidades de seguridad y mantenimiento. El denominador adecuado es el producto útil aceptado, no simplemente electricidad consumida o material intermedio producido. Los rechazos y las interrupciones importan al decidir si funciona toda la cadena.",
+            "El piloto de almacenamiento de hidrógeno de HYBRIT aporta evidencia sobre una parte delimitada de esa cadena. Su propietario describe campañas intermitentes y un permiso piloto extendido. La oficina auditora sueca examinó por separado la planificación comercial de la transición propuesta por LKAB y la sensibilidad de supuestos importantes. Estos registros no deben fusionarse en una afirmación de que toda la operación industrial está puesta en servicio o es rentable. Ayudan a identificar preguntas diferentes: integración técnica, compromisos comerciales y capacidad de entregar repetidamente producto aceptado.",
+            "Imagine una fábrica sintética que compra electricidad barata de noche, pero necesita material todo el día. Un almacenamiento intermedio podría ayudar si su inventario utilizable, velocidad de reposición y plan de mantenimiento cubren el calendario productivo elegido. Un gran volumen por sí solo no demuestra esa condición. Dibuje la secuencia desde electricidad hasta insumo intermedio y producto final, y marque dónde una falla detiene la entrega. El mapa facilita preguntar si el ahorro propuesto sobrevive a los costos del equipo adicional y sus responsabilidades operativas."
+          ],
+          "source_ids": [
+            "219-energy-hybrit-storage",
+            "219-energy-hybrit-extension",
+            "219-energy-hybrit-audit"
+          ]
+        },
+        {
+          "heading": "Distinguir una corrección de una garantía completa",
+          "paragraphs": [
+            "La información pública es más útil cuando registra tanto un problema como una respuesta delimitada. Un regulador puede confirmar el cumplimiento de un aviso específico sin certificar todos los aspectos de un proyecto. Un propietario puede informar una prueba exitosa sin demostrar rendimiento en todas las estaciones. Son avances importantes, pero el alcance debe permanecer unido a la afirmación. El lector debería reconocer qué cambió, qué limitación anterior permanece y quién tomó la determinación.",
+            "El informe de ONR de noviembre de 2026 sobre cumplimiento en Hinkley ofrece un ejemplo concreto: mejoras de seguridad contra incendios durante la construcción y pruebas continuas no autorizan generar electricidad. La actualización correcta conserva esa distinción. No ignora la corrección ni la amplía hasta convertirla en una garantía universal. Este enfoque también protege el registro histórico. Una mejora posterior debe ser visible junto al problema anterior para que el lector entienda cómo la supervisión afectó el trabajo.",
+            "Aplique la misma disciplina a una revisión de costos. Identifique estimación anterior, nuevo alcance y motivo de la diferencia antes de calcular una variación porcentual. Si un informe excluye financiamiento o incluye activos adicionales, indíquelo. Una comparación puede seguir siendo útil con una cifra no disponible si explica por qué importa ese elemento. La falsa exhaustividad es más dañina que una cuenta claramente delimitada, porque invita a decidir usando un total que omite silenciosamente una obligación esencial."
+          ],
+          "source_ids": [
+            "219-energy-hinkley-fire",
+            "219-energy-sitec-budget"
+          ]
+        },
+        {
+          "heading": "Hacer la comparación final condicional y reproducible",
+          "paragraphs": [
+            "Una conclusión defendible identifica servicio, alternativas, evidencia observada y supuestos que todavía determinan el resultado. Debe explicar qué podría cambiarla. Una opción puede ser atractiva solo si llega una conexión en cierta fecha, si el cliente puede desplazar un proceso o si se financia el mantenimiento. Declarar esas condiciones vuelve la conclusión más útil, no menos clara. Le da al futuro lector algo concreto que revisar cuando cambien las circunstancias.",
+            "Mantenga visibles tres niveles. El primero es el registro original, con fechas de publicación y observación. El segundo es la transformación o comparación, con unidades, exclusiones y cálculos. El tercero es la interpretación de FTFN sobre lo que significa para el servicio. Una nueva fuente puede modificar la interpretación sin sobrescribir el registro anterior. El lector también debería poder discrepar de un supuesto declarado y conservar las observaciones reproducidas.",
+            "El objetivo no es clasificar universalmente baterías, represas, centrales nucleares y almacenamiento industrial. Esos activos pueden servir tareas distintas y complementarse. El resultado útil es una cuenta completa de un servicio definido y sus cargas: qué se entrega, dónde, cuándo, por quién, a costa de quién y con qué recuperación. Cuando esas preguntas tienen respuesta, la etiqueta del equipo se vuelve parte de la explicación, no su sustituto. Ese es el criterio para leer las comparaciones y los casos revisados de esta edición."
+          ],
+          "source_ids": [
+            "219-energy-eia-capacity",
+            "219-energy-funding",
+            "219-energy-hinkley-nao"
+          ]
+        }
+      ],
+      "takeaways": [
+        "Defina la tarea y la ventana de observación antes de comparar equipos.",
+        "Mantenga visibles las obligaciones de construcción, conexión, servicio recurrente y pago.",
+        "Una corrección delimitada, un piloto o un permiso no certifica todo un sistema operativo."
+      ],
+      "limits": "Marco analítico de compra, no diseño de ingeniería, asesoría de inversión ni certificación de proyecto. Los ejemplos numéricos son sintéticos. La evidencia conserva su período histórico y alcance del emisor o regulador.",
+      "next_evidence": "Intervalos operativos comparables, límites de costos completos y responsabilidades contractuales exactas permitirían comparar opciones concretas con mayor firmeza.",
+      "related_slugs": [
+        "219-energy-buying-dependable-service"
+      ]
+    }
+  ]
+}
