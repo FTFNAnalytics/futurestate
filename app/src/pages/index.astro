@@ -1,4 +1,7 @@
 ---
+import copy from "../homepage/home.html?raw";
+import styles from "../homepage/home.css?raw";
+import interaction from "../homepage/home.js?raw";
 import {projectBriefing,projectResearchDocument} from "../lib/reference-attribution.mjs";
 import { getCollection } from "astro:content";
 import BaseLayout from "../components/layout/BaseLayout.astro";
@@ -93,33 +96,13 @@ const dateFormatter = new Intl.DateTimeFormat("en", {
 });
 ---
 
-<BaseLayout title="FTFN | Future-State Intelligence">
-  <section class="page-section hero">
-    <div class="hero__copy">
-      <div class="eyebrow">ftfn.io</div>
-      <h1>FTFN</h1>
-      <p class="lede">
-        Future-state intelligence for possibility, urgency, and the stack of
-        dependencies underneath what comes next.
-      </p>
-      <div class="thesis">
-        <span>42 is possibility.</span>
-        <span>59 is urgency.</span>
-        <span>Civilization is a choice.</span>
-        <span>The future is not a list of inventions. It is a stack of dependencies.</span>
-      </div>
-      <div class="button-row" aria-label="Primary homepage actions">
-        <a class="button" href="/reference/operating-outcomes/">Operating outcomes and trade-offs</a>
-        <a class="button" href="/reference/public-value/">From Possibility to Public Value</a>
-        <a class="button" href="/reference/in-practice/">Frontier Systems in Practice</a>
-        <a class="button" href="/signals/">Read Signals</a>
-        <a class="button button--secondary" href="/review/">Open the Review</a>
-        <a class="button button--secondary" href="/atlas/">Explore Atlas</a>
-        <a class="button button--secondary" href="/research/">Open Research</a>
-      </div>
-    </div>
-
-    <div class="metric-strip" aria-label="Current FTFN seed record counts">
+<BaseLayout title="FTFN | What happens when it all hits at once?" description="Trace the combined effects of AI, ageing and climate change on Canada. Compare employment shocks, see how federal finances respond and challenge the assumptions.">
+  <style is:inline set:html={styles}></style>
+  <div class="ftfn-front"><div class="page" set:html={copy}></div></div>
+  <script is:inline set:html={interaction}></script>
+  <section class="page-section">
+    <div class="eyebrow">Explore the FTFN archive</div>
+    <div class="metric-strip" aria-label="FTFN archive counts">
       <div class="metric">
         <strong>{allSignals.length}</strong>
         <span>signals</span>
@@ -138,7 +121,6 @@ const dateFormatter = new Intl.DateTimeFormat("en", {
       </div>
     </div>
   </section>
-
   {featuredResearchCollection && (
     <section class="page-section briefing-band">
       <div class="briefing-band__copy">
@@ -174,10 +156,10 @@ const dateFormatter = new Intl.DateTimeFormat("en", {
   <section class="page-section briefing-band">
     <div class="briefing-band__copy">
       <div class="eyebrow">Dependency Maps</div>
-      <h2>When one signal is not enough.</h2>
+      <h2>How the evidence connects.</h2>
       <p>
         Dependency maps connect existing FTFN records into qualitative views of
-        the stack: what depends on what, where evidence is partial, and what
+        the systems we study. They show what depends on what, where evidence is partial, and what
         still needs source work.
       </p>
       <div class="meta-row">
@@ -206,7 +188,7 @@ const dateFormatter = new Intl.DateTimeFormat("en", {
     <div class="section-heading">
       <div>
         <div class="eyebrow">Latest Signals</div>
-        <h2>What changed in the stack?</h2>
+        <h2>What changed since we last looked?</h2>
       </div>
       <a class="inline-link" href="/signals/">View all signals</a>
     </div>
